@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-11-29T08:35:24.938Z",
+  "generatedAt": "2026-11-29T08:41:19.921Z",
   "targetMonthlyPrice": 1,
   "methodology": {
     "basis": "Official raw data + provider credit formulas + workload patterns. '60 for 10' is only the sticker value; comparability comes from base credits (token prices) + cache model + pattern.",
@@ -96428,7 +96428,7 @@
   ],
   "aiScores": {
     "source": "LLM Stats (zeroeval.com)",
-    "fetchedAt": "2026-11-29T08:35:24.223Z",
+    "fetchedAt": "2026-11-29T08:41:19.636Z",
     "count": 478,
     "scores": {
       "claude-fable-5-2": {
@@ -112316,6 +112316,12 @@
     "entries": [
       {
         "date": "2026-11-29",
+        "commit": "10c9219",
+        "text": "Keep the real channel on MOAT rows so the points table keeps them",
+        "textEn": "Keep the real channel on MOAT rows so the points table keeps them"
+      },
+      {
+        "date": "2026-11-29",
         "commit": "a65fe63",
         "text": "Show MOAT member prices as their own channel with a toggle",
         "textEn": "Show MOAT member prices as their own channel with a toggle"
@@ -112907,12 +112913,6 @@
         "commit": "69ccf38",
         "text": "Chart, controls, cards, table detail pass",
         "textEn": "Chart, controls, cards, table detail pass"
-      },
-      {
-        "date": "2026-09-13",
-        "commit": "72c35a9",
-        "text": "Dark contrast, mobile control collapse, touch targets",
-        "textEn": "Dark contrast, mobile control collapse, touch targets"
       }
     ]
   },

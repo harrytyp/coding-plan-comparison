@@ -4,6 +4,10 @@
 # Handgeschriebene Eintraege von vorher: data/changelog-archive.yml.
 entries:
   - date: "2026-11-29"
+    commit: "10c9219"
+    text: "Keep the real channel on MOAT rows so the points table keeps them"
+    textEn: "Keep the real channel on MOAT rows so the points table keeps them"
+  - date: "2026-11-29"
     commit: "a65fe63"
     text: "Show MOAT member prices as their own channel with a toggle"
     textEn: "Show MOAT member prices as their own channel with a toggle"
@@ -399,7 +403,3 @@ entries:
     commit: "69ccf38"
     text: "Chart, controls, cards, table detail pass"
     textEn: "Chart, controls, cards, table detail pass"
-  - date: "2026-09-13"
-    commit: "72c35a9"
-    text: "Dark contrast, mobile control collapse, touch targets"
-    textEn: "Dark contrast, mobile control collapse, touch targets"
