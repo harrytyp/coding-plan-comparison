@@ -1,0 +1,256 @@
+/* ---------------------------------------------------------------------------
+   Dokument-Layer fuer die generierten Plan-, Anbieter- und Modellseiten.
+   Benutzt ausschliesslich die Tokens und die Typo-Rampe der App (Ledger v3),
+   die pages.mjs aus public/index.html uebernimmt. Kein eigenes Farbsystem.
+   --------------------------------------------------------------------------- */
+
+html {
+  color-scheme: light;
+}
+
+body {
+  /* die App ist ein Flex-Shell, Dokumentseiten nicht */
+  display: block;
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: var(--fs-base) / 1.55 var(--font-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Der Text der Generatoren ist Markup ohne Klassen: hier bekommt es Rollen. */
+a {
+  color: var(--accent-2);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: color-mix(in oklab, var(--accent-2) 35%, transparent);
+  text-underline-offset: 3px;
+}
+a:hover { color: var(--accent); text-decoration-color: currentColor; }
+
+.wrap {
+  max-width: 940px;
+  margin: 0 auto;
+  padding: 26px 20px 80px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding-bottom: 14px;
+  margin-bottom: 28px;
+  border-bottom: 1px solid var(--line);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text);
+  font-weight: 650;
+  font-size: var(--fs-base);
+  letter-spacing: -0.01em;
+  text-decoration: none;
+}
+.brand img { width: 22px; height: 22px; display: block; }
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--ctl-h);
+  padding: 0 12px;
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  letter-spacing: 0.01em;
+  text-decoration: none;
+  background: var(--surface);
+  border: 1px solid var(--ctl-line);
+  border-radius: var(--radius);
+}
+.cta:hover { color: var(--text); border-color: var(--text-3); }
+
+nav.note {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-size: var(--fs-xs);
+  color: var(--text-3);
+  margin-bottom: 22px;
+}
+
+h1 {
+  margin: 0 0 12px;
+  max-width: 26ch;
+  font-family: var(--font-display);
+  font-size: clamp(26px, 3.4vw, 34px);
+  font-weight: 650;
+  line-height: 1.12;
+  letter-spacing: -0.022em;
+  text-wrap: balance;
+}
+
+h2 {
+  margin: 44px 0 12px;
+  font-family: var(--font-display);
+  font-size: var(--fs-xl);
+  font-weight: 650;
+  line-height: 1.25;
+  letter-spacing: -0.012em;
+}
+
+h3 {
+  margin: 26px 0 8px;
+  font-size: var(--fs-lg);
+  font-weight: 600;
+}
+
+p {
+  margin: 0 0 14px;
+  max-width: 72ch;
+  color: var(--text-2);
+}
+
+.lede {
+  max-width: 62ch;
+  font-size: var(--fs-lg);
+  line-height: 1.5;
+  color: var(--text);
+}
+
+.facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 32px;
+  margin: 24px 0 10px;
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.facts span {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: var(--fs-xs);
+  color: var(--text-3);
+}
+.facts b {
+  font-size: var(--fs-lg);
+  font-weight: 650;
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+
+table {
+  width: 100%;
+  margin: 14px 0 8px;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: var(--fs-md);
+}
+
+thead th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: bottom;
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  color: var(--text-2);
+  background: var(--surface-2);
+  border-bottom: 1px solid var(--line);
+}
+
+th.num { text-align: right; }
+
+td {
+  padding: 10px 12px;
+  vertical-align: top;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+td.num {
+  text-align: right;
+  font-family: var(--font-num);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+tbody tr:nth-child(even) { background: var(--row-zebra); }
+tbody tr:hover { background: var(--row-hover); }
+tbody tr:last-child td { border-bottom: 0; }
+
+td.strong { color: var(--accent-2); font-weight: 650; }
+
+.prov {
+  display: block;
+  font-size: var(--fs-xs);
+  color: var(--text-3);
+}
+
+.note { font-size: var(--fs-sm); color: var(--text-3); }
+
+ul { margin: 10px 0 14px; padding-left: 20px; color: var(--text-2); }
+li { margin: 5px 0; }
+
+.card {
+  margin: 18px 0;
+  padding: 18px 20px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+}
+
+footer {
+  margin-top: 44px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-sm);
+  color: var(--text-3);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+
+@media (max-width: 700px) {
+  .wrap { padding: 20px 16px 64px; }
+  h1 { font-size: clamp(24px, 7vw, 30px); }
+  /* Feste Spaltenbreiten: die Tabelle passt sich der Seite an, statt sie zu verbreitern */
+  table { table-layout: fixed; width: 100%; font-size: var(--fs-sm); }
+  thead th, td { padding: 9px 8px; overflow-wrap: anywhere; }
+  td.num { white-space: normal; }
+  /* zu breite Spalten verschwinden, der Rest bleibt lesbar */
+  th:nth-child(5), td:nth-child(5), th:nth-child(6), td:nth-child(6) { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
+
+
+/* ---------------------------------------------------------- Pareto auf Dokumentseiten */
+figure.pg {
+  margin: 18px 0 10px;
+  padding: 14px 14px 10px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+}
+figure.pg svg { display: block; width: 100%; height: auto; }
+figure.pg figcaption { margin-top: 8px; }
+.pg-grid { stroke: var(--line-soft); stroke-width: 1; }
+.pg-tick { fill: var(--text-3); font: 12px var(--font-num); font-variant-numeric: tabular-nums; }
+.pg-axis { fill: var(--text-3); font: 12px var(--font-text); }
+.pg-dot { fill: var(--data-a); opacity: 0.85; }
+.pg-dot--muted { fill: var(--text-3); opacity: 0.28; }
+.pg-front { fill: none; stroke: var(--accent); stroke-width: 1.8; stroke-dasharray: 4 3; }

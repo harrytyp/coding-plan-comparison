@@ -33,7 +33,7 @@ function writeIfChanged(file, content) {
 // Plan-, Anbieter- und deutsche Seiten kommen aus scripts/pages.mjs und werden
 // aus dem Dateisystem eingesammelt, damit die Sitemap nicht von Hand waechst.
 const extra = [];
-for (const [dir, prio] of [["plans", "0.7"], ["providers", "0.6"]]) {
+for (const [dir, prio] of [["plans", "0.7"], ["providers", "0.6"], ["models", "0.5"]]) {
   const base = join(ROOT, "public", dir);
   if (!existsSync(base)) continue;
   for (const e of readdirSync(base, { withFileTypes: true })) {

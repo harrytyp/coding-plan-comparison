@@ -845,7 +845,7 @@ test("Changelog wird aus den Commits erzeugt und ist sauber", async () => {
 });
 
 test("Plan-/Anbieterseiten und deutsche Seite: Kanonisch, Sprache, Sitemap", async () => {
-  const dirs = ["plans", "providers"];
+  const dirs = ["plans", "providers", "models"];
   const { readdirSync } = await import("node:fs");
   const sitemap = await readFile(join(ROOT, "public/sitemap.xml"), "utf8");
   for (const dir of dirs) {
@@ -862,7 +862,7 @@ test("Plan-/Anbieterseiten und deutsche Seite: Kanonisch, Sprache, Sitemap", asy
     }
   }
   const de = await readFile(join(ROOT, "public/de/index.html"), "utf8");
-  assert.ok(de.includes('<html lang="de">'), "deutsche Seite ohne lang=de");
+  assert.ok(de.includes('<html lang="de"'), "deutsche Seite ohne lang=de");
   assert.ok(de.includes('hreflang="en"'), "hreflang auf die englische Fassung fehlt");
   assert.ok(sitemap.includes("https://vibeplan.cc/de/"), "deutsche Seite fehlt in der Sitemap");
 });
@@ -895,6 +895,6 @@ test("Verlauf (data/history.jsonl): aufsteigende Tage, keine Doppelten, Planseit
     }
   }
   const html = await readFile(join(ROOT, "public/plans/opencode-go/index.html"), "utf8");
-  assert.ok(html.includes("<h2>History</h2>"), "Planseite zeigt den Verlauf");
-  assert.ok(/\d{4}-\d{2}-\d{2}/.test(html.slice(html.indexOf("<h2>History</h2>"))), "Verlauf mit Datum");
+  assert.ok(html.includes("<h2>Price history</h2>"), "Planseite zeigt den Verlauf");
+  assert.ok(/\d{4}-\d{2}-\d{2}/.test(html.slice(html.indexOf("<h2>Price history</h2>"))), "Verlauf mit Datum");
 });

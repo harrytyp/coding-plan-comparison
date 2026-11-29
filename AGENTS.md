@@ -167,13 +167,25 @@ dupliziert also keine Assets, trägt `noindex` und eine Hinweisleiste. Quelle bl
 
 - `node scripts/build-preview.mjs` erzeugt `public/preview/index.html` neu. **Nach jeder
   Änderung an `public/index.html` laufen lassen**, sonst zeigt die Vorschau altes Markup.
-- Die Gestaltungsschicht ("Instrument Panel": Tokens, Typo, Layout, Tiefe, Zustände, Bewegung)
-  steht **inline am Ende des `<style>`-Blocks und als `<script>` vor `</body>` in
-  `public/index.html`**, damit die Einzeldatei-Architektur bleibt und der CI-Mirror nichts
-  zusätzlich kopieren muss. `public/preview/preview.css` und `preview.js` waren die
+- Der Stil ("Ledger", Design-System v3) ist **ein einziger Durchgang im inline `<style>`-Block
+  von `public/index.html`**, ohne nachgeschaltete Override-Schichten: Tokens (Dark-Default,
+  `[data-theme="light"]`), Typo-Rampe `--fs-2xs..--fs-xl` (11 bis 21 px, Lesetext 15 px),
+  Inter als variable Schrift (eine Datei fuer alle Gewichte) plus IBM Plex Mono fuer Kicker und
+  Messwerte (OFL, `public/fonts/`). Nur die Tab-Leiste klebt (`.nav` mit negativem `top`), mobil
+  werden Listen zu Karten im Raster. Das kleine `<script>` vor `</body>` zeichnet nach dem
+  Theme-Wechsel den Canvas neu und zeigt den Hinweis "Daten erneuert". `public/preview/preview.css` und `preview.js` waren die
   Vorschau-Fassung davon und werden nicht mehr geladen (können weg, sobald Kolja es freigibt).
 - `app.js` bleibt der Renderer. Die Schicht darf app.js nicht patchen; Korrekturen an dessen
   Verhalten gehören in `public/app.js`.
+
+- Die generierten Dokumentseiten (Pläne, Anbieter, Modelle) tragen dasselbe Design: `scripts/pages.mjs`
+  zieht Schriften, Tokens und Basis aus dem inline `<style>` von `public/index.html` (Abschnitte 0 bis 3)
+  und hängt `scripts/doc-style.css` als Dokument-Schicht daran. `scripts/page-chart.mjs` zeichnet die
+  Pareto-Grafik je Seite aus derselben Projektion wie `scripts/charts.mjs`. Die Seiten stehen im
+  Light-Theme (`data-theme="light"`) und folgen über `prefers-color-scheme` einem dunklen System.
+- Neue Seite heißt neuer Datenlauf: `public/models/<slug>/` entsteht in `pages.mjs`, Verzeichnisse ohne
+  Daten werden dort wieder entfernt. `scripts/seo.mjs` sammelt `plans`, `providers` und `models` aus dem
+  Dateisystem in die Sitemap, deshalb darf kein Ordner von Hand gepflegt werden.
 
 ## Auffindbarkeit (SEO)
 
@@ -237,9 +249,9 @@ Chip-Zeile `#filter-active` ueber den Views; sie blendet sich ohne aktive Filter
 
 **Mobil ist der Rail eine Schublade** (`initRailDrawer` in app.js, CSS Abschnitt 7):
 `placeRail()` haengt `#rail` bei `max-width: 900px` an die **Body-Ebene** und zurueck ins
-`.workbench` auf Desktop. Body-Ebene ist Pflicht, weil `main` `view-transition-name` traegt
-und sonst der Containing Block fuer `position: fixed` waere (die Schublade erschiene
-unsichtbar unter dem Fold). Bedienung: fester Griff `#rail-trigger` unten links (zeigt die
+`.workbench` auf Desktop. Body-Ebene bleibt Pflicht: jeder Vorfahr mit `transform`,
+`backdrop-filter` oder `view-transition-name` waere sonst der Containing Block fuer
+`position: fixed` (die Schublade erschiene unsichtbar unter dem Fold). Bedienung: fester Griff `#rail-trigger` unten links (zeigt die
 Zahl der aktiven Filter, damit man zum Filtern nicht scrollen muss), Schublade von links,
 Schliessen per X, Tippen auf den Hintergrund `#rail-scrim`, Escape oder „Ergebnisse zeigen"
 (`#rail-apply`, spiegelt die Trefferzahl und scrollt zum Chart). Geschlossen ist der Rail

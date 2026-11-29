@@ -13,6 +13,8 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync, rmSync, readdirSync
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseYaml } from "./yaml.mjs";
+import { collectPoints, slugify } from "./charts.mjs";
+import { renderPageChart } from "./page-chart.mjs";
 
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
 const PUB = join(ROOT, "public");
@@ -25,6 +27,7 @@ const stats = d.statistics ?? {};
 
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const num = (n) => (Number.isFinite(n) ? Number(n).toLocaleString("en-US", { maximumFractionDigits: 0 }) : "");
+const usd3 = (n) => (Number.isFinite(n) ? `$${Number(n).toFixed(3)}` : "");
 const usd = (n) => (Number.isFinite(n) ? `$${Number(n).toFixed(2)}` : "");
 const big = (n) => {
   if (!Number.isFinite(n)) return "";
@@ -36,11 +39,29 @@ const big = (n) => {
 const med = (a) => { const s = [...a].sort((x, y) => x - y); if (!s.length) return NaN; const m = Math.floor(s.length / 2); return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
 const slug = (s) => String(s ?? "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
-// Stylesheet der bestehenden Vergleichsseite (kein zweites Design)
-const landing = join(PUB, "coding-plan-comparison", "index.html");
-if (!existsSync(landing)) { console.error("coding-plan-comparison/index.html fehlt, erst landing.mjs laufen lassen"); process.exit(1); }
-const style = readFileSync(landing, "utf8").match(/<style>([\s\S]*?)<\/style>/)?.[1] ?? "";
-if (!style) { console.error("Kein <style> in der Vergleichsseite gefunden"); process.exit(1); }
+// Ein Design fuer alles: Tokens, Schriften und Basis kommen aus der App selbst
+// (public/index.html), damit Plan-, Anbieter- und Modellseiten nicht nebenher altern.
+const appHtml = join(PUB, "index.html");
+if (!existsSync(appHtml)) { console.error("public/index.html fehlt"); process.exit(1); }
+const appCss = readFileSync(appHtml, "utf8").match(/<style>([\s\S]*?)<\/style>/)?.[1] ?? "";
+if (!appCss) { console.error("Kein <style> in public/index.html gefunden"); process.exit(1); }
+const coreEnd = appCss.indexOf("/* ---------------------------------------------------------------- 4 header");
+if (coreEnd < 0) { console.error("Abschnittsmarker '4 header' fehlt, Core nicht abtrennbar"); process.exit(1); }
+const darkTokens = appCss.slice(0, coreEnd).match(/:root,\s*\[data-theme="dark"\]\s*\{([\s\S]*?)\n\}/)?.[1] ?? "";
+const docLayer = readFileSync(join(ROOT, "scripts", "doc-style.css"), "utf8");
+// Dokumentseiten stehen wie die App im Light-Theme, folgen aber einem dunklen System.
+const style = appCss.slice(0, coreEnd)
+  + (darkTokens ? `\n@media (prefers-color-scheme: dark) { html[data-theme="light"] {${darkTokens}\n} }\n` : "")
+  + docLayer;
+
+// Pareto-Grundlage fuer alle Seiten: ein Board, eine Punktmenge, ein Familienindex.
+const board = (d.scoreBoards ?? []).find((b) => b.id === "aa-intelligence") ?? (d.scoreBoards ?? [])[0] ?? null;
+const allPoints = board ? collectPoints(d, board) : [];
+const familyOfModel = new Map();
+for (const pl of plans) {
+  for (const r of pl.modelRows ?? []) familyOfModel.set(slugify(r.model), String(r.family || r.model).toLowerCase());
+}
+const chartFor = (points, aria, highlight) => (board ? renderPageChart(points, board, { aria, highlight }) : "");
 
 // Quellen-URLs fuer die Nachweise
 let sources = [];
@@ -85,7 +106,7 @@ const medianTokens = med(measured.map((m) => m.tokensPerUsd));
 
 function shell(title, description, canonical, body, ld) {
   return `<!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -93,7 +114,8 @@ function shell(title, description, canonical, body, ld) {
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${canonical}">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
-<meta name="theme-color" content="#0b0f0e">
+<meta name="theme-color" content="#f3f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1115" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/atom+xml" title="vibeplan.cc changelog" href="/feed.xml">
 <meta property="og:type" content="website">
@@ -123,7 +145,7 @@ function sourceList(ids, verifiedAt) {
     const s = srcById.get(id);
     return s ? `<li><a href="${esc(s.url)}" rel="nofollow noopener">${esc(s.url)}</a>${s.note ? ` <span class="prov">${esc(s.note)}</span>` : ""}</li>` : `<li><span class="prov">${esc(id)}</span></li>`;
   }).join("\n");
-  return `<ul>${items || "<li>No source recorded</li>"}</ul>\n<p class="note">Last checked${verifiedAt ? `: ${esc(verifiedAt)}` : ""}. Every figure on this page comes from the sources listed above; nothing is estimated. Method and caveats: <a href="/#method">methodology</a>, price changes: <a href="/feed.xml">changelog feed</a>.</p>`;
+  return `<ul>${items || "<li>No source recorded</li>"}</ul>\n<p class="note">Last checked${verifiedAt ? `: ${esc(verifiedAt)}` : ""}. Every figure here is from the sources above; nothing is estimated. Method and caveats: <a href="/#method">methodology</a>, price changes: <a href="/feed.xml">changelog feed</a>.</p>`;
 }
 
 // ----------------------------------------------------------------- Planseiten
@@ -134,7 +156,7 @@ for (const { p, paid, rows, tokensPerUsd } of measured) {
   const url = `${SITE}/plans/${slug(p.id)}/`;
   const siblings = measured.filter((m) => m.p.provider === p.provider && m.p.id !== p.id);
   const quotaRows = (p.quotas ?? []).map((q) => `      <tr><td>${esc(q.label)}</td><td class="num">${q.amount != null ? esc(String(q.amount)) : "not published"}${q.unit ? ` ${esc(q.unit)}` : ""}</td><td>${esc(q.window ?? "")}</td><td>${esc(q.refresh ?? "")}</td><td>${esc(q.disclosure ?? "")}</td></tr>`).join("\n");
-  const modelRows = [...rows].sort((a, b) => (b.requestsPerMonth ?? 0) - (a.requestsPerMonth ?? 0)).slice(0, 30).map((r) => `      <tr><td>${esc(r.model)}</td><td class="num">${big(r.rawTokensPerMonth)}</td><td class="num">${usd(r.costPerRequest)}</td><td class="num">${num(r.requestsPerMonth)}</td><td>${r.capUsd != null ? `${usd(r.capUsd)} cap` : ""}${r.privacy?.retentionDays === true ? " zero retention" : ""}${r.privacy?.training === true ? " trains on data" : ""}</td></tr>`).join("\n");
+  const modelRows = [...rows].sort((a, b) => (b.requestsPerMonth ?? 0) - (a.requestsPerMonth ?? 0)).slice(0, 30).map((r) => `      <tr><td><a href="${SITE}/models/${slug(r.family || r.model)}/">${esc(r.model)}</a></td><td class="num">${big(r.rawTokensPerMonth)}</td><td class="num">${usd(r.costPerRequest)}</td><td class="num">${num(r.requestsPerMonth)}</td><td>${r.capUsd != null ? `${usd(r.capUsd)} cap` : ""}${r.privacy?.retentionDays === true ? " zero retention" : ""}${r.privacy?.training === true ? " trains on data" : ""}</td></tr>`).join("\n");
   // Verlauf: nur Tage, an denen sich Preis, Rate oder Offenlegung geaendert haben
   const hist = historyById.get(p.id) ?? [];
   const changes = [];
@@ -144,7 +166,7 @@ for (const { p, paid, rows, tokensPerUsd } of measured) {
   }
   const histRows = changes.slice(-12).reverse().map((h) => `      <tr><td>${esc(h.date)}</td><td class="num">${usd(h.p)}${h.prev ? fmtDelta(h.p, h.prev.p, "USD") : ""}</td><td class="num">${h.t ? big(h.t) + fmtDelta(h.t, h.prev?.t, "tokens") : ""}</td><td>${esc(h.d)}</td></tr>`).join("\n");
   const histSection = hist.length > 1
-    ? `<h2>History</h2>
+    ? `<h2>Price history</h2>
 <p class="note">Tracked since ${esc(hist[0].date)}: ${changes.length === 1 ? "1 recorded change" : `${changes.length} recorded changes`} in price, tokens per dollar or disclosure, newest first. Rebuilt from the daily snapshots in the repository history, not maintained by hand.</p>
 <table>
   <thead><tr><th>Date</th><th>Price</th><th>Tokens per dollar</th><th>Disclosure</th></tr></thead>
@@ -154,29 +176,30 @@ ${histRows}
 </table>`
     : "";
 
-  const title = `${p.name} pricing and limits${p.provider ? ` (${p.provider})` : ""}: what $1 buys`;
-  const desc = `${p.name} costs ${usd(paid)} per month with fees included. Published quotas, per-model rates and ${big(tokensPerUsd)} tokens per dollar, from official sources, rebuilt daily.`;
+  const title = `${p.name}: ${usd(paid)} a month, ${rows.length} models`;
+  const desc = `${p.name} (${p.provider}) costs ${usd(paid)} a month, fees included. ${rows.length} models with a published rate, ${big(tokensPerUsd)} tokens per dollar for the median model.`;
   const body = `<nav class="note"><a href="/coding-plan-comparison/">All plans</a> · <a href="/providers/${provSlug}/">${esc(p.provider)}</a> · <a href="/de/">Deutsch</a></nav>
-<h1>${esc(p.name)}: pricing and limits</h1>
-<p class="lede">${esc(p.name)} by ${esc(p.provider)} costs <strong>${usd(paid)}</strong> per month, fees included. Inside this plan the median model gives you about <strong>${big(tokensPerUsd)} tokens per dollar</strong>${Number.isFinite(medianTokens) ? `, against a median of ${big(medianTokens)} across all tracked plans` : ""}. Rank ${rank ? `${rank} of ${measured.length}` : "not ranked"} among the comparable plans. ${rows.length} model${rows.length === 1 ? "" : "s"} with a published rate. Disclosure status: ${esc(p.disclosure ?? "undisclosed")}.</p>
+<h1>${esc(p.name)}, ${usd(paid)} a month</h1>
+<p class="lede">${esc(p.provider)} charges <strong>${usd(paid)}</strong> a month, fees included. The median model here returns <strong>${big(tokensPerUsd)} tokens per dollar</strong>${Number.isFinite(medianTokens) ? `; across all ${measured.length} plans here the median is ${big(medianTokens)}` : ""}. ${rows.length} model${rows.length === 1 ? "" : "s"} come with a published rate.</p>
 <div class="facts">
   <span><b>${usd(paid)}</b>per month, fees included</span>
   <span><b>${big(tokensPerUsd)}</b>tokens per dollar</span>
   <span><b>${rows.length}</b>models with a rate</span>
-  <span><b>${esc(p.disclosure ?? "undisclosed")}</b>disclosure</span>
+  <span><b>${esc(p.disclosure ?? "undisclosed")}</b>how the limits are published</span>
 </div>
-<h2>What the plan publishes</h2>
+${allPoints.length ? `<h2>Price against score</h2>\n${chartFor(allPoints, `Price against score, ${p.name} highlighted`, new Set([p.id]))}\n<p class="note">Every point on the board, the points of this plan filled in. Filter it yourself: <a href="${ALL_PLANS}">the board</a>.</p>` : ""}
+<h2>Published limits</h2>
 ${quotaRows ? `<table>\n    <thead><tr><th>Quota</th><th>Amount</th><th>Window</th><th>Refresh</th><th>Source says</th></tr></thead>\n    <tbody>\n${quotaRows}\n    </tbody>\n  </table>` : `<p class="note">This plan does not publish a numeric quota. That is why it is not part of the ranking.</p>`}
 ${p.priceNote ? `<p class="note">${esc(p.priceNote)}</p>` : ""}
 ${p.notes ? `<p class="note">${esc(p.notes)}</p>` : ""}
-<h2>What the models cost inside this plan</h2>
-${modelRows ? `<table>\n    <thead><tr><th>Model</th><th>Tokens per month</th><th>Per request</th><th>Requests per month</th><th>Notes</th></tr></thead>\n    <tbody>\n${modelRows}\n    </tbody>\n  </table>\n  <p class="note">${rows.length > 30 ? `Showing the 30 models with the most headroom, all ${rows.length} are in the ` : "All figures come from the "}<a href="${ALL_PLANS}">full comparison</a> and the open dataset.</p>` : `<p class="note">No per-model rates published for this plan.</p>`}
-<h2>Where these numbers come from</h2>
+<h2>What each model costs here</h2>
+${modelRows ? `<table>\n    <thead><tr><th>Model</th><th>Tokens per month</th><th>Per request</th><th>Requests per month</th><th>Notes</th></tr></thead>\n    <tbody>\n${modelRows}\n    </tbody>\n  </table>\n  <p class="note">${rows.length > 30 ? `Top 30 by headroom, all ${rows.length} are in the ` : "All figures are in the "}<a href="${ALL_PLANS}">full comparison</a>.</p>` : `<p class="note">No per-model rates published for this plan.</p>`}
+<h2>Sources</h2>
 ${sourceList(p.sourceIds, p.verifiedAt)}
 ${siblings.length ? `<h2>Other ${esc(p.provider)} plans</h2>\n<ul>${siblings.slice(0, 12).map((m) => `<li><a href="${SITE}/plans/${slug(m.p.id)}/">${esc(m.p.name)}</a> (${usd(m.paid)}, ${big(m.tokensPerUsd)} tokens per dollar)</li>`).join("")}</ul>` : ""}
 ${histSection}
-<h2>Compare</h2>
-<p>Rankings, chart and filters for all ${stats.totalPlans ?? plans.length} tracked plans: <a href="${ALL_PLANS}">AI coding plan comparison</a>. German entry page: <a href="/de/">KI-Coding-Abos im Vergleich</a>.</p>`;
+<h2>All plans</h2>
+<p>Chart, filters and ${stats.totalPlans ?? plans.length} plans: <a href="${ALL_PLANS}">the full comparison</a>. German entry page: <a href="/de/">KI-Coding-Abos im Vergleich</a>.</p>`;
   const ld = {
     "@context": "https://schema.org",
     "@type": "WebPage",
@@ -197,6 +220,118 @@ ${histSection}
   planDirs.push(slug(p.id));
 }
 
+// ----------------------------------------------------------------- Modellseiten
+// Eine Seite pro Modellfamilie, gebaut aus denselben Zeilen wie die Planseiten.
+// Kein Handpflegen: verschwindet ein Modell aus allen Plaenen, verschwindet die Seite.
+const modelIndex = new Map();
+for (const m of measured) {
+  for (const r of m.rows) {
+    const fam = String(r.family || r.model || "").toLowerCase();
+    if (!fam) continue;
+    if (!modelIndex.has(fam)) modelIndex.set(fam, []);
+    modelIndex.get(fam).push({ m, r });
+  }
+}
+const labelFor = (entries) => {
+  const counts = new Map();
+  for (const { r } of entries) counts.set(r.model, (counts.get(r.model) ?? 0) + 1);
+  return [...counts.entries()].sort((a, b) => b[1] - a[1] || String(a[0]).localeCompare(String(b[0])))[0][0];
+};
+const modelDirs = [];
+for (const [fam, entries] of modelIndex) {
+  if (entries.length < 2) continue; // Einzelfaelle bekommen keine eigene Seite
+  const ms = slug(fam);
+  const label = labelFor(entries);
+  const url = `${SITE}/models/${ms}/`;
+  // Sortiert nach Headroom, nicht nach Kosten: der Preis pro Request ist bei den meisten
+  // Modellen in jedem Abo derselbe, unterschiedlich ist, wie viele Requests man bekommt.
+  const sorted = [...entries].sort((a, b) => (b.r.requestsPerMonth ?? 0) - (a.r.requestsPerMonth ?? 0));
+  const best = sorted[0];
+  const least = sorted[sorted.length - 1];
+  const rates = [...new Set(entries.map((e) => e.r.costPerRequest).filter((v) => v != null))];
+  // Ein "Bereich" aus Rundungsrauschen ist keiner: unter 2 Prozent Unterschied ist es ein Preis.
+  const rateLow = rates.length ? Math.min(...rates) : null;
+  const rateHigh = rates.length ? Math.max(...rates) : null;
+  const sameRate = rateLow == null || usd3(rateLow) === usd3(rateHigh);
+  const rateText = rateLow == null
+    ? "has no published rate per request"
+    : sameRate
+      ? `costs about <strong>${usd3(rateLow)}</strong> per request everywhere`
+      : `costs between <strong>${usd3(rateLow)}</strong> and <strong>${usd3(rateHigh)}</strong> per request`;
+  const cheapestPrice = [...entries].sort((a, b) => (a.m.paid ?? 9e9) - (b.m.paid ?? 9e9))[0];
+  const planRows = sorted.map(({ m, r }) => `      <tr><td><a href="${SITE}/plans/${slug(m.p.id)}/">${esc(m.p.name)}</a></td><td>${esc(m.p.provider)}</td><td class="num">${usd(m.paid)}</td><td class="num">${usd3(r.costPerRequest)}</td><td class="num">${big(r.rawTokensPerMonth)}</td><td class="num">${num(r.requestsPerMonth)}</td></tr>`).join("\n");
+
+  // Nachbarmodelle: stecken in denselben Plaenen, also der naechste sinnvolle Klick
+  const share = new Map();
+  const planIds = new Set(entries.map((e) => e.m.p.id));
+  for (const m of measured) {
+    if (!planIds.has(m.p.id)) continue;
+    for (const r of m.rows) {
+      const other = String(r.family || r.model || "").toLowerCase();
+      if (!other || other === fam) continue;
+      if ((modelIndex.get(other)?.length ?? 0) < 2) continue;
+      share.set(other, (share.get(other) ?? 0) + 1);
+    }
+  }
+  const neighbours = [...share.entries()].sort((a, b) => b[1] - a[1]).slice(0, 12);
+
+  const title = rateLow == null
+    ? `${label} in ${entries.length} plans`
+    : `${label} in ${entries.length} plans, from ${usd3(rateLow)} per request`;
+  const desc = `${label} comes with ${entries.length} of the ${measured.length} plans on this site. From ${num(least.r.requestsPerMonth)} to ${num(best.r.requestsPerMonth)} requests a month for the same model.`;
+  const body = `<nav class="note"><a href="/coding-plan-comparison/">All plans</a> · <a href="${SITE}/#overview">Pareto board</a> · <a href="/de/">Deutsch</a></nav>
+<h1>${esc(label)} is in ${entries.length} plans</h1>
+<p class="lede"><strong>${esc(label)}</strong> comes with ${entries.length} of the ${measured.length} plans here, and ${rateText.replace(/^costs /, "costs ")}. The difference is headroom: <strong>${num(least.r.requestsPerMonth)}</strong> requests a month at <a href="${SITE}/plans/${slug(least.m.p.id)}/">${esc(least.m.p.name)}</a> (${usd(least.m.paid)}), <strong>${num(best.r.requestsPerMonth)}</strong> at <a href="${SITE}/plans/${slug(best.m.p.id)}/">${esc(best.m.p.name)}</a> (${usd(best.m.paid)}).</p>
+<div class="facts">
+  <span><b>${entries.length}</b>plans include it</span><span><b>${usd(cheapestPrice.m.paid)}</b>cheapest plan with it</span>
+  ${rateLow == null ? "" : `<span><b>${usd3(rateLow)}</b>per request</span>`}
+  <span><b>${num(best.r.requestsPerMonth)}</b>requests per month, best</span>
+  <span><b>${esc(today)}</b>snapshot</span>
+</div>
+${chartFor(allPoints.filter((pt) => familyOfModel.get(pt.slug) === fam), `Price against score for ${label}`)}
+<h2>Plans with this model</h2>
+<table>
+  <thead><tr><th>Plan</th><th>Provider</th><th class="num">Price / month</th><th class="num">Per request</th><th class="num">Tokens / month</th><th class="num">Requests / month</th></tr></thead>
+  <tbody>
+${planRows}
+  </tbody>
+</table>
+<p class="note">Sorted by headroom for this model, most first. Every figure is in the <a href="${ALL_PLANS}">full comparison</a>.</p>
+${neighbours.length ? `<h2>Other models in these plans</h2>\n<ul>${neighbours.map(([other, n]) => `<li><a href="${SITE}/models/${slug(other)}/">${esc(labelFor(modelIndex.get(other)))}</a> <span class="prov">in ${n} of these plans</span></li>`).join("")}</ul>` : ""}
+<h2>All plans</h2>
+<p>Chart, filters and ${stats.totalPlans ?? plans.length} plans: <a href="${ALL_PLANS}">the full comparison</a>.</p>
+<h2>Sources</h2>
+<p class="note">Snapshot ${esc(today)}, taken from the official plan pages. Method and caveats: <a href="/#method">methodology</a>. Price changes: <a href="/feed.xml">changelog feed</a>.</p>`;
+  const ld = {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    name: title,
+    description: desc,
+    url,
+    inLanguage: "en",
+    isPartOf: { "@type": "WebSite", name: "vibeplan.cc", url: SITE },
+    breadcrumb: { "@type": "BreadcrumbList", itemListElement: [
+      { "@type": "ListItem", position: 1, name: "AI coding plan comparison", item: ALL_PLANS },
+      { "@type": "ListItem", position: 2, name: label, item: url },
+    ] },
+  };
+  const dir = join(PUB, "models", ms);
+  mkdirSync(dir, { recursive: true });
+  writeFileSync(join(dir, "index.html"), shell(title, desc, url, body, ld));
+  modelDirs.push(ms);
+}
+
+// Alte Modellseiten entfernen, die es in diesem Datenlauf nicht mehr gibt
+{
+  const base = join(PUB, "models");
+  if (existsSync(base)) {
+    const keep = new Set(modelDirs);
+    for (const e of readdirSync(base, { withFileTypes: true })) {
+      if (e.isDirectory() && !keep.has(e.name)) rmSync(join(base, e.name), { recursive: true, force: true });
+    }
+  }
+}
+
 // -------------------------------------------------------------- Anbieterseiten
 const byProvider = new Map();
 for (const m of measured) {
@@ -210,21 +345,31 @@ for (const [provider, list] of byProvider) {
   const url = `${SITE}/providers/${ps}/`;
   list.sort((a, b) => b.tokensPerUsd - a.tokensPerUsd);
   const rowsHtml = list.map((m) => `      <tr><td><a href="${SITE}/plans/${slug(m.p.id)}/">${esc(m.p.name)}</a></td><td class="num">${usd(m.paid)}</td><td class="num strong">${big(m.tokensPerUsd)}</td><td class="num">${m.rows.length}</td><td>${esc(m.p.disclosure ?? "undisclosed")}</td></tr>`).join("\n");
-  const title = `${provider} AI coding plans: prices and what you get`;
-  const desc = `All ${list.length} tracked ${provider} plan${list.length === 1 ? "" : "s"} with price, published quotas and tokens per dollar paid, from official sources and rebuilt daily.`;
+  const title = `${provider} plans and prices`;
+  const desc = `${list.length} ${provider} plan${list.length === 1 ? "" : "s"} with price, published limits and tokens per dollar paid.`;
+  const providerModels = new Map();
+  for (const m of list) {
+    for (const r of m.rows) {
+      const other = String(r.family || r.model || "").toLowerCase();
+      if (!other || (modelIndex.get(other)?.length ?? 0) < 2) continue;
+      providerModels.set(other, (providerModels.get(other) ?? 0) + 1);
+    }
+  }
+  const modelsHtml = [...providerModels.entries()].sort((a, b) => b[1] - a[1]).slice(0, 12)
+    .map(([other, n]) => `<li><a href="${SITE}/models/${slug(other)}/">${esc(labelFor(modelIndex.get(other)))}</a> <span class="prov">in ${n} plan${n === 1 ? "" : "s"}</span></li>`).join("");
   const body = `<nav class="note"><a href="/coding-plan-comparison/">All plans</a>${list.length === 1 ? ` · <a href="${SITE}/plans/${slug(list[0].p.id)}/">${esc(list[0].p.name)}</a>` : ""} · <a href="/de/">Deutsch</a></nav>
-<h1>${esc(provider)} AI coding plans</h1>
-<p class="lede">${list.length === 1 ? "One tracked plan" : `${list.length} tracked plans`} from ${esc(provider)}, sorted by tokens per dollar paid. Cheapest documented option first.</p>
-<div class="facts"><span><b>${list.length}</b>tracked plans</span><span><b>${esc(provider)}</b>provider</span><span><b>${today}</b>snapshot</span></div>
-<h2>Plans from ${esc(provider)}</h2>
-<table>
+<h1>${esc(provider)} plans and prices</h1>
+<p class="lede">${list.length === 1 ? "One plan" : `${list.length} plans`} from ${esc(provider)}, sorted by tokens per dollar paid.</p>
+<div class="facts"><span><b>${list.length}</b>plans</span><span><b>${usd(Math.min(...list.map((m) => m.paid)))}</b>cheapest</span><span><b>${big(list[0].tokensPerUsd)}</b>best tokens per dollar</span><span><b>${today}</b>snapshot</span></div>
+${allPoints.length ? `${chartFor(allPoints.filter((pt) => pt.provider === provider), `Price against score, ${provider}`)}\n` : ""}<table>
   <thead><tr><th>Plan</th><th>Price</th><th>Tokens per dollar</th><th>Models</th><th>Disclosure</th></tr></thead>
   <tbody>
 ${rowsHtml}
   </tbody>
 </table>
-<h2>Compare</h2>
-<p>All ${stats.totalPlans ?? plans.length} plans from every provider, with the chart and filters: <a href="${ALL_PLANS}">AI coding plan comparison</a>.</p>`;
+<h2>All plans</h2>
+<p>Chart and filters for ${stats.totalPlans ?? plans.length} plans from every provider: <a href="${ALL_PLANS}">the full comparison</a>.</p>
+${modelsHtml ? `<h2>Models used in these plans</h2>\n<ul>${modelsHtml}</ul>` : ""}`;
   const ld = { "@context": "https://schema.org", "@type": "CollectionPage", name: title, description: desc, url, inLanguage: "en", isPartOf: { "@type": "WebSite", name: "vibeplan.cc", url: SITE } };
   const dir = join(PUB, "providers", ps);
   mkdirSync(dir, { recursive: true });
@@ -270,7 +415,7 @@ ${rowsHtml}
   const ld = { "@context": "https://schema.org", "@type": "WebPage", name: title, description: desc, url, inLanguage: "de", isPartOf: { "@type": "WebSite", name: "vibeplan.cc", url: SITE } };
   const dir = join(PUB, "de");
   mkdirSync(dir, { recursive: true });
-  let html = shell(title, desc, url, body, ld).replace('<html lang="en">', '<html lang="de">');
+  let html = shell(title, desc, url, body, ld).replace('<html lang="en" data-theme="light">', '<html lang="de" data-theme="light">');
   html = html.replace(`<link rel="canonical" href="${url}">`, `<link rel="canonical" href="${url}">\n<link rel="alternate" hreflang="en" href="${ALL_PLANS}">\n<link rel="alternate" hreflang="de" href="${url}">\n<link rel="alternate" hreflang="x-default" href="${ALL_PLANS}">`);
   writeFileSync(join(dir, "index.html"), html);
 }

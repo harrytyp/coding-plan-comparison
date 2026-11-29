@@ -97,7 +97,7 @@ jobs:
         run: |
           git config user.name "coding-plan-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add public/data/latest.json data/changelog.yml data/history.jsonl public/sitemap.xml public/feed.xml public/coding-plan-comparison public/plans public/providers public/de
+          git add public/data/latest.json data/changelog.yml data/history.jsonl public/sitemap.xml public/feed.xml public/coding-plan-comparison public/plans public/providers public/models public/de
           git add public/8f3c1a94d7b25e60af4183c95d7b2e10.txt 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "Keine Änderungen — nichts zu committen"
@@ -147,10 +147,11 @@ jobs:
           cp -r public/coding-plan-comparison ./coding-plan-comparison
           # Plan-, Anbieter- und deutsche Seiten ebenfalls ins Root
           # ("./ziel/" mit Punkt: sonst landet der Ordner IN einem vorhandenen Ordner)
-          mkdir -p plans providers de
+          mkdir -p plans providers models de
           cp -r public/plans/. ./plans/
-          rm -rf ./plans/plans ./providers/providers 2>/dev/null || true
+          rm -rf ./plans/plans ./providers/providers ./models/models 2>/dev/null || true
           cp -r public/providers/. ./providers/
+          cp -r public/models/. ./models/
           cp -r public/de/. ./de/
           # Statische Charts je Board ins Root (README/Social greifen direkt zu)
           mkdir -p charts
@@ -168,7 +169,7 @@ jobs:
           mkdir -p preview
           cp -r public/preview/. ./preview/
           sed -i "s/__VERSION__/$VERSION/g" ./preview/index.html
-          git add index.html app.js data/latest.json .nojekyll fonts preview vendor favicon.svg favicon.ico apple-touch-icon.png og-image.png robots.txt sitemap.xml feed.xml llms.txt charts coding-plan-comparison plans providers de 404.html 8f3c1a94d7b25e60af4183c95d7b2e10.txt
+          git add index.html app.js data/latest.json .nojekyll fonts preview vendor favicon.svg favicon.ico apple-touch-icon.png og-image.png robots.txt sitemap.xml feed.xml llms.txt charts coding-plan-comparison plans providers models de 404.html 8f3c1a94d7b25e60af4183c95d7b2e10.txt
           if git diff --cached --quiet; then
             echo "Website unverändert"
           else
