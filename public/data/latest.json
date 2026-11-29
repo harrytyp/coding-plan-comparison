@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-11-29T17:11:10.343Z",
+  "generatedAt": "2026-11-29T17:17:15.110Z",
   "targetMonthlyPrice": 1,
   "methodology": {
     "basis": "Official raw data + provider credit formulas + workload patterns. '60 for 10' is only the sticker value; comparability comes from base credits (token prices) + cache model + pattern.",
@@ -96428,7 +96428,7 @@
   ],
   "aiScores": {
     "source": "LLM Stats (zeroeval.com)",
-    "fetchedAt": "2026-11-29T17:11:10.059Z",
+    "fetchedAt": "2026-11-29T17:17:14.888Z",
     "count": 478,
     "scores": {
       "claude-fable-5-2": {
@@ -112316,6 +112316,12 @@
     "entries": [
       {
         "date": "2026-11-29",
+        "commit": "5c51c32",
+        "text": "Absolute font paths on document pages",
+        "textEn": "Absolute font paths on document pages"
+      },
+      {
+        "date": "2026-11-29",
         "commit": "8724ff7",
         "text": "One model page per model, not per spelling",
         "textEn": "One model page per model, not per spelling"
@@ -112907,12 +112913,6 @@
         "commit": "7c773ed",
         "text": "Mobil erst das Chart, kein Seitenversatz, Tab in Sicht",
         "textEn": "Mobil erst das Chart, kein Seitenversatz, Tab in Sicht"
-      },
-      {
-        "date": "2026-09-13",
-        "commit": "a131f78",
-        "text": "Dashboard rebuild auf eigenem Design-System",
-        "textEn": "Dashboard rebuild auf eigenem Design-System"
       }
     ]
   },
