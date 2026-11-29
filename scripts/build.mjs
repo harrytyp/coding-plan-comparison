@@ -845,7 +845,45 @@ function buildMetered(parsed) {
       });
     }
   }
+  // Command Code MOAT: rabattierte Token-Preise fuer Mitglieder. Eigene Kanal-Kennung,
+  // weil MOAT kein Abo-Kontingent ist, sondern die Pay-per-Token-Preise senkt. Ohne die
+  // Zeilen waere die Ersparnis auf der Seite nicht sichtbar (MOAT hat keine Quote und
+  // damit keine Rate pro Dollar in der Plantabelle).
+  const moat = loadMoatPrices(ROOT);
+  for (const m of moat?.models ?? []) {
+    // Nur die tatsaechlich rabattierten Modelle: Listenpreis-Modelle stehen schon im
+    // API-Kanal, ein zweiter Eintrag waere eine Dublette ohne Mehrwert.
+    const label = String(m.discount ?? "").trim();
+    if (!/off/i.test(label)) continue;
+    const pricing = { input: m.inputPerMtok, output: m.outputPerMtok, cachedRead: m.cachedReadPerMtok ?? 0 };
+    if (!(pricing.input >= 0) || !(pricing.output >= 0)) continue;
+    if (!(pricing.input > 0) && !(pricing.output > 0)) continue; // Gratis-Modelle: eigener Abschnitt, keine Rate
+    const pattern = FALLBACK_PATTERN;
+    const cost = requestCost(pricing, pattern);
+    const tokens = (pattern.input || 0) + (pattern.cachedRead || 0) + (pattern.output || 0);
+    if (!(cost > 0) || !(tokens > 0)) continue;
+    const usdPerMtok = (cost / tokens) * 1e6;
+    out.push({
+      channel: "moat",
+      provider: "Command Code MOAT",
+      model: m.model,
+      usdPerMtok: Number(usdPerMtok.toFixed(8)),
+      listPrice: { input: pricing.input, cachedRead: pricing.cachedRead, output: pricing.output, currency: "USD" },
+      pattern,
+      sourceId: "command-code-moat",
+      discount: m.discount ?? null,
+    });
+  }
   return out.sort((a, b) => a.usdPerMtok - b.usdPerMtok || a.model.localeCompare(b.model));
+}
+
+// MOAT-Modellpreise (data/moat-prices.json, aus der offiziellen MOAT-Tabelle destilliert).
+function loadMoatPrices(root) {
+  try {
+    return JSON.parse(readFileSync(join(root, "data", "moat-prices.json"), "utf8"));
+  } catch {
+    return null;
+  }
 }
 
 // Konfigurations-Archiv und Entscheidungsprotokoll als CSV (deterministisch,

@@ -70,9 +70,21 @@ test("API-Listepreise und offene Tabellen", async () => {
   assert.ok(Array.isArray(d.metered), "metered muss ein Array sein");
   assert.ok(d.metered.length >= 50, `mindestens 50 API-Punkte erwartet, waren ${d.metered.length}`);
   for (const m of d.metered) {
-    assert.equal(m.channel, "api");
+    // Zwei Kanaele: "api" = Pay-per-Token-Listenpreise, "moat" = rabattierte
+    // Command-Code-MOAT-Mitgliedspreise. Beide sind hohle Punkte ohne Abo.
+    assert.ok(["api", "moat"].includes(m.channel), `${m.model}: unbekannter Kanal ${m.channel}`);
     assert.ok(m.usdPerMtok > 0 && Number.isFinite(m.usdPerMtok), `${m.provider}/${m.model}: Preis fehlt`);
     assert.ok(m.sourceId, `${m.model}: Quelle fehlt`);
+    if (m.channel === "moat") assert.ok(/off/i.test(m.discount ?? ""), `${m.model}: MOAT-Zeile ohne Rabatt`);
+  }
+  // Der MOAT-Kanal muss die rabattierten Modelle liefern, sonst waere die Mitgliedschaft
+  // auf der Seite unsichtbar (sie hat kein Kontingent und damit keine Rate pro Dollar).
+  const moat = d.metered.filter((m) => m.channel === "moat");
+  assert.ok(moat.length >= 10, `mindestens 10 MOAT-Modelle erwartet, waren ${moat.length}`);
+  // Keine Dubletten: was Listenpreis kostet, steht schon im API-Kanal.
+  const apiKeys = new Set(d.metered.filter((m) => m.channel === "api").map((m) => `${m.provider}|${m.model.toLowerCase()}`));
+  for (const m of moat) {
+    assert.ok(!apiKeys.has(`Command Code MOAT|${m.model.toLowerCase()}`), `${m.model}: MOAT-Dublette`);
   }
   const cfg = await readFile(join(ROOT, "public/data/configurations.csv"), "utf8");
   const adopted = await readFile(join(ROOT, "public/data/adopted.csv"), "utf8");
