@@ -4,6 +4,10 @@
 # Handgeschriebene Eintraege von vorher: data/changelog-archive.yml.
 entries:
   - date: "2026-11-29"
+    commit: "d4e6a40"
+    text: "Ledger design system and generated model pages"
+    textEn: "Ledger design system and generated model pages"
+  - date: "2026-11-29"
     commit: "10c9219"
     text: "Keep the real channel on MOAT rows so the points table keeps them"
     textEn: "Keep the real channel on MOAT rows so the points table keeps them"
@@ -399,7 +403,3 @@ entries:
     commit: "7794327"
     text: "Calculator columns, family bars, human plan names"
     textEn: "Calculator columns, family bars, human plan names"
-  - date: "2026-09-13"
-    commit: "69ccf38"
-    text: "Chart, controls, cards, table detail pass"
-    textEn: "Chart, controls, cards, table detail pass"

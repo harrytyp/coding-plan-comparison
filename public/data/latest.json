@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-11-29T12:00:09.270Z",
+  "generatedAt": "2026-11-29T17:03:29.040Z",
   "targetMonthlyPrice": 1,
   "methodology": {
     "basis": "Official raw data + provider credit formulas + workload patterns. '60 for 10' is only the sticker value; comparability comes from base credits (token prices) + cache model + pattern.",
@@ -96428,7 +96428,7 @@
   ],
   "aiScores": {
     "source": "LLM Stats (zeroeval.com)",
-    "fetchedAt": "2026-11-29T12:00:08.970Z",
+    "fetchedAt": "2026-11-29T17:03:28.803Z",
     "count": 478,
     "scores": {
       "claude-fable-5-2": {
@@ -112316,6 +112316,12 @@
     "entries": [
       {
         "date": "2026-11-29",
+        "commit": "d4e6a40",
+        "text": "Ledger design system and generated model pages",
+        "textEn": "Ledger design system and generated model pages"
+      },
+      {
+        "date": "2026-11-29",
         "commit": "10c9219",
         "text": "Keep the real channel on MOAT rows so the points table keeps them",
         "textEn": "Keep the real channel on MOAT rows so the points table keeps them"
@@ -112907,12 +112913,6 @@
         "commit": "7794327",
         "text": "Calculator columns, family bars, human plan names",
         "textEn": "Calculator columns, family bars, human plan names"
-      },
-      {
-        "date": "2026-09-13",
-        "commit": "69ccf38",
-        "text": "Chart, controls, cards, table detail pass",
-        "textEn": "Chart, controls, cards, table detail pass"
       }
     ]
   },
