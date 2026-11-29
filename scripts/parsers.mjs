@@ -4,6 +4,11 @@
  * Deterministisch: gleicher Input → gleicher Output. Kein Netzwerk hier.
  */
 import { parseYaml } from "./yaml.mjs";
+import { parse as parseScoreAa } from "./scoreboards/aa-models.mjs";
+import { parse as parseScoreOpenDesign } from "./scoreboards/open-design.mjs";
+import { parse as parseScoreDeepSwe } from "./scoreboards/deepswe.mjs";
+import { parse as parseScoreTerminalBench } from "./scoreboards/terminal-bench.mjs";
+
 
 // ---------- HTML → Text-Helfer ----------
 export function htmlToText(html) {
@@ -846,4 +851,8 @@ export const PARSERS = {
   "privacy-text": parsePrivacyText,
   fx: parseFx,
   "llm-stats": parseLlamaStats,
+  "score-aa-models": parseScoreAa,
+  "score-open-design": parseScoreOpenDesign,
+  "score-deepswe": parseScoreDeepSwe,
+  "score-terminal-bench": parseScoreTerminalBench,
 };

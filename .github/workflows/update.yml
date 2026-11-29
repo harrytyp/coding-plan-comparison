@@ -68,6 +68,11 @@ jobs:
       - name: Statische Vergleichsseite erzeugen
         run: node scripts/landing.mjs
 
+      # Statische Pareto-Charts je Score-Board (SVG, deterministisch) für README
+      # und Social. Müssen VOR dem Root-Spiegeln laufen, sonst fehlt ./charts/.
+      - name: Charts je Score-Board rendern
+        run: npm run charts
+
       - name: Verlauf aus der Git-Historie fortschreiben
         run: node scripts/history.mjs
 
@@ -125,6 +130,9 @@ jobs:
           cp public/app.js ./app.js
           mkdir -p data
           cp public/data/latest.json data/latest.json
+          # Offene Tabellen (Entscheidungsprotokoll, Konfigurations-Archiv) mitspiegeln
+          cp public/data/*.csv data/
+          cp public/data/points.json data/points.json
           # Schriften liegen lokal im Repo (kein CDN): müssen mit ins Root
           mkdir -p fonts
           cp -r public/fonts/. ./fonts/
@@ -144,6 +152,9 @@ jobs:
           rm -rf ./plans/plans ./providers/providers 2>/dev/null || true
           cp -r public/providers/. ./providers/
           cp -r public/de/. ./de/
+          # Statische Charts je Board ins Root (README/Social greifen direkt zu)
+          mkdir -p charts
+          cp -r public/charts/. ./charts/
           # 404-Seite und IndexNow-Schluessel gehören ebenfalls ins Root
           cp public/404.html ./
           cp public/8f3c1a94d7b25e60af4183c95d7b2e10.txt ./
@@ -157,7 +168,7 @@ jobs:
           mkdir -p preview
           cp -r public/preview/. ./preview/
           sed -i "s/__VERSION__/$VERSION/g" ./preview/index.html
-          git add index.html app.js data/latest.json .nojekyll fonts preview vendor favicon.svg favicon.ico apple-touch-icon.png og-image.png robots.txt sitemap.xml feed.xml llms.txt coding-plan-comparison plans providers de 404.html 8f3c1a94d7b25e60af4183c95d7b2e10.txt
+          git add index.html app.js data/latest.json .nojekyll fonts preview vendor favicon.svg favicon.ico apple-touch-icon.png og-image.png robots.txt sitemap.xml feed.xml llms.txt charts coding-plan-comparison plans providers de 404.html 8f3c1a94d7b25e60af4183c95d7b2e10.txt
           if git diff --cached --quiet; then
             echo "Website unverändert"
           else

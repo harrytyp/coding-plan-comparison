@@ -23,8 +23,23 @@ Live site: https://vibeplan.cc/ &nbsp;·&nbsp; German: https://vibeplan.cc/de/ &
 | **Windows as caps** | 5h windows are throughput limits, never multiplied into monthly volumes. |
 | **Fair model patterns** | Shared model families use the most precise per-model pattern for both providers, so a cheap generic pattern cannot rig the result. |
 | **AI scores** | From the LLM Stats leaderboard (zeroeval.com), alias-resolved with provenance. |
+| **16 leaderboards** | Artificial Analysis (Intelligence Index plus 11 component evals), OpenDesign Arena, DeepSWE v1.1, the official Terminal-Bench board and LLM Stats. Each board carries its own snapshot date and source; scores are never mixed across boards. |
+| **Real price per million tokens** | `paidPrice ÷ monthly tokens`, per plan × model row, with the quota confidence next to it. The Points view lists all 1,554 rows, sortable, with CSV export. |
+| **My providers** | Add your own relay or reseller with pay-per-token prices (browser-local, JSON import/export); they join chart, table and calculator as metered rows. |
+| **API list prices** | A toggle adds pay-per-token API prices from published token rates (OpenCode, Command Code, GitHub Copilot, Ollama) as hollow points: 189 rows you can compare against subscriptions without leaving the table. |
+| **Open tables** | `data/adopted.csv` (every plan × model row with price, tokens, real price, confidence, tier, sources, date) and `data/configurations.csv` (every leaderboard configuration, best value flagged). |
+| **Downloads** | CSV of the visible rows from the Points view, PNG of the selected board's chart (rendered in the browser, no server rasterizer) and PNG of the live scatter. |
 | **Privacy flags** | Which models train on your data, which are zero-retention. |
 | **Live everything** | Change detection on parsed content. When prices or billing rules move, the site updates itself. |
+
+## Charts
+
+One static SVG per score board, regenerated on every daily build:
+[Terminal-Bench 4.0 (AA)](public/charts/tb4-aa.svg) ·
+[AA Intelligence Index](public/charts/aa-intelligence.svg) ·
+[Humanity's Last Exam](public/charts/hle.svg) ·
+[all boards](public/charts/) ·
+`npm run charts` renders them locally, byte-identical for the same dataset.
 
 ## How to read the table
 

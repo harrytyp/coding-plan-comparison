@@ -213,6 +213,41 @@ sources:
     provides: [freebucks, model_catalog, privacy_note]
     note: "Homepage-FAQ als schema.org-JSON-LD (stabil): Freebucks pro Tag je Region (US 100 / 70 / 40 / 25), Limited-Mode-Werte, Modell-Katalog, Datenhinweis. Werbefinanzierung ('supported by text ads')."
 
+  # ---- Score-Boards (unabhängige Leaderboards, 1x/Tag) ----
+  # Jede Quelle liefert Modell → Score je Board. Die Anzeige-Metadaten der Boards
+  # stehen in data/scoreboards.yml; die Werte kommen hier her.
+  - id: aa-models
+    url: "https://artificialanalysis.ai/leaderboards/models"
+    typ: html-docs
+    parser: score-aa-models
+    cache_ttl_hours: 24
+    provides: [ai_scores]
+    note: "Artificial Analysis Modell-Leaderboard. Next.js-Flight-Payload mit initialModels: Intelligence Index plus Einzel-Evals (terminalbench-4-0, hle-diamond, gpqa-diamond, tau2-bench, ifbench, critpt, aa-lcr, frontiercode-2-0, scicode, livecodebench) je Modell-Konfiguration."
+
+  - id: open-design-arena
+    url: "https://open-design.ai/llm-arena-for-design/"
+    typ: html-docs
+    parser: score-open-design
+    cache_ttl_hours: 24
+    provides: [ai_scores]
+    note: "OpenDesign Arena: <script id=model-rankings-data> mit 0-100 Taskscore je Modell plus Szenario-Intervalle."
+
+  - id: deepswe
+    url: "https://deepswe.datacurve.ai/"
+    typ: html-docs
+    parser: score-deepswe
+    cache_ttl_hours: 24
+    provides: [ai_scores]
+    note: "DeepSWE v1.1 (113 Tasks, Pass@1), serverseitig gerenderte Tabelle mit Kosten, Output-Tokens und Steps je Lauf."
+
+  - id: terminal-bench
+    url: "https://www.tbench.ai/"
+    typ: html-docs
+    parser: score-terminal-bench
+    cache_ttl_hours: 24
+    provides: [ai_scores]
+    note: "Offizielles Terminal-Bench-Leaderboard (Stanford/Harbor/Laude Institute), Flight-Payload mit rows[] je Harness × Modell × Effort. Version und Snapshot stehen im Parse-Ergebnis."
+
   # ---- AI-Scores (LLM Stats Leaderboard), nur 1x/Tag (cache_ttl_hours) ----
   # Interner Leaderboard-Endpoint, kein Auth nötig. conservative (0-100) für alle Modelle.
   - id: llm-stats-indexes

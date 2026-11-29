@@ -26,6 +26,52 @@ const I18N = {
     "tab.overview": "Overview",
     "tab.plans": "Plans",
     "tab.calc": "Calculator",
+    "tab.points": "Points",
+    "rail.board": "Score board",
+    "rail.board.choose": "Leaderboard",
+    "rail.allconf": "All configurations",
+    "rail.metered": "API list prices",
+    "points.h2": "Every plan × model at its real price",
+    "points.sub": "What one million tokens cost when the subscription is spread over the quota it actually allows, next to the selected leaderboard.",
+    "points.th.model": "Model",
+    "points.th.plan": "Plan · provider",
+    "points.th.real": "Real price / MTok",
+    "points.th.price": "Fee / mo",
+    "points.th.tokens": "Tokens / mo",
+    "points.th.score": "Score",
+    "points.th.conf": "Confidence",
+    "points.th.conf.tip": "How solid the quota behind the price is (high, medium, low).",
+    "points.empty": "No row with a real price under the current filters.",
+    "points.export": "Download CSV",
+    "points.png": "Download PNG",
+    "png.saved": "PNG saved.",
+    "png.failed": "Could not render the PNG in this browser.",
+    "points.alias": "Score matched by name, not an exact leaderboard key",
+    "points.own": "my provider",
+    "points.api": "API",
+    "points.apiTip": "Pay-per-token list price, no subscription. Hollow point in the chart.",
+    "dash.legend.metered": "API list price",
+    "conf.high": "high",
+    "conf.medium": "medium",
+    "conf.low": "low",
+    "conf.none": "n/a",
+    "own.title": "My providers",
+    "own.intro": "Relay stations and resellers you use yourself. Kept in this browser, never uploaded. They join chart, table and calculator as pay-per-token rows.",
+    "own.empty": "No own provider yet.",
+    "own.name": "Provider",
+    "own.models": "Model, price per million tokens (one per line, e.g. my-relay-glm, 0.42)",
+    "own.save": "Add",
+    "own.delete": "Remove",
+    "own.import": "Import JSON",
+    "own.export": "Export JSON",
+    "own.prompt": "Copy AI prompt",
+    "own.promptCopied": "Prompt copied. Paste it into your assistant, then import the JSON.",
+    "own.promptFailed": "Clipboard blocked by the browser.",
+    "own.saved": "Saved in this browser.",
+    "own.importError": "That file is not a provider list.",
+    "own.tierNote": "Your own price. No quota, no verification.",
+    "evidence.title": "Score on every board",
+    "evidence.none": "No leaderboard lists this model.",
     "tab.method": "Method",
     "tab.changelog": "Changelog",
     "top.h3": "Best value right now",
@@ -274,6 +320,10 @@ const I18N = {
     "method.s7.t": "Prices as you pay them",
     "method.s7.p": "Prices show what you pay. Normally that is the vendor list price; where a vendor adds a fee on top, the fee is already inside the number and the split stands in the plan note. Command Code adds a card processing fee to every plan and only shows the exact rate at checkout, so its prices carry the measured total (GOAT: $10.78 paid for the $10 tier on 2026-10-02, 7.8 %) and the other Command Code tiers use the same measured rate.",
     "method.more": "Show all steps",
+    "method.s8.t": "Sixteen leaderboards, one at a time",
+    "method.s8.p": "Capability comes from independent boards: Artificial Analysis (Intelligence Index plus eleven component evals), OpenDesign Arena, DeepSWE, the official Terminal-Bench board and LLM Stats. Every board keeps its own snapshot date and source, scores are never mixed across boards, and each point is the model's best published configuration. Pick the board in the rail; a model the board does not test simply has no point.",
+    "method.s9.t": "Real price per million tokens",
+    "method.s9.p": "Divide the fee by the tokens the plan allows in a month and you get what one million tokens really costs. We compute it for every plan × model row and label how solid the quota behind it is: high for an official quota table, medium for an official ratio on a strong anchor, low for a single report or a derived figure.",
     "method.less": "Show fewer",
     "faq.h2": "Frequently asked questions",
     "faq.q1": "Is this really reproducible?",
@@ -368,6 +418,52 @@ const I18N = {
     "tab.overview": "Übersicht",
     "tab.plans": "Pläne",
     "tab.calc": "Rechner",
+    "tab.points": "Punkte",
+    "rail.board": "Score-Tafel",
+    "rail.board.choose": "Leaderboard",
+    "rail.allconf": "Alle Konfigurationen",
+    "rail.metered": "API-Listepreise",
+    "points.h2": "Jede Plan-Modell-Zeile zum realen Preis",
+    "points.sub": "Was eine Million Tokens kostet, wenn man das Abo auf die tatsächlich nutzbare Quote umlegt, neben dem gewählten Leaderboard.",
+    "points.th.model": "Modell",
+    "points.th.plan": "Plan · Anbieter",
+    "points.th.real": "Realpreis / MTok",
+    "points.th.price": "Preis / Monat",
+    "points.th.tokens": "Tokens / Monat",
+    "points.th.score": "Score",
+    "points.th.conf": "Quote",
+    "points.th.conf.tip": "Wie belastbar die Quote hinter dem Preis ist (hoch, mittel, niedrig).",
+    "points.empty": "Keine Zeile mit Realpreis unter den aktuellen Filtern.",
+    "points.export": "CSV herunterladen",
+    "points.png": "PNG herunterladen",
+    "png.saved": "PNG gespeichert.",
+    "png.failed": "Der Browser konnte das PNG nicht erzeugen.",
+    "points.alias": "Score über den Namen zugeordnet, kein exakter Leaderboard-Key",
+    "points.own": "eigener Anbieter",
+    "points.api": "API",
+    "points.apiTip": "Pay-per-Token-Listenpreis, kein Abo. Hohler Punkt im Chart.",
+    "dash.legend.metered": "API-Listenpreis",
+    "conf.high": "hoch",
+    "conf.medium": "mittel",
+    "conf.low": "niedrig",
+    "conf.none": "k. A.",
+    "own.title": "Meine Anbieter",
+    "own.intro": "Relays und Reseller, die du selbst nutzt. Bleiben in diesem Browser, werden nie hochgeladen. Sie erscheinen als Pay-per-Token-Zeilen in Chart, Tabelle und Rechner.",
+    "own.empty": "Noch kein eigener Anbieter.",
+    "own.name": "Anbieter",
+    "own.models": "Modell, Preis pro Million Tokens (eine Zeile pro Modell, z.B. mein-relay-glm, 0.42)",
+    "own.save": "Hinzufügen",
+    "own.delete": "Entfernen",
+    "own.import": "JSON importieren",
+    "own.export": "JSON exportieren",
+    "own.prompt": "KI-Prompt kopieren",
+    "own.promptCopied": "Prompt kopiert. In den Assistenten einfügen und das JSON importieren.",
+    "own.promptFailed": "Zwischenablage vom Browser blockiert.",
+    "own.saved": "In diesem Browser gespeichert.",
+    "own.importError": "Die Datei ist keine Anbieterliste.",
+    "own.tierNote": "Dein eigener Preis. Keine Quote, keine Prüfung.",
+    "evidence.title": "Score auf jeder Tafel",
+    "evidence.none": "Kein Leaderboard führt dieses Modell.",
     "tab.method": "Methodik",
     "tab.changelog": "Changelog",
     "top.h3": "Beste Rate gerade jetzt",
@@ -616,6 +712,10 @@ const I18N = {
     "method.s7.t": "Preise, wie du sie zahlst",
     "method.s7.p": "Preise zeigen, was du zahlst. Normalerweise ist das der Listenpreis des Anbieters; schlägt ein Anbieter etwas drauf, steckt die Gebühr schon in der Zahl und die Aufteilung steht in der Plan-Notiz. Command Code erhebt auf jeden Plan eine Gebühr für Kartenzahlung und zeigt den genauen Satz erst im Checkout, deshalb steht dort der gemessene Gesamtbetrag (GOAT: 10,78 $ für den 10-$-Tarif am 02.10.2026, 7,8 %) und für die übrigen Command-Code-Tarife derselbe gemessene Satz.",
     "method.more": "Alle Schritte zeigen",
+    "method.s8.t": "Sechzehn Leaderboards, immer einzeln",
+    "method.s8.p": "Die Fähigkeit kommt aus unabhängigen Tafeln: Artificial Analysis (Intelligence Index plus elf Einzel-Evals), OpenDesign Arena, DeepSWE, das offizielle Terminal-Bench-Board und LLM Stats. Jede Tafel behält ihr eigenes Stand-Datum und ihre Quelle, Scores werden nie zwischen Tafeln gemischt, und jeder Punkt ist die beste veröffentlichte Konfiguration des Modells. Die Tafel wählst du im Rail; ein Modell, das die Tafel nicht testet, hat einfach keinen Punkt.",
+    "method.s9.t": "Realer Preis pro Million Tokens",
+    "method.s9.p": "Teile die Gebühr durch die Tokens, die der Plan im Monat zulässt, und du hast, was eine Million Tokens wirklich kostet. Wir rechnen das für jede Plan-Modell-Zeile und kennzeichnen, wie belastbar die Quote dahinter ist: hoch bei einer offiziellen Quotentabelle, mittel bei einem offiziellen Verhältnis auf einem starken Anker, niedrig bei einem Einzelbericht oder einer abgeleiteten Zahl.",
     "method.less": "Weniger zeigen",
     "faq.h2": "Häufige Fragen",
     "faq.q1": "Ist das wirklich reproduzierbar?",
@@ -850,6 +950,7 @@ function applyI18n() {
     ? "AI-Coding-Plan-Vergleich: Tokens und Requests pro Dollar | vibeplan.cc"
     : "AI coding plan comparison: tokens and requests per dollar paid | vibeplan.cc";
   renderAll();
+  if (data) { syncBoardUI(); renderOwnProviders(); renderPoints(); }
   syncMethodMore();
 }
 
@@ -887,7 +988,7 @@ function cmdkRender(query) {
   const q = query.trim().toLowerCase();
   const items = [];
   // Ansichten
-  for (const [view, key] of [["overview", "tab.overview"], ["plans", "tab.plans"], ["calc", "tab.calc"], ["method", "tab.method"], ["changelog", "tab.changelog"]]) {
+  for (const [view, key] of [["overview", "tab.overview"], ["plans", "tab.plans"], ["points", "tab.points"], ["calc", "tab.calc"], ["method", "tab.method"], ["changelog", "tab.changelog"]]) {
     items.push({ label: t(key), kind: t("cmdk.view"), run: () => showView(view) });
   }
   // Pläne und Modelle
@@ -1020,6 +1121,7 @@ function rerender() {
   renderCalculator();
   renderPlans();
   renderDashboard();
+  renderPoints();
   syncFilterChips();
 }
 // Filterblock: der Nutzer kann ihn auf- und zuklappen, die Listenansicht
@@ -1165,6 +1267,13 @@ function quotaSummary(plan) {
 
 /* ---------------- Sortier-/Filter-State ---------------- */
 let plansSort = { key: "tokens", dir: "desc" }; // Standard: meisten Tokens/$ zuerst
+// ---- Score-Boards (Mehrtafel-Modus) ----
+let scoreBoardId = null;   // null = Default-Board aus data.scoreBoards
+let allConfigs = false;    // alle Konfigurationen eines Modells statt nur der besten
+let showMetered = false;   // API-Listepreise (Pay-per-Token) als eigene Punkte zeigen
+let ownProviders = [];     // eigene Anbieter (localStorage), mischen sich als metered Punkte ein
+let pointsSort = { key: "real", dir: "asc" };
+let pointsLimit = 50;
 let plansSearch = "";
 let plansMeter = "";
 let maxBudget = 300;   // Budget-Filter: max $/Monat
@@ -1210,6 +1319,68 @@ function columnVisible(col) { return visibleColumns.includes(col); }
 // Filterwechsel). Das Fuzzy-Matching darunter kostet rund 1 ms pro Aufruf, und
 // genau das summierte sich auf über 100 ms pro Mausbewegung.
 const aiScoreMemo = new Map();
+
+/* ---------------- Score-Boards ---------------- */
+function boardList() { return Array.isArray(data?.scoreBoards) ? data.scoreBoards : []; }
+function currentBoard() {
+  const boards = boardList();
+  if (!boards.length) return null;
+  return boards.find((b) => b.id === scoreBoardId) ?? boards[0];
+}
+function boardLabel(b) {
+  if (!b) return t("dash.m.score");
+  return lang === "de" ? (b.labelDe ?? b.label) : b.label;
+}
+function scoreSlug(s) {
+  return String(s).toLowerCase().replace(/\./g, "-").replace(/\s+/g, "-")
+    .replace(/[^a-z0-9-]/g, "").replace(/-+/g, "-").replace(/^-|-$/g, "");
+}
+// Kandidaten in derselben Reihenfolge wie der Build sie auflöst: roh, ohne Klammern,
+// ohne Suffix. Der Build hat für Katalogmodelle bereits Alias-Einträge angelegt,
+// deshalb reicht hier der direkte Slug-Lookup.
+function scoreCandidates(modelName, family) {
+  const raw = String(modelName ?? family ?? "");
+  const out = [scoreSlug(raw)];
+  const noParen = raw.replace(/\([^)]*\)/g, "").trim();
+  if (noParen !== raw) out.push(scoreSlug(noParen));
+  const noSuffix = noParen.replace(/\s+(contributor|preview|highspeed|fast|latest|exp)\s*$/i, "").trim();
+  if (noSuffix !== noParen) out.push(scoreSlug(noSuffix));
+  if (family) out.push(scoreSlug(family));
+  return [...new Set(out.filter(Boolean))];
+}
+// Alle Konfigurationen eines Modells auf einem Board ([[wert, variante], …]).
+function scoreVariantsFor(modelName, family, boardId) {
+  if (!boardId) return null;
+  const all = data?.scoreAll ?? {};
+  for (const c of scoreCandidates(modelName, family)) {
+    const list = all[c]?.[boardId];
+    if (Array.isArray(list) && list.length) return list;
+  }
+  return null;
+}
+function scoreOnBoard(modelName, family, boardId) {
+  const all = data?.scores ?? {};
+  const metaMap = data?.scoreMeta ?? {};
+  for (const c of scoreCandidates(modelName, family)) {
+    const entry = all[c];
+    if (!entry) continue;
+    const v = entry[boardId];
+    if (typeof v !== "number") continue;
+    const m = metaMap[c]?.[boardId] ?? {};
+    return { intelligence: v, fallback: m.fallback === true, aliasOf: m.aliasOf ?? null, variant: m.variant ?? null, board: boardId };
+  }
+  return null;
+}
+// Alle Boards, auf denen ein Modell bewertet ist (Detail-Panel, Evidenz).
+function scoresForModel(modelName, family) {
+  const out = [];
+  for (const b of boardList()) {
+    const hit = scoreOnBoard(modelName, family, b.id);
+    if (hit) out.push({ board: b, value: hit.intelligence, variant: hit.variant, fallback: hit.fallback });
+  }
+  return out;
+}
+
 function aiScoreFor(modelName, family) {
   const memoKey = `${modelName}\u0000${family || ""}`;
   if (aiScoreMemo.has(memoKey)) return aiScoreMemo.get(memoKey);
@@ -1219,6 +1390,10 @@ function aiScoreFor(modelName, family) {
 }
 
 function aiScoreForUncached(modelName, family) {
+  // Mehrtafel-Modus: der Build liefert fertige Werte je Board. Ist das Modell auf
+  // dem gewählten Board nicht bewertet, gibt es keinen Punkt (kein Ersatzwert).
+  const board = currentBoard();
+  if (board && data?.scores) return scoreOnBoard(modelName, family, board.id);
   const scores = data?.aiScores?.scores ?? {};
   const keys = Object.keys(scores);
   if (!keys.length) return null;
@@ -1403,10 +1578,11 @@ function buildCombos() {
       const tokensPerReq = tokensPerRequest(row);
       // Pro-$ Rate (USD-Basis); alte Artefakte mit normalizedPer10 bleiben lesbar (/10).
       const norm1 = row.normalizedPer1 ?? (row.normalizedPer10 != null ? row.normalizedPer10 / 10 : null);
-      const tokensPerUsd = tokensPerReq && norm1 ? tokensPerReq * norm1 : null;
+      // Eigene Anbieter (Pay-per-Token) liefern die Rate direkt, ohne Request-Umweg.
+      const tokensPerUsd = row.tokensPerUsd ?? (tokensPerReq && norm1 ? tokensPerReq * norm1 : null);
       const reqPerUsd = norm1;
       const priv = comboPrivacy(plan, row);
-      combos.push({
+      const comboBase = {
         planId: plan.id,
         planName: plan.name,
         provider: plan.provider,
@@ -1426,6 +1602,7 @@ function buildCombos() {
         model: row.model,
         family: row.family,
         score: score?.intelligence ?? null,
+        scoreVariant: null,
         scoreFallback: score?.familyFallback === true || score?.fallback === true,
         // Raten in der gewählten Währung (pro 1 Einheit); USD-Rohwerte für den Rechner
         tokensPer: rateOf(tokensPerUsd),
@@ -1435,6 +1612,11 @@ function buildCombos() {
         // Rohdaten: Tokens/Monat und Requests/Monat (un-normalisiert)
         rawTokensPerMonth: row.rawTokensPerMonth ?? null,
         rawRequestsPerMonth: row.requestsPerMonth ?? null,
+        // Realer Einheitspreis (USD pro Mio Tokens) + Belastbarkeit der Mengenbasis
+        realPerMtok: row.realUsdPerMtok ?? null,
+        confidence: row.confidence ?? null,
+        confidenceNote: row.confidenceNote ?? null,
+        own: plan.own === true,
         // Inklusives Volumen des Plans (Cap, keine Rate)
         capStr,
         capShort,
@@ -1446,10 +1628,71 @@ function buildCombos() {
         zeroRetention: priv.zeroRetention,
         privacyKnown: priv.known,
         privacySource: priv.source,
-      });
+      };
+      // "Alle Konfigurationen": eine Zeile je veröffentlichter Variante (Reasoning-
+      // Effort, Harness), nur wenn das Board mehrere Werte für das Modell führt.
+      const variants = allConfigs ? scoreVariantsFor(row.model, row.family, currentBoard()?.id) : null;
+      if (variants && variants.length > 1) {
+        for (const [v, label] of variants) {
+          combos.push({ ...comboBase, score: v, scoreVariant: label ?? null });
+        }
+      } else {
+        combos.push(comboBase);
+      }
     }
   }
   return combos;
+}
+
+// API-Listepreise als Pseudo-Plaene: kein Monatspreis, Rate direkt aus dem Tokenpreis.
+// Sie erscheinen als hohle Punkte und nur, wenn der Schalter sie einblendet.
+function meteredCombos() {
+  if (!showMetered) return [];
+  const board = currentBoard();
+  return (data?.metered ?? []).map((m) => {
+    const score = board ? scoreOnBoard(m.model, null, board.id) : null;
+    const tokensPerUsd = 1e6 / m.usdPerMtok;
+    return {
+      planId: `api-${scoreSlug(m.provider)}`,
+      planName: String(m.provider).replace(/\s*\(token API\)$/, ""),
+      provider: m.provider,
+      planLink: null,
+      price: 0,
+      priceDisplay: null,
+      meter: "tokens",
+      waitlist: false,
+      dataTier: null,
+      planTag: null,
+      planNote: null,
+      priceNote: null,
+      priceNoteSource: null,
+      model: m.model,
+      family: m.model,
+      score: score?.intelligence ?? null,
+      scoreVariant: null,
+      scoreFallback: score?.fallback === true,
+      tokensPer: rateOf(tokensPerUsd),
+      reqPer: null,
+      tokensPerUsd,
+      reqPerUsd: null,
+      rawTokensPerMonth: null,
+      rawRequestsPerMonth: null,
+      realPerMtok: m.usdPerMtok,
+      confidence: null,
+      confidenceNote: null,
+      own: false,
+      metered: true,
+      channel: "api",
+      capStr: null,
+      capShort: null,
+      estimateNote: null,
+      noTraining: null,
+      retentionDays: null,
+      zeroRetention: null,
+      privacyKnown: false,
+      privacySource: null,
+    };
+  });
 }
 
 // Tokens pro Request aus dem Workload-Pattern (input + cachedRead + output)
@@ -1694,8 +1937,7 @@ function renderPlans() {
   resetNoteMarks(); // "i" erscheint nur beim ersten Vorkommen eines Plans
   const tbody = $("#plans-tbody");
   if (!tbody) return;
-  let combos = buildCombos();
-  // Filter: Suche (Plan, Modell, Provider)
+  let combos = buildCombos().filter((c) => !c.metered);
   if (plansSearch) {
     const q = plansSearch.toLowerCase();
     combos = combos.filter((c) => [c.planName, c.model, c.provider].join(" ").toLowerCase().includes(q));
@@ -2005,7 +2247,7 @@ function validAxes(x, y) {
 function metricLabel(metric) {
   const map = {
     tokens: rateTokensLabel(), req10: rateReqLabel(), rawtokens: t("dash.m.rawtokens"),
-    rawreq: t("dash.m.rawreq"), score: t("dash.m.score"), price: `${t("dash.m.price")} (${currency})`,
+    rawreq: t("dash.m.rawreq"), score: boardLabel(currentBoard()), price: `${t("dash.m.price")} (${currency})`,
   };
   return map[metric] ?? metric;
 }
@@ -2109,7 +2351,7 @@ function renderDashboardInner(light) {
     points = dashCache.points;
   } else {
   // Gleiche Filter wie die Tabelle anwenden (Suche, Budget, AI, Privacy)
-  let combos = buildCombos();
+  let combos = buildCombos().concat(meteredCombos());
   if (plansSearch) {
     const q = plansSearch.toLowerCase();
     combos = combos.filter((c) => [c.planName, c.model, c.provider].join(" ").toLowerCase().includes(q));
@@ -2190,9 +2432,12 @@ function renderDashboardInner(light) {
   const [xMin0, xMax0raw] = dashZoom
     ? [dashZoom.x0, dashZoom.x1]
     : pad(quantile(xSorted, 0.02), cutHigh(xSorted, xLog), xLog);
-  const [yMin, yMax0] = dashZoom
+  const [yMinRaw, yMax0] = dashZoom
     ? [dashZoom.y0, dashZoom.y1]
     : pad(quantile(ySorted, 0.02), cutHigh(ySorted, yLog), yLog);
+  // Score-Achsen nie unter 0 ziehen: ein Prozent-Score kann nicht negativ sein,
+  // die 2%-Quantil-Polsterung erzeugte sonst eine Achse wie "-4%".
+  const yMin = (!dashZoom && dashY === "score") ? Math.max(0, yMinRaw) : yMinRaw;
   // Lineare Achse nach oben auf einen runden Wert ziehen (58.3 -> 60), damit die
   // Skala nicht mit einem krummen Anschlag endet. Log-Achsen bleiben wie sie sind.
   const roundUpTo = (v, step) => Math.ceil(v / step) * step;
@@ -2354,10 +2599,11 @@ function renderDashboardInner(light) {
     ctx.stroke();
     ctx.restore();
   }
-  const counts = { noTraining: 0, trains: 0, unknown: 0 };
+  const counts = { noTraining: 0, trains: 0, unknown: 0, metered: 0 };
   for (const p of px) {
     const isFrontier = frontierKeys.has(`${p.combo.planId}::${p.combo.model}`);
-    if (p.combo.noTraining === true) counts.noTraining++;
+    if (p.combo.metered) counts.metered++;
+    else if (p.combo.noTraining === true) counts.noTraining++;
     else if (p.combo.noTraining === false) counts.trains++;
     else counts.unknown++;
     const r = isFrontier ? (touchSize ? 5.5 : 4.5) : (touchSize ? 3.6 : 2.9);
@@ -2369,8 +2615,14 @@ function renderDashboardInner(light) {
     ctx.beginPath(); ctx.arc(p.px, p.py, r + 1.1, 0, Math.PI * 2);
     ctx.fillStyle = rgba(cssVar("--surface", "#101721"), 0.9); ctx.fill();
     ctx.globalAlpha = isFrontier ? 1 : 0.9;
-    ctx.fillStyle = fill;
-    ctx.beginPath(); ctx.arc(p.px, p.py, r, 0, Math.PI * 2); ctx.fill();
+    if (p.combo.metered) {
+      // Hohler Punkt: Pay-per-Token-API, kein Abo. Gleiche Farbe, nur Kontur.
+      ctx.strokeStyle = fill; ctx.lineWidth = 1.6;
+      ctx.beginPath(); ctx.arc(p.px, p.py, Math.max(1.8, r - 0.6), 0, Math.PI * 2); ctx.stroke();
+    } else {
+      ctx.fillStyle = fill;
+      ctx.beginPath(); ctx.arc(p.px, p.py, r, 0, Math.PI * 2); ctx.fill();
+    }
     if (isFrontier) {
       // Akzent-Ring: Frontier-Punkte sind weiß mit Ring, nicht nur weiß
       ctx.globalAlpha = 1;
@@ -2569,6 +2821,23 @@ function showDashDetail(p) {
   if (dashX !== "tokens") rows.push(`<div class="dd-row"><span class="k">${rateTokensLabel()}</span><span class="v">${fmtTokens(p.combo.tokensPer)}</span></div>`);
   rows.push(`<div class="dd-row"><span class="k">${t("plans.th.rawtokens")}</span><span class="v">${fmtTokens(p.combo.rawTokensPerMonth)}</span></div>`);
   if (p.combo.planNote) rows.push(`<div class="dd-note">${escapeHtml(p.combo.planNote)}</div>`);
+  // Realpreis + Quoten-Belastbarkeit: die zwei Zahlen, die den Vergleich tragen.
+  const realMtok = realPerMtokOf(p.combo);
+  if (realMtok !== null) {
+    rows.push(`<div class="dd-row"><span class="k">${t("points.th.real")}</span><span class="v">${fmtPerMtok(realMtok)}</span></div>`);
+  }
+  rows.push(`<div class="dd-row"><span class="k">${t("points.th.conf")}</span><span class="v">${p.combo.confidence ? `<span class="conf conf-${p.combo.confidence}">${escapeHtml(confidenceLabel(p.combo.confidence))}</span>` : escapeHtml(t("conf.none"))}</span></div>`);
+  // Evidenz: Score auf jeder Tafel, mit Variante und Alias-Markierung.
+  const perBoard = scoresForModel(p.combo.model, p.combo.family);
+  if (perBoard.length) {
+    rows.push(`<div class="dd-sub">${t("evidence.title")}</div>`);
+    for (const e of perBoard) {
+      const val = `${e.fallback ? "~" : ""}${e.value.toFixed(e.board.decimals ?? 1)}${e.board.unit === "%" ? "%" : ""}`;
+      rows.push(`<div class="dd-row dd-board"><span class="k">${escapeHtml(boardLabel(e.board))}${e.variant ? ` <span class="dd-var">${escapeHtml(shortVariant(e.variant))}</span>` : ""}</span><span class="v">${escapeHtml(val)}</span></div>`);
+    }
+  } else {
+    rows.push(`<div class="dd-sub">${t("evidence.none")}</div>`);
+  }
   content.innerHTML = `
     <div class="dd-name">${escapeHtml(p.combo.model)}</div>
     <div class="dd-plan">${escapeHtml(p.combo.planName)} · ${escapeHtml(p.combo.provider)}</div>
@@ -2844,6 +3113,8 @@ function initDashboard() {
   });
   bindDashZoom();
   bindDashTooltip();
+  const pngBtn = $("#dash-png");
+  if (pngBtn) pngBtn.addEventListener("click", downloadChartPng);
 }
 
 // Alle Listen-Filter auf Anfang (für den Reset-Button am leeren Plot)
@@ -2880,7 +3151,7 @@ function renderCalculator() {
   if (!list || !data) return;
   const rate = exchangeRates[currency] ?? 1;
   const budgetUsd = calcBudget / rate;
-  let combos = buildCombos().filter((c) => c.price != null && c.price <= budgetUsd + 1e-9);
+  let combos = buildCombos().filter((c) => !c.metered && c.price != null && c.price <= budgetUsd + 1e-9);
   if (calcScore > 0) combos = combos.filter((c) => (c.score ?? 0) >= calcScore);
   if (!includePriceBased) combos = combos.filter((c) => c.dataTier !== "D");
   // Ohne API-Zugang sind die Token-Raten nicht vergleichbar , gleiche Logik wie Tier D
@@ -2943,11 +3214,504 @@ function initCalculator() {
   }
 }
 
-/* ============ TABS / VIEWS (eine Navigation, kein Scroll-Marathon) ============ */
+/* ============ SCORE-BOARD-AUSWAHL ============ */
+// Ein Select im Rail: alle Boards mit Abdeckung; darunter Quelle + Snapshot.
+function boardMaxScore(boardId) {
+  let m = 0;
+  for (const entry of Object.values(data?.scores ?? {})) {
+    const v = entry?.[boardId];
+    if (typeof v === "number" && v > m) m = v;
+  }
+  return m;
+}
+
+function syncBoardUI() {
+  const sel = $("#dash-board");
+  const meta = $("#board-meta");
+  const b = currentBoard();
+  // Score-Filter an die Skala des Boards anpassen: Prozent-Boards gehen bis 100,
+  // der Intelligence Index nur bis ~65. Ein festes Maximum 70 hätte beide verfälscht.
+  const slider = $("#ai-slider");
+  if (slider && b) {
+    const max = Math.max(10, Math.ceil(boardMaxScore(b.id)));
+    slider.max = String(max);
+    if (minAiScore > max) { minAiScore = 0; slider.value = "0"; }
+    const out = $("#ai-value");
+    if (out) out.textContent = minAiScore === 0 ? (lang === "de" ? "keins" : "none") : String(minAiScore);
+  }
+  if (sel) {
+    const boards = boardList();
+    sel.innerHTML = boards.map((x) => `<option value="${escapeHtml(x.id)}">${escapeHtml(boardLabel(x))} · ${x.modelCount}</option>`).join("");
+    if (b) sel.value = b.id;
+    sel.disabled = boards.length < 2;
+  }
+  if (meta) {
+    if (!b) { meta.textContent = ""; return; }
+    const bits = [];
+    bits.push(`${b.modelCount} ${lang === "de" ? "Modelle" : "models"}`);
+    if (b.version) bits.push(`v${b.version}`);
+    if (b.snapshot) bits.push(`${lang === "de" ? "Stand" : "snapshot"} ${b.snapshot}`);
+    if (b.unit) bits.push(b.unit === "%" ? "%" : b.unit);
+    meta.textContent = bits.join(" · ");
+    if (b.note) meta.title = b.note;
+  }
+  const src = $("#board-source");
+  if (src) {
+    if (b?.source) { src.hidden = false; src.href = b.source; src.textContent = b.sourceLabel ?? b.source; }
+    else src.hidden = true;
+  }
+  // Der Score-Filter heißt wie die gewählte Tafel, sonst filtert er scheinbar ins Leere.
+  const aiLabel = $("#ai-filter-label");
+  if (aiLabel && b) aiLabel.textContent = `${lang === "de" ? "Min." : "Min"} ${boardLabel(b)}`;
+  // Zugeklappt muss die Zusammenfassung trotzdem sagen, welche Tafel gilt.
+  const sum = document.querySelector("#rail-board > summary");
+  if (sum && b) sum.textContent = $("#rail-board")?.open ? t("rail.board") : `${t("rail.board")} · ${boardLabel(b)}`;
+  document.querySelectorAll("[data-board-label]").forEach((el) => { el.textContent = boardLabel(b); });
+}
+
+function initBoardSelect() {
+  // Gespeicherte Auswahl nur übernehmen, wenn das Board noch existiert.
+  const stored = localStorage.getItem("cpc-board");
+  if (stored && boardList().some((b) => b.id === stored)) scoreBoardId = stored;
+  allConfigs = localStorage.getItem("cpc-allconf") === "1";
+  showMetered = localStorage.getItem("cpc-metered") === "1";
+  const sel = $("#dash-board");
+  if (sel && !sel.dataset.bound) {
+    sel.dataset.bound = "1";
+    sel.addEventListener("change", () => {
+      scoreBoardId = sel.value;
+      localStorage.setItem("cpc-board", scoreBoardId);
+      aiScoreMemo.clear();
+      syncBoardUI();
+      syncRateLabels();
+      rerender();
+    });
+  }
+  const allconf = $("#allconf-toggle");
+  if (allconf && !allconf.dataset.bound) {
+    allconf.dataset.bound = "1";
+    allconf.checked = allConfigs;
+    allconf.addEventListener("change", () => {
+      allConfigs = allconf.checked;
+      localStorage.setItem("cpc-allconf", allConfigs ? "1" : "0");
+      rerender();
+    });
+  }
+  const metered = $("#metered-toggle");
+  if (metered && !metered.dataset.bound) {
+    metered.dataset.bound = "1";
+    metered.checked = showMetered;
+    metered.addEventListener("change", () => {
+      showMetered = metered.checked;
+      localStorage.setItem("cpc-metered", showMetered ? "1" : "0");
+      rerender();
+    });
+  }
+  const boardDetails = $("#rail-board");
+  if (boardDetails && !boardDetails.dataset.toggleBound) {
+    boardDetails.dataset.toggleBound = "1";
+    boardDetails.addEventListener("toggle", syncBoardUI);
+  }
+  syncBoardUI();
+}
+
+/* ============ PUNKTE: jede Plan×Modell-Zeile mit Realpreis ============ */
+function filteredCombos() {
+  let combos = buildCombos().concat(meteredCombos());
+  if (plansSearch) {
+    const q = plansSearch.toLowerCase();
+    combos = combos.filter((c) => [c.planName, c.model, c.provider].join(" ").toLowerCase().includes(q));
+  }
+  if (plansMeter) combos = combos.filter((c) => c.meter === plansMeter);
+  if (maxBudget < 300) combos = combos.filter((c) => (c.price ?? 0) <= maxBudget);
+  if (minAiScore > 0) combos = combos.filter((c) => (c.score ?? 0) >= minAiScore);
+  if (attrFilter.size) combos = combos.filter(attrMatches);
+  if (!includePriceBased) combos = combos.filter((c) => c.dataTier !== "D");
+  if (!includeNoApi) combos = combos.filter((c) => !isNoApi(c));
+  if (!includeTraining) combos = combos.filter((c) => c.noTraining !== false);
+  return combos;
+}
+
+// Realpreis pro Mio Tokens: gebaut, sonst aus Preis ÷ Monatsmenge abgeleitet.
+function realPerMtokOf(c) {
+  if (typeof c.realPerMtok === "number" && c.realPerMtok > 0) return c.realPerMtok;
+  if (c.price > 0 && c.rawTokensPerMonth > 0) return (c.price / c.rawTokensPerMonth) * 1e6;
+  return null;
+}
+function fmtPerMtok(usd) {
+  if (usd === null || !isFinite(usd)) return "-";
+  const rate = exchangeRates[currency] ?? 1;
+  const v = usd * rate;
+  const digits = v >= 1 ? 2 : v >= 0.01 ? 4 : 5;
+  const loc = lang === "de" ? "de-DE" : (currency === "EUR" ? "de-DE" : "en-US");
+  try {
+    return v.toLocaleString(loc, { style: "currency", currency, minimumFractionDigits: digits, maximumFractionDigits: digits });
+  } catch {
+    return `${curSym()}${v.toFixed(digits)}`;
+  }
+}
+function confidenceLabel(c) {
+  return c ? t(`conf.${c}`) : t("conf.none");
+}
+// Varianten-Label der Leaderboards lesbar machen ("Xhigh, Default Fallback" → "Xhigh").
+function shortVariant(v) {
+  if (!v) return "";
+  return String(v).replace(/,\s*default fallback$/i, "").replace(/^default fallback$/i, "default").trim();
+}
+
+const POINTS_COLS = [
+  ["rank", "#"],
+  ["model", "points.th.model"],
+  ["plan", "points.th.plan"],
+  ["real", "points.th.real"],
+  ["price", "points.th.price"],
+  ["tokens", "points.th.tokens"],
+  ["score", "points.th.score"],
+  ["conf", "points.th.conf"],
+];
+
+function pointsRows() {
+  const rows = filteredCombos()
+    .map((c) => ({ c, real: realPerMtokOf(c) }))
+    .filter((r) => r.real !== null);
+  const dir = pointsSort.dir === "asc" ? 1 : -1;
+  const key = pointsSort.key;
+  rows.sort((a, b) => {
+    switch (key) {
+      case "model": return a.c.model.localeCompare(b.c.model) * dir;
+      case "plan": return a.c.planName.localeCompare(b.c.planName) * dir;
+      case "price": return ((a.c.price ?? 0) - (b.c.price ?? 0)) * dir;
+      case "tokens": return ((a.c.rawTokensPerMonth ?? 0) - (b.c.rawTokensPerMonth ?? 0)) * dir;
+      case "score": return ((a.c.score ?? 0) - (b.c.score ?? 0)) * dir;
+      case "conf": return String(a.c.confidence ?? "").localeCompare(String(b.c.confidence ?? "")) * dir;
+      default: return (a.real - b.real) * dir;
+    }
+  });
+  return rows;
+}
+
+function renderPoints() {
+  const tbody = $("#points-tbody");
+  if (!tbody) return;
+  const all = pointsRows();
+  const shown = all.slice(0, pointsLimit);
+  const count = $("#points-count");
+  if (count) count.textContent = `${shown.length} / ${all.length}`;
+  const board = currentBoard();
+
+  if (!all.length) {
+    tbody.innerHTML = `<tr><td colspan="${POINTS_COLS.length}" class="points-empty">${escapeHtml(t("points.empty"))}</td></tr>`;
+  } else {
+    tbody.innerHTML = shown.map(({ c, real }, i) => {
+      const alias = c.scoreFallback ? "~" : "";
+      const score = typeof c.score === "number" ? `${alias}${fmtNum(c.score, 1)}` : "-";
+      const plan = c.planLink
+        ? `<a href="${escapeHtml(c.planLink)}" target="_blank" rel="noopener">${escapeHtml(c.planName)}</a>`
+        : escapeHtml(c.planName);
+      const channelChip = c.metered ? ` <span class="chip-own" title="${escapeHtml(t("points.apiTip"))}">${escapeHtml(t("points.api"))}</span>` : "";
+      const conf = c.confidence
+        ? `<span class="conf conf-${c.confidence}" title="${escapeHtml(c.confidenceNote ?? "")}">${escapeHtml(confidenceLabel(c.confidence))}</span>`
+        : `<span class="conf conf-none">${escapeHtml(t("conf.none"))}</span>`;
+      return `<tr class="row-main">
+        <td class="num" data-label="#">${i + 1}</td>
+        <td data-label="${escapeHtml(t("points.th.model"))}">${escapeHtml(c.model)}${c.scoreVariant ? `<span class="dd-var"> ${escapeHtml(shortVariant(c.scoreVariant))}</span>` : ""}${alias ? `<span class="fallback-mark" title="${escapeHtml(t("points.alias"))}">~</span>` : ""}</td>
+        <td data-label="${escapeHtml(t("points.th.plan"))}">${plan}${channelChip}${c.own ? ` <span class="chip-own">${escapeHtml(t("points.own"))}</span>` : ""}<span class="muted cell-prov">${escapeHtml(c.provider)}</span></td>
+        <td class="num" data-label="${escapeHtml(t("points.th.real"))}">${escapeHtml(fmtPerMtok(real))}</td>
+        <td class="num" data-label="${escapeHtml(t("points.th.price"))}">${c.price > 0 ? escapeHtml(fmtPrice(c.price)) : "-"}</td>
+        <td class="num" data-label="${escapeHtml(t("points.th.tokens"))}">${c.rawTokensPerMonth ? escapeHtml(fmtTokens(c.rawTokensPerMonth)) : "-"}</td>
+        <td class="num" data-label="${escapeHtml(boardLabel(board))}">${score}</td>
+        <td data-label="${escapeHtml(t("points.th.conf"))}">${conf}</td>
+      </tr>`;
+    }).join("");
+  }
+  const more = $("#points-more");
+  if (more) {
+    more.hidden = shown.length >= all.length;
+    more.textContent = t("more.show");
+  }
+  const head = $("#points-board-label");
+  if (head) head.textContent = boardLabel(board);
+}
+
+function pointsCsv() {
+  const rows = pointsRows();
+  const head = ["model", "plan", "provider", "channel", "real_usd_per_mtok", "fee_usd_month", "tokens_month", `score_${currentBoard()?.id ?? "none"}`, "confidence"];
+  const esc = (v) => `"${String(v ?? "").replace(/"/g, '""')}"`;
+  const lines = [head.map(esc).join(",")];
+  for (const { c, real } of rows) {
+    lines.push([c.model, c.planName, c.provider, c.metered ? "api" : (c.own ? "own" : "subscription"), real.toFixed(8), c.price ?? "", c.rawTokensPerMonth ?? "", c.score ?? "", c.confidence ?? ""].map(esc).join(","));
+  }
+  return lines.join("\n");
+}
+
+// PNG des statischen Board-Charts: SVG laden, in ein Canvas zeichnen, als PNG
+// speichern. Kein Rasterizer nötig, funktioniert auch auf dem Telefon.
+async function downloadBoardPng() {
+  const b = currentBoard();
+  if (!b) return;
+  try {
+    const res = await fetch(`${baseUrl()}charts/${b.id}.svg`, { cache: "no-cache" });
+    if (!res.ok) throw new Error("svg");
+    const svgText = await res.text();
+    let w = 1600, h = 900;
+    const vb = /viewBox="([^"]+)"/.exec(svgText);
+    if (vb) {
+      const p = vb[1].split(/[\s,]+/).map(Number);
+      if (p.length === 4 && p[2] > 0 && p[3] > 0) h = Math.round((w * p[3]) / p[2]);
+    }
+    const url = URL.createObjectURL(new Blob([svgText], { type: "image/svg+xml;charset=utf-8" }));
+    const img = new Image();
+    await new Promise((ok, err) => { img.onload = ok; img.onerror = err; img.src = url; });
+    const canvas = document.createElement("canvas");
+    canvas.width = w; canvas.height = h;
+    const ctx = canvas.getContext("2d");
+    ctx.fillStyle = "#ffffff"; ctx.fillRect(0, 0, w, h);
+    ctx.drawImage(img, 0, 0, w, h);
+    URL.revokeObjectURL(url);
+    canvas.toBlob((blob) => {
+      if (!blob) { toast(t("png.failed")); return; }
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = `vibeplan-${b.id}.png`;
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+      toast(t("png.saved"));
+    }, "image/png");
+  } catch { toast(t("png.failed")); }
+}
+
+// PNG des aktuell gezeichneten Scatters (genau der Zustand im Chart, inkl. Zoom).
+function downloadChartPng() {
+  const canvas = $("#dash-canvas");
+  if (!canvas) return;
+  canvas.toBlob((blob) => {
+    if (!blob) { toast(t("png.failed")); return; }
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = `vibeplan-chart-${currentBoard()?.id ?? "overview"}.png`;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+    toast(t("png.saved"));
+  }, "image/png");
+}
+
+function downloadPointsCsv() {
+  const blob = new Blob([pointsCsv()], { type: "text/csv;charset=utf-8" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = `vibeplan-points-${new Date().toISOString().slice(0, 10)}.csv`;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+
+function initPoints() {
+  if (initPoints.done) { renderPoints(); return; }
+  initPoints.done = true;
+  document.querySelectorAll("#points-table th[data-psort]").forEach((th) => {
+    th.addEventListener("click", () => {
+      const key = th.dataset.psort;
+      if (pointsSort.key === key) pointsSort.dir = pointsSort.dir === "asc" ? "desc" : "asc";
+      else pointsSort = { key, dir: key === "score" || key === "tokens" ? "desc" : "asc" };
+      renderPoints();
+      document.querySelectorAll("#points-table th[data-psort]").forEach((h) => {
+        h.setAttribute("aria-sort", h.dataset.psort === pointsSort.key ? (pointsSort.dir === "asc" ? "ascending" : "descending") : "none");
+      });
+    });
+  });
+  const more = $("#points-more");
+  if (more) more.addEventListener("click", () => { pointsLimit += 100; renderPoints(); });
+  const exp = $("#points-export");
+  if (exp) exp.addEventListener("click", downloadPointsCsv);
+  const png = $("#points-png");
+  if (png) png.addEventListener("click", downloadBoardPng);
+}
+
+/* ============ EIGENE ANBIETER (Pay-per-Token, localStorage) ============ */
+const OWN_KEY = "cpc-providers-v1";
+
+function loadOwnProviders() {
+  try {
+    const raw = JSON.parse(localStorage.getItem(OWN_KEY) || "[]");
+    ownProviders = Array.isArray(raw) ? raw.filter((p) => p && p.name && Array.isArray(p.models)) : [];
+  } catch { ownProviders = []; }
+}
+
+function saveOwnProviders() {
+  try { localStorage.setItem(OWN_KEY, JSON.stringify(ownProviders)); } catch { /* Quota */ }
+  applyOwnProviders();
+}
+
+// Eigene Anbieter werden zu synthetischen Plänen: kein Monatspreis, Rate direkt
+// aus dem Tokenpreis. Damit landen sie in Chart, Tabelle, Rechner und Punkte-Liste.
+function applyOwnProviders() {
+  if (!data) return;
+  const base = (data.plans ?? []).filter((p) => p.own !== true);
+  const synthetic = ownProviders.map((p) => ({
+    id: `own-${scoreSlug(p.name)}`,
+    own: true,
+    name: p.name,
+    provider: p.name,
+    price: { monthlyUsd: 0, paidPrice: 0, currency: "USD" },
+    meter: "tokens",
+    quotas: [],
+    windowCaps: {},
+    disclosure: "disclosed",
+    sourceIds: [],
+    verifiedAt: p.updatedAt ?? null,
+    modelCount: p.models.length,
+    modelStats: null,
+    dataTier: null,
+    dataTierNote: t("own.tierNote"),
+    notes: p.note ?? null,
+    notesDe: p.note ?? null,
+    links: { overview: null },
+    modelRows: p.models.filter((m) => m && m.model && m.pricePerMtok > 0).map((m) => ({
+      model: m.model,
+      family: m.model,
+      allowance: null,
+      window: null,
+      windowNote: null,
+      costPerRequest: null,
+      patternUsed: null,
+      unit: "pay per token",
+      requestsPerMonth: null,
+      normalizedPer1: 1e6 / m.pricePerMtok,
+      tokensPerUsd: 1e6 / m.pricePerMtok,
+      rawTokensPerMonth: null,
+      derivedTokensPerMonth: null,
+      realUsdPerMtok: m.pricePerMtok,
+      confidence: null,
+      confidenceNote: null,
+      privacy: m.noTraining === true ? { noTraining: true } : null,
+      estimate: null,
+    })),
+  })).filter((p) => p.modelRows.length > 0);
+  data.plans = [...base, ...synthetic];
+  aiScoreMemo.clear();
+}
+
+function ownProviderPrompt() {
+  return [
+    "List the pay-per-token prices of this AI provider and return JSON only:",
+    '{"name":"<provider>","models":[{"model":"<model name>","pricePerMtok":<blended USD per 1M tokens>}]}',
+    "",
+    "Rules: use the provider's published list prices; convert credits to USD at their published rate;",
+    "give one blended number per model assuming 2.5% fresh input, 97% cache reads, 0.5% output;",
+    "do not guess: leave a model out if you cannot verify its price. Include the source URL per model in a 'source' field.",
+  ].join("\n");
+}
+
+function renderOwnProviders() {
+  const box = $("#own-list");
+  if (!box) return;
+  if (!ownProviders.length) {
+    box.innerHTML = `<p class="muted">${escapeHtml(t("own.empty"))}</p>`;
+  } else {
+    box.innerHTML = ownProviders.map((p, i) => `
+      <div class="own-item">
+        <div class="own-head"><strong>${escapeHtml(p.name)}</strong>
+          <button class="btn btn-sm" type="button" data-own-del="${i}">${escapeHtml(t("own.delete"))}</button></div>
+        <ul class="own-models">
+          ${p.models.map((m) => `<li><span>${escapeHtml(m.model)}</span><span class="num">${escapeHtml(fmtPerMtok(m.pricePerMtok))} / MTok</span></li>`).join("")}
+        </ul>
+      </div>`).join("");
+  }
+  const exp = $("#own-count");
+  if (exp) exp.textContent = String(ownProviders.length);
+}
+
+function initOwnProviders() {
+  if (initOwnProviders.done) { applyOwnProviders(); renderOwnProviders(); return; }
+  initOwnProviders.done = true;
+  loadOwnProviders();
+  const form = $("#own-form");
+  if (form) {
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = $("#own-name").value.trim();
+      const modelsRaw = $("#own-models").value.trim();
+      if (!name || !modelsRaw) return;
+      // Erwartet eine Zeile pro Modell: "Modellname, Preis pro Mio Tokens"
+      const models = modelsRaw.split("\n").map((line) => {
+        const [model, price] = line.split(",").map((s) => (s ?? "").trim());
+        const pricePerMtok = parseFloat((price ?? "").replace(",", "."));
+        return { model, pricePerMtok: isFinite(pricePerMtok) ? pricePerMtok : 0 };
+      }).filter((m) => m.model && m.pricePerMtok > 0);
+      if (!models.length) return;
+      ownProviders.push({ name, models, updatedAt: new Date().toISOString() });
+      saveOwnProviders();
+      renderOwnProviders();
+      renderPoints();
+      rerender();
+      form.reset();
+      toast(t("own.saved"));
+    });
+  }
+  const del = $("#own-list");
+  if (del) del.addEventListener("click", (e) => {
+    const btn = e.target.closest("[data-own-del]");
+    if (!btn) return;
+    ownProviders.splice(Number(btn.dataset.ownDel), 1);
+    saveOwnProviders();
+    renderOwnProviders();
+    renderPoints();
+    rerender();
+  });
+  const exp = $("#own-export");
+  if (exp) exp.addEventListener("click", () => {
+    const blob = new Blob([JSON.stringify(ownProviders, null, 2)], { type: "application/json" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "my-providers.json";
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  });
+  const imp = $("#own-import");
+  const impFile = $("#own-import-file");
+  if (imp && impFile) {
+    imp.addEventListener("click", () => impFile.click());
+    impFile.addEventListener("change", async () => {
+      const file = impFile.files?.[0];
+      if (!file) return;
+      try {
+        const parsed = JSON.parse(await file.text());
+        if (!Array.isArray(parsed)) throw new Error("array expected");
+        ownProviders = parsed.filter((p) => p && p.name && Array.isArray(p.models));
+        saveOwnProviders();
+        renderOwnProviders();
+        renderPoints();
+        rerender();
+        toast(t("own.saved"));
+      } catch { toast(t("own.importError")); }
+      impFile.value = "";
+    });
+  }
+  const prompt = $("#own-prompt");
+  if (prompt) prompt.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(ownProviderPrompt());
+      toast(t("own.promptCopied"));
+    } catch { toast(t("own.promptFailed")); }
+  });
+  applyOwnProviders();
+  renderOwnProviders();
+}
+
+
+/* ============ Start nach dem Datenladen ============ */
+// Reihenfolge ist wichtig: eigene Anbieter müssen in data.plans stehen, bevor
+// Tabellen/Chart gebaut werden; die Board-Auswahl bestimmt die Score-Achse.
+function bootData() {
+  initBoardSelect();
+  initOwnProviders();
+  initPoints();
+}
+
 let currentView = "overview";
 const VIEW_ALIASES = {
   overview: "overview", stats: "overview", pareto: "overview",
   plans: "plans", models: "plans",
+  points: "points", table: "points", prices: "points",
   calc: "calc",
   method: "method", faq: "method",
   changelog: "changelog",
@@ -2976,9 +3740,10 @@ function showView(name) {
     });
     // Chart braucht nach dem Sichtbarwerden seine Größe: neu rendern
     if (view === "overview") requestAnimationFrame(() => renderDashboard());
+    if (view === "points") renderPoints();
     // Filter-Dock gilt fuer Uebersicht (Pareto) und Plaene, nicht fuer Methodik/Changelog/Rechner
     const dock = $("#filter-dock");
-    if (dock) dock.hidden = !(view === "overview" || view === "plans");
+    if (dock) dock.hidden = !(view === "overview" || view === "plans" || view === "points");
     // Derselbe Filterblock wandert mit: im Graph sitzt er im Rail-Menue,
     // in der Listenansicht ueber der Tabelle.
     const railTrigger = $("#rail-trigger");
@@ -2987,11 +3752,32 @@ function showView(name) {
       if (railTrigger.hidden) closeRail();
     }
     const filters = $("#rail-filters");
-    if (filters) {
-      const host = view === "plans" ? $("#filters-host") : document.querySelector(".rail");
-      if (host && filters.parentElement !== host) host.insertBefore(filters, host.firstChild);
-      // Liste: aufgeklappt, weil dort das Filtern die Hauptarbeit ist
-      filters.open = view === "plans" ? true : filtersOpenManual === true;
+    const rail = document.querySelector(".rail");
+    const filterHost = view === "plans"
+      ? $("#filters-host")
+      : (view === "points" ? $("#filters-host-points") : rail);
+    const boardHost = view === "plans"
+      ? $("#board-host-plans")
+      : (view === "points" ? $("#board-host-points") : null);
+    if (filters && filterHost) {
+      if (filters.parentElement !== filterHost) filterHost.insertBefore(filters, filterHost.firstChild);
+      // Liste/Punkte: aufgeklappt, weil dort das Filtern die Hauptarbeit ist.
+      // Auf dem Telefon bleibt der Block zu: sonst steht er über den ganzen
+      // Bildschirm und die Tabelle beginnt erst weit unter dem Falz.
+      filters.open = (view === "plans" || view === "points") ? !railIsDrawer() : filtersOpenManual === true;
+    }
+    // Die Score-Tafel wandert mit: im Graph steht sie im Rail, in Plaene/Punkte
+    // ueber der Tabelle. Sonst waere das Leaderboard auf genau den Ansichten
+    // nicht waehlbar, die es brauchen (Score-Spalte, Punkte-Liste).
+    const boardBlock = $("#rail-board");
+    if (boardBlock) {
+      if (boardHost) {
+        if (boardBlock.parentElement !== boardHost) boardHost.appendChild(boardBlock);
+        // Auf dem Telefon zu, sonst schiebt die Tafel die Tabelle unter den Falz.
+        boardBlock.open = !railIsDrawer();
+      } else if (filters && filters.parentElement && boardBlock.previousElementSibling !== filters) {
+        filters.after(boardBlock);
+      }
     }
     try { history.replaceState(null, "", `#${view}`); } catch (e) { /* ignore */ }
     window.scrollTo({ top: 0, behavior: "auto" });
@@ -3072,7 +3858,9 @@ function placeRail() {
   if (drawer) {
     if (rail.parentElement !== document.body) document.body.appendChild(rail);
     if (!wasDrawer) closeRail();
-    if (trigger) trigger.hidden = false;
+    // Griff nur in der Uebersicht: in Plaene/Punkte steht der Filterblock in der Seite,
+    // ein zweiter Einstieg in eine dann leere Schublade waere irrefuehrend.
+    if (trigger) trigger.hidden = currentView !== "overview";
   } else {
     const wb = document.querySelector(".workbench");
     if (wb && rail.parentElement !== wb) wb.insertBefore(rail, wb.firstChild);
@@ -3211,6 +3999,7 @@ async function loadData() {
     aiScoreMemo.clear(); // Scores sind neu: Memo verwerfen
     try { localStorage.setItem("cpc-data", JSON.stringify({ at: data.generatedAt, data })); } catch (e) { /* Quota: egal */ }
     buildModelPrivacyMap(); // Modell-Privacy-Map aufbauen, bevor gerendert wird
+    bootData(); // Board-Auswahl + eigene Anbieter, bevor die Tabellen gebaut werden
     // Loading-Note entfernen
     const note = document.getElementById("loading-note");
     if (note) note.remove();
@@ -3227,6 +4016,7 @@ async function loadData() {
       if (cached?.data) {
         data = cached.data;
         buildModelPrivacyMap();
+        bootData();
         const note = document.getElementById("loading-note");
         if (note) note.remove();
         applyI18n();

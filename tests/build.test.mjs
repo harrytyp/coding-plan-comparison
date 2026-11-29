@@ -14,7 +14,7 @@ const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
 test("latest.json existiert und hat Schema", async () => {
   const raw = await readFile(join(ROOT, "public/data/latest.json"), "utf8");
   const d = JSON.parse(raw);
-  assert.equal(d.schemaVersion, 2);
+  assert.equal(d.schemaVersion, 3);
   assert.equal(d.targetMonthlyPrice, 1);
   assert.ok(Array.isArray(d.plans));
   // Dynamisch: nur Pläne mit echten Quellen (keine statischen Erfindungen)
@@ -25,6 +25,61 @@ test("latest.json existiert und hat Schema", async () => {
     assert.ok(p.sourceIds?.length, `${p.id}: muss sourceIds haben`);
     assert.ok(p.verifiedAt, `${p.id}: muss verifiedAt haben`);
   }
+});
+
+test("Score-Boards: mehrere unabhängige Tafeln mit echtem Datenbestand", async () => {
+  const d = JSON.parse(await readFile(join(ROOT, "public/data/latest.json"), "utf8"));
+  assert.ok(Array.isArray(d.scoreBoards), "scoreBoards muss ein Array sein");
+  assert.ok(d.scoreBoards.length >= 3, `mindestens 3 Boards erwartet, waren ${d.scoreBoards.length}`);
+  for (const b of d.scoreBoards) {
+    assert.ok(b.id && b.label && b.unit, `${b.id}: id/label/unit Pflicht`);
+    assert.ok(b.modelCount > 0, `${b.id}: Board ohne Modelle darf nicht ausgeliefert werden`);
+    assert.ok(b.source?.startsWith("https://"), `${b.id}: Quelle als URL`);
+  }
+  // Wertebereich je Board aus der Registry (LLM Stats kann negativ sein)
+  const range = new Map(d.scoreBoards.map((b) => [b.id, [b.min, b.max]]));
+  for (const [slug, entry] of Object.entries(d.scores)) {
+    for (const [board, v] of Object.entries(entry)) {
+      const [lo, hi] = range.get(board) ?? [0, 100];
+      assert.ok(typeof v === "number" && v >= lo && v <= hi, `${slug}/${board}: Wert ${v} außerhalb ${lo}-${hi}`);
+    }
+  }
+});
+
+test("Realer Einheitspreis: konsistent mit Preis und Monatsmenge", async () => {
+  const d = JSON.parse(await readFile(join(ROOT, "public/data/latest.json"), "utf8"));
+  let checked = 0;
+  for (const p of d.plans) {
+    const paid = p.price?.monthlyUsd ?? p.price?.paidPrice ?? 0;
+    for (const r of p.modelRows ?? []) {
+      if (r.realUsdPerMtok == null) continue;
+      const tokens = r.rawTokensPerMonth;
+      assert.ok(tokens > 0, `${p.id}/${r.model}: Realpreis ohne Monatsmenge`);
+      const expected = (paid / tokens) * 1e6;
+      assert.ok(Math.abs(r.realUsdPerMtok - expected) / expected < 1e-9,
+        `${p.id}/${r.model}: realUsdPerMtok ≠ paid/tokens*1e6`);
+      assert.ok(["high", "medium", "low", null].includes(r.confidence));
+      checked++;
+    }
+  }
+  assert.ok(checked > 500, `erwartet >500 Zeilen mit Realpreis, waren ${checked}`);
+});
+
+test("API-Listepreise und offene Tabellen", async () => {
+  const d = JSON.parse(await readFile(join(ROOT, "public/data/latest.json"), "utf8"));
+  assert.ok(Array.isArray(d.metered), "metered muss ein Array sein");
+  assert.ok(d.metered.length >= 50, `mindestens 50 API-Punkte erwartet, waren ${d.metered.length}`);
+  for (const m of d.metered) {
+    assert.equal(m.channel, "api");
+    assert.ok(m.usdPerMtok > 0 && Number.isFinite(m.usdPerMtok), `${m.provider}/${m.model}: Preis fehlt`);
+    assert.ok(m.sourceId, `${m.model}: Quelle fehlt`);
+  }
+  const cfg = await readFile(join(ROOT, "public/data/configurations.csv"), "utf8");
+  const adopted = await readFile(join(ROOT, "public/data/adopted.csv"), "utf8");
+  assert.equal(cfg.split("\n")[0], "board,model,value,variant,is_best");
+  assert.ok(cfg.split("\n").length > 500, "Konfigurations-Archiv zu klein");
+  assert.ok(adopted.split("\n")[0].includes("real_usd_per_mtok"));
+  assert.ok(adopted.split("\n").length > 1000, "adopted.csv zu klein");
 });
 
 test("opencode-go ist vergleichbar (Feed-Modelle)", async () => {

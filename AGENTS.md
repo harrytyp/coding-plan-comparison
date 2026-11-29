@@ -37,7 +37,41 @@ sources.yml (feeds + docs + privacy + scores + FX)
   gehoert in die Plan-Notiz und Methodik-Schritt 7, **nie als eigene Marke an den Preis**
   (kein `feeUsd`, kein „+ Gebuehr"-Chip: Kolja will eine Zahl, in der alles drin ist).
 
+## Score-Boards (schemaVersion 3)
+
+Die Fähigkeitsachse ist nicht mehr ein Score, sondern eine Auswahl unabhängiger
+Leaderboards. Werte kommen aus `parsed/<quelle>.json`, Anzeige-Metadaten aus
+`data/scoreboards.yml`, zusammengeführt in `scripts/scores.mjs`:
+
+- `scoreBoards[]` = je Board `id`, `label`/`labelDe`, `unit`, `decimals`,
+  `min`/`max`, `group`, `source`, `sourceLabel`, `note`, `version`, `modelCount`,
+  `snapshot` (Fetch-Datum aus `cache/manifest.json`, nie erfunden).
+- `scores[slug][board]` = bester Konfigurationswert des Modells,
+  `scoreMeta` = gewählte Variante + `aliasOf`/`fallback`, `scoreAll` = alle
+  Varianten. Ein Board ohne Modelle erscheint **nicht** (kein leerer Kasten).
+- **Aliase** löst der Build über `fuzzyScoreMatch` (`scores.mjs` bekommt die
+  Funktion als `resolve` von `build.mjs`). Ein Alias zeigt immer auf den
+  Original-Key, nie auf einen anderen Alias; das Frontend markiert ihn mit `~`.
+- **Kein Ersatzwert:** fehlt ein Modell auf dem Board, fehlt der Punkt. Für
+  fremde Boards nie den LLM-Stats-Wert einsetzen.
+- `aiScores` bleibt als Projektion des LLM-Stats-Boards im JSON (Abnehmer wie CLI
+  und Fremdcode), neue Leser nutzen `scores`.
+- Ein neues Board braucht: Parser in `scripts/scoreboards/<id>.mjs`
+  (`parse(raw) → {boardId, version, snapshot, models[]}`), Eintrag in
+  `PARSERS`, Quelle in `sources.yml` (`cache_ttl_hours: 24`), Metadaten in
+  `data/scoreboards.yml`, ggf. Zeile in `SOURCES` (`scripts/scores.mjs`) und
+  einen Fixture-Test. Details: `docs/implementation-guide.md`.
+
+**Realpreis je Modellzeile**: `modelRows[].realUsdPerMtok = paidPrice ÷
+rawTokensPerMonth × 1e6`, `confidence` = A/B/C/D/M → high/medium/low (null bei
+undisclosed). Beides wird in `tests/build.test.mjs` gegen die Rechnung geprüft.
+
+**Eigene Anbieter** (`public/app.js`, `localStorage["cpc-providers-v1"]`): werden
+als synthetische Pläne mit `own: true` in `data.plans` gemischt, nie ins JSON
+gebaut, nie hochgeladen. Rate kommt direkt aus `1e6 / pricePerMtok`.
+
 ## Normalisierung
+
 ```
 Kosten pro Request = (0.05×input + 0.95×cachedWrite)×pattern.input
                    + cachedRead×pattern.cachedRead + output×pattern.output, /1M

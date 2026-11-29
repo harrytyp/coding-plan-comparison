@@ -25,6 +25,7 @@ import { readFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseYaml } from "./yaml.mjs";
+import { loadScores } from "./scores.mjs";
 
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
 const TARGET_PRICE = 1;
@@ -789,6 +790,165 @@ function validatePlan(p) {
 }
 
 // ---------- Kostenmodell (ai-10-usd) ----------
+// Datenqualitäts-Tier → Confidence-Label für die Anzeige (nicht mehr als 3 Stufen,
+// weil mehr Stufen eine Präzision vortäuschen, die die Quotenlage nicht hat).
+const TIER_CONFIDENCE = { A: "high", B: "medium", C: "low", D: "low", M: "medium" };
+function confidenceForTier(tier, disclosure) {
+  if (disclosure === "undisclosed") return null;
+  return TIER_CONFIDENCE[tier] ?? null;
+}
+
+// ---- API-Listepreise (Pay-per-Token) als eigene Punkte ----
+// Quellen, die die Token-Preise selbst veroeffentlichen. Der Preis wird auf die
+// Vergleichseinheit gebracht: Kosten eines Requests / Tokens eines Requests * 1e6.
+const METERED_SOURCES = [
+  { id: "ocgo-pricing", provider: "OpenCode (token API)" },
+  { id: "cc-pricing", provider: "Command Code (token API)" },
+  { id: "copilot-models", provider: "GitHub Copilot (token API)" },
+  { id: "ollama-pricing", provider: "Ollama Cloud (token API)" },
+];
+
+function buildMetered(parsed) {
+  const out = [];
+  const seen = new Set();
+  for (const src of METERED_SOURCES) {
+    const feed = parsed[src.id];
+    const models = Array.isArray(feed?.models) ? feed.models : [];
+    for (const m of models) {
+      const pricing = {
+        input: m.input ?? null,
+        output: m.output ?? null,
+        cachedRead: m.cachedRead ?? null,
+        cachedWrite: m.cachedWrite ?? m.input ?? null,
+      };
+      if (pricing.input == null || pricing.output == null) continue;
+      // Off-Peak-Tarife sind ein eigener Modus, kein Listenpreis: nicht doppelt anzeigen.
+      if (/off-?peak/i.test(String(m.tier ?? ""))) continue;
+      const pattern = m.pattern ?? FALLBACK_PATTERN;
+      const cost = requestCost(pricing, pattern);
+      const tokens = (pattern.input || 0) + (pattern.cachedRead || 0) + (pattern.output || 0);
+      if (!(cost > 0) || !(tokens > 0)) continue;
+      const usdPerMtok = (cost / tokens) * 1e6;
+      const model = String(m.name ?? m.model ?? "").trim();
+      if (!model) continue;
+      const key = `${src.provider}\u0000${model.toLowerCase()}`;
+      if (seen.has(key)) continue;
+      seen.add(key);
+      out.push({
+        channel: "api",
+        provider: src.provider,
+        model,
+        usdPerMtok: Number(usdPerMtok.toFixed(8)),
+        listPrice: { input: pricing.input, cachedRead: pricing.cachedRead, output: pricing.output, currency: "USD" },
+        pattern,
+        sourceId: src.id,
+      });
+    }
+  }
+  return out.sort((a, b) => a.usdPerMtok - b.usdPerMtok || a.model.localeCompare(b.model));
+}
+
+// Konfigurations-Archiv und Entscheidungsprotokoll als CSV (deterministisch,
+// sortiert). Pendants zu benchmark-configurations.csv und adopted.csv.
+function csvCell(v) {
+  const s = v == null ? "" : String(v);
+  return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
+}
+function buildConfigurationCsv(boards, all) {
+  const lines = ["board,model,value,variant,is_best"];
+  for (const b of boards) {
+    const rows = [];
+    for (const [slug, perBoard] of Object.entries(all)) {
+      const list = perBoard[b.id];
+      if (!list) continue;
+      for (const [value, variant] of list) rows.push({ slug, value, variant });
+    }
+    rows.sort((x, y) => x.slug.localeCompare(y.slug) || y.value - x.value);
+    const best = new Map();
+    for (const r of rows) if (!best.has(r.slug)) best.set(r.slug, r.value);
+    for (const r of rows) {
+      lines.push([b.id, r.slug, r.value, r.variant ?? "", best.get(r.slug) === r.value ? "1" : "0"].map(csvCell).join(","));
+    }
+  }
+  return lines.join("\n") + "\n";
+}
+// Punkt-Tabelle und Plan→Board-Mapping als offene Dateien (Pendants zu
+// points.csv und benchmark-points.csv). Ein Slug-Lookup, wie ihn auch die UI nutzt.
+function modelSlug(name) {
+  return String(name).toLowerCase().replace(/\./g, "-").replace(/\s+/g, "-")
+    .replace(/[^a-z0-9-]/g, "").replace(/-+/g, "-").replace(/^-|-$/g, "");
+}
+function pointRows(plans, scores, boards, metered = []) {
+  const rows = [];
+  for (const p of plans) {
+    const fee = p.price?.monthlyUsd ?? p.price?.paidPrice ?? 0;
+    for (const r of p.modelRows ?? []) {
+      const slug = modelSlug(r.model);
+      const perBoard = scores[slug] ?? null;
+      const best = perBoard && boards.length
+        ? boards.map((b) => perBoard[b.id]).filter((v) => typeof v === "number").sort((a, b) => b - a)[0] ?? null
+        : null;
+      rows.push({
+        plan_id: p.id, plan: p.name, provider: p.provider, model: r.model, channel: "subscription",
+        real_usd_per_mtok: r.realUsdPerMtok ?? "", monthly_usd: fee, tokens_month: r.rawTokensPerMonth ?? "",
+        confidence: r.confidence ?? "", slug, perBoard, best,
+      });
+    }
+  }
+  rows.sort((a, b) => String(a.plan_id).localeCompare(String(b.plan_id)) || String(a.model).localeCompare(String(b.model)));
+  // API-Listepreise als eigene Zeilen (channel=api), gleiche Vergleichseinheit.
+  for (const m of metered) {
+    const slug = modelSlug(m.model);
+    rows.push({
+      plan_id: `api-${modelSlug(m.provider)}`, plan: String(m.provider).replace(/\s*\(token API\)$/, ""), provider: m.provider,
+      model: m.model, channel: "api", real_usd_per_mtok: m.usdPerMtok, monthly_usd: 0, tokens_month: "",
+      confidence: "", slug, perBoard: scores[slug] ?? null, best: null,
+    });
+  }
+  return rows;
+}
+function buildPointsCsv(rows, boardId) {
+  const head = ["plan_id", "plan", "provider", "model", "channel", "real_usd_per_mtok", "monthly_usd", "tokens_month", `score_${boardId}`, "confidence"];
+  const lines = [head.join(",")];
+  for (const r of rows) {
+    lines.push([r.plan_id, r.plan, r.provider, r.model, r.channel, r.real_usd_per_mtok, r.monthly_usd, r.tokens_month, r.perBoard?.[boardId] ?? "", r.confidence].map(csvCell).join(","));
+  }
+  return lines.join("\n") + "\n";
+}
+function buildBenchmarkPointsCsv(rows, boards) {
+  const lines = ["plan_id,model,board,value,variant"];
+  for (const r of rows) {
+    for (const b of boards) {
+      const v = r.perBoard?.[b.id];
+      if (typeof v !== "number") continue;
+      lines.push([r.plan_id, r.model, b.id, v, ""].map(csvCell).join(","));
+    }
+  }
+  return lines.join("\n") + "\n";
+}
+
+function buildAdoptedCsv(plans) {
+  const lines = ["plan_id,plan,provider,model,monthly_usd,tokens_per_month,real_usd_per_mtok,confidence,data_tier,source_ids,verified_at,decision_note"];
+  const rows = [];
+  for (const p of plans) {
+    for (const r of p.modelRows ?? []) {
+      // Begruendung je Zeile: Rechenweg (unit), Schaetzungshinweis, Tier-Notiz und
+      // die Plan-Notiz. Leer heisst: nichts Zusaetzliches zu sagen, keine Erfindung.
+      const note = [r.unit, r.estimate, r.confidenceNote, p.notes].filter(Boolean).join(" | ");
+      rows.push([
+        p.id, p.name, p.provider, r.model,
+        p.price?.paidPrice ?? p.price?.monthlyUsd ?? "",
+        r.rawTokensPerMonth ?? "", r.realUsdPerMtok ?? "",
+        r.confidence ?? "", p.dataTier ?? "",
+        (p.sourceIds ?? []).join("|"), p.verifiedAt ?? "", note,
+      ]);
+    }
+  }
+  rows.sort((a, b) => String(a[0]).localeCompare(String(b[0])) || String(a[3]).localeCompare(String(b[3])));
+  for (const r of rows) lines.push(r.map(csvCell).join(","));
+  return lines.join("\n") + "\n";
+}
+
 function requestCost(model, pattern) {
   if (!model) return null; // Modell ohne Feed-Preis (z.B. nicht im ocgo/cc-Feed gelistet)
   const input = typeof model.input === "number" ? model.input : null;
@@ -1257,6 +1417,16 @@ async function main() {
         // compatibility, with derivedTokensPerMonth as the honestly named alias.
         rawTokensPerMonth: monthlyRequests && pattern ? monthlyRequests * ((pattern.input || 0) + (pattern.cachedRead || 0) + (pattern.output || 0)) : null,
         derivedTokensPerMonth: monthlyRequests && pattern ? monthlyRequests * ((pattern.input || 0) + (pattern.cachedRead || 0) + (pattern.output || 0)) : null,
+        // Realer Einheitspreis: was ein Monat Abo pro Million nutzbarer Tokens kostet.
+        // Bezahlt / Tokens pro Monat, nicht der Listenpreis der API.
+        realUsdPerMtok: (() => {
+          if (!(paid > 0)) return null;
+          const tokens = monthlyRequests && pattern ? monthlyRequests * ((pattern.input || 0) + (pattern.cachedRead || 0) + (pattern.output || 0)) : null;
+          return tokens && tokens > 0 ? (paid / tokens) * 1e6 : null;
+        })(),
+        // Wie belastbar die Mengen-Basis ist (A/B/C/D/M → high/medium/low).
+        confidence: confidenceForTier(plan.dataTier, plan.disclosure),
+        confidenceNote: plan.dataTierNote ?? null,
       });
     }
 
@@ -1389,15 +1559,22 @@ async function main() {
     }
   }
 
+  // Score-Boards: alle unabhängigen Leaderboards, je Modell der beste Konfigurationswert.
+  // Alias-Auflösung nutzt denselben Fuzzy-Matcher wie die bisherige Score-Anbindung.
+  const scoreData = loadScores(ROOT, {
+    rows: planSummaries.flatMap((p) => p.modelRows ?? []),
+    fuzzy: fuzzyScoreMatch,
+  });
+
   // Quellen, deren Snapshot zu alt ist (Fetch fehlgeschlagen und Fallback auf den letzten
-  // Stand): als Warnung ausweisen, statt frische Daten vorzutaeuschen.
+  // Stand): als Warnung ausweisen, statt frische Daten vorzutäuschen.
   const staleSources = loadStaleSources(ROOT);
   for (const s of staleSources) {
     warnings.push(`${s.id}: snapshot ${s.hours}h old (${s.fetchedAt.slice(0, 10)}), this source did not update`);
   }
 
   const output = {
-    schemaVersion: 2,
+    schemaVersion: 3,
     generatedAt: new Date().toISOString(),
     targetMonthlyPrice: TARGET_PRICE,
     methodology: {
@@ -1417,6 +1594,13 @@ async function main() {
     modelComparisons,
     familyComparisons,
     aiScores: (() => { const s = loadAiScores(ROOT); const added = applyScoreAliases(s.scores, planSummaries); s.count += added.size; return s; })(),
+    // Mehrtafel-Scores (schemaVersion 3): Board-Metadaten, Werte je Modell, Varianten.
+    scoreBoards: scoreData.boards,
+    scores: scoreData.scores,
+    scoreMeta: scoreData.meta,
+    scoreAll: scoreData.all,
+    // API-Listepreise als eigene Punkte (Pay-per-Token, ohne Abo)
+    metered: buildMetered(parsed),
     privacy: loadPrivacy(ROOT),
     changelog: loadChangelog(ROOT),
     fx: parsed["fx-rates"] ?? { base: "USD", rates: { EUR: 0.86, CNY: 6.75, GBP: 0.74, JPY: 160 } },
@@ -1439,6 +1623,21 @@ async function main() {
   const outPath = join(ROOT, "public/data/latest.json");
   await mkdir(dirname(outPath), { recursive: true });
   await writeFile(outPath, JSON.stringify(output, null, 2) + "\n");
+  // Zwei offene Tabellen neben dem JSON: das Konfigurations-Archiv der Boards und
+  // das Entscheidungsprotokoll je Plan-Modell-Zeile. Deterministisch, sortiert.
+  await writeFile(join(ROOT, "public/data/configurations.csv"), buildConfigurationCsv(scoreData.boards, scoreData.all));
+  await writeFile(join(ROOT, "public/data/adopted.csv"), buildAdoptedCsv(planSummaries));
+  // Punkt-Tabelle (JSON + CSV) und Plan→Board-Mapping, gleiche Zeilen wie die UI.
+  const points = pointRows(planSummaries, scoreData.scores, scoreData.boards, output.metered);
+  const defaultBoard = scoreData.boards[0]?.id ?? "aa-intelligence";
+  await writeFile(join(ROOT, "public/data/points.csv"), buildPointsCsv(points, defaultBoard));
+  await writeFile(join(ROOT, "public/data/benchmark-points.csv"), buildBenchmarkPointsCsv(points, scoreData.boards));
+  await writeFile(join(ROOT, "public/data/points.json"), JSON.stringify(
+    points.map((r) => ({
+      plan_id: r.plan_id, plan: r.plan, provider: r.provider, model: r.model, channel: r.channel,
+      real_usd_per_mtok: r.real_usd_per_mtok, monthly_usd: r.monthly_usd, tokens_month: r.tokens_month,
+      best_score: r.best, confidence: r.confidence,
+    })), null, 1) + "\n");
   console.log(`Generated ${outPath}: ${plans.length} plans, ${comparablePlans.length} comparable, ${warnings.length} warnings`);
   for (const w of warnings) console.log("  WARN:", w);
 }
