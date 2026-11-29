@@ -67,14 +67,6 @@ for (const pl of plans) {
 }
 const chartFor = (points, aria, highlight, caption) => (board ? renderPageChart(points, board, { aria, highlight, caption }) : "");
 const pointsOf = (planId) => allPoints.filter((pt) => pt.planId === planId);
-// Die einzige Aussage, die der Chart unter dem Titel nicht selbst macht: welcher Punkt vorne liegt.
-const bestIn = (planId) => {
-  const pts = pointsOf(planId);
-  if (!pts.length) return "";
-  const top = pts.reduce((a, b) => (b.score > a.score ? b : a));
-  const score = Number.isInteger(top.score) ? top.score : top.score.toFixed(1);
-  return `Best score in this plan: ${top.model} at ${score}.`;
-};
 
 // Quellen-URLs fuer die Nachweise
 let sources = [];
@@ -158,7 +150,7 @@ function sourceList(ids, verifiedAt) {
     const s = srcById.get(id);
     return s ? `<li><a href="${esc(s.url)}" rel="nofollow noopener">${esc(s.url)}</a>${s.note ? ` <span class="prov">${esc(s.note)}</span>` : ""}</li>` : `<li><span class="prov">${esc(id)}</span></li>`;
   }).join("\n");
-  return `<ul>${items || "<li>No source recorded</li>"}</ul>\n<p class="note">Last checked${verifiedAt ? `: ${esc(verifiedAt)}` : ""}. Prices checked ${todayHuman}. Every figure here is from the sources above, nothing is estimated. Method and caveats: <a href="/#method">methodology</a>, price changes: <a href="/feed.xml">changelog feed</a>.</p>`;
+  return `<ul>${items || "<li>No source recorded</li>"}</ul>\n<p class="note">Last checked${verifiedAt ? `: ${esc(verifiedAt)}` : ""}. Every figure here is from the sources above, nothing is estimated. Method and caveats: <a href="/#method">methodology</a>, price changes: <a href="/feed.xml">changelog feed</a>.</p>`;
 }
 
 // ----------------------------------------------------------------- Planseiten
@@ -192,15 +184,16 @@ ${histRows}
   const title = `${p.name}: ${usd(paid)} a month, ${rows.length} models`;
   const desc = `${p.name} (${p.provider}) costs ${usd(paid)} a month, fees included. ${rows.length} models with a published rate, ${big(tokensPerUsd)} tokens per dollar for the median model.`;
   const body = `<nav class="note"><a href="/coding-plan-comparison/">All plans</a> · <a href="/providers/${provSlug}/">${esc(p.provider)}</a> · <a href="/models/">Models</a> · <a href="/de/">Deutsch</a></nav>
-<h1>${esc(p.name)}, ${usd(paid)} a month</h1>
-<p class="lede">The median model returns <strong>${Number.isFinite(medianTokens) && medianTokens > 0 ? (tokensPerUsd / medianTokens).toFixed(1) : "?"} times</strong> the tokens per dollar of the median across all ${measured.length} plans.</p>
-<div class="facts">
-  <span><b>${usd(paid)}</b>per month, fees included</span>
-  <span><b>${big(tokensPerUsd)}</b>tokens per dollar</span>
-  <span><b>${rows.length}</b>models</span>
-  <span><b>${esc(p.disclosure ?? "undisclosed")}</b>limits</span>
-</div>
-${pointsOf(p.id).length ? `<h2>Price against score</h2>\n${chartFor(pointsOf(p.id), `Price against score for the models in ${p.name}`, null, bestIn(p.id))}` : ""}
+<h1>${esc(p.name)}</h1>
+<dl class="meta">
+  <div><dt>Provider</dt><dd><a href="${SITE}/providers/${provSlug}/">${esc(p.provider)}</a></dd></div>
+  <div><dt>Price</dt><dd>${usd(paid)} a month, fees included</dd></div>
+  <div><dt>Tokens per dollar</dt><dd>${big(tokensPerUsd)}, median model</dd></div>
+  <div><dt>Models</dt><dd>${rows.length}</dd></div>
+  <div><dt>Limits</dt><dd>${esc(p.disclosure ?? "undisclosed")}</dd></div>
+  <div><dt>Checked</dt><dd>${todayHuman}</dd></div>
+</dl>
+${pointsOf(p.id).length ? `${chartFor(pointsOf(p.id), `Price against score for the models in ${p.name}`)}` : ""}
 <h2>Published limits</h2>
 ${quotaRows ? `<table>\n    <thead><tr><th>Quota</th><th>Amount</th><th>Window</th><th>Refresh</th><th>Source says</th></tr></thead>\n    <tbody>\n${quotaRows}\n    </tbody>\n  </table>` : `<p class="note">This plan does not publish a numeric quota. That is why it is not part of the ranking.</p>`}
 ${p.priceNote ? `<p class="note">${esc(p.priceNote)}</p>` : ""}
@@ -301,13 +294,14 @@ for (const [ms, alle] of modelIndex) {
     : `${label} in ${entries.length} plans, from ${usd3(rateLow)} per request`;
   const desc = `${label} comes with ${entries.length} of the ${measured.length} plans on this site. From ${num(least.r.requestsPerMonth)} to ${num(best.r.requestsPerMonth)} requests a month for the same model.`;
   const body = `<nav class="note"><a href="/coding-plan-comparison/">All plans</a> · <a href="${SITE}/#overview">Pareto board</a> · <a href="/models/">Models</a> · <a href="/de/">Deutsch</a></nav>
-<h1>${esc(label)} is in ${entries.length} plans</h1>
-<p class="lede">${esc(label)} ${rateText}, so what separates the subscriptions is headroom: a factor of <strong>${least.r.requestsPerMonth ? Math.round(best.r.requestsPerMonth / least.r.requestsPerMonth) : "?"}</strong> between <a href="${SITE}/plans/${slug(least.m.p.id)}/">${esc(least.m.p.name)}</a> and <a href="${SITE}/plans/${slug(best.m.p.id)}/">${esc(best.m.p.name)}</a>.</p>
-<div class="facts">
-  <span><b>${entries.length}</b>plans include it</span><span><b>${usd(cheapestPrice.m.paid)}</b>cheapest plan with it</span>
-  ${rateLow == null ? "" : `<span><b>${usd3(rateLow)}</b>per request</span>`}
-  <span><b>${num(best.r.requestsPerMonth)}</b>requests per month, best</span>
-</div>
+<h1>${esc(label)}</h1>
+<dl class="meta">
+  <div><dt>Plans</dt><dd>${entries.length} of ${measured.length}</dd></div>
+  <div><dt>Cheapest plan</dt><dd><a href="${SITE}/plans/${slug(cheapestPrice.m.p.id)}/">${esc(cheapestPrice.m.p.name)}</a>, ${usd(cheapestPrice.m.paid)} a month</dd></div>
+  ${rateLow == null ? "" : `<div><dt>Per request</dt><dd>${usd3(rateLow)}</dd></div>`}
+  <div><dt>Most headroom</dt><dd>${num(best.r.requestsPerMonth)} requests a month, <a href="${SITE}/plans/${slug(best.m.p.id)}/">${esc(best.m.p.name)}</a></dd></div>
+  <div><dt>Checked</dt><dd>${todayHuman}</dd></div>
+</dl>
 ${chartFor(allPoints.filter((pt) => familyOfModel.get(pt.slug) === ms), `Price against score for ${label}`) || ""}
 <h2>Plans with this model</h2>
 <table>
@@ -321,7 +315,7 @@ ${neighbours.length ? `<h2>Other models in these plans</h2>\n<ul>${neighbours.ma
 <h2>All plans</h2>
 <p>Chart, filters and ${stats.totalPlans ?? plans.length} plans: <a href="${ALL_PLANS}">the full comparison</a>.</p>
 <h2>Sources</h2>
-<p class="note">Prices checked ${todayHuman}, from the official plan pages. Method and caveats: <a href="/#method">methodology</a>. Price changes: <a href="/feed.xml">changelog feed</a>.</p>`;
+<p class="note">Method and caveats: <a href="/#method">methodology</a>. Price changes: <a href="/feed.xml">changelog feed</a>.</p>`;
   const ld = {
     "@context": "https://schema.org",
     "@type": "WebPage",
@@ -349,8 +343,12 @@ if (modelList.length) {
   const title = `Models in the tracked plans (${modelList.length})`;
   const desc = `${modelList.length} models appear in the plans on this site, with the number of plans that include each one, the rate per request and the plan that charges least for it.`;
   const body = `<nav class="note"><a href="/coding-plan-comparison/">All plans</a> · <a href="${SITE}/#overview">Pareto board</a> · <a href="/models/">Models</a> · <a href="/de/">Deutsch</a></nav>
-<h1>${modelList.length} models, and the plans that include them</h1>
-<p class="lede">Every model with a published rate in at least two plans. Each row opens the plans that include it, the rate per request and the headroom inside each plan.</p>
+<h1>Models in the tracked coding plans</h1>
+<dl class="meta">
+  <div><dt>Models</dt><dd>${modelList.length}</dd></div>
+  <div><dt>Plans</dt><dd>${measured.length}</dd></div>
+  <div><dt>Checked</dt><dd>${todayHuman}</dd></div>
+</dl>
 <h2>All models</h2>
 <table>
   <thead><tr><th>Model</th><th class="num">Plans</th><th class="num">Per request</th><th>Cheapest plan</th></tr></thead>
@@ -403,9 +401,13 @@ for (const [provider, list] of byProvider) {
   const modelsHtml = [...providerModels.entries()].sort((a, b) => b[1] - a[1]).slice(0, 12)
     .map(([other, n]) => `<li><a href="${SITE}/models/${slug(other)}/">${esc(labelFor(modelIndex.get(other)))}</a> <span class="prov">in ${n} plan${n === 1 ? "" : "s"}</span></li>`).join("");
   const body = `<nav class="note"><a href="/coding-plan-comparison/">All plans</a>${list.length === 1 ? ` · <a href="${SITE}/plans/${slug(list[0].p.id)}/">${esc(list[0].p.name)}</a>` : ""} · <a href="/models/">Models</a> · <a href="/de/">Deutsch</a></nav>
-<h1>${esc(provider)} plans and prices</h1>
-<p class="lede">${list.length === 1 ? "One plan." : `${list.length} plans, and the best returns <strong>${(Math.max(...list.map((m) => m.tokensPerUsd)) / Math.min(...list.map((m) => m.tokensPerUsd))).toFixed(0)} times</strong> what the weakest returns.`}</p>
-<div class="facts"><span><b>${list.length}</b>plans</span><span><b>${usd(Math.min(...list.map((m) => m.paid)))}</b>cheapest</span><span><b>${big(list[0].tokensPerUsd)}</b>best tokens per dollar</span></div>
+<h1>${esc(provider)} plans</h1>
+<dl class="meta">
+  <div><dt>Plans</dt><dd>${list.length}</dd></div>
+  <div><dt>Cheapest</dt><dd>${usd(Math.min(...list.map((m) => m.paid)))} a month</dd></div>
+  <div><dt>Best tokens per dollar</dt><dd>${big(list[0].tokensPerUsd)}</dd></div>
+  <div><dt>Checked</dt><dd>${todayHuman}</dd></div>
+</dl>
 ${allPoints.length ? `${chartFor(allPoints.filter((pt) => pt.provider === provider), `Price against score, ${provider}`)}\n` : ""}<table>
   <thead><tr><th>Plan</th><th>Price</th><th>Tokens per dollar</th><th>Models</th><th>Disclosure</th></tr></thead>
   <tbody>
@@ -416,7 +418,7 @@ ${rowsHtml}
 <p>Chart and filters for ${stats.totalPlans ?? plans.length} plans from every provider: <a href="${ALL_PLANS}">the full comparison</a>.</p>
 ${modelsHtml ? `<h2>Models used in these plans</h2>\n<ul>${modelsHtml}</ul>` : ""}
 <h2>Sources</h2>
-<p class="note">Prices checked ${todayHuman}, from the plan pages of ${esc(provider)}. Method and caveats: <a href="/#method">methodology</a>.</p>`;
+<p class="note">Method and caveats: <a href="/#method">methodology</a>.</p>`;
   const ld = { "@context": "https://schema.org", "@type": "CollectionPage", name: title, description: desc, url, inLanguage: "en", isPartOf: { "@type": "WebSite", name: "vibeplan.cc", url: SITE } };
   const dir = join(PUB, "providers", ps);
   mkdirSync(dir, { recursive: true });

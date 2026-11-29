@@ -496,6 +496,40 @@ figure.pg figcaption { margin-top: 8px; }
 }
 .pg-dot--muted { fill: var(--text-3); opacity: 0.28; }
 .pg-front { fill: none; stroke: var(--accent); stroke-width: 1.8; stroke-dasharray: 4 3; }
+
+/* Label/Wert-Liste direkt unter dem Titel: was die Seite zeigt, ohne Prosa davor */
+dl.meta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 0;
+  margin: 18px 0 26px;
+  border-top: 1px solid var(--line);
+}
+dl.meta > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--line-soft);
+}
+dl.meta > div + div { padding-left: 18px; }
+dl.meta dt {
+  font-size: var(--fs-xs);
+  color: var(--text-3);
+  white-space: nowrap;
+}
+dl.meta dd {
+  margin: 0;
+  font-size: var(--fs-md);
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+@media (max-width: 700px) {
+  dl.meta { grid-template-columns: 1fr; }
+  dl.meta > div + div { padding-left: 0; }
+}
 </style>
 </head>
 <body>
@@ -505,13 +539,14 @@ figure.pg figcaption { margin-top: 8px; }
   <a class="cta" href="/#overview">Open the interactive comparison</a>
 </header>
 <nav class="note"><a href="/coding-plan-comparison/">All plans</a> · <a href="https://vibeplan.cc/#overview">Pareto board</a> · <a href="/models/">Models</a> · <a href="/de/">Deutsch</a></nav>
-<h1>Qwen 4 Max is in 5 plans</h1>
-<p class="lede">Qwen 4 Max costs about <strong>$0.006</strong> per request everywhere, so what separates the subscriptions is headroom: a factor of <strong>8</strong> between <a href="https://vibeplan.cc/plans/command-code-team-pro/">Command Code Team Pro</a> and <a href="https://vibeplan.cc/plans/command-code-max20/">Command Code Max 20×</a>.</p>
-<div class="facts">
-  <span><b>5</b>plans include it</span><span><b>$10.78</b>cheapest plan with it</span>
-  <span><b>$0.006</b>per request</span>
-  <span><b>7,545</b>requests per month, best</span>
-</div>
+<h1>Qwen 4 Max</h1>
+<dl class="meta">
+  <div><dt>Plans</dt><dd>5 of 64</dd></div>
+  <div><dt>Cheapest plan</dt><dd><a href="https://vibeplan.cc/plans/command-code-goat/">Command Code GOAT</a>, $10.78 a month</dd></div>
+  <div><dt>Per request</dt><dd>$0.006</dd></div>
+  <div><dt>Most headroom</dt><dd>7,545 requests a month, <a href="https://vibeplan.cc/plans/command-code-max20/">Command Code Max 20×</a></dd></div>
+  <div><dt>Checked</dt><dd>29 November 2026</dd></div>
+</dl>
 <figure class="pg pg--few">
   <svg viewBox="0 0 900 560" role="img" aria-label="Price against score for Qwen 4 Max">
     <line class="pg-grid" x1="176.5" y1="82" x2="176.5" y2="472"/><text class="pg-tick" x="176.5" y="492" text-anchor="middle">$0.1</text><line class="pg-grid" x1="395.7" y1="82" x2="395.7" y2="472"/><text class="pg-tick" x="395.7" y="492" text-anchor="middle">$0.2</text><line class="pg-grid" x1="685.6" y1="82" x2="685.6" y2="472"/><text class="pg-tick" x="685.6" y="492" text-anchor="middle">$0.5</text><line class="pg-grid" x1="78" y1="472.0" x2="870" y2="472.0"/><text class="pg-tick" x="70" y="476" text-anchor="end">0</text><line class="pg-grid" x1="78" y1="394.0" x2="870" y2="394.0"/><text class="pg-tick" x="70" y="398" text-anchor="end">20</text><line class="pg-grid" x1="78" y1="316.0" x2="870" y2="316.0"/><text class="pg-tick" x="70" y="320" text-anchor="end">40</text><line class="pg-grid" x1="78" y1="238.0" x2="870" y2="238.0"/><text class="pg-tick" x="70" y="242" text-anchor="end">60</text><line class="pg-grid" x1="78" y1="160.0" x2="870" y2="160.0"/><text class="pg-tick" x="70" y="164" text-anchor="end">80</text><line class="pg-grid" x1="78" y1="82.0" x2="870" y2="82.0"/><text class="pg-tick" x="70" y="86" text-anchor="end">100</text>
@@ -539,7 +574,7 @@ figure.pg figcaption { margin-top: 8px; }
 <h2>All plans</h2>
 <p>Chart, filters and 141 plans: <a href="https://vibeplan.cc/coding-plan-comparison/">the full comparison</a>.</p>
 <h2>Sources</h2>
-<p class="note">Prices checked 29 November 2026, from the official plan pages. Method and caveats: <a href="/#method">methodology</a>. Price changes: <a href="/feed.xml">changelog feed</a>.</p>
+<p class="note">Method and caveats: <a href="/#method">methodology</a>. Price changes: <a href="/feed.xml">changelog feed</a>.</p>
 </div>
 </body>
 </html>

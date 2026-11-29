@@ -496,6 +496,40 @@ figure.pg figcaption { margin-top: 8px; }
 }
 .pg-dot--muted { fill: var(--text-3); opacity: 0.28; }
 .pg-front { fill: none; stroke: var(--accent); stroke-width: 1.8; stroke-dasharray: 4 3; }
+
+/* Label/Wert-Liste direkt unter dem Titel: was die Seite zeigt, ohne Prosa davor */
+dl.meta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 0;
+  margin: 18px 0 26px;
+  border-top: 1px solid var(--line);
+}
+dl.meta > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--line-soft);
+}
+dl.meta > div + div { padding-left: 18px; }
+dl.meta dt {
+  font-size: var(--fs-xs);
+  color: var(--text-3);
+  white-space: nowrap;
+}
+dl.meta dd {
+  margin: 0;
+  font-size: var(--fs-md);
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+@media (max-width: 700px) {
+  dl.meta { grid-template-columns: 1fr; }
+  dl.meta > div + div { padding-left: 0; }
+}
 </style>
 </head>
 <body>
@@ -505,13 +539,14 @@ figure.pg figcaption { margin-top: 8px; }
   <a class="cta" href="/#overview">Open the interactive comparison</a>
 </header>
 <nav class="note"><a href="/coding-plan-comparison/">All plans</a> · <a href="https://vibeplan.cc/#overview">Pareto board</a> · <a href="/models/">Models</a> · <a href="/de/">Deutsch</a></nav>
-<h1>gpt-oss:20b is in 3 plans</h1>
-<p class="lede">gpt-oss:20b costs about <strong>$0.002</strong> per request everywhere, so what separates the subscriptions is headroom: a factor of <strong>17</strong> between <a href="https://vibeplan.cc/plans/ollama-pro/">Ollama Cloud Pro</a> and <a href="https://vibeplan.cc/plans/ollama-team/">Ollama Cloud Team</a>.</p>
-<div class="facts">
-  <span><b>3</b>plans include it</span><span><b>$20.00</b>cheapest plan with it</span>
-  <span><b>$0.002</b>per request</span>
-  <span><b>539,200</b>requests per month, best</span>
-</div>
+<h1>gpt-oss:20b</h1>
+<dl class="meta">
+  <div><dt>Plans</dt><dd>3 of 64</dd></div>
+  <div><dt>Cheapest plan</dt><dd><a href="https://vibeplan.cc/plans/ollama-pro/">Ollama Cloud Pro</a>, $20.00 a month</dd></div>
+  <div><dt>Per request</dt><dd>$0.002</dd></div>
+  <div><dt>Most headroom</dt><dd>539,200 requests a month, <a href="https://vibeplan.cc/plans/ollama-team/">Ollama Cloud Team</a></dd></div>
+  <div><dt>Checked</dt><dd>29 November 2026</dd></div>
+</dl>
 
 <h2>Plans with this model</h2>
 <table>
@@ -528,7 +563,7 @@ figure.pg figcaption { margin-top: 8px; }
 <h2>All plans</h2>
 <p>Chart, filters and 141 plans: <a href="https://vibeplan.cc/coding-plan-comparison/">the full comparison</a>.</p>
 <h2>Sources</h2>
-<p class="note">Prices checked 29 November 2026, from the official plan pages. Method and caveats: <a href="/#method">methodology</a>. Price changes: <a href="/feed.xml">changelog feed</a>.</p>
+<p class="note">Method and caveats: <a href="/#method">methodology</a>. Price changes: <a href="/feed.xml">changelog feed</a>.</p>
 </div>
 </body>
 </html>

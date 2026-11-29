@@ -496,6 +496,40 @@ figure.pg figcaption { margin-top: 8px; }
 }
 .pg-dot--muted { fill: var(--text-3); opacity: 0.28; }
 .pg-front { fill: none; stroke: var(--accent); stroke-width: 1.8; stroke-dasharray: 4 3; }
+
+/* Label/Wert-Liste direkt unter dem Titel: was die Seite zeigt, ohne Prosa davor */
+dl.meta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 0;
+  margin: 18px 0 26px;
+  border-top: 1px solid var(--line);
+}
+dl.meta > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--line-soft);
+}
+dl.meta > div + div { padding-left: 18px; }
+dl.meta dt {
+  font-size: var(--fs-xs);
+  color: var(--text-3);
+  white-space: nowrap;
+}
+dl.meta dd {
+  margin: 0;
+  font-size: var(--fs-md);
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+@media (max-width: 700px) {
+  dl.meta { grid-template-columns: 1fr; }
+  dl.meta > div + div { padding-left: 0; }
+}
 </style>
 </head>
 <body>
@@ -505,14 +539,15 @@ figure.pg figcaption { margin-top: 8px; }
   <a class="cta" href="/#overview">Open the interactive comparison</a>
 </header>
 <nav class="note"><a href="/coding-plan-comparison/">All plans</a> · <a href="/providers/moonshot/">moonshot</a> · <a href="/models/">Models</a> · <a href="/de/">Deutsch</a></nav>
-<h1>Kimi Code Allegretto, $39.00 a month</h1>
-<p class="lede">The median model returns <strong>2.2 times</strong> the tokens per dollar of the median across all 64 plans.</p>
-<div class="facts">
-  <span><b>$39.00</b>per month, fees included</span>
-  <span><b>8.7M</b>tokens per dollar</span>
-  <span><b>4</b>models</span>
-  <span><b>disclosed</b>limits</span>
-</div>
+<h1>Kimi Code Allegretto</h1>
+<dl class="meta">
+  <div><dt>Provider</dt><dd><a href="https://vibeplan.cc/providers/moonshot/">moonshot</a></dd></div>
+  <div><dt>Price</dt><dd>$39.00 a month, fees included</dd></div>
+  <div><dt>Tokens per dollar</dt><dd>8.7M, median model</dd></div>
+  <div><dt>Models</dt><dd>4</dd></div>
+  <div><dt>Limits</dt><dd>disclosed</dd></div>
+  <div><dt>Checked</dt><dd>29 November 2026</dd></div>
+</dl>
 
 <h2>Published limits</h2>
 <table>
@@ -539,7 +574,7 @@ figure.pg figcaption { margin-top: 8px; }
 <ul><li><a href="https://www.kimi.ai/apiv2/kimi.gateway.order.v1.GoodsService/ListGoods" rel="nofollow noopener">https://www.kimi.ai/apiv2/kimi.gateway.order.v1.GoodsService/ListGoods</a> <span class="prov">Kimi.ai offizielle Goods-API: Preise in USD-Cents, billingCycle (MONTH/YEAR = monatlich/jaehrlich), transitionSummary (REASON_SUBSCRIPTION_NEED_APPLY = nur Waitlist). Primärquelle für Kimi-Preise.</span></li>
 <li><a href="https://www.kimi.com/code/docs/en/kimi-code/membership.html" rel="nofollow noopener">https://www.kimi.com/code/docs/en/kimi-code/membership.html</a> <span class="prov">Kimi Code: 7d-Quota (kein Rollover), 5h-Rate-Window, Extra Usage (RMB, nach Verbrauch).</span></li>
 <li><a href="https://www.kimi.ai/help/membership/membership-pricing" rel="nofollow noopener">https://www.kimi.ai/help/membership/membership-pricing</a> <span class="prov">Internationale kimi.ai-Preistabelle (USD): Moderato $19 / Allegretto $39 / Allegro $99 / Vivace $199 (Jahr $180/$372/$948/$1908). Belegt das Mapping der Goods-Checkout-Titel Plus/Pro/Max/Ultra auf diese Tarife; wird per Fingerprint auf Änderungen überwacht (Tarif-Umbenennung).</span></li></ul>
-<p class="note">Last checked: 2026-09-21. Prices checked 29 November 2026. Every figure here is from the sources above, nothing is estimated. Method and caveats: <a href="/#method">methodology</a>, price changes: <a href="/feed.xml">changelog feed</a>.</p>
+<p class="note">Last checked: 2026-09-21. Every figure here is from the sources above, nothing is estimated. Method and caveats: <a href="/#method">methodology</a>, price changes: <a href="/feed.xml">changelog feed</a>.</p>
 <h2>Other moonshot plans</h2>
 <ul><li><a href="https://vibeplan.cc/plans/kimi-vivace/">Kimi Code Vivace</a> ($199.00, 12.1M tokens per dollar)</li><li><a href="https://vibeplan.cc/plans/kimi-allegro/">Kimi Code Allegro</a> ($99.00, 12.0M tokens per dollar)</li><li><a href="https://vibeplan.cc/plans/kimi-moderato/">Kimi Code Moderato</a> ($19.00, 8.9M tokens per dollar)</li></ul>
 <h2>Price history</h2>
