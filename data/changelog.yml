@@ -4,6 +4,10 @@
 # Handgeschriebene Eintraege von vorher: data/changelog-archive.yml.
 entries:
   - date: "2026-11-29"
+    commit: "666d2bd"
+    text: "Pareto chart shows only the page's own points"
+    textEn: "Pareto chart shows only the page's own points"
+  - date: "2026-11-29"
     commit: "5c51c32"
     text: "Absolute font paths on document pages"
     textEn: "Absolute font paths on document pages"
@@ -399,7 +403,3 @@ entries:
     commit: "09e2dc1"
     text: "Tab-Leiste nur horizontal scrollen, Seite bleibt oben"
     textEn: "Tab-Leiste nur horizontal scrollen, Seite bleibt oben"
-  - date: "2026-09-13"
-    commit: "7c773ed"
-    text: "Mobil erst das Chart, kein Seitenversatz, Tab in Sicht"
-    textEn: "Mobil erst das Chart, kein Seitenversatz, Tab in Sicht"
