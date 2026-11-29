@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-11-29T19:33:51.341Z",
+  "generatedAt": "2026-11-29T19:48:43.288Z",
   "targetMonthlyPrice": 1,
   "methodology": {
     "basis": "Official raw data + provider credit formulas + workload patterns. '60 for 10' is only the sticker value; comparability comes from base credits (token prices) + cache model + pattern.",
@@ -20,7 +20,143 @@
     "ocgo-pricing.json": null,
     "cc-pricing.json": null
   },
-  "staleSources": [],
+  "staleSources": [
+    {
+      "id": "llm-stats-indexes",
+      "fetchedAt": "2026-11-18T07:36:35.550Z",
+      "hours": 276
+    },
+    {
+      "id": "glm-coding-overview",
+      "fetchedAt": "2026-11-19T07:15:38.660Z",
+      "hours": 253
+    },
+    {
+      "id": "glm-team-overview",
+      "fetchedAt": "2026-11-19T07:15:38.797Z",
+      "hours": 253
+    },
+    {
+      "id": "qwen-coding-plan",
+      "fetchedAt": "2026-11-19T07:15:40.579Z",
+      "hours": 253
+    },
+    {
+      "id": "qwen-token-personal",
+      "fetchedAt": "2026-11-19T07:15:40.977Z",
+      "hours": 253
+    },
+    {
+      "id": "kimi-membership-pricing",
+      "fetchedAt": "2026-11-19T07:15:42.404Z",
+      "hours": 253
+    },
+    {
+      "id": "kimi-goods",
+      "fetchedAt": "2026-11-19T07:15:43.047Z",
+      "hours": 253
+    },
+    {
+      "id": "kimi-code-membership",
+      "fetchedAt": "2026-11-19T07:15:43.770Z",
+      "hours": 253
+    },
+    {
+      "id": "glm-pricing-page",
+      "fetchedAt": "2026-11-19T07:15:45.034Z",
+      "hours": 253
+    },
+    {
+      "id": "minimax-token-plan",
+      "fetchedAt": "2026-11-19T07:15:46.067Z",
+      "hours": 253
+    },
+    {
+      "id": "mimo-token-plan",
+      "fetchedAt": "2026-11-19T07:15:46.206Z",
+      "hours": 253
+    },
+    {
+      "id": "privacy-command-code",
+      "fetchedAt": "2026-11-19T07:15:48.118Z",
+      "hours": 253
+    },
+    {
+      "id": "privacy-zhipu",
+      "fetchedAt": "2026-11-19T07:15:48.262Z",
+      "hours": 253
+    },
+    {
+      "id": "privacy-kimi",
+      "fetchedAt": "2026-11-19T07:15:50.826Z",
+      "hours": 253
+    },
+    {
+      "id": "privacy-alibaba",
+      "fetchedAt": "2026-11-19T07:15:53.753Z",
+      "hours": 253
+    },
+    {
+      "id": "fx-rates",
+      "fetchedAt": "2026-11-19T07:15:56.984Z",
+      "hours": 253
+    },
+    {
+      "id": "kimi-ai-pricing",
+      "fetchedAt": "2026-11-19T07:15:44.828Z",
+      "hours": 253
+    },
+    {
+      "id": "freebuff-pricing",
+      "fetchedAt": "2026-11-19T07:15:54.439Z",
+      "hours": 253
+    },
+    {
+      "id": "freebuff-faq",
+      "fetchedAt": "2026-11-19T07:15:54.765Z",
+      "hours": 253
+    },
+    {
+      "id": "stepfun-step-plan",
+      "fetchedAt": "2026-11-19T07:15:46.848Z",
+      "hours": 253
+    },
+    {
+      "id": "cerebras-code",
+      "fetchedAt": "2026-11-19T07:15:47.930Z",
+      "hours": 253
+    },
+    {
+      "id": "copilot-billing",
+      "fetchedAt": "2026-11-19T07:15:47.302Z",
+      "hours": 253
+    },
+    {
+      "id": "copilot-models",
+      "fetchedAt": "2026-11-19T07:15:47.425Z",
+      "hours": 253
+    },
+    {
+      "id": "ollama-pricing",
+      "fetchedAt": "2026-11-19T07:15:47.068Z",
+      "hours": 253
+    },
+    {
+      "id": "copilot-plans",
+      "fetchedAt": "2026-11-19T07:15:45.233Z",
+      "hours": 253
+    },
+    {
+      "id": "opendesign-pricing",
+      "fetchedAt": "2026-11-19T07:15:38.025Z",
+      "hours": 253
+    },
+    {
+      "id": "opendesign-credits",
+      "fetchedAt": "2026-11-19T07:15:38.115Z",
+      "hours": 253
+    }
+  ],
   "plans": [
     {
       "id": "opencode-go",
@@ -50076,6 +50212,2862 @@
       ]
     }
   ],
+  "modelMeta": {
+    "counts": {
+      "total": 153,
+      "nonGenerating": 8,
+      "vision": 66,
+      "audio": 13
+    },
+    "byFamily": {
+      "deepseek v4.1 flash": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "deepseek v4 pro": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "default",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "glm-5.3": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "default",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "grok 4.7": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:xai/grok-4.7",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "muse spark 1.2": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "muse spark 1.3": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "glm-5.3 flash": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:zai/glm-5.3-flash",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "gpt-5.6 luna": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:openai/gpt-5.6-luna",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "gpt 6 luna": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:openai/gpt-6-luna",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "claude haiku 5.5": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:anthropic/claude-haiku-5-5",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "tencent hy3": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "default",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "tencent hy4": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "kimi k2.7 code": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:moonshotai/kimi-k2.7-code",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "kimi k3": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:moonshotai/kimi-k3",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "mimo v2.6 flash": {
+        "input": [
+          "text",
+          "image",
+          "audio",
+          "video"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "mimo v2.6 pro": {
+        "input": [
+          "text",
+          "image",
+          "audio",
+          "video"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "minimax m3": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:minimax/MiniMax-M3",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "minimax m3.1 flash": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:minimax/MiniMax-M3.1-Flash",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "step 5": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "default",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "qwen3.8 max": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "qwen3.8 flash": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "qwen3.7 plus": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "kimi k3.1 pro": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:moonshotai/kimi-k3.1-pro",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "gemini 4 argon": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:google/gemini-4-argon",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": true,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "qwen4 max": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "longcat-2.5": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "gpt-6 luna decision": {
+        "input": [
+          "text"
+        ],
+        "output": [],
+        "kind": "decision",
+        "source": "curated",
+        "note": "Entscheidungsmodell, liefert ein Urteil statt Text.",
+        "generates": false,
+        "verified": true,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "tencent hy4 flash": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "kimi k2.6": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:moonshotai/kimi-k2.6",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "kimi k2.5": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "glm-5.3 flashx": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:zai/glm-5.3-flashx",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "glm-5.2": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "default",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "glm-5.1": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "default",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "glm-5": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "default",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "minimax m2.7": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "default",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "minimax m2.5": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "default",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "ornith 1.5 122b": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "deepseek v4 flash": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:deepseek/deepseek-v4-flash",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "deepseek v4.1 flash ultra": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "qwen 4 max": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "qwen 3.8 omni flash": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "qwen 3.8 max prime": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "qwen 3.8 max 0902": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "default",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "qwen 3.8 max": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "qwen 3.8 27b": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "qwen 3.6 max": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "default",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "qwen 3.6 plus": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "qwen 3.7 max": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "qwen 3.7 plus": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "qwen 3.8 flash": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "qwen 3.7 flash": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "longcat 2.0": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "default",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "ling 3.1 flash 1019": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "default",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "ling 3.1 flash": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "default",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "step 3.7 flash": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:stepfun/step-3.7-flash",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "step 3.5 flash": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "default",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "mimo v2.6 pro ultraspeed": {
+        "input": [
+          "text",
+          "image",
+          "audio",
+          "video"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "nemotron 3 ultra": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "default",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "nemotron 3.5 super vl": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "claude fable 5.2": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:anthropic/claude-fable-5-2",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "claude fable 5.1": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:anthropic/claude-fable-5-1",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "claude fable 5": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:anthropic/claude-fable-5",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "claude opus 5.5": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:anthropic/claude-opus-5-5",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "claude opus 5": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:anthropic/claude-opus-5",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "claude opus 4.8": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:anthropic/claude-opus-4-8",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "claude opus 4.7": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:anthropic/claude-opus-4-7",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "claude sonnet 5.5": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:anthropic/claude-sonnet-5-5",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "claude sonnet 5": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:anthropic/claude-sonnet-5",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "claude sonnet 4.6": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:anthropic/claude-sonnet-4-6",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "claude haiku 4.5": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:anthropic/claude-haiku-4-5",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "gpt-6 astra": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:openai/gpt-6-astra",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "gpt-6.2 astra": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:openai/gpt-6.2-astra",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "gpt-6.2 sol": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:openai/gpt-6.2-sol",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "gpt-6.1 sol": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:openai/gpt-6.1-sol",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "gpt-6.1 terra": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:openai/gpt-6.1-terra",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "gpt-6 sol": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:openai/gpt-6-sol",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "gpt-6 luna": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:openai/gpt-6-luna",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "gpt-5.6 sol": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:openai/gpt-5.6-sol",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "gpt-5.6 terra": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:openai/gpt-5.6-terra",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "gpt-5.5": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:openai/gpt-5.5",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "gpt-5.4": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:openai/gpt-5.4",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "gpt-5.4 mini": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:openai/gpt-5.4-mini",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "gpt-5.3 codex": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:openai/gpt-5.3-codex",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "gemini 4 carbon": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:google/gemini-4-carbon",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": true,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "gemini 4 neon": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:google/gemini-4-neon",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": true,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "gemini 3.8 flash": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:google/gemini-3.8-flash",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": true,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "gemini 3.7 flash": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:google/gemini-3.7-flash",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": true,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "gemini 3.6 flash": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:google/gemini-3.6-flash",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": true,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "gemini 3.5 flash": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:google/gemini-3.5-flash",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": true,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "gemini 3.5 flash lite": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:google/gemini-3.5-flash-lite",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": true,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "gemini 3.1 flash lite": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:google/gemini-3.1-flash-lite",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": true,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "fugu ultra": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "muse wonder": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "muse ember": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "muse spark open": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "muse spark 1.1": {
+        "input": [
+          "text",
+          "image",
+          "pdf",
+          "video",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "grok 4.6": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:xai/grok-4.6",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "grok 4.5": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:xai/grok-4.5",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "mistral large 4": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:mistral/mistral-large-4",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "inkling 2 mini": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "inkling": {
+        "input": [
+          "text",
+          "image",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "inkling small": {
+        "input": [
+          "text",
+          "image",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "jev": {
+        "input": [
+          "text"
+        ],
+        "output": [],
+        "kind": "decision",
+        "source": "curated",
+        "note": "Entscheidungsmodell, liefert ein Urteil statt Text.",
+        "generates": false,
+        "verified": true,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "jev 1.14.0": {
+        "input": [
+          "text"
+        ],
+        "output": [],
+        "kind": "decision",
+        "source": "curated",
+        "note": "Entscheidungsmodell, liefert ein Urteil statt Text.",
+        "generates": false,
+        "verified": true,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "requests (coding plan)": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "unit",
+        "source": "curated",
+        "note": null,
+        "generates": false,
+        "verified": true,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "auto (kiro router)": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "deepseek 3.2": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "default",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "qwen3 coder next": {
+        "input": [
+          "text",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "agent requests": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "unit",
+        "source": "curated",
+        "note": null,
+        "generates": false,
+        "verified": true,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "chat/agent requests": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "unit",
+        "source": "curated",
+        "note": null,
+        "generates": false,
+        "verified": true,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "gemini 3.1 pro": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "composer 2.5": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "default",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "bolt tokens": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "unit",
+        "source": "curated",
+        "note": null,
+        "generates": false,
+        "verified": true,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "completions": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "unit",
+        "source": "curated",
+        "note": null,
+        "generates": false,
+        "verified": true,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "gemini 2.5 pro": {
+        "input": [
+          "text",
+          "image",
+          "audio",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:google/gemini-2.5-pro",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": true,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "gemini 3.5 flash-lite": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:google/gemini-3.5-flash-lite",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": true,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "gemini 2.5 flash": {
+        "input": [
+          "text",
+          "image",
+          "audio",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:google/gemini-2.5-flash",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": true,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "glm 5.3": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "default",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "glm 5.2": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "default",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "glm 5.3 flash": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:zai/glm-5.3-flash",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "deepseek v4 pro 0813": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "default",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "grok 4.3": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:xai/grok-4.3",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "qwen3-coder-480b": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "default",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "gpt-5.3-codex": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:openai/gpt-5.3-codex",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "gpt-5.4 nano": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:openai/gpt-5.4-nano",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "claude sonnet 4": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "claude opus 4.8 (fast mode) (preview)": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:anthropic/claude-opus-4-8",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "gemini 3.8 flash 1": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "default",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "gemini 4 argon 2": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "default",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "gemini 4 carbon 3": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "default",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "gemini 4 hydrogen": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:google/gemini-4-hydrogen",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": true,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "mai-code-1.1-flash": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "mai code 2 4": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "default",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "mai code 2 flash 5": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "default",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "beam": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "default",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "deepseek-v4.1-flash": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "deepseek-v4-pro": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "default",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "gemma4": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "gpt-oss:120b": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "default",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "gpt-oss:20b": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "default",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "inkling-2-small": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "kimi-k3.1-pro": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:moonshotai/kimi-k3.1-pro",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "kimi-k3": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:moonshotai/kimi-k3",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "kimi-k2.7-code": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:moonshotai/kimi-k2.7-code",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "kimi-k2.6": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:moonshotai/kimi-k2.6",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "mimo-v2.6-flash": {
+        "input": [
+          "text",
+          "image",
+          "audio",
+          "video"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "mimo-v2.6-pro": {
+        "input": [
+          "text",
+          "image",
+          "audio",
+          "video"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "minimax-m3.1-flash": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:minimax/MiniMax-M3.1-Flash",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "minimax-m3": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:minimax/MiniMax-M3",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "mistral-large-4": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev:mistral/mistral-large-4",
+        "note": null,
+        "generates": true,
+        "verified": true,
+        "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "muse-spark-open": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "nemotron-3-super": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "default",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "nemotron-3-ultra": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "default",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      }
+    }
+  },
   "pairwiseComparisons": [
     {
       "planA": "opencode-go",
@@ -96428,8 +99420,8 @@
   ],
   "aiScores": {
     "source": "LLM Stats (zeroeval.com)",
-    "fetchedAt": "2026-11-29T19:33:51.049Z",
-    "count": 478,
+    "fetchedAt": "2026-11-29T19:46:35.034Z",
+    "count": 476,
     "scores": {
       "claude-fable-5-2": {
         "intelligence": 60.61
@@ -112931,7 +115923,7 @@
     "comparablePlans": 94,
     "plansWithModels": 94,
     "undisclosed": 1,
-    "sourceCount": 34
+    "sourceCount": 35
   },
   "warnings": [
     "qwen-token-personal-lite: no model pricing from feeds (meter=credits), raw quotas only, no request normalization",
@@ -112949,7 +115941,32 @@
     "freebuff-pro: Modell ohne Feed-Treffer nicht im Katalog: Solar Mini 4, Solar Pro 4, Space Bunny Alpha",
     "opendesign-go: Modell ohne Feed-Treffer nicht im Katalog: DeepSeek V4.1 Flash Eco",
     "opendesign-plus: Modell ohne Feed-Treffer nicht im Katalog: DeepSeek V4.1 Flash Eco",
-    "opendesign-pro: Modell ohne Feed-Treffer nicht im Katalog: DeepSeek V4.1 Flash Eco",
-    "opendesign-max: Modell ohne Feed-Treffer nicht im Katalog: DeepSeek V4.1 Flash Eco"
+    "llm-stats-indexes: snapshot 276h old (2026-11-18), this source did not update",
+    "glm-coding-overview: snapshot 253h old (2026-11-19), this source did not update",
+    "glm-team-overview: snapshot 253h old (2026-11-19), this source did not update",
+    "qwen-coding-plan: snapshot 253h old (2026-11-19), this source did not update",
+    "qwen-token-personal: snapshot 253h old (2026-11-19), this source did not update",
+    "kimi-membership-pricing: snapshot 253h old (2026-11-19), this source did not update",
+    "kimi-goods: snapshot 253h old (2026-11-19), this source did not update",
+    "kimi-code-membership: snapshot 253h old (2026-11-19), this source did not update",
+    "glm-pricing-page: snapshot 253h old (2026-11-19), this source did not update",
+    "minimax-token-plan: snapshot 253h old (2026-11-19), this source did not update",
+    "mimo-token-plan: snapshot 253h old (2026-11-19), this source did not update",
+    "privacy-command-code: snapshot 253h old (2026-11-19), this source did not update",
+    "privacy-zhipu: snapshot 253h old (2026-11-19), this source did not update",
+    "privacy-kimi: snapshot 253h old (2026-11-19), this source did not update",
+    "privacy-alibaba: snapshot 253h old (2026-11-19), this source did not update",
+    "fx-rates: snapshot 253h old (2026-11-19), this source did not update",
+    "kimi-ai-pricing: snapshot 253h old (2026-11-19), this source did not update",
+    "freebuff-pricing: snapshot 253h old (2026-11-19), this source did not update",
+    "freebuff-faq: snapshot 253h old (2026-11-19), this source did not update",
+    "stepfun-step-plan: snapshot 253h old (2026-11-19), this source did not update",
+    "cerebras-code: snapshot 253h old (2026-11-19), this source did not update",
+    "copilot-billing: snapshot 253h old (2026-11-19), this source did not update",
+    "copilot-models: snapshot 253h old (2026-11-19), this source did not update",
+    "ollama-pricing: snapshot 253h old (2026-11-19), this source did not update",
+    "copilot-plans: snapshot 253h old (2026-11-19), this source did not update",
+    "opendesign-pricing: snapshot 253h old (2026-11-19), this source did not update",
+    "opendesign-credits: snapshot 253h old (2026-11-19), this source did not update"
   ]
 }

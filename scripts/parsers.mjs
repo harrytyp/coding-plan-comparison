@@ -828,6 +828,33 @@ export function parseOpenDesignCredits(html) {
   return { windows };
 }
 
+/**
+ * models.dev: Modality-Faehigkeiten je Modell (input/output). Die API liefert rund 300
+ * Provider, deshalb wird nur gespeichert, was von Text-zu-Text abweicht; ein fehlender
+ * Eintrag heisst Text rein, Text raus.
+ */
+export function parseModelsDev(raw) {
+  const data = JSON.parse(raw);
+  const nonDefault = {};
+  const textOnly = [];
+  let count = 0;
+  for (const [prov, v] of Object.entries(data)) {
+    for (const [id, m] of Object.entries(v.models ?? {})) {
+      count += 1;
+      const mod = m.modalities ?? {};
+      const input = mod.input ?? ["text"];
+      const output = mod.output ?? ["text"];
+      const plain = input.length === 1 && input[0] === "text" && output.length === 1 && output[0] === "text";
+      if (plain) {
+        textOnly.push(`${prov}/${id}`);
+        continue;
+      }
+      nonDefault[`${prov}/${id}`] = { id, name: m.name ?? id, input, output };
+    }
+  }
+  return { source: "models.dev", count, nonDefault, textOnly };
+}
+
 export const PARSERS = {
   opendesignPricing: parseOpenDesignPricing,
   opendesignCredits: parseOpenDesignCredits,
@@ -850,6 +877,7 @@ export const PARSERS = {
   "freebuff-faq": parseFreebuffFaq,
   "privacy-text": parsePrivacyText,
   fx: parseFx,
+  modelsdev: parseModelsDev,
   "llm-stats": parseLlamaStats,
   "score-aa-models": parseScoreAa,
   "score-open-design": parseScoreOpenDesign,

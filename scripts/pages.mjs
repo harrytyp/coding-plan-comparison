@@ -302,9 +302,29 @@ for (const [ms, alle] of modelIndex) {
 <h1>${esc(label)}</h1>
 <dl class="meta">
   <div><dt>Plans</dt><dd>${entries.length} of ${measured.length}</dd></div>
+  ${(() => {
+    const meta = d.modelMeta?.byFamily ?? {};
+    const caps = [...new Set(entries.map((e) => e.r?.family).filter(Boolean))]
+      .map((f) => meta[f])
+      .filter((c) => c && c.verified);
+    if (!caps.length) return "";
+    const inputs = [...new Set(caps.flatMap((c) => c.input))];
+    const outputs = [...new Set(caps.flatMap((c) => c.output))];
+    const kind = caps.find((c) => !c.generates)?.kind;
+    const label = kind === "decision" ? "decision only, no text output"
+      : kind === "unit" ? "billing unit, not a model"
+      : `${inputs.join(", ")} in, ${outputs.join(", ") || "no output"} out`;
+    return `<div><dt>Capabilities</dt><dd>${esc(label)}</dd></div>`;
+  })()}
   <div><dt>Cheapest plan</dt><dd><a href="${SITE}/plans/${slug(cheapestPrice.m.p.id)}/">${esc(cheapestPrice.m.p.name)}</a>, ${usd(cheapestPrice.m.paid)} a month</dd></div>
-  ${rateLow == null ? "" : `<div><dt>Per request</dt><dd>${usd3(rateLow)}</dd></div>`}
-  <div><dt>Most headroom</dt><dd>${num(best.r.requestsPerMonth)} requests a month, <a href="${SITE}/plans/${slug(best.m.p.id)}/">${esc(best.m.p.name)}</a></dd></div>
+  ${(() => {
+    const meta = d.modelMeta?.byFamily ?? {};
+    const caps = [...new Set(entries.map((e) => e.r?.family).filter(Boolean))].map((f) => meta[f]).filter(Boolean);
+    const silent = caps.length > 0 && caps.every((c) => !c.generates);
+    if (silent) return "";
+    return `${rateLow == null ? "" : `<div><dt>Per request</dt><dd>${usd3(rateLow)}</dd></div>`}
+  <div><dt>Most headroom</dt><dd>${num(best.r.requestsPerMonth)} requests a month, <a href="${SITE}/plans/${slug(best.m.p.id)}/">${esc(best.m.p.name)}</a></dd></div>`;
+  })()}
   <div><dt>Checked</dt><dd>${todayHuman}</dd></div>
 </dl>
 ${chartFor(allPoints.filter((pt) => familyOfModel.get(pt.slug) === ms), `Price against score for ${label}`) || ""}

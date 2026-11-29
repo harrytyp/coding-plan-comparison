@@ -1,0 +1,29 @@
+# Faehigkeiten, die models.dev nicht kennt: Modelle ohne Textausgabe und Zeilen, die
+# gar kein Modell sind (Abrechnungseinheiten). Schlüssel = family, klein geschrieben.
+# Was hier nicht steht, gilt als Text rein, Text raus.
+curated:
+  # Entscheidungsmodelle: geben keine Tokens aus, sondern ein Urteil.
+  jev:
+    kind: decision
+    output: []
+    note: "Entscheidungsmodell, liefert ein Urteil statt Text."
+  "jev 1.14.0":
+    kind: decision
+    output: []
+    note: "Entscheidungsmodell, liefert ein Urteil statt Text."
+  "gpt-6 luna decision":
+    kind: decision
+    output: []
+    note: "Entscheidungsmodell, liefert ein Urteil statt Text."
+
+  # Keine Modelle, sondern Abrechnungseinheiten der Anbieter.
+  "agent requests":
+    kind: unit
+  "bolt tokens":
+    kind: unit
+  "chat/agent requests":
+    kind: unit
+  completions:
+    kind: unit
+  "requests (coding plan)":
+    kind: unit

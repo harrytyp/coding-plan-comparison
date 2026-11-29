@@ -26,6 +26,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseYaml } from "./yaml.mjs";
 import { loadScores } from "./scores.mjs";
+import { loadCapabilities } from "./capabilities.mjs";
 
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
 const TARGET_PRICE = 1;
@@ -1628,6 +1629,22 @@ async function main() {
     sources: Object.fromEntries(Object.entries(feeds).map(([k, v]) => [k, v.fetchedAt ?? null])),
     staleSources,
     plans: planSummaries,
+    // Faehigkeiten je Modell-Familie (Vision, Audio, Entscheidungsmodelle, Einheiten).
+    modelMeta: (() => {
+      const caps = loadCapabilities(ROOT);
+      const families = [...new Set(
+        planSummaries.flatMap((p) => (p.modelRows ?? []).map((r) => r.family ?? r.model)).filter(Boolean),
+      )];
+      const byFamily = {};
+      for (const f of families) byFamily[f] = caps.resolve(f);
+      const counts = { total: families.length, nonGenerating: 0, vision: 0, audio: 0 };
+      for (const c of Object.values(byFamily)) {
+        if (!c.generates) counts.nonGenerating += 1;
+        if (c.vision) counts.vision += 1;
+        if (c.audioIn || c.audioOut) counts.audio += 1;
+      }
+      return { counts, byFamily };
+    })(),
     pairwiseComparisons: pairwise,
     modelComparisons,
     familyComparisons,

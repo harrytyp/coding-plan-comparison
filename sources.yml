@@ -4,6 +4,13 @@
 # Deterministisch: build.mjs nutzt NUR die gespeicherten Snapshots (manifest.json + cache/), nie Live-Fetches im Build.
 
 sources:
+  - id: modelsdev
+    url: "https://models.dev/api.json"
+    typ: json-api
+    parser: modelsdev
+    provides: [model_modalities]
+    note: "models.dev: Eingabe- und Ausgabemodalitaeten je Modell (Vision, Audio, Bild), ohne Auth. Gespeichert wird nur, was nicht Text-zu-Text ist."
+
   # ---- Maschinenlesbare Preis-Tracker (JSON-APIs, CORS offen, ideal) ----
   - id: ocgo-pricing
     url: "https://ocgo-pricing.all-the.rest/data/latest.json"
