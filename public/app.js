@@ -1689,7 +1689,7 @@ function meteredCombos() {
       confidenceNote: null,
       own: false,
       metered: true,
-      channel: "api",
+      channel: m.channel ?? "api",
       capStr: null,
       capShort: null,
       estimateNote: null,
