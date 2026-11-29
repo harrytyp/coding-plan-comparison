@@ -198,6 +198,13 @@ const I18N = {
     "plans.includePriceBased": "Include price-based plans (Kimi)",
     "plans.includeNoApi": "Include no-API plans",
     "plans.includeTraining": "Include models that train on your data",
+    "plans.caps": "Capabilities",
+    "plans.includeNonGen": "Include models without output",
+    "plans.nonGenHidden": "models without output hidden",
+    "cap.vision": "Image input",
+    "cap.audio": "Audio",
+    "cap.imageOut": "Image output",
+    "cap.none": "no output",
     "plans.trainingHidden": "training hidden",
     "plans.noApiHidden": "no API hidden",
     "plans.columns": "Columns",
@@ -593,6 +600,13 @@ const I18N = {
     "plans.includePriceBased": "Preisbasierte Pläne einblenden (Kimi)",
     "plans.includeNoApi": "Pläne ohne API einblenden",
     "plans.includeTraining": "Modelle einblenden, die auf den Daten trainieren",
+    "plans.caps": "Fähigkeiten",
+    "plans.includeNonGen": "Modelle ohne Ausgabe einblenden",
+    "plans.nonGenHidden": "Modelle ohne Ausgabe ausgeblendet",
+    "cap.vision": "Bildeingang",
+    "cap.audio": "Audio",
+    "cap.imageOut": "Bildausgang",
+    "cap.none": "keine Ausgabe",
     "plans.trainingHidden": "Training ausgeblendet",
     "plans.noApiHidden": "kein API ausgeblendet",
     "plans.columns": "Spalten",
@@ -1169,6 +1183,8 @@ function syncFilterChips() {
     chips.push({ label: t("plans.includeTraining"), clear: () => { includeTraining = false; syncTrainingBoxes(); rerender(); } });
   } else {
     if (hiddenTrainingCount) chips.push({ label: `${t("plans.trainingHidden")} (${hiddenTrainingCount})`, clear: () => { includeTraining = true; syncTrainingBoxes(); rerender(); } });
+  if (hiddenNonGenCount) chips.push({ label: `${t("plans.nonGenHidden")} (${hiddenNonGenCount})`, clear: () => { includeNonGen = true; syncNonGenBox(); rerender(); } });
+  for (const key of capFilter) chips.push({ label: t(`cap.${key}`), clear: () => { capFilter.delete(key); syncCapBoxes(); rerender(); } });
   }
   // U3: ausgeblendete Spalten sichtbar machen (das x stellt die Voreinstellung wieder her)
   const hiddenCols = ALL_COLUMNS.length - visibleColumns.length;
@@ -1288,8 +1304,13 @@ let attrFilter = new Set(); // Attribut-Filter: mehrere gleichzeitig, UND-verknu
 let includePriceBased = false; // Tier-D (preisbasierte Mengen, z.B. Kimi) per Default aus , einblendbar
 let includeNoApi = false; // Pläne ohne API-Zugang (CLI-only, Freebuff) per Default aus, einblendbar
 let includeTraining = false; // Modelle, die auf den Daten trainieren, per Default aus, einblendbar
+// Faehigkeiten (Vision, Audio, Bildausgang) und Modelle ohne Textausgabe (Entscheidungsmodelle,
+// Abrechnungseinheiten). Ohne Ausgabe per Default aus, weil dort nichts zu vergleichen ist.
+let includeNonGen = false;
+let capFilter = new Set();
 let hiddenNoApiCount = 0;   // wie viele Zeilen der aktuelle Filter gerade ausblendet (fuer die Chips)
 let hiddenTrainingCount = 0;
+let hiddenNonGenCount = 0;
 // "no API" steht als manueller Tag aus overrides.yml am Plan, nicht in den Zahlen
 function isNoApi(c) { return /(cli|no api|kein api)/i.test(c.planTag ?? ""); }
 
@@ -1558,6 +1579,16 @@ function comboPrivacy(plan, row) {
   return { noTraining: null, retentionDays: rowDays, zeroRetention: zdr, source: rowPriv ? "model" : null, known: !!rowPriv };
 }
 
+/** Faehigkeiten einer Modell-Familie aus data.modelMeta; null, wenn nichts bekannt ist. */
+function capFor(family) {
+  const map = data?.modelMeta?.byFamily;
+  if (!map || !family) return null;
+  if (map[family]) return map[family];
+  const key = String(family).toLowerCase().trim();
+  const hit = Object.keys(map).find((k) => k.toLowerCase().trim() === key);
+  return hit ? map[hit] : null;
+}
+
 function buildCombos() {
   const combos = [];
   for (const plan of data?.plans ?? []) {
@@ -1607,6 +1638,7 @@ function buildCombos() {
         priceNoteSource: plan.priceNoteSource ?? null,
         model: row.model,
         family: row.family,
+        cap: capFor(row.family ?? row.model),
         score: score?.intelligence ?? null,
         scoreVariant: null,
         scoreFallback: score?.familyFallback === true || score?.fallback === true,
@@ -1880,6 +1912,12 @@ function syncAttrBoxes() {
 function syncNoApiBoxes() {
   const bar = $("#noapi-toggle"); if (bar) bar.checked = includeNoApi;
 }
+function syncNonGenBox() {
+  const box = $("#nongen-toggle"); if (box) box.checked = includeNonGen;
+}
+function syncCapBoxes() {
+  for (const box of document.querySelectorAll("[data-cap]")) box.checked = capFilter.has(box.dataset.cap);
+}
 function syncTrainingBoxes() {
   const bar = $("#training-toggle"); if (bar) bar.checked = includeTraining;
 }
@@ -1970,6 +2008,20 @@ function renderPlans() {
   // weil dazu keine Aussage existiert und die Zeile sonst stillschweigend verschwindet.
   hiddenTrainingCount = combos.filter((c) => c.noTraining === false).length;
   if (!includeTraining) combos = combos.filter((c) => c.noTraining !== false);
+  // Modelle ohne Ausgabe (Entscheidungsmodelle, Abrechnungseinheiten) per Default aus.
+  hiddenNonGenCount = combos.filter((c) => c.cap && !c.cap.generates).length;
+  if (!includeNonGen) combos = combos.filter((c) => !(c.cap && !c.cap.generates));
+  // Faehigkeiten: nur Zeilen, die alle gesetzten Bedingungen erfuellen.
+  if (capFilter.size) {
+    combos = combos.filter((c) => {
+      const cap = c.cap;
+      if (!cap) return false;
+      if (capFilter.has("vision") && !cap.vision) return false;
+      if (capFilter.has("audio") && !(cap.audioIn || cap.audioOut)) return false;
+      if (capFilter.has("imageOut") && !cap.imageOut) return false;
+      return true;
+    });
+  }
   // Sortieren
   combos.sort(sortBy(plansSort.key, plansSort.dir));
   // Balken-Skala: relativ zum besten Score im Datensatz
@@ -2040,7 +2092,17 @@ function renderCell(col, c) {
     : "";
   switch (col) {
     case "plan": return `<td class="cell-head" data-label="${t("plans.th.plan")}"><span class="plan-cell"><span class="plan-avatar" style="--av: ${planColor(c.planName, c.provider)}">${escapeHtml(planInitials(c.planName, c.provider))}</span><span>${planNameMarkup(c)}${rankTag}${noteMark(c)}<div class="muted" style="font-size: var(--fs-sm)">${escapeHtml(c.provider)}</div></span></span></td>`;
-    case "model": return `<td class="cell-sub" data-label="${t("plans.th.model")}"><span class="strong">${escapeHtml(c.model)}</span></td>`;
+    case "model": {
+      const cap = c.cap;
+      const tags = [];
+      // Bildeingang steht bei drei Vierteln aller Modelle und ist als Marke nur Rauschen;
+      // er bleibt filterbar und steht auf der Modellseite. Marken nur fuer die Ausnahmen.
+      if (cap && !cap.generates) tags.push(t("cap.none"));
+      if (cap?.audioIn) tags.push(t("cap.audio"));
+      if (cap?.imageOut) tags.push(t("cap.imageOut"));
+      const marks = tags.map((x) => `<span class="cap-tag">${escapeHtml(x)}</span>`).join("");
+      return `<td class="cell-sub" data-label="${t("plans.th.model")}"><span class="strong">${escapeHtml(c.model)}</span>${marks}</td>`;
+    }
     case "score": return `<td data-label="${t("plans.th.score")}">${scoreStr}${scoreBar}</td>`;
     case "tokens": return `<td data-label="${rateTokensLabel()}"><span class="num">${fmtTokens(c.tokensPer)}</span></td>`;
     case "req10": {
@@ -4185,6 +4247,18 @@ function init() {
     includeTraining = e.target.checked;
     rerender();
   });
+  const nonGenToggle = $("#nongen-toggle");
+  if (nonGenToggle) nonGenToggle.addEventListener("change", (e) => {
+    includeNonGen = e.target.checked;
+    rerender();
+  });
+  for (const box of document.querySelectorAll("[data-cap]")) {
+    box.addEventListener("change", (e) => {
+      if (e.target.checked) capFilter.add(e.target.dataset.cap);
+      else capFilter.delete(e.target.dataset.cap);
+      rerender();
+    });
+  }
 
   // Spalten-Picker: Dropdown öffnen/schließen
   const colBtn = $("#col-picker-btn");
