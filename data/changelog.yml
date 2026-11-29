@@ -4,6 +4,10 @@
 # Handgeschriebene Eintraege von vorher: data/changelog-archive.yml.
 entries:
   - date: "2026-11-29"
+    commit: "e86a941"
+    text: "Drop the snapshot date from the KPI strip"
+    textEn: "Drop the snapshot date from the KPI strip"
+  - date: "2026-11-29"
     commit: "359a2c5"
     text: "Cut the chart description, keep only what the chart cannot say"
     textEn: "Cut the chart description, keep only what the chart cannot say"
@@ -399,7 +403,3 @@ entries:
     commit: "a345eb5"
     text: "EN-Tab gekuerzt, damit die Leiste auf 390px passt"
     textEn: "EN-Tab gekuerzt, damit die Leiste auf 390px passt"
-  - date: "2026-09-13"
-    commit: "fe6b4b1"
-    text: "Kein Auto-Scroll zum Detail-Panel beim Laden"
-    textEn: "Kein Auto-Scroll zum Detail-Panel beim Laden"
