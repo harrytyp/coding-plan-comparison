@@ -9,6 +9,13 @@
   <author><name>Kolja Knodel</name><uri>https://github.com/harrytyp</uri></author>
   <rights>MIT</rights>
   <entry>
+    <title>Show MOAT member prices as their own channel with a toggle</title>
+    <id>https://vibeplan.cc/#a65fe63</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <link rel="alternate" href="https://github.com/harrytyp/coding-plan-comparison/commit/a65fe63"/>
+    <summary>Show MOAT member prices as their own channel with a toggle</summary>
+  </entry>
+  <entry>
     <title>Command Code MOAT with its discounted model prices, rebuilt on the current data</title>
     <id>https://vibeplan.cc/#77d4a20</id>
     <updated>2026-11-29T00:00:00Z</updated>
@@ -210,12 +217,5 @@
     <updated>2026-10-05T00:00:00Z</updated>
     <link rel="alternate" href="https://github.com/harrytyp/coding-plan-comparison/commit/3df6363"/>
     <summary>Restore snapshots from the last run, warn when a source goes stale</summary>
-  </entry>
-  <entry>
-    <title>Retry transient source failures so one flaky source cannot kill the daily run</title>
-    <id>https://vibeplan.cc/#be08251</id>
-    <updated>2026-10-05T00:00:00Z</updated>
-    <link rel="alternate" href="https://github.com/harrytyp/coding-plan-comparison/commit/be08251"/>
-    <summary>Retry transient source failures so one flaky source cannot kill the daily run</summary>
   </entry>
 </feed>

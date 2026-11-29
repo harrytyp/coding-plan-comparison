@@ -4,6 +4,10 @@
 # Handgeschriebene Eintraege von vorher: data/changelog-archive.yml.
 entries:
   - date: "2026-11-29"
+    commit: "a65fe63"
+    text: "Show MOAT member prices as their own channel with a toggle"
+    textEn: "Show MOAT member prices as their own channel with a toggle"
+  - date: "2026-11-29"
     commit: "77d4a20"
     text: "Command Code MOAT with its discounted model prices, rebuilt on the current data"
     textEn: "Command Code MOAT with its discounted model prices, rebuilt on the current data"
@@ -399,7 +403,3 @@ entries:
     commit: "72c35a9"
     text: "Dark contrast, mobile control collapse, touch targets"
     textEn: "Dark contrast, mobile control collapse, touch targets"
-  - date: "2026-09-13"
-    commit: "286613a"
-    text: "Rebuild the UI as a designed dashboard"
-    textEn: "Rebuild the UI as a designed dashboard"
