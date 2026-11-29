@@ -4,6 +4,10 @@
 # Handgeschriebene Eintraege von vorher: data/changelog-archive.yml.
 entries:
   - date: "2026-11-29"
+    commit: "359a2c5"
+    text: "Cut the chart description, keep only what the chart cannot say"
+    textEn: "Cut the chart description, keep only what the chart cannot say"
+  - date: "2026-11-29"
     commit: "666d2bd"
     text: "Pareto chart shows only the page's own points"
     textEn: "Pareto chart shows only the page's own points"
@@ -399,7 +403,3 @@ entries:
     commit: "fe6b4b1"
     text: "Kein Auto-Scroll zum Detail-Panel beim Laden"
     textEn: "Kein Auto-Scroll zum Detail-Panel beim Laden"
-  - date: "2026-09-13"
-    commit: "09e2dc1"
-    text: "Tab-Leiste nur horizontal scrollen, Seite bleibt oben"
-    textEn: "Tab-Leiste nur horizontal scrollen, Seite bleibt oben"
