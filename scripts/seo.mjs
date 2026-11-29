@@ -41,6 +41,7 @@ for (const [dir, prio] of [["plans", "0.7"], ["providers", "0.6"], ["models", "0
   }
 }
 if (existsSync(join(ROOT, "public", "de", "index.html"))) extra.push({ loc: `${SITE}/de/`, prio: "0.8" });
+if (existsSync(join(ROOT, "public", "models", "index.html"))) extra.push({ loc: `${SITE}/models/`, prio: "0.6" });
 extra.sort((a, b) => a.loc.localeCompare(b.loc));
 const extraXml = extra.map((u) => `  <url>
     <loc>${u.loc}</loc>

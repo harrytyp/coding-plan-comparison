@@ -178,7 +178,7 @@ ${histRows}
 
   const title = `${p.name}: ${usd(paid)} a month, ${rows.length} models`;
   const desc = `${p.name} (${p.provider}) costs ${usd(paid)} a month, fees included. ${rows.length} models with a published rate, ${big(tokensPerUsd)} tokens per dollar for the median model.`;
-  const body = `<nav class="note"><a href="/coding-plan-comparison/">All plans</a> · <a href="/providers/${provSlug}/">${esc(p.provider)}</a> · <a href="/de/">Deutsch</a></nav>
+  const body = `<nav class="note"><a href="/coding-plan-comparison/">All plans</a> · <a href="/providers/${provSlug}/">${esc(p.provider)}</a> · <a href="/models/">Models</a> · <a href="/de/">Deutsch</a></nav>
 <h1>${esc(p.name)}, ${usd(paid)} a month</h1>
 <p class="lede">${esc(p.provider)} charges <strong>${usd(paid)}</strong> a month, fees included. The median model here returns <strong>${big(tokensPerUsd)} tokens per dollar</strong>${Number.isFinite(medianTokens) ? `; across all ${measured.length} plans here the median is ${big(medianTokens)}` : ""}. ${rows.length} model${rows.length === 1 ? "" : "s"} come with a published rate.</p>
 <div class="facts">
@@ -238,6 +238,7 @@ const labelFor = (entries) => {
   return [...counts.entries()].sort((a, b) => b[1] - a[1] || String(a[0]).localeCompare(String(b[0])))[0][0];
 };
 const modelDirs = [];
+const modelList = [];
 for (const [fam, entries] of modelIndex) {
   if (entries.length < 2) continue; // Einzelfaelle bekommen keine eigene Seite
   const ms = slug(fam);
@@ -279,7 +280,7 @@ for (const [fam, entries] of modelIndex) {
     ? `${label} in ${entries.length} plans`
     : `${label} in ${entries.length} plans, from ${usd3(rateLow)} per request`;
   const desc = `${label} comes with ${entries.length} of the ${measured.length} plans on this site. From ${num(least.r.requestsPerMonth)} to ${num(best.r.requestsPerMonth)} requests a month for the same model.`;
-  const body = `<nav class="note"><a href="/coding-plan-comparison/">All plans</a> · <a href="${SITE}/#overview">Pareto board</a> · <a href="/de/">Deutsch</a></nav>
+  const body = `<nav class="note"><a href="/coding-plan-comparison/">All plans</a> · <a href="${SITE}/#overview">Pareto board</a> · <a href="/models/">Models</a> · <a href="/de/">Deutsch</a></nav>
 <h1>${esc(label)} is in ${entries.length} plans</h1>
 <p class="lede"><strong>${esc(label)}</strong> comes with ${entries.length} of the ${measured.length} plans here, and ${rateText.replace(/^costs /, "costs ")}. The difference is headroom: <strong>${num(least.r.requestsPerMonth)}</strong> requests a month at <a href="${SITE}/plans/${slug(least.m.p.id)}/">${esc(least.m.p.name)}</a> (${usd(least.m.paid)}), <strong>${num(best.r.requestsPerMonth)}</strong> at <a href="${SITE}/plans/${slug(best.m.p.id)}/">${esc(best.m.p.name)}</a> (${usd(best.m.paid)}).</p>
 <div class="facts">
@@ -319,6 +320,31 @@ ${neighbours.length ? `<h2>Other models in these plans</h2>\n<ul>${neighbours.ma
   mkdirSync(dir, { recursive: true });
   writeFileSync(join(dir, "index.html"), shell(title, desc, url, body, ld));
   modelDirs.push(ms);
+  modelList.push({ ms, label, plans: entries.length, rateLow, cheapest: cheapestPrice });
+}
+
+// Uebersicht aller Modellseiten: der Einstieg, auf den llms.txt und Breadcrumbs zeigen
+if (modelList.length) {
+  const sorted = [...modelList].sort((a, b) => b.plans - a.plans || a.label.localeCompare(b.label));
+  const rows = sorted.map((m) => `      <tr><td><a href="${SITE}/models/${m.ms}/">${esc(m.label)}</a></td><td class="num">${m.plans}</td><td class="num">${m.rateLow == null ? "" : usd3(m.rateLow)}</td><td><a href="${SITE}/plans/${slug(m.cheapest.m.p.id)}/">${esc(m.cheapest.m.p.name)}</a></td></tr>`).join("\n");
+  const title = `Models in the tracked plans (${modelList.length})`;
+  const desc = `${modelList.length} models appear in the plans on this site, with the number of plans that include each one, the rate per request and the plan that charges least for it.`;
+  const body = `<nav class="note"><a href="/coding-plan-comparison/">All plans</a> · <a href="${SITE}/#overview">Pareto board</a> · <a href="/models/">Models</a> · <a href="/de/">Deutsch</a></nav>
+<h1>${modelList.length} models, and the plans that include them</h1>
+<p class="lede">Every model with a published rate in at least two plans. Each row opens the plans that include it, the rate per request and the headroom inside each plan.</p>
+<h2>All models</h2>
+<table>
+  <thead><tr><th>Model</th><th class="num">Plans</th><th class="num">Per request</th><th>Cheapest plan</th></tr></thead>
+  <tbody>
+${rows}
+  </tbody>
+</table>
+<p class="note">Sorted by how many plans include the model. The data behind it: <a href="/data/latest.json">latest.json</a>.</p>
+<h2>Sources</h2>
+<p class="note">Snapshot ${esc(today)}, taken from the official plan pages. Method and caveats: <a href="/#method">methodology</a>.</p>`;
+  const ld = { "@context": "https://schema.org", "@type": "CollectionPage", name: title, description: desc, url: `${SITE}/models/`, inLanguage: "en", isPartOf: { "@type": "WebSite", name: "vibeplan.cc", url: SITE } };
+  mkdirSync(join(PUB, "models"), { recursive: true });
+  writeFileSync(join(PUB, "models", "index.html"), shell(title, desc, `${SITE}/models/`, body, ld));
 }
 
 // Alte Modellseiten entfernen, die es in diesem Datenlauf nicht mehr gibt
@@ -357,7 +383,7 @@ for (const [provider, list] of byProvider) {
   }
   const modelsHtml = [...providerModels.entries()].sort((a, b) => b[1] - a[1]).slice(0, 12)
     .map(([other, n]) => `<li><a href="${SITE}/models/${slug(other)}/">${esc(labelFor(modelIndex.get(other)))}</a> <span class="prov">in ${n} plan${n === 1 ? "" : "s"}</span></li>`).join("");
-  const body = `<nav class="note"><a href="/coding-plan-comparison/">All plans</a>${list.length === 1 ? ` · <a href="${SITE}/plans/${slug(list[0].p.id)}/">${esc(list[0].p.name)}</a>` : ""} · <a href="/de/">Deutsch</a></nav>
+  const body = `<nav class="note"><a href="/coding-plan-comparison/">All plans</a>${list.length === 1 ? ` · <a href="${SITE}/plans/${slug(list[0].p.id)}/">${esc(list[0].p.name)}</a>` : ""} · <a href="/models/">Models</a> · <a href="/de/">Deutsch</a></nav>
 <h1>${esc(provider)} plans and prices</h1>
 <p class="lede">${list.length === 1 ? "One plan" : `${list.length} plans`} from ${esc(provider)}, sorted by tokens per dollar paid.</p>
 <div class="facts"><span><b>${list.length}</b>plans</span><span><b>${usd(Math.min(...list.map((m) => m.paid)))}</b>cheapest</span><span><b>${big(list[0].tokensPerUsd)}</b>best tokens per dollar</span><span><b>${today}</b>snapshot</span></div>
