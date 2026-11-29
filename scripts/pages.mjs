@@ -64,7 +64,16 @@ const familyOfModel = new Map();
 for (const pl of plans) {
   for (const r of pl.modelRows ?? []) familyOfModel.set(slugify(r.model), slug(r.family || r.model));
 }
-const chartFor = (points, aria, highlight) => (board ? renderPageChart(points, board, { aria, highlight }) : "");
+const chartFor = (points, aria, highlight, caption) => (board ? renderPageChart(points, board, { aria, highlight, caption }) : "");
+const pointsOf = (planId) => allPoints.filter((pt) => pt.planId === planId);
+// Die einzige Aussage, die der Chart unter dem Titel nicht selbst macht: welcher Punkt vorne liegt.
+const bestIn = (planId) => {
+  const pts = pointsOf(planId);
+  if (!pts.length) return "";
+  const top = pts.reduce((a, b) => (b.score > a.score ? b : a));
+  const score = Number.isInteger(top.score) ? top.score : top.score.toFixed(1);
+  return `Best score in this plan: ${top.model} at ${score}.`;
+};
 
 // Quellen-URLs fuer die Nachweise
 let sources = [];
@@ -183,14 +192,14 @@ ${histRows}
   const desc = `${p.name} (${p.provider}) costs ${usd(paid)} a month, fees included. ${rows.length} models with a published rate, ${big(tokensPerUsd)} tokens per dollar for the median model.`;
   const body = `<nav class="note"><a href="/coding-plan-comparison/">All plans</a> · <a href="/providers/${provSlug}/">${esc(p.provider)}</a> · <a href="/models/">Models</a> · <a href="/de/">Deutsch</a></nav>
 <h1>${esc(p.name)}, ${usd(paid)} a month</h1>
-<p class="lede">${esc(p.provider)} charges <strong>${usd(paid)}</strong> a month, fees included. The median model here returns <strong>${big(tokensPerUsd)} tokens per dollar</strong>${Number.isFinite(medianTokens) ? `; across all ${measured.length} plans here the median is ${big(medianTokens)}` : ""}. ${rows.length} model${rows.length === 1 ? "" : "s"} come with a published rate.</p>
+<p class="lede">The median model returns <strong>${Number.isFinite(medianTokens) && medianTokens > 0 ? (tokensPerUsd / medianTokens).toFixed(1) : "?"} times</strong> the tokens per dollar of the median across all ${measured.length} plans.</p>
 <div class="facts">
   <span><b>${usd(paid)}</b>per month, fees included</span>
   <span><b>${big(tokensPerUsd)}</b>tokens per dollar</span>
   <span><b>${rows.length}</b>models with a rate</span>
-  <span><b>${esc(p.disclosure ?? "undisclosed")}</b>how the limits are published</span>
+  <span><b>${esc(p.disclosure ?? "undisclosed")}</b>limits</span>
 </div>
-${allPoints.length ? `<h2>Price against score</h2>\n${chartFor(allPoints.filter((pt) => pt.planId === p.id), `Price against score for the models in ${p.name}`)}\n<p class="note">Every model in this plan, priced per million tokens against its score. The whole field: <a href="${ALL_PLANS}">the board</a>.</p>` : ""}
+${pointsOf(p.id).length ? `<h2>Price against score</h2>\n${chartFor(pointsOf(p.id), `Price against score for the models in ${p.name}`, null, bestIn(p.id))}` : ""}
 <h2>Published limits</h2>
 ${quotaRows ? `<table>\n    <thead><tr><th>Quota</th><th>Amount</th><th>Window</th><th>Refresh</th><th>Source says</th></tr></thead>\n    <tbody>\n${quotaRows}\n    </tbody>\n  </table>` : `<p class="note">This plan does not publish a numeric quota. That is why it is not part of the ranking.</p>`}
 ${p.priceNote ? `<p class="note">${esc(p.priceNote)}</p>` : ""}
@@ -263,7 +272,7 @@ for (const [ms, alle] of modelIndex) {
   // Ein "Bereich" aus Rundungsrauschen ist keiner: unter 2 Prozent Unterschied ist es ein Preis.
   const rateLow = rates.length ? Math.min(...rates) : null;
   const rateHigh = rates.length ? Math.max(...rates) : null;
-  const sameRate = rateLow == null || usd3(rateLow) === usd3(rateHigh);
+  const sameRate = rateLow != null && rateHigh / rateLow - 1 < 0.1;
   const rateText = rateLow == null
     ? "has no published rate per request"
     : sameRate
@@ -292,14 +301,14 @@ for (const [ms, alle] of modelIndex) {
   const desc = `${label} comes with ${entries.length} of the ${measured.length} plans on this site. From ${num(least.r.requestsPerMonth)} to ${num(best.r.requestsPerMonth)} requests a month for the same model.`;
   const body = `<nav class="note"><a href="/coding-plan-comparison/">All plans</a> · <a href="${SITE}/#overview">Pareto board</a> · <a href="/models/">Models</a> · <a href="/de/">Deutsch</a></nav>
 <h1>${esc(label)} is in ${entries.length} plans</h1>
-<p class="lede"><strong>${esc(label)}</strong> comes with ${entries.length} of the ${measured.length} plans here, and ${rateText.replace(/^costs /, "costs ")}. The difference is headroom: <strong>${num(least.r.requestsPerMonth)}</strong> requests a month at <a href="${SITE}/plans/${slug(least.m.p.id)}/">${esc(least.m.p.name)}</a> (${usd(least.m.paid)}), <strong>${num(best.r.requestsPerMonth)}</strong> at <a href="${SITE}/plans/${slug(best.m.p.id)}/">${esc(best.m.p.name)}</a> (${usd(best.m.paid)}).</p>
+<p class="lede">${esc(label)} ${rateText}, so what separates the subscriptions is headroom: a factor of <strong>${least.r.requestsPerMonth ? Math.round(best.r.requestsPerMonth / least.r.requestsPerMonth) : "?"}</strong> between <a href="${SITE}/plans/${slug(least.m.p.id)}/">${esc(least.m.p.name)}</a> and <a href="${SITE}/plans/${slug(best.m.p.id)}/">${esc(best.m.p.name)}</a>.</p>
 <div class="facts">
   <span><b>${entries.length}</b>plans include it</span><span><b>${usd(cheapestPrice.m.paid)}</b>cheapest plan with it</span>
   ${rateLow == null ? "" : `<span><b>${usd3(rateLow)}</b>per request</span>`}
   <span><b>${num(best.r.requestsPerMonth)}</b>requests per month, best</span>
   <span><b>${esc(today)}</b>snapshot</span>
 </div>
-${chartFor(allPoints.filter((pt) => familyOfModel.get(pt.slug) === ms), `Price against score for ${label}`)}
+${chartFor(allPoints.filter((pt) => familyOfModel.get(pt.slug) === ms), `Price against score for ${label}`) || ""}
 <h2>Plans with this model</h2>
 <table>
   <thead><tr><th>Plan</th><th>Provider</th><th class="num">Price / month</th><th class="num">Per request</th><th class="num">Tokens / month</th><th class="num">Requests / month</th></tr></thead>
@@ -395,7 +404,7 @@ for (const [provider, list] of byProvider) {
     .map(([other, n]) => `<li><a href="${SITE}/models/${slug(other)}/">${esc(labelFor(modelIndex.get(other)))}</a> <span class="prov">in ${n} plan${n === 1 ? "" : "s"}</span></li>`).join("");
   const body = `<nav class="note"><a href="/coding-plan-comparison/">All plans</a>${list.length === 1 ? ` · <a href="${SITE}/plans/${slug(list[0].p.id)}/">${esc(list[0].p.name)}</a>` : ""} · <a href="/models/">Models</a> · <a href="/de/">Deutsch</a></nav>
 <h1>${esc(provider)} plans and prices</h1>
-<p class="lede">${list.length === 1 ? "One plan" : `${list.length} plans`} from ${esc(provider)}, sorted by tokens per dollar paid.</p>
+<p class="lede">${list.length === 1 ? "One plan." : `${list.length} plans, and the best returns <strong>${(Math.max(...list.map((m) => m.tokensPerUsd)) / Math.min(...list.map((m) => m.tokensPerUsd))).toFixed(0)} times</strong> what the weakest returns.`}</p>
 <div class="facts"><span><b>${list.length}</b>plans</span><span><b>${usd(Math.min(...list.map((m) => m.paid)))}</b>cheapest</span><span><b>${big(list[0].tokensPerUsd)}</b>best tokens per dollar</span><span><b>${today}</b>snapshot</span></div>
 ${allPoints.length ? `${chartFor(allPoints.filter((pt) => pt.provider === provider), `Price against score, ${provider}`)}\n` : ""}<table>
   <thead><tr><th>Plan</th><th>Price</th><th>Tokens per dollar</th><th>Models</th><th>Disclosure</th></tr></thead>

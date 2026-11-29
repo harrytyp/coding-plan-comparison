@@ -22,9 +22,7 @@ function yLabel(v, board) {
  * @param {object} opts   { aria, highlight:Set<planId>, dotsOnly:boolean }
  */
 export function renderPageChart(points, board, opts = {}) {
-  if (!points.length) {
-    return `<p class="note">No scored points in this selection.</p>`;
-  }
+  if (!points.length) return "";
   const s = computeScales(points, board);
   const frontier = paretoFrontier(points);
   const highlight = opts.highlight ?? null;
@@ -58,9 +56,9 @@ export function renderPageChart(points, board, opts = {}) {
     ${grid}
     <path class="pg-front" d="${line}"/>
     ${dots}
-    <text class="pg-axis" x="${W / 2}" y="530" text-anchor="middle">Real price per million tokens, cheaper left</text>
+    <text class="pg-axis" x="${W / 2}" y="530" text-anchor="middle">Price per million tokens</text>
     <text class="pg-axis" x="18" y="${H / 2}" text-anchor="middle" transform="rotate(-90 18 ${H / 2})">${label}</text>
   </svg>
-  <figcaption class="note">${points.length} point${points.length === 1 ? "" : "s"} in this chart. Dashed line: the Pareto frontier of this selection. Board: ${label}.</figcaption>
+  ${opts.caption ? `<figcaption class="note">${opts.caption}</figcaption>` : ""}
 </figure>`;
 }
