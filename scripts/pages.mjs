@@ -50,7 +50,10 @@ if (coreEnd < 0) { console.error("Abschnittsmarker '4 header' fehlt, Core nicht 
 const darkTokens = appCss.slice(0, coreEnd).match(/:root,\s*\[data-theme="dark"\]\s*\{([\s\S]*?)\n\}/)?.[1] ?? "";
 const docLayer = readFileSync(join(ROOT, "scripts", "doc-style.css"), "utf8");
 // Dokumentseiten stehen wie die App im Light-Theme, folgen aber einem dunklen System.
-const style = appCss.slice(0, coreEnd)
+// Die App liegt im Site-Root, Dokumentseiten liegen eine Ebene tiefer: Schriften absolut verweisen,
+// sonst sucht der Browser /plans/<slug>/fonts/ und bekommt 404.
+const coreCss = appCss.slice(0, coreEnd).replaceAll("url('fonts/", "url('/fonts/");
+const style = coreCss
   + (darkTokens ? `\n@media (prefers-color-scheme: dark) { html[data-theme="light"] {${darkTokens}\n} }\n` : "")
   + docLayer;
 
