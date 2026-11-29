@@ -154,6 +154,8 @@ const I18N = {
     "plans.status.partial": "Partial",
     "plans.status.undisclosed": "Undisclosed",
     "plans.overviewLink": "opens the plans page at the provider",
+    "plans.pageLink": "opens the plan page on this site",
+    "page.title": "AI coding plan comparison: tokens and requests per dollar paid",
     "plans.overviewCta": "Plans page at the provider",
     "plans.th.plan": "Plan",
     "plans.th.provider": "Provider",
@@ -304,14 +306,14 @@ const I18N = {
     "cl.h2": "Changelog",
     "cl.sub": "What changed for you, newest first. Generated from the repository commits, each entry links to its commit.",
     "method.h2": "What “60 for 10” actually buys",
-    "method.sub": "An advertised “60 for 10” says little about what a plan delivers. This is how we make plans comparable, and every step is reproducible.",
+    "method.sub": "An advertised “60 for 10” says little about what a plan delivers. Every plan goes through the same calculation: model token prices, the provider\u2019s credits, one fixed workload.",
     "method.formula.title": "Cost per request",
     "method.s1.t": "The provider's own token prices",
     "method.s1.p": "Every model behind a plan has published API token prices: input, output, cached-read and cached-write. We use them to turn credits or dollar usage into requests.",
     "method.s2.t": "Provider credit formulas",
-    "method.s2.p": "Providers define their own credits (GLM: (in×6.9 + cached×1.7 + out×24)/10000). We take those formulas from the official docs instead of inventing them.",
+    "method.s2.p": "Providers define their own credits (GLM: (in×6.9 + cached×1.7 + out×24)/10000). The formulas come from the official docs; where none is published, the plan says so.",
     "method.s3.t": "Cache-aware workload model",
-    "method.s3.p": "Coding agents hit the cache constantly. Input is priced 5% fresh + 95% cached-write, We price input as 5% fresh and 95% cached-write, and use the real rates for cached reads and output, per model and workload pattern.",
+    "method.s3.p": "A coding agent reads a lot of context and writes little. The pattern counts input as 5% fresh and 95% cached write, with the real cached-read and output rates per model.",
     "method.s4.t": "Time windows are throughput caps",
     "method.s4.p": "A 5-hour window is a throughput limit rather than a monthly quota. Weekly credits scale to a month (×4.33), and we never multiply 5-hour caps into monthly numbers.",
     "method.s5.t": "One workload pattern per model family",
@@ -327,11 +329,11 @@ const I18N = {
     "method.s9.p": "Divide the fee by the tokens the plan allows in a month and you get what one million tokens really costs. We compute it for every plan × model row and label how solid the quota behind it is: high for an official quota table, medium for an official ratio on a strong anchor, low for a single report or a derived figure.",
     "method.less": "Show fewer",
     "faq.h2": "Frequently asked questions",
-    "faq.q1": "Is this really reproducible?",
+    "faq.q1": "Can I recompute the numbers?",
     "faq.a1": "Yes. The pipeline fetches official feeds and docs (sources.yml), parses them deterministically, and builds latest.json from the cached snapshots only; the build never fetches live. The same snapshots produce the same JSON. Change detection runs daily and hashes the parsed data, so HTML nonces do not register as changes.",
     "faq.q2": "Why is “60 for 10” misleading?",
     "faq.a2": "OpenCode Go advertises $60 of usage for $10. But real requests per month range from ~490 (Kimi K3) to ~226,000 (Muse Spark 1.2) depending on the model. The dollar value is real; what it buys depends entirely on token prices, cache behaviour and the workload pattern. We compute exactly that.",
-    "faq.q3": "Why don't you compare all 17 plans directly?",
+    "faq.q3": "Why are some plans missing?",
     "faq.a3": "Only 6 plans currently publish enough data (token prices or credit formulas) to compute requests per month honestly. The others show their raw quotas. We do not invent missing numbers, because a comparison built on them would be fiction.",
     "faq.q4": "Which prices do you show?",
     "faq.a4": "The paid checkout price (paidPrice), not the advertised one. Command Code GOAT advertises $10 but checkout is $10.77, so we scale by the real price. Where a plan is priced in CNY (GLM, Kimi) we keep that currency and say so.",
@@ -547,6 +549,8 @@ const I18N = {
     "plans.status.partial": "Teilweise",
     "plans.status.undisclosed": "Nicht veröffentlicht",
     "plans.overviewLink": "öffnet die Tarifseite beim Anbieter",
+    "plans.pageLink": "öffnet die Tarifseite auf dieser Seite",
+    "page.title": "KI-Coding-Abos im Vergleich: Tokens und Requests pro gezahltem Dollar",
     "plans.overviewCta": "Tarifseite beim Anbieter",
     "plans.th.plan": "Plan",
     "plans.th.provider": "Anbieter",
@@ -697,14 +701,14 @@ const I18N = {
     "cl.h2": "Changelog",
     "cl.sub": "Was sich für dich geändert hat, Neuestes zuerst. Erzeugt aus den Commits des Repos, jeder Eintrag verlinkt seinen Commit.",
     "method.h2": "Was „60 für 10“ wirklich kauft",
-    "method.sub": "Ein beworbenes „60 für 10“ sagt wenig darüber, was ein Plan liefert. So machen wir Pläne vergleichbar, und jeder Schritt ist reproduzierbar.",
+    "method.sub": "Ein beworbenes „60 für 10“ sagt wenig darüber, was ein Plan liefert. Deshalb wird jeder Plan auf dieselbe Rechnung gebracht: Token-Preise des Modells, Credits des Anbieters, ein festes Workload-Muster.",
     "method.formula.title": "Kosten pro Request",
     "method.s1.t": "Die Token-Preise des Anbieters",
     "method.s1.p": "Jedes Modell hinter einem Plan hat veröffentlichte API-Token-Preise: Input, Output, Cached-Read und Cached-Write. Damit rechnen wir Credits oder Dollar-Usage in Requests um.",
     "method.s2.t": "Anbietereigene Credit-Formeln",
-    "method.s2.p": "Anbieter definieren eigene Credits (GLM: (in×6,9 + cached×1,7 + out×24)/10000). Wir übernehmen diese Formeln aus den offiziellen Docs, statt sie zu erfinden.",
+    "method.s2.p": "Anbieter definieren eigene Credits (GLM: (in×6,9 + cached×1,7 + out×24)/10000). Die Formeln stammen aus den offiziellen Docs; wo keine veröffentlicht ist, steht das am Plan.",
     "method.s3.t": "Cache-bewusstes Workload-Modell",
-    "method.s3.p": "Coding-Agenten treffen ständig den Cache. Wir bepreisen Input mit 5% frisch und 95% Cached-Write und nutzen die echten Raten für Cached-Read und Output, pro Modell und Workload-Pattern.",
+    "method.s3.p": "Ein Coding-Agent liest viel Kontext und schreibt wenig Neues. Das Muster rechnet Input zu 5 % frisch und 95 % als Cached-Write, mit den echten Raten für Cached-Read und Output je Modell.",
     "method.s4.t": "Zeitfenster sind Durchsatz-Caps",
     "method.s4.p": "Ein 5-Stunden-Fenster ist ein Durchsatz-Limit, kein Monatskontingent. Wochen-Credits skalieren auf den Monat (×4,33), und 5-Stunden-Caps multiplizieren wir nicht zu Monatszahlen.",
     "method.s5.t": "Ein Workload-Pattern pro Modell-Familie",
@@ -720,11 +724,11 @@ const I18N = {
     "method.s9.p": "Teile die Gebühr durch die Tokens, die der Plan im Monat zulässt, und du hast, was eine Million Tokens wirklich kostet. Wir rechnen das für jede Plan-Modell-Zeile und kennzeichnen, wie belastbar die Quote dahinter ist: hoch bei einer offiziellen Quotentabelle, mittel bei einem offiziellen Verhältnis auf einem starken Anker, niedrig bei einem Einzelbericht oder einer abgeleiteten Zahl.",
     "method.less": "Weniger zeigen",
     "faq.h2": "Häufige Fragen",
-    "faq.q1": "Ist das wirklich reproduzierbar?",
+    "faq.q1": "Kann ich die Zahlen nachrechnen?",
     "faq.a1": "Ja. Die Pipeline holt offizielle Feeds und Docs (sources.yml), parst sie deterministisch und baut latest.json nur aus den gecachten Snapshots. der Build holt nie live nach. Dieselben Snapshots ergeben dasselbe JSON. Die Change-Detection läuft täglich und hasht die geparsten Daten, damit HTML-Nonces keine Änderung vortäuschen.",
     "faq.q2": "Warum ist „60 für 10“ irreführend?",
     "faq.a2": "OpenCode Go bewirbt $60 Usage für $10. Aber die echten Requests pro Monat reichen von ~490 (Kimi K3) bis ~226.000 (Muse Spark 1.2) je nach Modell. Der Dollar-Wert ist real; was er kauft, hängt komplett von Token-Preisen, Cache-Verhalten und Workload-Pattern ab. Genau das rechnen wir aus.",
-    "faq.q3": "Warum vergleicht ihr nicht alle 17 Pläne direkt?",
+    "faq.q3": "Warum fehlen Pläne im Vergleich?",
     "faq.a3": "Nur 6 Pläne veröffentlichen aktuell genug Daten (Token-Preise oder Credit-Formeln), um Requests pro Monat ehrlich zu berechnen. Die anderen zeigen ihre Roh-Kontingente. Wir erfinden keine fehlenden Zahlen, weil ein Vergleich darauf Fiktion wäre.",
     "faq.q4": "Welche Preise zeigt ihr?",
     "faq.a4": "Den bezahlten Checkout-Preis (paidPrice), nicht den beworbenen. Command Code GOAT bewirbt $10, aber der Checkout ist $10,77, also skalieren wir mit dem echten Preis. Wo ein Plan in CNY abgerechnet wird (GLM, Kimi), behalten wir diese Währung und sagen es dazu.",
@@ -911,11 +915,10 @@ function escapeHtml(s) {
  * bekommt kein window.opener.
  */
 function planNameMarkup(c) {
-  const label = `${c.planName} - ${t("plans.overviewLink")}`;
-  if (!c.planLink) return `<span class="strong">${escapeHtml(c.planName)}</span>`;
-  return `<a class="strong plan-link" href="${escapeHtml(c.planLink)}" target="_blank" rel="noopener noreferrer"`
-    + ` title="${escapeHtml(label)}" aria-label="${escapeHtml(label)}">${escapeHtml(c.planName)}`
-    + `<span class="plan-link-arrow" aria-hidden="true">&#8599;</span></a>`;
+  const label = `${c.planName} - ${t("plans.pageLink")}`;
+  const href = `/plans/${encodeURIComponent(c.planId)}/`;
+  return `<a class="strong" href="${href}"`
+    + ` title="${escapeHtml(label)}" aria-label="${escapeHtml(label)}">${escapeHtml(c.planName)}</a>`;
 }
 
 /* ---------------- i18n DOM ---------------- */
