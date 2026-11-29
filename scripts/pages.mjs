@@ -23,6 +23,7 @@ const ALL_PLANS = `${SITE}/coding-plan-comparison/`;
 const d = JSON.parse(readFileSync(join(PUB, "data", "latest.json"), "utf8"));
 const plans = d.plans ?? [];
 const today = (d.generatedAt ?? "").slice(0, 10) || new Date().toISOString().slice(0, 10);
+const todayHuman = new Date(`${today}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 const stats = d.statistics ?? {};
 
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -157,7 +158,7 @@ function sourceList(ids, verifiedAt) {
     const s = srcById.get(id);
     return s ? `<li><a href="${esc(s.url)}" rel="nofollow noopener">${esc(s.url)}</a>${s.note ? ` <span class="prov">${esc(s.note)}</span>` : ""}</li>` : `<li><span class="prov">${esc(id)}</span></li>`;
   }).join("\n");
-  return `<ul>${items || "<li>No source recorded</li>"}</ul>\n<p class="note">Last checked${verifiedAt ? `: ${esc(verifiedAt)}` : ""}. Every figure here is from the sources above; nothing is estimated. Method and caveats: <a href="/#method">methodology</a>, price changes: <a href="/feed.xml">changelog feed</a>.</p>`;
+  return `<ul>${items || "<li>No source recorded</li>"}</ul>\n<p class="note">Last checked${verifiedAt ? `: ${esc(verifiedAt)}` : ""}. Prices checked ${todayHuman}. Every figure here is from the sources above, nothing is estimated. Method and caveats: <a href="/#method">methodology</a>, price changes: <a href="/feed.xml">changelog feed</a>.</p>`;
 }
 
 // ----------------------------------------------------------------- Planseiten
@@ -196,7 +197,7 @@ ${histRows}
 <div class="facts">
   <span><b>${usd(paid)}</b>per month, fees included</span>
   <span><b>${big(tokensPerUsd)}</b>tokens per dollar</span>
-  <span><b>${rows.length}</b>models with a rate</span>
+  <span><b>${rows.length}</b>models</span>
   <span><b>${esc(p.disclosure ?? "undisclosed")}</b>limits</span>
 </div>
 ${pointsOf(p.id).length ? `<h2>Price against score</h2>\n${chartFor(pointsOf(p.id), `Price against score for the models in ${p.name}`, null, bestIn(p.id))}` : ""}
@@ -306,7 +307,6 @@ for (const [ms, alle] of modelIndex) {
   <span><b>${entries.length}</b>plans include it</span><span><b>${usd(cheapestPrice.m.paid)}</b>cheapest plan with it</span>
   ${rateLow == null ? "" : `<span><b>${usd3(rateLow)}</b>per request</span>`}
   <span><b>${num(best.r.requestsPerMonth)}</b>requests per month, best</span>
-  <span><b>${esc(today)}</b>snapshot</span>
 </div>
 ${chartFor(allPoints.filter((pt) => familyOfModel.get(pt.slug) === ms), `Price against score for ${label}`) || ""}
 <h2>Plans with this model</h2>
@@ -321,7 +321,7 @@ ${neighbours.length ? `<h2>Other models in these plans</h2>\n<ul>${neighbours.ma
 <h2>All plans</h2>
 <p>Chart, filters and ${stats.totalPlans ?? plans.length} plans: <a href="${ALL_PLANS}">the full comparison</a>.</p>
 <h2>Sources</h2>
-<p class="note">Snapshot ${esc(today)}, taken from the official plan pages. Method and caveats: <a href="/#method">methodology</a>. Price changes: <a href="/feed.xml">changelog feed</a>.</p>`;
+<p class="note">Prices checked ${todayHuman}, from the official plan pages. Method and caveats: <a href="/#method">methodology</a>. Price changes: <a href="/feed.xml">changelog feed</a>.</p>`;
   const ld = {
     "@context": "https://schema.org",
     "@type": "WebPage",
@@ -360,7 +360,7 @@ ${rows}
 </table>
 <p class="note">Sorted by how many plans include the model. The data behind it: <a href="/data/latest.json">latest.json</a>.</p>
 <h2>Sources</h2>
-<p class="note">Snapshot ${esc(today)}, taken from the official plan pages. Method and caveats: <a href="/#method">methodology</a>.</p>`;
+<p class="note">Prices checked ${todayHuman}, from the official plan pages. Method and caveats: <a href="/#method">methodology</a>.</p>`;
   const ld = { "@context": "https://schema.org", "@type": "CollectionPage", name: title, description: desc, url: `${SITE}/models/`, inLanguage: "en", isPartOf: { "@type": "WebSite", name: "vibeplan.cc", url: SITE } };
   mkdirSync(join(PUB, "models"), { recursive: true });
   writeFileSync(join(PUB, "models", "index.html"), shell(title, desc, `${SITE}/models/`, body, ld));
@@ -405,7 +405,7 @@ for (const [provider, list] of byProvider) {
   const body = `<nav class="note"><a href="/coding-plan-comparison/">All plans</a>${list.length === 1 ? ` · <a href="${SITE}/plans/${slug(list[0].p.id)}/">${esc(list[0].p.name)}</a>` : ""} · <a href="/models/">Models</a> · <a href="/de/">Deutsch</a></nav>
 <h1>${esc(provider)} plans and prices</h1>
 <p class="lede">${list.length === 1 ? "One plan." : `${list.length} plans, and the best returns <strong>${(Math.max(...list.map((m) => m.tokensPerUsd)) / Math.min(...list.map((m) => m.tokensPerUsd))).toFixed(0)} times</strong> what the weakest returns.`}</p>
-<div class="facts"><span><b>${list.length}</b>plans</span><span><b>${usd(Math.min(...list.map((m) => m.paid)))}</b>cheapest</span><span><b>${big(list[0].tokensPerUsd)}</b>best tokens per dollar</span><span><b>${today}</b>snapshot</span></div>
+<div class="facts"><span><b>${list.length}</b>plans</span><span><b>${usd(Math.min(...list.map((m) => m.paid)))}</b>cheapest</span><span><b>${big(list[0].tokensPerUsd)}</b>best tokens per dollar</span></div>
 ${allPoints.length ? `${chartFor(allPoints.filter((pt) => pt.provider === provider), `Price against score, ${provider}`)}\n` : ""}<table>
   <thead><tr><th>Plan</th><th>Price</th><th>Tokens per dollar</th><th>Models</th><th>Disclosure</th></tr></thead>
   <tbody>
@@ -414,7 +414,9 @@ ${rowsHtml}
 </table>
 <h2>All plans</h2>
 <p>Chart and filters for ${stats.totalPlans ?? plans.length} plans from every provider: <a href="${ALL_PLANS}">the full comparison</a>.</p>
-${modelsHtml ? `<h2>Models used in these plans</h2>\n<ul>${modelsHtml}</ul>` : ""}`;
+${modelsHtml ? `<h2>Models used in these plans</h2>\n<ul>${modelsHtml}</ul>` : ""}
+<h2>Sources</h2>
+<p class="note">Prices checked ${todayHuman}, from the plan pages of ${esc(provider)}. Method and caveats: <a href="/#method">methodology</a>.</p>`;
   const ld = { "@context": "https://schema.org", "@type": "CollectionPage", name: title, description: desc, url, inLanguage: "en", isPartOf: { "@type": "WebSite", name: "vibeplan.cc", url: SITE } };
   const dir = join(PUB, "providers", ps);
   mkdirSync(dir, { recursive: true });
