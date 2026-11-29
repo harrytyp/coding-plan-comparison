@@ -1,0 +1,1013 @@
+{
+ "source": "https://commandcode.ai/docs/markdown/moat/index.md",
+ "readAt": "2026-11-29",
+ "currency": "USD",
+ "note": "MOAT member prices per 1M tokens, as published in the MOAT table. Models not listed cost their list price with no markup.",
+ "free": [
+  {
+   "model": "Glyph Cluster",
+   "inputPerMtok": 0.0,
+   "outputPerMtok": 0.0,
+   "cachedReadPerMtok": 0.0,
+   "discount": "Free"
+  },
+  {
+   "model": "Flint",
+   "inputPerMtok": 0.0,
+   "outputPerMtok": 0.0,
+   "cachedReadPerMtok": 0.0,
+   "discount": "Free"
+  }
+ ],
+ "discounted": [
+  {
+   "model": "Kimi K3.1 Pro",
+   "inputPerMtok": 1.4,
+   "outputPerMtok": 7.0,
+   "cachedReadPerMtok": 0.14,
+   "discount": "30% off"
+  },
+  {
+   "model": "Kimi K3",
+   "inputPerMtok": 1.8,
+   "outputPerMtok": 9.0,
+   "cachedReadPerMtok": 0.18,
+   "discount": "40% off"
+  },
+  {
+   "model": "GLM-5.3 Flash",
+   "inputPerMtok": 0.045,
+   "outputPerMtok": 0.15,
+   "cachedReadPerMtok": 0.009,
+   "discount": "70% off"
+  },
+  {
+   "model": "GLM-5.3 FlashX",
+   "inputPerMtok": 0.222,
+   "outputPerMtok": 0.75,
+   "cachedReadPerMtok": 0.045,
+   "discount": "40% off"
+  },
+  {
+   "model": "GLM-5.3",
+   "inputPerMtok": 0.49,
+   "outputPerMtok": 1.54,
+   "cachedReadPerMtok": 0.091,
+   "discount": "65% off"
+  },
+  {
+   "model": "MiniMax M3  (Standard)",
+   "inputPerMtok": 0.3,
+   "outputPerMtok": 1.2,
+   "cachedReadPerMtok": 0.06,
+   "discount": "50% off"
+  },
+  {
+   "model": "MiniMax M3  (Long context)",
+   "inputPerMtok": 0.3,
+   "outputPerMtok": 1.2,
+   "cachedReadPerMtok": 0.06,
+   "discount": "50% off"
+  },
+  {
+   "model": "DeepSeek V4.1 Flash (latest)  (off-peak)",
+   "inputPerMtok": 0.06,
+   "outputPerMtok": 0.24,
+   "cachedReadPerMtok": 0.0012,
+   "discount": "60% off"
+  },
+  {
+   "model": "DeepSeek V4.1 Flash (latest)  (peak, 01–04 & 06–10 UTC, Mon–Fri)",
+   "inputPerMtok": 0.12,
+   "outputPerMtok": 0.48,
+   "cachedReadPerMtok": 0.0024,
+   "discount": "60% off"
+  },
+  {
+   "model": "Ling 3.1 Flash 1019",
+   "inputPerMtok": 0.12,
+   "outputPerMtok": 0.36,
+   "cachedReadPerMtok": 0.024,
+   "discount": "60% off"
+  },
+  {
+   "model": "Ling 3.1 Flash",
+   "inputPerMtok": 0.15,
+   "outputPerMtok": 0.45,
+   "cachedReadPerMtok": 0.03,
+   "discount": "50% off"
+  }
+ ],
+ "models": [
+  {
+   "model": "Glyph Cluster",
+   "inputPerMtok": 0.0,
+   "outputPerMtok": 0.0,
+   "cachedReadPerMtok": 0.0,
+   "discount": "Free"
+  },
+  {
+   "model": "Flint",
+   "inputPerMtok": 0.0,
+   "outputPerMtok": 0.0,
+   "cachedReadPerMtok": 0.0,
+   "discount": "Free"
+  },
+  {
+   "model": "Tencent Hy4 Flash",
+   "inputPerMtok": 0.07,
+   "outputPerMtok": 0.281,
+   "cachedReadPerMtok": 0.003,
+   "discount": "List"
+  },
+  {
+   "model": "Tencent Hy4",
+   "inputPerMtok": 0.834,
+   "outputPerMtok": 2.501,
+   "cachedReadPerMtok": 0.042,
+   "discount": "List"
+  },
+  {
+   "model": "Tencent Hy4 Preview",
+   "inputPerMtok": 0.834,
+   "outputPerMtok": 2.501,
+   "cachedReadPerMtok": 0.042,
+   "discount": "List"
+  },
+  {
+   "model": "Tencent Hy3",
+   "inputPerMtok": 0.14,
+   "outputPerMtok": 0.58,
+   "cachedReadPerMtok": 0.035,
+   "discount": "List"
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "inputPerMtok": 1.4,
+   "outputPerMtok": 7.0,
+   "cachedReadPerMtok": 0.14,
+   "discount": "30% off"
+  },
+  {
+   "model": "Kimi K3",
+   "inputPerMtok": 1.8,
+   "outputPerMtok": 9.0,
+   "cachedReadPerMtok": 0.18,
+   "discount": "40% off"
+  },
+  {
+   "model": "Kimi K2.7 Code",
+   "inputPerMtok": 0.95,
+   "outputPerMtok": 4.0,
+   "cachedReadPerMtok": 0.19,
+   "discount": "List"
+  },
+  {
+   "model": "Kimi K2.7 Code HighSpeed",
+   "inputPerMtok": 1.9,
+   "outputPerMtok": 8.0,
+   "cachedReadPerMtok": 0.38,
+   "discount": "List"
+  },
+  {
+   "model": "Kimi K2.6",
+   "inputPerMtok": 0.95,
+   "outputPerMtok": 4.0,
+   "cachedReadPerMtok": 0.16,
+   "discount": "List"
+  },
+  {
+   "model": "Kimi K2.5",
+   "inputPerMtok": 0.6,
+   "outputPerMtok": 3.0,
+   "cachedReadPerMtok": 0.1,
+   "discount": "List"
+  },
+  {
+   "model": "GLM-5.3 Flash",
+   "inputPerMtok": 0.045,
+   "outputPerMtok": 0.15,
+   "cachedReadPerMtok": 0.009,
+   "discount": "70% off"
+  },
+  {
+   "model": "GLM-5.3 FlashX",
+   "inputPerMtok": 0.222,
+   "outputPerMtok": 0.75,
+   "cachedReadPerMtok": 0.045,
+   "discount": "40% off"
+  },
+  {
+   "model": "GLM-5.3",
+   "inputPerMtok": 0.49,
+   "outputPerMtok": 1.54,
+   "cachedReadPerMtok": 0.091,
+   "discount": "65% off"
+  },
+  {
+   "model": "GLM-5.2",
+   "inputPerMtok": 1.4,
+   "outputPerMtok": 4.4,
+   "cachedReadPerMtok": 0.26,
+   "discount": "List"
+  },
+  {
+   "model": "GLM-5.2 Fast",
+   "inputPerMtok": 3.0,
+   "outputPerMtok": 10.25,
+   "cachedReadPerMtok": 0.5,
+   "discount": "List"
+  },
+  {
+   "model": "GLM-5.1",
+   "inputPerMtok": 1.4,
+   "outputPerMtok": 4.4,
+   "cachedReadPerMtok": 0.26,
+   "discount": "List"
+  },
+  {
+   "model": "GLM-5",
+   "inputPerMtok": 1.0,
+   "outputPerMtok": 3.2,
+   "cachedReadPerMtok": 0.2,
+   "discount": "List"
+  },
+  {
+   "model": "MiniMax M3.1 Flash",
+   "inputPerMtok": 0.15,
+   "outputPerMtok": 0.6,
+   "cachedReadPerMtok": 0.015,
+   "discount": "List"
+  },
+  {
+   "model": "MiniMax M3  (Standard)",
+   "inputPerMtok": 0.3,
+   "outputPerMtok": 1.2,
+   "cachedReadPerMtok": 0.06,
+   "discount": "50% off"
+  },
+  {
+   "model": "MiniMax M3  (Long context)",
+   "inputPerMtok": 0.3,
+   "outputPerMtok": 1.2,
+   "cachedReadPerMtok": 0.06,
+   "discount": "50% off"
+  },
+  {
+   "model": "MiniMax M2.7",
+   "inputPerMtok": 0.3,
+   "outputPerMtok": 1.2,
+   "cachedReadPerMtok": 0.06,
+   "discount": "List"
+  },
+  {
+   "model": "MiniMax M2.5",
+   "inputPerMtok": 0.3,
+   "outputPerMtok": 1.2,
+   "cachedReadPerMtok": 0.03,
+   "discount": "List"
+  },
+  {
+   "model": "Ornith 1.5 122B",
+   "inputPerMtok": 0.16,
+   "outputPerMtok": 0.64,
+   "cachedReadPerMtok": 0.02,
+   "discount": "List"
+  },
+  {
+   "model": "DeepSeek V4 Pro (latest)  (off-peak)",
+   "inputPerMtok": 0.66,
+   "outputPerMtok": 1.98,
+   "cachedReadPerMtok": 0.022,
+   "discount": "List"
+  },
+  {
+   "model": "DeepSeek V4 Pro (latest)  (peak, 01–04 & 06–10 UTC, Mon–Fri)",
+   "inputPerMtok": 1.32,
+   "outputPerMtok": 3.96,
+   "cachedReadPerMtok": 0.044,
+   "discount": "List"
+  },
+  {
+   "model": "DeepSeek V4 Flash (latest)  (off-peak)",
+   "inputPerMtok": 0.15,
+   "outputPerMtok": 0.6,
+   "cachedReadPerMtok": 0.003,
+   "discount": "List"
+  },
+  {
+   "model": "DeepSeek V4 Flash (latest)  (peak, 01–04 & 06–10 UTC, Mon–Fri)",
+   "inputPerMtok": 0.3,
+   "outputPerMtok": 1.2,
+   "cachedReadPerMtok": 0.006,
+   "discount": "List"
+  },
+  {
+   "model": "DeepSeek V4 Flash Vision (exp)  (off-peak)",
+   "inputPerMtok": 0.15,
+   "outputPerMtok": 0.6,
+   "cachedReadPerMtok": 0.003,
+   "discount": "List"
+  },
+  {
+   "model": "DeepSeek V4 Flash Vision (exp)  (peak, 01–04 & 06–10 UTC, Mon–Fri)",
+   "inputPerMtok": 0.3,
+   "outputPerMtok": 1.2,
+   "cachedReadPerMtok": 0.006,
+   "discount": "List"
+  },
+  {
+   "model": "DeepSeek V4 Flash Fast",
+   "inputPerMtok": 0.28,
+   "outputPerMtok": 0.56,
+   "cachedReadPerMtok": 0.07,
+   "discount": "List"
+  },
+  {
+   "model": "DeepSeek V4.1 Flash (latest)  (off-peak)",
+   "inputPerMtok": 0.06,
+   "outputPerMtok": 0.24,
+   "cachedReadPerMtok": 0.0012,
+   "discount": "60% off"
+  },
+  {
+   "model": "DeepSeek V4.1 Flash (latest)  (peak, 01–04 & 06–10 UTC, Mon–Fri)",
+   "inputPerMtok": 0.12,
+   "outputPerMtok": 0.48,
+   "cachedReadPerMtok": 0.0024,
+   "discount": "60% off"
+  },
+  {
+   "model": "DeepSeek V4.1 Flash Fast (latest)  (off-peak)",
+   "inputPerMtok": 0.16,
+   "outputPerMtok": 0.58,
+   "cachedReadPerMtok": 0.016,
+   "discount": "List"
+  },
+  {
+   "model": "DeepSeek V4.1 Flash Fast (latest)  (peak, 01–04 & 06–10 UTC, Mon–Fri)",
+   "inputPerMtok": 0.32,
+   "outputPerMtok": 1.16,
+   "cachedReadPerMtok": 0.032,
+   "discount": "List"
+  },
+  {
+   "model": "DeepSeek V4.1 Flash Ultrafast",
+   "inputPerMtok": 2.4,
+   "outputPerMtok": 9.6,
+   "cachedReadPerMtok": 0.048,
+   "discount": "List"
+  },
+  {
+   "model": "Qwen 4 Max",
+   "inputPerMtok": 1.5,
+   "outputPerMtok": 4.5,
+   "cachedReadPerMtok": 0.075,
+   "discount": "List"
+  },
+  {
+   "model": "Qwen 3.8 Omni Flash",
+   "inputPerMtok": 0.15,
+   "outputPerMtok": 0.47,
+   "cachedReadPerMtok": 0.016,
+   "discount": "List"
+  },
+  {
+   "model": "Qwen 3.8 Max Prime",
+   "inputPerMtok": 4.0,
+   "outputPerMtok": 12.0,
+   "cachedReadPerMtok": 0.5,
+   "discount": "List"
+  },
+  {
+   "model": "Qwen 3.8 Max 0902",
+   "inputPerMtok": 2.0,
+   "outputPerMtok": 6.0,
+   "cachedReadPerMtok": 0.25,
+   "discount": "List"
+  },
+  {
+   "model": "Qwen 3.8 Max",
+   "inputPerMtok": 2.0,
+   "outputPerMtok": 6.0,
+   "cachedReadPerMtok": 0.25,
+   "discount": "List"
+  },
+  {
+   "model": "Qwen 3.8 27B",
+   "inputPerMtok": 0.4,
+   "outputPerMtok": 3.0,
+   "cachedReadPerMtok": 0.04,
+   "discount": "List"
+  },
+  {
+   "model": "Qwen 3.6 Max Preview",
+   "inputPerMtok": 1.3,
+   "outputPerMtok": 7.8,
+   "cachedReadPerMtok": 0.26,
+   "discount": "List"
+  },
+  {
+   "model": "Qwen 3.6 Plus  (Standard)",
+   "inputPerMtok": 0.5,
+   "outputPerMtok": 3.0,
+   "cachedReadPerMtok": 0.1,
+   "discount": "List"
+  },
+  {
+   "model": "Qwen 3.6 Plus  (Long context)",
+   "inputPerMtok": 2.0,
+   "outputPerMtok": 6.0,
+   "cachedReadPerMtok": 0.2,
+   "discount": "List"
+  },
+  {
+   "model": "Qwen 3.7 Max",
+   "inputPerMtok": 2.5,
+   "outputPerMtok": 7.5,
+   "cachedReadPerMtok": 0.5,
+   "discount": "List"
+  },
+  {
+   "model": "Qwen 3.7 Plus  (Standard)",
+   "inputPerMtok": 0.4,
+   "outputPerMtok": 1.6,
+   "cachedReadPerMtok": 0.08,
+   "discount": "List"
+  },
+  {
+   "model": "Qwen 3.7 Plus  (Long context)",
+   "inputPerMtok": 1.2,
+   "outputPerMtok": 4.8,
+   "cachedReadPerMtok": 0.24,
+   "discount": "List"
+  },
+  {
+   "model": "Qwen 3.8 Flash",
+   "inputPerMtok": 0.16,
+   "outputPerMtok": 0.47,
+   "cachedReadPerMtok": 0.016,
+   "discount": "List"
+  },
+  {
+   "model": "Qwen 3.7 Flash  (Standard)",
+   "inputPerMtok": 0.03,
+   "outputPerMtok": 0.13,
+   "cachedReadPerMtok": 0.006,
+   "discount": "List"
+  },
+  {
+   "model": "Qwen 3.7 Flash  (Extended 1)",
+   "inputPerMtok": 0.1,
+   "outputPerMtok": 0.4,
+   "cachedReadPerMtok": 0.02,
+   "discount": "List"
+  },
+  {
+   "model": "Qwen 3.7 Flash  (Long context)",
+   "inputPerMtok": 0.2,
+   "outputPerMtok": 0.8,
+   "cachedReadPerMtok": 0.04,
+   "discount": "List"
+  },
+  {
+   "model": "LongCat 2.0",
+   "inputPerMtok": 0.3,
+   "outputPerMtok": 1.2,
+   "cachedReadPerMtok": 0.006,
+   "discount": "List"
+  },
+  {
+   "model": "Ling 3.1 Flash 1019",
+   "inputPerMtok": 0.12,
+   "outputPerMtok": 0.36,
+   "cachedReadPerMtok": 0.024,
+   "discount": "60% off"
+  },
+  {
+   "model": "Ling 3.1 Flash",
+   "inputPerMtok": 0.15,
+   "outputPerMtok": 0.45,
+   "cachedReadPerMtok": 0.03,
+   "discount": "50% off"
+  },
+  {
+   "model": "Step 5 Preview",
+   "inputPerMtok": 1.0,
+   "outputPerMtok": 2.7,
+   "cachedReadPerMtok": 0.05,
+   "discount": "List"
+  },
+  {
+   "model": "Step 3.7 Flash",
+   "inputPerMtok": 0.2,
+   "outputPerMtok": 1.15,
+   "cachedReadPerMtok": 0.04,
+   "discount": "List"
+  },
+  {
+   "model": "Step 3.5 Flash",
+   "inputPerMtok": 0.09,
+   "outputPerMtok": 0.3,
+   "cachedReadPerMtok": 0.02,
+   "discount": "List"
+  },
+  {
+   "model": "MiMo V2.6 Pro",
+   "inputPerMtok": 0.435,
+   "outputPerMtok": 0.87,
+   "cachedReadPerMtok": 0.0036,
+   "discount": "List"
+  },
+  {
+   "model": "MiMo V2.6 Pro UltraSpeed",
+   "inputPerMtok": 4.35,
+   "outputPerMtok": 8.7,
+   "cachedReadPerMtok": 0.036,
+   "discount": "List"
+  },
+  {
+   "model": "MiMo V2.6 Flash",
+   "inputPerMtok": 0.14,
+   "outputPerMtok": 0.28,
+   "cachedReadPerMtok": 0.0028,
+   "discount": "List"
+  },
+  {
+   "model": "Nemotron 3 Ultra",
+   "inputPerMtok": 0.6,
+   "outputPerMtok": 2.4,
+   "cachedReadPerMtok": 0.12,
+   "discount": "List"
+  },
+  {
+   "model": "Nemotron 3.5 Super VL",
+   "inputPerMtok": 0.2,
+   "outputPerMtok": 0.5,
+   "cachedReadPerMtok": 0.04,
+   "discount": "List"
+  },
+  {
+   "model": "Claude Fable 5.2",
+   "inputPerMtok": 8.0,
+   "outputPerMtok": 40.0,
+   "cachedReadPerMtok": 0.2,
+   "discount": "List"
+  },
+  {
+   "model": "Claude Fable 5.1",
+   "inputPerMtok": 10.0,
+   "outputPerMtok": 50.0,
+   "cachedReadPerMtok": 0.25,
+   "discount": "List"
+  },
+  {
+   "model": "Claude Fable 5",
+   "inputPerMtok": 10.0,
+   "outputPerMtok": 50.0,
+   "cachedReadPerMtok": 1.0,
+   "discount": "List"
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "inputPerMtok": 4.0,
+   "outputPerMtok": 20.0,
+   "cachedReadPerMtok": 0.2,
+   "discount": "List"
+  },
+  {
+   "model": "Claude Opus 5",
+   "inputPerMtok": 5.0,
+   "outputPerMtok": 25.0,
+   "cachedReadPerMtok": 0.5,
+   "discount": "List"
+  },
+  {
+   "model": "Claude Opus 4.8",
+   "inputPerMtok": 5.0,
+   "outputPerMtok": 25.0,
+   "cachedReadPerMtok": 0.5,
+   "discount": "List"
+  },
+  {
+   "model": "Claude Opus 4.7",
+   "inputPerMtok": 5.0,
+   "outputPerMtok": 25.0,
+   "cachedReadPerMtok": 0.5,
+   "discount": "List"
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "inputPerMtok": 2.0,
+   "outputPerMtok": 10.0,
+   "cachedReadPerMtok": 0.1,
+   "discount": "List"
+  },
+  {
+   "model": "Claude Sonnet 5",
+   "inputPerMtok": 2.0,
+   "outputPerMtok": 10.0,
+   "cachedReadPerMtok": 0.2,
+   "discount": "List"
+  },
+  {
+   "model": "Claude Sonnet 4.6",
+   "inputPerMtok": 3.0,
+   "outputPerMtok": 15.0,
+   "cachedReadPerMtok": 0.3,
+   "discount": "List"
+  },
+  {
+   "model": "Claude Haiku 5.5  (Standard)",
+   "inputPerMtok": 0.1,
+   "outputPerMtok": 0.5,
+   "cachedReadPerMtok": 0.01,
+   "discount": "List"
+  },
+  {
+   "model": "Claude Haiku 5.5  (Long context)",
+   "inputPerMtok": 0.5,
+   "outputPerMtok": 2.5,
+   "cachedReadPerMtok": 0.05,
+   "discount": "List"
+  },
+  {
+   "model": "Claude Haiku 4.5",
+   "inputPerMtok": 1.0,
+   "outputPerMtok": 5.0,
+   "cachedReadPerMtok": 0.1,
+   "discount": "List"
+  },
+  {
+   "model": "GPT-6 Astra  (Standard)",
+   "inputPerMtok": 10.0,
+   "outputPerMtok": 50.0,
+   "cachedReadPerMtok": 1.0,
+   "discount": "List"
+  },
+  {
+   "model": "GPT-6 Astra  (Long context)",
+   "inputPerMtok": 20.0,
+   "outputPerMtok": 75.0,
+   "cachedReadPerMtok": 2.0,
+   "discount": "List"
+  },
+  {
+   "model": "GPT-6.2 Astra  (Standard)",
+   "inputPerMtok": 8.0,
+   "outputPerMtok": 40.0,
+   "cachedReadPerMtok": 0.4,
+   "discount": "List"
+  },
+  {
+   "model": "GPT-6.2 Astra  (Long context)",
+   "inputPerMtok": 16.0,
+   "outputPerMtok": 60.0,
+   "cachedReadPerMtok": 0.8,
+   "discount": "List"
+  },
+  {
+   "model": "GPT-6.2 Sol  (Standard)",
+   "inputPerMtok": 2.0,
+   "outputPerMtok": 10.0,
+   "cachedReadPerMtok": 0.1,
+   "discount": "List"
+  },
+  {
+   "model": "GPT-6.2 Sol  (Long context)",
+   "inputPerMtok": 4.0,
+   "outputPerMtok": 15.0,
+   "cachedReadPerMtok": 0.2,
+   "discount": "List"
+  },
+  {
+   "model": "GPT-6.1 Sol  (Standard)",
+   "inputPerMtok": 2.0,
+   "outputPerMtok": 10.0,
+   "cachedReadPerMtok": 0.1,
+   "discount": "List"
+  },
+  {
+   "model": "GPT-6.1 Sol  (Long context)",
+   "inputPerMtok": 4.0,
+   "outputPerMtok": 15.0,
+   "cachedReadPerMtok": 0.2,
+   "discount": "List"
+  },
+  {
+   "model": "GPT-6.1 Terra  (Standard)",
+   "inputPerMtok": 1.0,
+   "outputPerMtok": 5.0,
+   "cachedReadPerMtok": 0.05,
+   "discount": "List"
+  },
+  {
+   "model": "GPT-6.1 Terra  (Long context)",
+   "inputPerMtok": 2.0,
+   "outputPerMtok": 7.5,
+   "cachedReadPerMtok": 0.1,
+   "discount": "List"
+  },
+  {
+   "model": "GPT-6 Sol  (Standard)",
+   "inputPerMtok": 2.0,
+   "outputPerMtok": 10.0,
+   "cachedReadPerMtok": 0.2,
+   "discount": "List"
+  },
+  {
+   "model": "GPT-6 Sol  (Long context)",
+   "inputPerMtok": 4.0,
+   "outputPerMtok": 15.0,
+   "cachedReadPerMtok": 0.4,
+   "discount": "List"
+  },
+  {
+   "model": "GPT-6 Luna  (Standard)",
+   "inputPerMtok": 0.1,
+   "outputPerMtok": 0.5,
+   "cachedReadPerMtok": 0.01,
+   "discount": "List"
+  },
+  {
+   "model": "GPT-6 Luna  (Long context)",
+   "inputPerMtok": 0.2,
+   "outputPerMtok": 0.75,
+   "cachedReadPerMtok": 0.02,
+   "discount": "List"
+  },
+  {
+   "model": "GPT-5.6 Sol  (Standard)",
+   "inputPerMtok": 5.0,
+   "outputPerMtok": 30.0,
+   "cachedReadPerMtok": 0.5,
+   "discount": "List"
+  },
+  {
+   "model": "GPT-5.6 Sol  (Long context)",
+   "inputPerMtok": 10.0,
+   "outputPerMtok": 45.0,
+   "cachedReadPerMtok": 1.0,
+   "discount": "List"
+  },
+  {
+   "model": "GPT-5.6 Terra  (Standard)",
+   "inputPerMtok": 2.0,
+   "outputPerMtok": 12.0,
+   "cachedReadPerMtok": 0.2,
+   "discount": "List"
+  },
+  {
+   "model": "GPT-5.6 Terra  (Long context)",
+   "inputPerMtok": 4.0,
+   "outputPerMtok": 18.0,
+   "cachedReadPerMtok": 0.4,
+   "discount": "List"
+  },
+  {
+   "model": "GPT-5.6 Luna  (Standard)",
+   "inputPerMtok": 0.2,
+   "outputPerMtok": 1.2,
+   "cachedReadPerMtok": 0.02,
+   "discount": "List"
+  },
+  {
+   "model": "GPT-5.6 Luna  (Long context)",
+   "inputPerMtok": 0.4,
+   "outputPerMtok": 1.8,
+   "cachedReadPerMtok": 0.04,
+   "discount": "List"
+  },
+  {
+   "model": "GPT-5.5",
+   "inputPerMtok": 5.0,
+   "outputPerMtok": 30.0,
+   "cachedReadPerMtok": 0.5,
+   "discount": "List"
+  },
+  {
+   "model": "GPT-5.4",
+   "inputPerMtok": 2.5,
+   "outputPerMtok": 15.0,
+   "cachedReadPerMtok": 0.25,
+   "discount": "List"
+  },
+  {
+   "model": "GPT-5.4 Mini",
+   "inputPerMtok": 0.75,
+   "outputPerMtok": 4.5,
+   "cachedReadPerMtok": 0.075,
+   "discount": "List"
+  },
+  {
+   "model": "GPT-5.3 Codex",
+   "inputPerMtok": 2.0,
+   "outputPerMtok": 8.0,
+   "cachedReadPerMtok": 0.5,
+   "discount": "List"
+  },
+  {
+   "model": "Gemini 4 Carbon",
+   "inputPerMtok": 2.0,
+   "outputPerMtok": 10.0,
+   "cachedReadPerMtok": 0.1,
+   "discount": "List"
+  },
+  {
+   "model": "Gemini 4 Neon",
+   "inputPerMtok": 3.0,
+   "outputPerMtok": 15.0,
+   "cachedReadPerMtok": 0.15,
+   "discount": "List"
+  },
+  {
+   "model": "Gemini 4 Argon",
+   "inputPerMtok": 2.0,
+   "outputPerMtok": 10.0,
+   "cachedReadPerMtok": 0.1,
+   "discount": "List"
+  },
+  {
+   "model": "Gemini 3.8 Flash",
+   "inputPerMtok": 1.5,
+   "outputPerMtok": 7.5,
+   "cachedReadPerMtok": 0.15,
+   "discount": "List"
+  },
+  {
+   "model": "Gemini 3.7 Flash",
+   "inputPerMtok": 1.5,
+   "outputPerMtok": 7.5,
+   "cachedReadPerMtok": 0.15,
+   "discount": "List"
+  },
+  {
+   "model": "Gemini 3.6 Flash",
+   "inputPerMtok": 1.5,
+   "outputPerMtok": 7.5,
+   "cachedReadPerMtok": 0.15,
+   "discount": "List"
+  },
+  {
+   "model": "Gemini 3.5 Flash",
+   "inputPerMtok": 1.5,
+   "outputPerMtok": 9.0,
+   "cachedReadPerMtok": 0.15,
+   "discount": "List"
+  },
+  {
+   "model": "Gemini 3.5 Flash Lite",
+   "inputPerMtok": 0.3,
+   "outputPerMtok": 2.5,
+   "cachedReadPerMtok": 0.03,
+   "discount": "List"
+  },
+  {
+   "model": "Gemini 3.1 Flash Lite",
+   "inputPerMtok": 0.25,
+   "outputPerMtok": 1.5,
+   "cachedReadPerMtok": 0.03,
+   "discount": "List"
+  },
+  {
+   "model": "Fugu Ultra",
+   "inputPerMtok": 5.0,
+   "outputPerMtok": 30.0,
+   "cachedReadPerMtok": 0.5,
+   "discount": "List"
+  },
+  {
+   "model": "Muse Wonder",
+   "inputPerMtok": 4.0,
+   "outputPerMtok": 20.0,
+   "cachedReadPerMtok": 0.2,
+   "discount": "List"
+  },
+  {
+   "model": "Muse Ember",
+   "inputPerMtok": 0.1,
+   "outputPerMtok": 0.5,
+   "cachedReadPerMtok": 0.004,
+   "discount": "List"
+  },
+  {
+   "model": "Muse Spark 1.3",
+   "inputPerMtok": 1.25,
+   "outputPerMtok": 4.25,
+   "cachedReadPerMtok": 0.15,
+   "discount": "List"
+  },
+  {
+   "model": "Muse Spark 1.3 Contributor",
+   "inputPerMtok": 0.1,
+   "outputPerMtok": 0.2,
+   "cachedReadPerMtok": 0.002,
+   "discount": "List"
+  },
+  {
+   "model": "Muse Spark Open",
+   "inputPerMtok": 1.25,
+   "outputPerMtok": 4.25,
+   "cachedReadPerMtok": 0.15,
+   "discount": "List"
+  },
+  {
+   "model": "Muse Spark 1.2",
+   "inputPerMtok": 1.25,
+   "outputPerMtok": 4.25,
+   "cachedReadPerMtok": 0.15,
+   "discount": "List"
+  },
+  {
+   "model": "Muse Spark 1.2 Contributor",
+   "inputPerMtok": 0.1,
+   "outputPerMtok": 0.2,
+   "cachedReadPerMtok": 0.002,
+   "discount": "List"
+  },
+  {
+   "model": "Muse Spark 1.1",
+   "inputPerMtok": 1.25,
+   "outputPerMtok": 4.25,
+   "cachedReadPerMtok": 0.15,
+   "discount": "List"
+  },
+  {
+   "model": "Grok 4.7  (Standard)",
+   "inputPerMtok": 2.0,
+   "outputPerMtok": 6.0,
+   "cachedReadPerMtok": 0.5,
+   "discount": "List"
+  },
+  {
+   "model": "Grok 4.7  (Long context)",
+   "inputPerMtok": 4.0,
+   "outputPerMtok": 12.0,
+   "cachedReadPerMtok": 1.0,
+   "discount": "List"
+  },
+  {
+   "model": "Grok 4.6  (Standard)",
+   "inputPerMtok": 2.0,
+   "outputPerMtok": 6.0,
+   "cachedReadPerMtok": 0.5,
+   "discount": "List"
+  },
+  {
+   "model": "Grok 4.6  (Long context)",
+   "inputPerMtok": 4.0,
+   "outputPerMtok": 12.0,
+   "cachedReadPerMtok": 1.0,
+   "discount": "List"
+  },
+  {
+   "model": "Grok 4.5",
+   "inputPerMtok": 2.0,
+   "outputPerMtok": 6.0,
+   "cachedReadPerMtok": 0.5,
+   "discount": "List"
+  },
+  {
+   "model": "Mistral Large 4",
+   "inputPerMtok": 1.36,
+   "outputPerMtok": 4.18,
+   "cachedReadPerMtok": 0.14,
+   "discount": "List"
+  },
+  {
+   "model": "Inkling 2 Mini",
+   "inputPerMtok": 0.075,
+   "outputPerMtok": 0.3,
+   "cachedReadPerMtok": 0.015,
+   "discount": "List"
+  },
+  {
+   "model": "Inkling",
+   "inputPerMtok": 1.0,
+   "outputPerMtok": 4.05,
+   "cachedReadPerMtok": 0.17,
+   "discount": "List"
+  },
+  {
+   "model": "Inkling Small",
+   "inputPerMtok": 0.5,
+   "outputPerMtok": 1.2,
+   "cachedReadPerMtok": 0.1,
+   "discount": "List"
+  },
+  {
+   "model": "Jev",
+   "inputPerMtok": 0.042,
+   "outputPerMtok": 0.0,
+   "cachedReadPerMtok": 0.0,
+   "discount": "List"
+  },
+  {
+   "model": "Jev 1.14.0",
+   "inputPerMtok": 0.042,
+   "outputPerMtok": 0.0,
+   "cachedReadPerMtok": 0.0,
+   "discount": "List"
+  }
+ ]
+}

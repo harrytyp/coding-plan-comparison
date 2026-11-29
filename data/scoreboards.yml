@@ -1,0 +1,157 @@
+# Score-Boards: Anzeige-Metadaten für die Fähigkeits-Achse.
+# Die Werte selbst kommen aus den Parsern (AA-Modelle, OpenDesign, DeepSWE,
+# Terminal-Bench, LLM Stats); hier steht nur, wie ein Board heißt und skaliert.
+# Reihenfolge = Reihenfolge in der Auswahl, der erste Eintrag ist der Default.
+boards:
+  - id: aa-intelligence
+    label: AA Intelligence Index
+    labelDe: AA Intelligence Index
+    unit: index
+    decimals: 1
+    group: composite
+    source: https://artificialanalysis.ai/leaderboards/models
+    sourceLabel: Artificial Analysis
+    note: "Kombinierter Index über 10 Evals. Version wechselt ohne Vorwarnung; Werte sind nur innerhalb einer Version vergleichbar."
+
+  - id: tb4-aa
+    label: Terminal-Bench 4.0 (AA)
+    labelDe: Terminal-Bench 4.0 (AA)
+    unit: "%"
+    decimals: 1
+    group: agentic
+    source: https://artificialanalysis.ai/leaderboards/models
+    sourceLabel: Artificial Analysis
+    note: "66 Terminal-Aufgaben, von Artificial Analysis auf eigenem Harness nachgefahren. Nicht identisch mit dem offiziellen Board."
+
+  - id: tbench-hard
+    label: Terminal-Bench Hard
+    labelDe: Terminal-Bench Hard
+    unit: "%"
+    decimals: 1
+    group: agentic
+    source: https://artificialanalysis.ai/leaderboards/models
+    sourceLabel: Artificial Analysis
+    note: "Ältere, schwerere Terminal-Aufgaben. Vorgänger von TB 4.0, eigene Skala."
+
+  - id: hle
+    label: Humanity's Last Exam
+    labelDe: Humanity's Last Exam
+    unit: "%"
+    decimals: 1
+    group: reasoning
+    source: https://artificialanalysis.ai/leaderboards/models
+    sourceLabel: Artificial Analysis
+    note: "Expertenfragen aus allen Disziplinen, kein Coding."
+
+  - id: gpqa
+    label: GPQA Diamond
+    labelDe: GPQA Diamond
+    unit: "%"
+    decimals: 1
+    group: reasoning
+    source: https://artificialanalysis.ai/leaderboards/models
+    sourceLabel: Artificial Analysis
+
+  - id: tau2
+    label: τ²-Bench
+    labelDe: τ²-Bench
+    unit: "%"
+    decimals: 1
+    group: agentic
+    source: https://artificialanalysis.ai/leaderboards/models
+    sourceLabel: Artificial Analysis
+
+  - id: ifbench
+    label: IFBench
+    labelDe: IFBench
+    unit: "%"
+    decimals: 1
+    group: instruction
+    source: https://artificialanalysis.ai/leaderboards/models
+    sourceLabel: Artificial Analysis
+    note: "Halten von Instruktionen, besonders bei vielen gleichzeitigen Constraints."
+
+  - id: critpt
+    label: CritPT
+    labelDe: CritPT
+    unit: "%"
+    decimals: 1
+    group: reasoning
+    source: https://artificialanalysis.ai/leaderboards/models
+    sourceLabel: Artificial Analysis
+
+  - id: aa-lcr
+    label: AA Long Context Reasoning
+    labelDe: AA Long Context Reasoning
+    unit: "%"
+    decimals: 1
+    group: reasoning
+    source: https://artificialanalysis.ai/leaderboards/models
+    sourceLabel: Artificial Analysis
+
+  - id: frontiercode
+    label: FrontierCode 2.0
+    labelDe: FrontierCode 2.0
+    unit: "%"
+    decimals: 1
+    group: coding
+    source: https://artificialanalysis.ai/leaderboards/models
+    sourceLabel: Artificial Analysis
+
+  - id: scicode
+    label: SciCode
+    labelDe: SciCode
+    unit: "%"
+    decimals: 1
+    group: coding
+    source: https://artificialanalysis.ai/leaderboards/models
+    sourceLabel: Artificial Analysis
+
+  - id: livecodebench
+    label: LiveCodeBench
+    labelDe: LiveCodeBench
+    unit: "%"
+    decimals: 1
+    group: coding
+    source: https://artificialanalysis.ai/leaderboards/models
+    sourceLabel: Artificial Analysis
+
+  - id: open-design
+    label: OpenDesign Arena
+    labelDe: OpenDesign Arena
+    unit: score
+    decimals: 1
+    group: design
+    source: https://open-design.ai/llm-arena-for-design/
+    sourceLabel: OpenDesign
+    note: "0-100 Durchschnitt aus Requirements (30) und Design-Qualität (70). Kein allgemeiner Coding-Test."
+
+  - id: deepswe
+    label: DeepSWE v1.1
+    labelDe: DeepSWE v1.1
+    unit: "%"
+    decimals: 1
+    group: coding
+    source: https://deepswe.datacurve.ai/
+    sourceLabel: DataCurve
+
+  - id: terminal-bench
+    label: Terminal-Bench
+    labelDe: Terminal-Bench
+    unit: "%"
+    decimals: 1
+    group: agentic
+    source: https://www.tbench.ai/
+    sourceLabel: Stanford / Harbor / Laude Institute
+
+  - id: llm-stats
+    label: LLM Stats (conservative)
+    labelDe: LLM Stats (conservative)
+    unit: index
+    decimals: 1
+    min: -100
+    max: 100
+    group: composite
+    source: https://zeroeval.com
+    sourceLabel: LLM Stats
+    note: "Aggregat aus mehreren Benchmarks, konservative Schätzung. Unabhängig von AA."

@@ -237,6 +237,41 @@ overrides:
         - { model: "GLM-5", credits: 0.5 }
         - { model: "DeepSeek 3.2", credits: 0.25 }
         - { model: "Qwen3 Coder Next", credits: 0.05 }
+  # MOAT: Command Codes Membership auf Guthaben-Basis (kein Monatskontingent, keine
+  # 5h-/Wochenfenster). Quelle: commandcode.ai/docs/markdown/moat/index.md und
+  # commandcode.ai/pricing. Preis-Widerspruch in der Doku: die MOAT-Seite schreibt
+  # "MOAT costs $5/month, paid yearly", die Preisseite "\$10/month or \$60/year".
+  # Eingetragen wird wie bei anderen Jahresrabatten der effektive Monatspreis der
+  # Jahreszahlung (60/12 = 5 USD) mit dem Listenpreis 10 USD in der Notiz.
+  # Die Ersparnis ist kein Kontingent: MOAT rabattiert Token-Preise um bis zu 70 Prozent,
+  # es gibt keine Inklusivmenge. Deshalb disclosure "partial" und keine Rate pro Dollar.
+  - id: command-code-moat
+    provider: command-code
+    name: Command Code MOAT
+    price:
+      monthlyUsd: 5
+      paidPrice: 5
+      advertisedPrice: 10
+      altPrice: 5
+      yearlyUsd: 60
+      currency: USD
+      billingNote: "5 USD pro Monat bei jaehrlicher Zahlung (60 USD im Jahr), 10 USD monatlich; keine Bearbeitungsgebuehr"
+    meter: credits
+    disclosure: partial
+    tag: "discounted token prices"
+    tagDe: "rabattierte Token-Preise"
+    quotas:
+      - label: "Included usage"
+        unit: "none"
+        amount: null
+        window: null
+        refresh: null
+        disclosure: "undisclosed"
+    pricingNote: "No included amount: MOAT discounts the per-token prices of the included models by up to 70 percent and charges credits at those prices. Without a membership the same credits buy list-price tokens."
+    lastVerified: 2026-11-29
+    note: "Official: MOAT is a membership, not a monthly allowance. Command Code describes it as 10 USD per month or 60 USD per year (the MOAT page itself says 5 USD per month, paid yearly, which is the annual price divided by twelve). It discounts the per-token prices of open models by up to 70 percent whenever credits pay for a request: GLM-5.3 Flash 70 percent, GLM-5.3 65 percent, DeepSeek V4.1 Flash and Ling 3.1 Flash 1019 60 percent, MiniMax M3, Ling 3.1 Flash and DeepSeek V4 Flash Vision 50 percent, GLM-5.3 FlashX and Kimi K3 40 percent, Kimi K3.1 Pro 30 percent. Every other model costs list price with no markup. There is no 5-hour or weekly window and no processing fee. A plan allowance still pays first at list price, credits pay the rest at MOAT prices. Credits roll over and never expire. Because there is no included amount, there is no tokens-per-dollar rate: the plan is ranked apart from the subscriptions. Source: commandcode.ai/docs/markdown/moat/index.md and commandcode.ai/pricing (read 2026-11-29)."
+    noteDe: "Offiziell: MOAT ist eine Mitgliedschaft, kein Monatskontingent. Command Code nennt 10 USD pro Monat oder 60 USD pro Jahr (die MOAT-Seite selbst schreibt 5 USD pro Monat bei jaehrlicher Zahlung, also den Jahrespreis durch zwoelf). Die Mitgliedschaft rabattiert die Token-Preise offener Modelle um bis zu 70 Prozent, sobald Guthaben eine Anfrage bezahlt: GLM-5.3 Flash 70 Prozent, GLM-5.3 65, DeepSeek V4.1 Flash und Ling 3.1 Flash 1019 je 60, MiniMax M3, Ling 3.1 Flash und DeepSeek V4 Flash Vision je 50, GLM-5.3 FlashX und Kimi K3 je 40, Kimi K3.1 Pro 30 Prozent. Alle anderen Modelle kosten Listenpreis ohne Aufschlag. Es gibt kein 5-Stunden- oder Wochenfenster und keine Bearbeitungsgebuehr. Ein vorhandenes Tarifkontingent zahlt zuerst zum Listenpreis, Guthaben zahlt den Rest zu MOAT-Preisen. Guthaben rollen ueber und verfallen nicht. Weil keine Inklusivmenge existiert, gibt es keine Rate pro Dollar; der Eintrag steht getrennt von den Abos in der Rangliste. Quelle: commandcode.ai/docs/markdown/moat/index.md und commandcode.ai/pricing (gelesen 2026-11-29)."
+
   # Command Code: die Preisseite schreibt an JEDEN Planpreis eine Gebuehr fuer
   # Kartenzahlung (Satz erst im Checkout, "both shown before you continue").
   # Deshalb steht hier EIN Preis inklusive Gebuehr: GOAT ist gemessen (10,78 $

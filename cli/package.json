@@ -1,0 +1,25 @@
+{
+  "name": "vibeplan-cli",
+  "version": "0.1.0",
+  "description": "Query the Vibeplan coding-plan dataset from a terminal",
+  "type": "module",
+  "bin": {
+    "vibeplan": "./bin.mjs"
+  },
+  "exports": {
+    ".": "./lib.mjs"
+  },
+  "files": [
+    "bin.mjs",
+    "lib.mjs",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/cli.test.mjs"
+  },
+  "dependencies": {},
+  "license": "MIT"
+}
