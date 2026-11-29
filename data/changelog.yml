@@ -4,6 +4,10 @@
 # Handgeschriebene Eintraege von vorher: data/changelog-archive.yml.
 entries:
   - date: "2026-11-29"
+    commit: "05affc4"
+    text: "Show model capabilities, hide models without output"
+    textEn: "Show model capabilities, hide models without output"
+  - date: "2026-11-29"
     commit: "e08c609"
     text: "Plan names open our own plan page, German text, limits wording"
     textEn: "Plan names open our own plan page, German text, limits wording"
@@ -399,7 +403,3 @@ entries:
     commit: "bab5f1e"
     text: "Zielzone-Felder erst mit aktiver Zielzone bedienbar"
     textEn: "Zielzone-Felder erst mit aktiver Zielzone bedienbar"
-  - date: "2026-09-13"
-    commit: "d9b8d96"
-    text: "Em-Dashes entfernt, ehrlicher Footer, Rechner-Score sichtbar, Footer klebt unten"
-    textEn: "Em-Dashes entfernt, ehrlicher Footer, Rechner-Score sichtbar, Footer klebt unten"

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-11-29T19:48:43.288Z",
+  "generatedAt": "2026-11-29T19:54:17.052Z",
   "targetMonthlyPrice": 1,
   "methodology": {
     "basis": "Official raw data + provider credit formulas + workload patterns. '60 for 10' is only the sticker value; comparability comes from base credits (token prices) + cache model + pattern.",
@@ -20,143 +20,7 @@
     "ocgo-pricing.json": null,
     "cc-pricing.json": null
   },
-  "staleSources": [
-    {
-      "id": "llm-stats-indexes",
-      "fetchedAt": "2026-11-18T07:36:35.550Z",
-      "hours": 276
-    },
-    {
-      "id": "glm-coding-overview",
-      "fetchedAt": "2026-11-19T07:15:38.660Z",
-      "hours": 253
-    },
-    {
-      "id": "glm-team-overview",
-      "fetchedAt": "2026-11-19T07:15:38.797Z",
-      "hours": 253
-    },
-    {
-      "id": "qwen-coding-plan",
-      "fetchedAt": "2026-11-19T07:15:40.579Z",
-      "hours": 253
-    },
-    {
-      "id": "qwen-token-personal",
-      "fetchedAt": "2026-11-19T07:15:40.977Z",
-      "hours": 253
-    },
-    {
-      "id": "kimi-membership-pricing",
-      "fetchedAt": "2026-11-19T07:15:42.404Z",
-      "hours": 253
-    },
-    {
-      "id": "kimi-goods",
-      "fetchedAt": "2026-11-19T07:15:43.047Z",
-      "hours": 253
-    },
-    {
-      "id": "kimi-code-membership",
-      "fetchedAt": "2026-11-19T07:15:43.770Z",
-      "hours": 253
-    },
-    {
-      "id": "glm-pricing-page",
-      "fetchedAt": "2026-11-19T07:15:45.034Z",
-      "hours": 253
-    },
-    {
-      "id": "minimax-token-plan",
-      "fetchedAt": "2026-11-19T07:15:46.067Z",
-      "hours": 253
-    },
-    {
-      "id": "mimo-token-plan",
-      "fetchedAt": "2026-11-19T07:15:46.206Z",
-      "hours": 253
-    },
-    {
-      "id": "privacy-command-code",
-      "fetchedAt": "2026-11-19T07:15:48.118Z",
-      "hours": 253
-    },
-    {
-      "id": "privacy-zhipu",
-      "fetchedAt": "2026-11-19T07:15:48.262Z",
-      "hours": 253
-    },
-    {
-      "id": "privacy-kimi",
-      "fetchedAt": "2026-11-19T07:15:50.826Z",
-      "hours": 253
-    },
-    {
-      "id": "privacy-alibaba",
-      "fetchedAt": "2026-11-19T07:15:53.753Z",
-      "hours": 253
-    },
-    {
-      "id": "fx-rates",
-      "fetchedAt": "2026-11-19T07:15:56.984Z",
-      "hours": 253
-    },
-    {
-      "id": "kimi-ai-pricing",
-      "fetchedAt": "2026-11-19T07:15:44.828Z",
-      "hours": 253
-    },
-    {
-      "id": "freebuff-pricing",
-      "fetchedAt": "2026-11-19T07:15:54.439Z",
-      "hours": 253
-    },
-    {
-      "id": "freebuff-faq",
-      "fetchedAt": "2026-11-19T07:15:54.765Z",
-      "hours": 253
-    },
-    {
-      "id": "stepfun-step-plan",
-      "fetchedAt": "2026-11-19T07:15:46.848Z",
-      "hours": 253
-    },
-    {
-      "id": "cerebras-code",
-      "fetchedAt": "2026-11-19T07:15:47.930Z",
-      "hours": 253
-    },
-    {
-      "id": "copilot-billing",
-      "fetchedAt": "2026-11-19T07:15:47.302Z",
-      "hours": 253
-    },
-    {
-      "id": "copilot-models",
-      "fetchedAt": "2026-11-19T07:15:47.425Z",
-      "hours": 253
-    },
-    {
-      "id": "ollama-pricing",
-      "fetchedAt": "2026-11-19T07:15:47.068Z",
-      "hours": 253
-    },
-    {
-      "id": "copilot-plans",
-      "fetchedAt": "2026-11-19T07:15:45.233Z",
-      "hours": 253
-    },
-    {
-      "id": "opendesign-pricing",
-      "fetchedAt": "2026-11-19T07:15:38.025Z",
-      "hours": 253
-    },
-    {
-      "id": "opendesign-credits",
-      "fetchedAt": "2026-11-19T07:15:38.115Z",
-      "hours": 253
-    }
-  ],
+  "staleSources": [],
   "plans": [
     {
       "id": "opencode-go",
@@ -50214,7 +50078,7 @@
   ],
   "modelMeta": {
     "counts": {
-      "total": 153,
+      "total": 154,
       "nonGenerating": 8,
       "vision": 66,
       "audio": 13
@@ -52167,6 +52031,26 @@
         "note": "Entscheidungsmodell, liefert ein Urteil statt Text.",
         "generates": false,
         "verified": true,
+        "vision": false,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "glm-5.4": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
         "vision": false,
         "audioIn": false,
         "audioOut": false,
@@ -99420,8 +99304,8 @@
   ],
   "aiScores": {
     "source": "LLM Stats (zeroeval.com)",
-    "fetchedAt": "2026-11-29T19:46:35.034Z",
-    "count": 476,
+    "fetchedAt": "2026-11-29T19:54:16.761Z",
+    "count": 478,
     "scores": {
       "claude-fable-5-2": {
         "intelligence": 60.61
@@ -115308,6 +115192,12 @@
     "entries": [
       {
         "date": "2026-11-29",
+        "commit": "05affc4",
+        "text": "Show model capabilities, hide models without output",
+        "textEn": "Show model capabilities, hide models without output"
+      },
+      {
+        "date": "2026-11-29",
         "commit": "e08c609",
         "text": "Plan names open our own plan page, German text, limits wording",
         "textEn": "Plan names open our own plan page, German text, limits wording"
@@ -115899,12 +115789,6 @@
         "commit": "bab5f1e",
         "text": "Zielzone-Felder erst mit aktiver Zielzone bedienbar",
         "textEn": "Zielzone-Felder erst mit aktiver Zielzone bedienbar"
-      },
-      {
-        "date": "2026-09-13",
-        "commit": "d9b8d96",
-        "text": "Em-Dashes entfernt, ehrlicher Footer, Rechner-Score sichtbar, Footer klebt unten",
-        "textEn": "Em-Dashes entfernt, ehrlicher Footer, Rechner-Score sichtbar, Footer klebt unten"
       }
     ]
   },
@@ -115941,32 +115825,7 @@
     "freebuff-pro: Modell ohne Feed-Treffer nicht im Katalog: Solar Mini 4, Solar Pro 4, Space Bunny Alpha",
     "opendesign-go: Modell ohne Feed-Treffer nicht im Katalog: DeepSeek V4.1 Flash Eco",
     "opendesign-plus: Modell ohne Feed-Treffer nicht im Katalog: DeepSeek V4.1 Flash Eco",
-    "llm-stats-indexes: snapshot 276h old (2026-11-18), this source did not update",
-    "glm-coding-overview: snapshot 253h old (2026-11-19), this source did not update",
-    "glm-team-overview: snapshot 253h old (2026-11-19), this source did not update",
-    "qwen-coding-plan: snapshot 253h old (2026-11-19), this source did not update",
-    "qwen-token-personal: snapshot 253h old (2026-11-19), this source did not update",
-    "kimi-membership-pricing: snapshot 253h old (2026-11-19), this source did not update",
-    "kimi-goods: snapshot 253h old (2026-11-19), this source did not update",
-    "kimi-code-membership: snapshot 253h old (2026-11-19), this source did not update",
-    "glm-pricing-page: snapshot 253h old (2026-11-19), this source did not update",
-    "minimax-token-plan: snapshot 253h old (2026-11-19), this source did not update",
-    "mimo-token-plan: snapshot 253h old (2026-11-19), this source did not update",
-    "privacy-command-code: snapshot 253h old (2026-11-19), this source did not update",
-    "privacy-zhipu: snapshot 253h old (2026-11-19), this source did not update",
-    "privacy-kimi: snapshot 253h old (2026-11-19), this source did not update",
-    "privacy-alibaba: snapshot 253h old (2026-11-19), this source did not update",
-    "fx-rates: snapshot 253h old (2026-11-19), this source did not update",
-    "kimi-ai-pricing: snapshot 253h old (2026-11-19), this source did not update",
-    "freebuff-pricing: snapshot 253h old (2026-11-19), this source did not update",
-    "freebuff-faq: snapshot 253h old (2026-11-19), this source did not update",
-    "stepfun-step-plan: snapshot 253h old (2026-11-19), this source did not update",
-    "cerebras-code: snapshot 253h old (2026-11-19), this source did not update",
-    "copilot-billing: snapshot 253h old (2026-11-19), this source did not update",
-    "copilot-models: snapshot 253h old (2026-11-19), this source did not update",
-    "ollama-pricing: snapshot 253h old (2026-11-19), this source did not update",
-    "copilot-plans: snapshot 253h old (2026-11-19), this source did not update",
-    "opendesign-pricing: snapshot 253h old (2026-11-19), this source did not update",
-    "opendesign-credits: snapshot 253h old (2026-11-19), this source did not update"
+    "opendesign-pro: Modell ohne Feed-Treffer nicht im Katalog: DeepSeek V4.1 Flash Eco",
+    "opendesign-max: Modell ohne Feed-Treffer nicht im Katalog: DeepSeek V4.1 Flash Eco"
   ]
 }
