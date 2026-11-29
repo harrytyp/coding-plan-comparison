@@ -190,7 +190,12 @@ ${histRows}
   <div><dt>Price</dt><dd>${usd(paid)} a month, fees included</dd></div>
   <div><dt>Tokens per dollar</dt><dd>${big(tokensPerUsd)}, median model</dd></div>
   <div><dt>Models</dt><dd>${rows.length}</dd></div>
-  <div><dt>Limits</dt><dd>${esc(p.disclosure ?? "undisclosed")}</dd></div>
+  <div><dt>Limits</dt><dd>${(() => {
+    const q = p.quotas ?? [];
+    if (q.some((x) => x.disclosure === "exact")) return "published";
+    if (q.some((x) => x.disclosure === "measured")) return "measured, not published";
+    return "not published";
+  })()}</dd></div>
   <div><dt>Checked</dt><dd>${todayHuman}</dd></div>
 </dl>
 ${pointsOf(p.id).length ? `${chartFor(pointsOf(p.id), `Price against score for the models in ${p.name}`)}` : ""}

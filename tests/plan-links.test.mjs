@@ -46,20 +46,18 @@ test("plan-links.yml deckt jeden Anbieter und Plan im Datenbestand ab", async ()
   for (const id of Object.keys(overrides)) assert.ok(ids.has(id), `Override für unbekannte Plan-ID: ${id}`);
 });
 
-test("Tabelle rendert den Plan-Namen als externen Link", async () => {
+test("Tabelle verlinkt den Plan-Namen auf unsere Planseite", async () => {
   const app = await read("public/app.js");
   assert.match(app, /function planNameMarkup\(/);
-  assert.match(app, /planLink: plan\.links\?\.overview/);
-  assert.match(app, /target="_blank" rel="noopener noreferrer"/);
-  // Ohne Ziel bleibt es Text, nicht ein toter Link.
-  assert.match(app, /if \(!c\.planLink\) return `<span class="strong">/);
+  // Der Name fuehrt auf /plans/<id>/, nicht zum Anbieter.
+  const body = app.slice(app.indexOf("function planNameMarkup("), app.indexOf("/* ---------------- i18n DOM"));
+  assert.match(body, /\/plans\/\$\{encodeURIComponent\(c\.planId\)\}\//);
+  assert.doesNotMatch(body, /target="_blank"/, "Planname darf nicht extern aufgehen");
   // Beide Sprachen brauchen den Hinweistext (Title/aria).
-  const hits = [...app.matchAll(/"plans\.overviewLink":/g)].length;
-  assert.equal(hits, 2, `plans.overviewLink muss in en und de stehen (gefunden: ${hits})`);
-  // CSS fuer Link und Pfeil existiert.
-  const html = await read("public/index.html");
-  assert.match(html, /\.plan-link\s*\{[\s\S]*?text-decoration:\s*none/);
-  assert.match(html, /\.plan-link-arrow\s*\{/);
+  const hits = [...app.matchAll(/"plans\.pageLink":/g)].length;
+  assert.equal(hits, 2, `plans.pageLink muss in en und de stehen (gefunden: ${hits})`);
+  // Der externe Link existiert weiter, aber in der Detailansicht.
+  assert.match(app, /planLink: plan\.links\?\.overview/);
 });
 
 test("Detailansicht zeigt die Tarifseite ebenfalls als Link", async () => {
