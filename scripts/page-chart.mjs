@@ -42,15 +42,18 @@ export function renderPageChart(points, board, opts = {}) {
     }),
   ].join("");
 
+  // Groesse kommt aus dem CSS (SVG-Geometrie ist dort skalierbar), damit die Punkte
+  // auf dem Handy nicht auf ein Pixel zusammenschrumpfen.
+  const few = points.length <= 8 ? " pg--few" : "";
   const dots = points.map((p) => {
     const cls = highlight && !highlight.has(p.planId) ? "pg-dot pg-dot--muted" : "pg-dot";
-    return `<circle class="${cls}" cx="${s.x(p.price).toFixed(1)}" cy="${s.y(p.score).toFixed(1)}" r="${highlight ? 4 : 3.2}"/>`;
+    return `<circle class="${cls}" cx="${s.x(p.price).toFixed(1)}" cy="${s.y(p.score).toFixed(1)}"/>`;
   }).join("");
 
   const line = frontier.map((p, i) => `${i === 0 ? "M" : "L"}${s.x(p.price).toFixed(1)},${s.y(p.score).toFixed(1)}`).join(" ");
 
   const label = board.label || board.id;
-  return `<figure class="pg">
+  return `<figure class="pg${few}">
   <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${opts.aria ?? `Price against score, ${label}`}">
     ${grid}
     <path class="pg-front" d="${line}"/>
@@ -58,6 +61,6 @@ export function renderPageChart(points, board, opts = {}) {
     <text class="pg-axis" x="${W / 2}" y="530" text-anchor="middle">Real price per million tokens, cheaper left</text>
     <text class="pg-axis" x="18" y="${H / 2}" text-anchor="middle" transform="rotate(-90 18 ${H / 2})">${label}</text>
   </svg>
-  <figcaption class="note">${points.length} point${points.length === 1 ? "" : "s"} in this selection. Dashed line: the Pareto frontier of this selection. Board: ${label}. Every point is in the table below.</figcaption>
+  <figcaption class="note">${points.length} point${points.length === 1 ? "" : "s"} in this chart. Dashed line: the Pareto frontier of this selection. Board: ${label}.</figcaption>
 </figure>`;
 }

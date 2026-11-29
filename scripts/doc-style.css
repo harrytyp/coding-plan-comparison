@@ -251,6 +251,12 @@ figure.pg figcaption { margin-top: 8px; }
 .pg-grid { stroke: var(--line-soft); stroke-width: 1; }
 .pg-tick { fill: var(--text-3); font: 12px var(--font-num); font-variant-numeric: tabular-nums; }
 .pg-axis { fill: var(--text-3); font: 12px var(--font-text); }
-.pg-dot { fill: var(--data-a); opacity: 0.85; }
+/* SVG-Geometrie in CSS: so skaliert der Punkt mit dem Layout, nicht mit dem viewBox */
+.pg-dot { fill: var(--data-a); opacity: 0.88; r: 10; }
+.pg-few .pg-dot { r: 16; }
+@media (min-width: 760px) {
+  .pg-dot { r: 4.4; }
+  .pg-few .pg-dot { r: 7; }
+}
 .pg-dot--muted { fill: var(--text-3); opacity: 0.28; }
 .pg-front { fill: none; stroke: var(--accent); stroke-width: 1.8; stroke-dasharray: 4 3; }

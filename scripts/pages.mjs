@@ -190,7 +190,7 @@ ${histRows}
   <span><b>${rows.length}</b>models with a rate</span>
   <span><b>${esc(p.disclosure ?? "undisclosed")}</b>how the limits are published</span>
 </div>
-${allPoints.length ? `<h2>Price against score</h2>\n${chartFor(allPoints, `Price against score, ${p.name} highlighted`, new Set([p.id]))}\n<p class="note">Every point on the board, the points of this plan filled in. Filter it yourself: <a href="${ALL_PLANS}">the board</a>.</p>` : ""}
+${allPoints.length ? `<h2>Price against score</h2>\n${chartFor(allPoints.filter((pt) => pt.planId === p.id), `Price against score for the models in ${p.name}`)}\n<p class="note">Every model in this plan, priced per million tokens against its score. The whole field: <a href="${ALL_PLANS}">the board</a>.</p>` : ""}
 <h2>Published limits</h2>
 ${quotaRows ? `<table>\n    <thead><tr><th>Quota</th><th>Amount</th><th>Window</th><th>Refresh</th><th>Source says</th></tr></thead>\n    <tbody>\n${quotaRows}\n    </tbody>\n  </table>` : `<p class="note">This plan does not publish a numeric quota. That is why it is not part of the ranking.</p>`}
 ${p.priceNote ? `<p class="note">${esc(p.priceNote)}</p>` : ""}
