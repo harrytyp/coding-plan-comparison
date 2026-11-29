@@ -126,7 +126,7 @@
 
 html { -webkit-text-size-adjust: 100%; scrollbar-color: var(--line) transparent; }
 body { min-height: 100vh; display: flex; flex-direction: column; }
-main { flex: 1 0 auto; }
+main { flex: 1 1 auto; min-width: 0; } /* min-width:0: breite Tabellen scrollen im table-wrap, statt die Seite zu sprengen */
 body {
   margin: 0; background: var(--bg); color: var(--text);
   font-family: var(--font-text); font-size: var(--fs-base); line-height: 1.5;
@@ -209,7 +209,7 @@ td.t-right, .rail-stat b, .sl-val, .dg-v { font-variant-numeric: tabular-nums; }
 }
 .icon-btn:hover { color: var(--text); border-color: var(--text-3); }
 .icon-btn svg { width: 16px; height: 16px; }
-.lang-switch { display: inline-flex; border: 1px solid var(--line); border-radius: var(--radius-sm); overflow: hidden; }
+.lang-switch { display: inline-flex; border: 1px solid var(--line); border-radius: var(--radius-sm); overflow: hidden; flex: none; }
 .lang-switch button {
   border: 0; background: var(--surface-2); color: var(--text-3); cursor: pointer;
   padding: 6px 9px; font-size: var(--fs-sm); font-weight: 600;
@@ -521,6 +521,17 @@ main { max-width: var(--maxw); margin: 0 auto; padding: 0 20px 40px; }
   background: var(--surface-3); color: var(--text-2); font-size: var(--fs-xs); font-weight: 700; font-variant-numeric: tabular-nums;
 }
 .plan-cell { display: inline-flex; align-items: center; gap: 10px; }
+/* Plan-Name fuehrt zur Tarifseite des Anbieters (Ziel aus data/plan-links.yml) */
+.plan-link {
+  color: inherit; text-decoration: none;
+  border-bottom: 1px solid color-mix(in oklab, currentColor 28%, transparent);
+}
+.plan-link:hover, .plan-link:focus-visible { color: var(--accent); border-bottom-color: var(--accent); }
+.plan-link-arrow { font-size: .78em; margin-left: .3em; opacity: .5; }
+.plan-link:hover .plan-link-arrow { opacity: 1; }
+/* Detailansicht: Link zur Tarifseite als eigene Zeile, Host als Orientierung */
+.detail-link { margin-top: 12px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; font-size: var(--fs-sm); }
+.detail-link-host { font-family: var(--pv-mono); font-size: var(--fs-xs); color: var(--text-3); letter-spacing: .04em; }
 .plan-avatar {
   width: 27px; height: 27px; flex: none; border-radius: 8px;
   display: inline-flex; align-items: center; justify-content: center;
@@ -1291,6 +1302,11 @@ footer { border-top: 1px solid var(--pv-hair); background: var(--surface); }
     display: grid; place-items: center; font-size: var(--fs-xs);
     background: rgb(0 0 0 / .26); color: inherit;
   }
+  /* Der Griff steht fest 14 + 48 = 62 px ueber der Unterkante und lag damit
+     genau auf Feedback/Legal: am Seitenende war kein Scroll mehr moeglich,
+     die beiden Links waren auf dem Handy unerreichbar. Footer bekommt so viel
+     Luft, dass die letzte Zeile ueber dem Griff endet. */
+  .footer-row { padding-bottom: calc(72px + env(safe-area-inset-bottom, 0px)); }
   .rail-scrim { display: block; position: fixed; inset: 0; z-index: 99; background: rgb(3 7 18 / .55); }
   /* Schublade: gleiche Bedienelemente wie im Desktop-Rail, nur als Overlay */
   #rail {
@@ -1361,7 +1377,11 @@ footer { border-top: 1px solid var(--pv-hair); background: var(--surface); }
 .fbk-overlay[hidden] { display: none; }
 .fbk {
   display: flex; flex-direction: column; gap: 12px; width: 100%; max-width: 560px;
-  max-height: calc(100vh - 32px); overflow: auto; padding: 18px;
+  max-height: calc(100vh - 32px);
+  /* dvh: auf iOS/Android zaehlt sonst die eingeblendete Adressleiste als
+     sichtbare Hoehe und der Send-Button rutscht hinter die Tastatur. */
+  max-height: calc(100dvh - 32px);
+  overflow: auto; padding: 18px;
   background: var(--surface); border: 1px solid var(--line);
   border-radius: var(--radius); box-shadow: var(--shadow-3);
 }
@@ -1407,6 +1427,78 @@ body.fbk-open { overflow: hidden; }
   /* Karten kompakter, damit 50 Zeilen nicht 20 Bildschirme werden */
   .sortable-table tbody td { padding: 4px 14px; }
 }
+/* ---------- Evidenz im Detail-Panel ---------- */
+.dd-sub { margin: 12px 0 4px; font-size: var(--fs-xs); text-transform: uppercase; letter-spacing: .06em; color: var(--text-3); }
+.dd-row.dd-board .k { opacity: .85; }
+.dd-var { color: var(--text-3); font-size: var(--fs-xs); }
+/* Anbieter hinter dem Plan: Desktop mit Mittelpunkt, mobil eigene Zeile. */
+.cell-prov::before { content: " · "; }
+@media (max-width: 760px) {
+  .cell-prov { display: block; }
+  .cell-prov::before { content: ""; }
+}
+/* ---------- Punkte-Ansicht + eigene Anbieter ---------- */
+#points-table td.num, #points-table th.num { text-align: right; font-variant-numeric: tabular-nums; }
+/* Feste Spaltenbreiten: die Tabelle passt immer in den Container, lange Namen
+   werden mit Ellipse gekürzt statt die Seite seitlich aufzuschieben. */
+#points-table { table-layout: fixed; width: 100%; min-width: 900px; }
+#points-table th { white-space: normal; overflow: visible; text-overflow: clip; line-height: 1.25; overflow-wrap: anywhere; }
+#points-table td { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#points-table th:nth-child(1), #points-table td:nth-child(1) { width: 4%; text-align: right; color: var(--text-3); }
+#points-table th:nth-child(2), #points-table td:nth-child(2) { width: 21%; }
+#points-table th:nth-child(3), #points-table td:nth-child(3) { width: 25%; }
+#points-table th:nth-child(4), #points-table td:nth-child(4) { width: 12%; }
+#points-table th:nth-child(5), #points-table td:nth-child(5) { width: 11%; }
+#points-table th:nth-child(6), #points-table td:nth-child(6) { width: 10%; }
+#points-table th:nth-child(7), #points-table td:nth-child(7) { width: 9%; }
+#points-table th:nth-child(8), #points-table td:nth-child(8) { width: 8%; }
+/* Kopfzeilen der Zahlenspalten rechtsbündig, damit sie ueber den Werten stehen */
+#points-table th:nth-child(4), #points-table th:nth-child(5),
+#points-table th:nth-child(6), #points-table th:nth-child(7) { text-align: right; }
+#points-table tbody tr { height: 40px; }
+/* Panel darf nicht auf min-content wachsen: sonst schiebt die breite Tabelle
+   die ganze Seite seitlich auf, statt im table-wrap zu scrollen. */
+#points { min-width: 0; max-width: 100%; overflow: hidden; }
+#points .table-wrap { min-width: 0; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+#own-panel { min-width: 0; }
+/* Mobil (≤760 px) greift die bestehende Karten-Regel für .sortable-table:
+   Kopfzeile aus, jede Zeile eine Karte mit data-label. Hier nur die Punkte-
+   Besonderheiten (kein Seitwaerts-Scrollen, Buttons umbrechen). */
+@media (max-width: 760px) {
+  #points-table { min-width: 0; table-layout: auto; }
+  /* height: 40px ist die Desktop-Zeilenhöhe; als Block-Karte würde sie die
+     Felder überlappen lassen. */
+  #points-table tbody tr { height: auto; }
+  #points-table td { white-space: normal; overflow: visible; text-overflow: clip; }
+  #points .panel-actions { flex-wrap: wrap; gap: 6px; }
+}
+.panel-sub { margin: 6px 0 0; color: var(--text-2); font-size: var(--fs-sm); max-width: 62ch; }
+.panel-actions { display: flex; align-items: center; gap: 10px; }
+.rail-link { display: inline-block; margin-top: 6px; font-size: var(--fs-xs); color: var(--accent); text-decoration: none; }
+.rail-link:hover { text-decoration: underline; }
+.points-empty { padding: 28px; text-align: center; color: var(--text-3); }
+.fallback-mark { color: var(--text-3); margin-left: 4px; cursor: help; }
+.chip-own { display: inline-block; margin-left: 6px; padding: 1px 6px; border-radius: 999px;
+  border: 1px solid var(--line-2, var(--line)); font-size: var(--fs-xs); color: var(--accent); }
+.conf { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: var(--fs-xs);
+  border: 1px solid var(--line-2, var(--line)); white-space: nowrap; }
+.conf-high { color: var(--data-a); border-color: color-mix(in srgb, var(--data-a) 45%, transparent); }
+.conf-medium { color: var(--data-c); border-color: color-mix(in srgb, var(--data-c) 45%, transparent); }
+.conf-low { color: var(--data-b); border-color: color-mix(in srgb, var(--data-b) 45%, transparent); }
+.conf-none { color: var(--text-3); }
+.own-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: start; }
+@media (max-width: 900px) { .own-grid { grid-template-columns: 1fr; } }
+.own-form { display: grid; gap: 10px; }
+.own-form label { display: grid; gap: 4px; font-size: var(--fs-sm); color: var(--text-2); }
+.own-form input, .own-form textarea { font: inherit; padding: 8px 10px; border-radius: 8px;
+  border: 1px solid var(--line-2, var(--line)); background: var(--surface-2, transparent); color: var(--text-1); }
+.own-form textarea { font-family: var(--font-mono, monospace); font-size: var(--fs-xs); resize: vertical; }
+.own-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.own-list { display: grid; gap: 10px; }
+.own-item { border: 1px solid var(--line-2, var(--line)); border-radius: 10px; padding: 10px 12px; }
+.own-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.own-models { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 4px; font-size: var(--fs-sm); }
+.own-models li { display: flex; justify-content: space-between; gap: 12px; color: var(--text-2); }
 </style>
   <link rel="canonical" href="https://vibeplan.cc/">
 <link rel="alternate" hreflang="en" href="https://vibeplan.cc/?lang=en">
@@ -1435,7 +1527,7 @@ body.fbk-open { overflow: hidden; }
         "publisher": { "@type": "Organization", "name": "vibeplan.cc", "url": "https://vibeplan.cc/", "logo": "https://vibeplan.cc/og-image.png" },
         "keywords": ["AI coding plan comparison", "coding plan comparison", "tokens per dollar", "LLM subscription pricing", "coding agent quotas"],
         "isAccessibleForFree": true,
-        "dateModified": "2026-10-07",
+        "dateModified": "2026-11-19",
         "distribution": [{
           "@type": "DataDownload",
           "encodingFormat": "application/json",
@@ -1496,6 +1588,7 @@ body.fbk-open { overflow: hidden; }
   <nav class="tabs" id="tabs" role="tablist">
     <button class="tab active" type="button" role="tab" data-view="overview"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span data-i18n="tab.overview">Overview</span></button>
     <button class="tab" type="button" role="tab" data-view="plans"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span data-i18n="tab.plans">Plans</span></button>
+    <button class="tab" type="button" role="tab" data-view="points"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15h3M13 11h3M19 7h2"/></svg><span data-i18n="tab.points">Points</span></button>
     <button class="tab" type="button" role="tab" data-view="calc"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h2M16 12h0M8 16h2M12 16h2"/></svg><span data-i18n="tab.calc">Calculator</span></button>
     <button class="tab" type="button" role="tab" data-view="method"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 5a2 2 0 0 1 2-2h12v18H6a2 2 0 0 1-2-2z"/><path d="M8 3v18"/></svg><span data-i18n="tab.method">Methodology</span></button>
     <button class="tab" type="button" role="tab" data-view="changelog"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 8v4l3 2"/><circle cx="12" cy="12" r="9"/></svg><span data-i18n="tab.changelog">Changelog</span></button>
@@ -1551,7 +1644,7 @@ body.fbk-open { overflow: hidden; }
             <output id="budget-value" class="num">$300</output>
           </div>
           <div class="ai-filter" id="ai-filter">
-            <label data-i18n="plans.aiScore">Min AI score</label>
+            <label id="ai-filter-label" data-i18n="plans.aiScore">Min AI score</label>
             <input type="range" id="ai-slider" min="0" max="70" step="1" value="0" data-i18n-aria="plans.aiAria">
             <output id="ai-value" class="num">0</output>
           </div>
@@ -1582,6 +1675,17 @@ body.fbk-open { overflow: hidden; }
           </div>
           <span class="toolbar-count" id="plans-count" role="status"></span>
         </div>
+      </details>
+      <details class="rail-block" id="rail-board">
+        <summary class="rail-title" data-i18n="rail.board">Score board</summary>
+        <label class="rail-row">
+          <span data-i18n="rail.board.choose">Leaderboard</span>
+          <select id="dash-board"></select>
+        </label>
+        <p class="rail-stat"><span data-i18n="rail.points">Points</span><b id="board-meta"></b></p>
+        <a id="board-source" class="rail-link" target="_blank" rel="noopener" hidden></a>
+        <label class="rail-check"><input type="checkbox" id="allconf-toggle"><span data-i18n="rail.allconf">All configurations</span></label>
+        <label class="rail-check"><input type="checkbox" id="metered-toggle"><span data-i18n="rail.metered">API list prices</span></label>
       </details>
       <details class="rail-block">
         <summary class="rail-title" data-i18n="rail.axes">Axes</summary>
@@ -1640,12 +1744,14 @@ body.fbk-open { overflow: hidden; }
             <button class="btn btn-sm" id="dash-zoom-in" type="button" aria-label="Zoom in" data-i18n-aria="dash.zoomIn" title="Zoom in" data-i18n-title="dash.zoomIn">+</button>
           </div>
           <button class="btn btn-sm" id="dash-reset-btn" type="button" data-i18n="dash.resetZoom" hidden>Reset zoom</button>
+          <button class="btn btn-sm" id="dash-png" type="button" data-i18n="points.png">Download PNG</button>
         </div>
       </div>
       <div class="chart-legend" id="dash-legend">
         <span class="lg" data-legend="noTraining"><span class="dot-swatch" style="background:var(--data-a)"></span><span data-i18n="dash.legend.noTraining">no training on your data</span><b class="lg-n" data-count="noTraining"></b></span>
         <span class="lg" data-legend="trains"><span class="dot-swatch" style="background:var(--data-b)"></span><span data-i18n="dash.legend.trains">trains on your data</span><b class="lg-n" data-count="trains"></b></span>
         <span class="lg" data-legend="unknown"><span class="dot-swatch" style="background:var(--data-c)"></span><span data-i18n="dash.legend.unknown">privacy unknown</span><b class="lg-n" data-count="unknown"></b></span>
+        <span class="lg" data-legend="metered"><span class="dot-swatch" style="background:transparent;border:1.5px solid var(--text-3)"></span><span data-i18n="dash.legend.metered">API list price</span></span>
         <span class="lg" data-legend="frontier"><span class="dot-swatch dot-ring"></span><span data-i18n="dash.legend.frontier">Pareto point</span><b class="lg-n" data-count="frontier"></b></span>
         <span class="lg" data-legend="pareto"><span class="legend-shape"></span><span data-i18n="dash.legend.pareto">Pareto frontier</span></span>
         <span class="lg" data-legend="target"><span class="legend-box"></span><span data-i18n="dash.legend.green">Target zone</span></span>
@@ -1690,6 +1796,7 @@ body.fbk-open { overflow: hidden; }
     </div>
     <!-- Sortier-Leiste: IMMER sichtbar (Mobile + Desktop) -->
     <div class="filters-host" id="filters-host"></div>
+    <div class="filters-host" id="board-host-plans"></div>
     <div class="sort-bar" id="sort-bar">
       <details class="pop" id="sort-pop">
         <summary class="btn">
@@ -1772,6 +1879,73 @@ body.fbk-open { overflow: hidden; }
   </section>
 
   </div><!-- /view-plans -->
+
+  <!-- ===== VIEW: PUNKTE (Plan × Modell mit Realpreis) ===== -->
+  <div class="view" id="view-points">
+  <section class="panel" id="points">
+    <div class="panel-head">
+      <div>
+        <h2 data-i18n="points.h2">Every plan × model at its real price</h2>
+        <p class="panel-sub" data-i18n="points.sub">What one million tokens cost when the subscription is spread over the quota it actually allows, next to the selected leaderboard.</p>
+      </div>
+      <div class="panel-actions">
+        <span class="toolbar-count" id="points-count" role="status"></span>
+        <button class="btn btn-sm" id="points-export" type="button" data-i18n="points.export">Download CSV</button>
+        <button class="btn btn-sm" id="points-png" type="button" data-i18n="points.png" title="Chart dieser Tafel als PNG (beste Konfiguration je Modell)">Download PNG</button>
+      </div>
+    </div>
+    <div class="filters-host" id="filters-host-points"></div>
+    <div class="filters-host" id="board-host-points"></div>
+    <div class="table-wrap">
+      <table id="points-table" class="sortable-table">
+        <caption class="sr-only" data-i18n="points.h2">Every plan × model at its real price</caption>
+        <thead>
+          <tr>
+            <th scope="col">#</th>
+            <th scope="col" data-psort="model" data-i18n="points.th.model">Model</th>
+            <th scope="col" data-psort="plan" data-i18n="points.th.plan">Plan · provider</th>
+            <th scope="col" data-psort="real" aria-sort="ascending" data-i18n="points.th.real">Real price / MTok</th>
+            <th scope="col" data-psort="price" data-i18n="points.th.price">Fee / mo</th>
+            <th scope="col" data-psort="tokens" data-i18n="points.th.tokens">Tokens / mo</th>
+            <th scope="col" data-psort="score"><span data-board-label>Score</span></th>
+            <th scope="col" data-psort="conf" data-i18n="points.th.conf" data-i18n-title="points.th.conf.tip">Quota confidence</th>
+          </tr>
+        </thead>
+        <tbody id="points-tbody">
+          <tr class="skel-row"><td colspan="8"><div class="skel"></div><div class="skel"></div></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="more-row"><button class="btn" id="points-more" type="button" hidden></button></div>
+  </section>
+
+  <section class="panel" id="own-panel" aria-labelledby="own-title">
+    <div class="panel-head">
+      <div>
+        <h2 id="own-title" data-i18n="own.title">My providers</h2>
+        <p class="panel-sub" data-i18n="own.intro">Relay stations and resellers you use yourself. Kept in this browser, never uploaded.</p>
+      </div>
+      <div class="panel-actions"><span class="toolbar-count" id="own-count">0</span></div>
+    </div>
+    <div class="own-grid">
+      <div id="own-list" class="own-list"></div>
+      <form id="own-form" class="own-form">
+        <label for="own-name"><span data-i18n="own.name">Provider</span>
+          <input id="own-name" name="name" autocomplete="off" required></label>
+        <label for="own-models"><span data-i18n="own.models">Model, price per million tokens</span>
+          <textarea id="own-models" name="models" rows="4" spellcheck="false" required></textarea></label>
+        <div class="own-actions">
+          <button class="btn" type="submit" data-i18n="own.save">Add</button>
+          <button class="btn btn-sm" type="button" id="own-import" data-i18n="own.import">Import JSON</button>
+          <input type="file" id="own-import-file" accept="application/json" hidden>
+          <button class="btn btn-sm" type="button" id="own-export" data-i18n="own.export">Export JSON</button>
+          <button class="btn btn-sm" type="button" id="own-prompt" data-i18n="own.prompt">Copy AI prompt</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  </div><!-- /view-points -->
 
   <!-- ===== VIEW: RECHNER ===== -->
   <div class="view" id="view-calc">
@@ -1874,6 +2048,16 @@ body.fbk-open { overflow: hidden; }
         <div class="step-num">7</div>
         <h3 data-i18n="method.s7.t">Listed prices, plus fees where a vendor adds them</h3>
         <p data-i18n="method.s7.p">We show the price each vendor lists. Command Code adds a card processing fee to every plan and does not publish the rate, it appears at checkout, so those prices carry a “+ fee” mark. Where a vendor publishes a complete price, we show it unchanged.</p>
+      </div>
+      <div class="method-card">
+        <div class="step-num">8</div>
+        <h3 data-i18n="method.s8.t">Sixteen leaderboards, one at a time</h3>
+        <p data-i18n="method.s8.p">Capability comes from independent boards: Artificial Analysis (Intelligence Index plus eleven component evals), OpenDesign Arena, DeepSWE, the official Terminal-Bench board and LLM Stats. Every board keeps its own snapshot date and source, scores are never mixed across boards, and each point is the model's best published configuration. Pick the board in the rail; a model the board does not test simply has no point.</p>
+      </div>
+      <div class="method-card">
+        <div class="step-num">9</div>
+        <h3 data-i18n="method.s9.t">Real price per million tokens</h3>
+        <p data-i18n="method.s9.p">Divide the fee by the tokens the plan allows in a month and you get what one million tokens really costs. We compute it for every plan × model row and label how solid the quota behind it is: high for an official quota table, medium for an official ratio on a strong anchor, low for a single report or a derived figure.</p>
       </div>
       </div>
     </details>
@@ -2041,7 +2225,7 @@ body.fbk-open { overflow: hidden; }
 <button id="back-top" type="button" hidden aria-label="Back to top">↑</button>
 
 <script src="../vendor/d3-zoom.min.js"></script>
-<script src="../app.js?v=7ae7bd8"></script>
+<script src="../app.js?v=2fe24ad"></script>
 <script>
 /* =========================================================================
    Design layer: motion + interaction. Scroll progress, staggered reveal,
