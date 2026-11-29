@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-11-29T17:20:45.430Z",
+  "generatedAt": "2026-11-29T17:34:45.623Z",
   "targetMonthlyPrice": 1,
   "methodology": {
     "basis": "Official raw data + provider credit formulas + workload patterns. '60 for 10' is only the sticker value; comparability comes from base credits (token prices) + cache model + pattern.",
@@ -96428,7 +96428,7 @@
   ],
   "aiScores": {
     "source": "LLM Stats (zeroeval.com)",
-    "fetchedAt": "2026-11-29T17:20:45.171Z",
+    "fetchedAt": "2026-11-29T17:34:45.356Z",
     "count": 478,
     "scores": {
       "claude-fable-5-2": {
@@ -112316,6 +112316,12 @@
     "entries": [
       {
         "date": "2026-11-29",
+        "commit": "359a2c5",
+        "text": "Cut the chart description, keep only what the chart cannot say",
+        "textEn": "Cut the chart description, keep only what the chart cannot say"
+      },
+      {
+        "date": "2026-11-29",
         "commit": "666d2bd",
         "text": "Pareto chart shows only the page's own points",
         "textEn": "Pareto chart shows only the page's own points"
@@ -112907,12 +112913,6 @@
         "commit": "fe6b4b1",
         "text": "Kein Auto-Scroll zum Detail-Panel beim Laden",
         "textEn": "Kein Auto-Scroll zum Detail-Panel beim Laden"
-      },
-      {
-        "date": "2026-09-13",
-        "commit": "09e2dc1",
-        "text": "Tab-Leiste nur horizontal scrollen, Seite bleibt oben",
-        "textEn": "Tab-Leiste nur horizontal scrollen, Seite bleibt oben"
       }
     ]
   },
