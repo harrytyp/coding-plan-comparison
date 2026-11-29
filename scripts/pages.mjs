@@ -59,7 +59,7 @@ const board = (d.scoreBoards ?? []).find((b) => b.id === "aa-intelligence") ?? (
 const allPoints = board ? collectPoints(d, board) : [];
 const familyOfModel = new Map();
 for (const pl of plans) {
-  for (const r of pl.modelRows ?? []) familyOfModel.set(slugify(r.model), String(r.family || r.model).toLowerCase());
+  for (const r of pl.modelRows ?? []) familyOfModel.set(slugify(r.model), slug(r.family || r.model));
 }
 const chartFor = (points, aria, highlight) => (board ? renderPageChart(points, board, { aria, highlight }) : "");
 
@@ -226,10 +226,10 @@ ${histSection}
 const modelIndex = new Map();
 for (const m of measured) {
   for (const r of m.rows) {
-    const fam = String(r.family || r.model || "").toLowerCase();
-    if (!fam) continue;
-    if (!modelIndex.has(fam)) modelIndex.set(fam, []);
-    modelIndex.get(fam).push({ m, r });
+    const ms = slug(r.family || r.model || "");
+    if (!ms) continue;
+    if (!modelIndex.has(ms)) modelIndex.set(ms, []);
+    modelIndex.get(ms).push({ m, r });
   }
 }
 const labelFor = (entries) => {
@@ -239,9 +239,16 @@ const labelFor = (entries) => {
 };
 const modelDirs = [];
 const modelList = [];
-for (const [fam, entries] of modelIndex) {
+for (const [ms, alle] of modelIndex) {
+  // Dasselbe Modell steht in einem Plan teils unter zwei Schreibweisen: eine Zeile pro Plan,
+  // und zwar die mit dem meisten Headroom.
+  const byPlan = new Map();
+  for (const e of alle) {
+    const prev = byPlan.get(e.m.p.id);
+    if (!prev || (e.r.requestsPerMonth ?? 0) > (prev.r.requestsPerMonth ?? 0)) byPlan.set(e.m.p.id, e);
+  }
+  const entries = [...byPlan.values()];
   if (entries.length < 2) continue; // Einzelfaelle bekommen keine eigene Seite
-  const ms = slug(fam);
   const label = labelFor(entries);
   const url = `${SITE}/models/${ms}/`;
   // Sortiert nach Headroom, nicht nach Kosten: der Preis pro Request ist bei den meisten
@@ -268,8 +275,8 @@ for (const [fam, entries] of modelIndex) {
   for (const m of measured) {
     if (!planIds.has(m.p.id)) continue;
     for (const r of m.rows) {
-      const other = String(r.family || r.model || "").toLowerCase();
-      if (!other || other === fam) continue;
+      const other = slug(r.family || r.model || "");
+      if (!other || other === ms) continue;
       if ((modelIndex.get(other)?.length ?? 0) < 2) continue;
       share.set(other, (share.get(other) ?? 0) + 1);
     }
@@ -289,7 +296,7 @@ for (const [fam, entries] of modelIndex) {
   <span><b>${num(best.r.requestsPerMonth)}</b>requests per month, best</span>
   <span><b>${esc(today)}</b>snapshot</span>
 </div>
-${chartFor(allPoints.filter((pt) => familyOfModel.get(pt.slug) === fam), `Price against score for ${label}`)}
+${chartFor(allPoints.filter((pt) => familyOfModel.get(pt.slug) === ms), `Price against score for ${label}`)}
 <h2>Plans with this model</h2>
 <table>
   <thead><tr><th>Plan</th><th>Provider</th><th class="num">Price / month</th><th class="num">Per request</th><th class="num">Tokens / month</th><th class="num">Requests / month</th></tr></thead>
