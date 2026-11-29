@@ -31,6 +31,7 @@ const I18N = {
     "rail.board.choose": "Leaderboard",
     "rail.allconf": "All configurations",
     "rail.metered": "API list prices",
+    "rail.moat": "MOAT member prices (Command Code)",
     "points.h2": "Every plan × model at its real price",
     "points.sub": "What one million tokens cost when the subscription is spread over the quota it actually allows, next to the selected leaderboard.",
     "points.th.model": "Model",
@@ -423,6 +424,7 @@ const I18N = {
     "rail.board.choose": "Leaderboard",
     "rail.allconf": "Alle Konfigurationen",
     "rail.metered": "API-Listepreise",
+    "rail.moat": "MOAT-Mitgliedspreise (Command Code)",
     "points.h2": "Jede Plan-Modell-Zeile zum realen Preis",
     "points.sub": "Was eine Million Tokens kostet, wenn man das Abo auf die tatsächlich nutzbare Quote umlegt, neben dem gewählten Leaderboard.",
     "points.th.model": "Modell",
@@ -1271,6 +1273,7 @@ let plansSort = { key: "tokens", dir: "desc" }; // Standard: meisten Tokens/$ zu
 let scoreBoardId = null;   // null = Default-Board aus data.scoreBoards
 let allConfigs = false;    // alle Konfigurationen eines Modells statt nur der besten
 let showMetered = false;   // API-Listepreise (Pay-per-Token) als eigene Punkte zeigen
+let showMoat = false;      // Command Code MOAT: rabattierte Mitgliedspreise als eigene Punkte
 let ownProviders = [];     // eigene Anbieter (localStorage), mischen sich als metered Punkte ein
 let pointsSort = { key: "real", dir: "asc" };
 let pointsLimit = 50;
@@ -1647,15 +1650,19 @@ function buildCombos() {
 // API-Listepreise als Pseudo-Plaene: kein Monatspreis, Rate direkt aus dem Tokenpreis.
 // Sie erscheinen als hohle Punkte und nur, wenn der Schalter sie einblendet.
 function meteredCombos() {
-  if (!showMetered) return [];
+  if (!showMetered && !showMoat) return [];
   const board = currentBoard();
-  return (data?.metered ?? []).map((m) => {
+  return (data?.metered ?? []).filter((m) => (m.channel === "moat" ? showMoat : showMetered)).map((m) => {
     const score = board ? scoreOnBoard(m.model, null, board.id) : null;
     const tokensPerUsd = 1e6 / m.usdPerMtok;
     return {
       planId: `api-${scoreSlug(m.provider)}`,
-      planName: String(m.provider).replace(/\s*\(token API\)$/, ""),
-      provider: m.provider,
+      // planName traegt bei MOAT den Zusatz, damit die Herkunft in der Zeile steht:
+      // "Command Code MOAT" ist ein anderer Preis als der Listenpreis von Command Code.
+      planName: m.channel === "moat"
+        ? `Command Code MOAT${m.discount ? ` · ${m.discount}` : ""}`
+        : String(m.provider).replace(/\s*\(token API\)$/, ""),
+      provider: m.channel === "moat" ? "command-code" : m.provider,
       planLink: null,
       price: 0,
       priceDisplay: null,
@@ -3275,6 +3282,7 @@ function initBoardSelect() {
   if (stored && boardList().some((b) => b.id === stored)) scoreBoardId = stored;
   allConfigs = localStorage.getItem("cpc-allconf") === "1";
   showMetered = localStorage.getItem("cpc-metered") === "1";
+  showMoat = localStorage.getItem("cpc-moat") === "1";
   const sel = $("#dash-board");
   if (sel && !sel.dataset.bound) {
     sel.dataset.bound = "1";
@@ -3304,6 +3312,16 @@ function initBoardSelect() {
     metered.addEventListener("change", () => {
       showMetered = metered.checked;
       localStorage.setItem("cpc-metered", showMetered ? "1" : "0");
+      rerender();
+    });
+  }
+  const moat = $("#moat-toggle");
+  if (moat && !moat.dataset.bound) {
+    moat.dataset.bound = "1";
+    moat.checked = showMoat;
+    moat.addEventListener("change", () => {
+      showMoat = moat.checked;
+      localStorage.setItem("cpc-moat", showMoat ? "1" : "0");
       rerender();
     });
   }

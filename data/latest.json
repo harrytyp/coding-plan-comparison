@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-11-29T08:24:18.076Z",
+  "generatedAt": "2026-11-29T08:35:24.938Z",
   "targetMonthlyPrice": 1,
   "methodology": {
     "basis": "Official raw data + provider credit formulas + workload patterns. '60 for 10' is only the sticker value; comparability comes from base credits (token prices) + cache model + pattern.",
@@ -96428,7 +96428,7 @@
   ],
   "aiScores": {
     "source": "LLM Stats (zeroeval.com)",
-    "fetchedAt": "2026-11-29T08:24:17.776Z",
+    "fetchedAt": "2026-11-29T08:35:24.223Z",
     "count": 478,
     "scores": {
       "claude-fable-5-2": {
@@ -108609,6 +108609,25 @@
       "sourceId": "cc-pricing"
     },
     {
+      "channel": "moat",
+      "provider": "Command Code MOAT",
+      "model": "DeepSeek V4.1 Flash (latest)  (off-peak)",
+      "usdPerMtok": 0.00288215,
+      "listPrice": {
+        "input": 0.06,
+        "cachedRead": 0.0012,
+        "output": 0.24,
+        "currency": "USD"
+      },
+      "pattern": {
+        "input": 800,
+        "cachedRead": 50000,
+        "output": 162
+      },
+      "sourceId": "command-code-moat",
+      "discount": "60% off"
+    },
+    {
       "channel": "api",
       "provider": "OpenCode (token API)",
       "model": "Muse Spark 1.2 Contributor",
@@ -108697,6 +108716,25 @@
         "output": 162
       },
       "sourceId": "cc-pricing"
+    },
+    {
+      "channel": "moat",
+      "provider": "Command Code MOAT",
+      "model": "DeepSeek V4.1 Flash (latest)  (peak, 01–04 & 06–10 UTC, Mon–Fri)",
+      "usdPerMtok": 0.00576429,
+      "listPrice": {
+        "input": 0.12,
+        "cachedRead": 0.0024,
+        "output": 0.48,
+        "currency": "USD"
+      },
+      "pattern": {
+        "input": 800,
+        "cachedRead": 50000,
+        "output": 162
+      },
+      "sourceId": "command-code-moat",
+      "discount": "60% off"
     },
     {
       "channel": "api",
@@ -108823,6 +108861,25 @@
         "output": 162
       },
       "sourceId": "ocgo-pricing"
+    },
+    {
+      "channel": "moat",
+      "provider": "Command Code MOAT",
+      "model": "GLM-5.3 Flash",
+      "usdPerMtok": 0.01001334,
+      "listPrice": {
+        "input": 0.045,
+        "cachedRead": 0.009,
+        "output": 0.15,
+        "currency": "USD"
+      },
+      "pattern": {
+        "input": 800,
+        "cachedRead": 50000,
+        "output": 162
+      },
+      "sourceId": "command-code-moat",
+      "discount": "70% off"
     },
     {
       "channel": "api",
@@ -109329,6 +109386,25 @@
       "sourceId": "cc-pricing"
     },
     {
+      "channel": "moat",
+      "provider": "Command Code MOAT",
+      "model": "Ling 3.1 Flash 1019",
+      "usdPerMtok": 0.0265751,
+      "listPrice": {
+        "input": 0.12,
+        "cachedRead": 0.024,
+        "output": 0.36,
+        "currency": "USD"
+      },
+      "pattern": {
+        "input": 800,
+        "cachedRead": 50000,
+        "output": 162
+      },
+      "sourceId": "command-code-moat",
+      "discount": "60% off"
+    },
+    {
       "channel": "api",
       "provider": "GitHub Copilot (token API)",
       "model": "MAI-Code-1.1-Flash",
@@ -109417,6 +109493,25 @@
         "output": 162
       },
       "sourceId": "copilot-models"
+    },
+    {
+      "channel": "moat",
+      "provider": "Command Code MOAT",
+      "model": "Ling 3.1 Flash",
+      "usdPerMtok": 0.03321887,
+      "listPrice": {
+        "input": 0.15,
+        "cachedRead": 0.03,
+        "output": 0.45,
+        "currency": "USD"
+      },
+      "pattern": {
+        "input": 800,
+        "cachedRead": 50000,
+        "output": 162
+      },
+      "sourceId": "command-code-moat",
+      "discount": "50% off"
     },
     {
       "channel": "api",
@@ -109671,6 +109766,25 @@
       "sourceId": "cc-pricing"
     },
     {
+      "channel": "moat",
+      "provider": "Command Code MOAT",
+      "model": "GLM-5.3 FlashX",
+      "usdPerMtok": 0.05001962,
+      "listPrice": {
+        "input": 0.222,
+        "cachedRead": 0.045,
+        "output": 0.75,
+        "currency": "USD"
+      },
+      "pattern": {
+        "input": 800,
+        "cachedRead": 50000,
+        "output": 162
+      },
+      "sourceId": "command-code-moat",
+      "discount": "40% off"
+    },
+    {
       "channel": "api",
       "provider": "OpenCode (token API)",
       "model": "Qwen3.7 Plus",
@@ -109905,6 +110019,44 @@
       "sourceId": "cc-pricing"
     },
     {
+      "channel": "moat",
+      "provider": "Command Code MOAT",
+      "model": "MiniMax M3  (Long context)",
+      "usdPerMtok": 0.06739139,
+      "listPrice": {
+        "input": 0.3,
+        "cachedRead": 0.06,
+        "output": 1.2,
+        "currency": "USD"
+      },
+      "pattern": {
+        "input": 800,
+        "cachedRead": 50000,
+        "output": 162
+      },
+      "sourceId": "command-code-moat",
+      "discount": "50% off"
+    },
+    {
+      "channel": "moat",
+      "provider": "Command Code MOAT",
+      "model": "MiniMax M3  (Standard)",
+      "usdPerMtok": 0.06739139,
+      "listPrice": {
+        "input": 0.3,
+        "cachedRead": 0.06,
+        "output": 1.2,
+        "currency": "USD"
+      },
+      "pattern": {
+        "input": 800,
+        "cachedRead": 50000,
+        "output": 162
+      },
+      "sourceId": "command-code-moat",
+      "discount": "50% off"
+    },
+    {
       "channel": "api",
       "provider": "Command Code (token API)",
       "model": "Step 5 Preview",
@@ -110119,6 +110271,25 @@
         "output": 162
       },
       "sourceId": "copilot-models"
+    },
+    {
+      "channel": "moat",
+      "provider": "Command Code MOAT",
+      "model": "GLM-5.3",
+      "usdPerMtok": 0.10186963,
+      "listPrice": {
+        "input": 0.49,
+        "cachedRead": 0.091,
+        "output": 1.54,
+        "currency": "USD"
+      },
+      "pattern": {
+        "input": 800,
+        "cachedRead": 50000,
+        "output": 162
+      },
+      "sourceId": "command-code-moat",
+      "discount": "65% off"
     },
     {
       "channel": "api",
@@ -110679,6 +110850,25 @@
       "sourceId": "ollama-pricing"
     },
     {
+      "channel": "moat",
+      "provider": "Command Code MOAT",
+      "model": "Kimi K3.1 Pro",
+      "usdPerMtok": 0.18158628,
+      "listPrice": {
+        "input": 1.4,
+        "cachedRead": 0.14,
+        "output": 7,
+        "currency": "USD"
+      },
+      "pattern": {
+        "input": 800,
+        "cachedRead": 50000,
+        "output": 162
+      },
+      "sourceId": "command-code-moat",
+      "discount": "30% off"
+    },
+    {
       "channel": "api",
       "provider": "Command Code (token API)",
       "model": "Kimi K2.6",
@@ -110857,6 +111047,25 @@
         "output": 162
       },
       "sourceId": "cc-pricing"
+    },
+    {
+      "channel": "moat",
+      "provider": "Command Code MOAT",
+      "model": "Kimi K3",
+      "usdPerMtok": 0.23346807,
+      "listPrice": {
+        "input": 1.8,
+        "cachedRead": 0.18,
+        "output": 9,
+        "currency": "USD"
+      },
+      "pattern": {
+        "input": 800,
+        "cachedRead": 50000,
+        "output": 162
+      },
+      "sourceId": "command-code-moat",
+      "discount": "40% off"
     },
     {
       "channel": "api",
@@ -112107,6 +112316,12 @@
     "entries": [
       {
         "date": "2026-11-29",
+        "commit": "a65fe63",
+        "text": "Show MOAT member prices as their own channel with a toggle",
+        "textEn": "Show MOAT member prices as their own channel with a toggle"
+      },
+      {
+        "date": "2026-11-29",
         "commit": "77d4a20",
         "text": "Command Code MOAT with its discounted model prices, rebuilt on the current data",
         "textEn": "Command Code MOAT with its discounted model prices, rebuilt on the current data"
@@ -112698,12 +112913,6 @@
         "commit": "72c35a9",
         "text": "Dark contrast, mobile control collapse, touch targets",
         "textEn": "Dark contrast, mobile control collapse, touch targets"
-      },
-      {
-        "date": "2026-09-13",
-        "commit": "286613a",
-        "text": "Rebuild the UI as a designed dashboard",
-        "textEn": "Rebuild the UI as a designed dashboard"
       }
     ]
   },
