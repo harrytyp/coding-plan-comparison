@@ -601,6 +601,8 @@ input[type="range"] { width: 100%; min-height: 28px; margin: 0; accent-color: va
   font-size: var(--fs-md); color: var(--text); contain: inline-size;
 }
 .sl-item:hover { background: var(--surface-2); }
+/* Platzhalter in Zeilenhöhe der später gefüllten Liste (gleiche Grid-Zelle). */
+.sl-ghost { min-height: 44px; border-radius: var(--radius); background: var(--surface-2); opacity: .45; }
 .sl-rank {
   flex: 0 0 24px; height: 24px; display: grid; place-items: center; border-radius: 6px;
   font-size: var(--fs-xs); font-weight: 600; font-variant-numeric: tabular-nums;
@@ -658,6 +660,12 @@ input[type="range"] { width: 100%; min-height: 28px; margin: 0; accent-color: va
 .sortable-table thead th:hover .sort-ind { opacity: 1; }
 .sortable-table thead th[aria-sort] .sort-ind, .sortable-table thead th.sorted .sort-ind { color: var(--accent); opacity: 1; }
 .sortable-table tbody td { padding: 10px 14px; border-bottom: 1px solid var(--line-soft); vertical-align: middle; line-height: 1.4; }
+/* Ladehinweis schwebt über dem Inhalt: sein Entfernen verschiebt nichts (CLS). */
+#loading-note {
+  position: fixed; top: 18vh; left: 50%; transform: translateX(-50%); z-index: 40;
+  max-width: 90vw; background: var(--surface); border: 1px solid var(--line);
+  border-radius: 999px; box-shadow: 0 10px 30px rgba(0, 0, 0, .18);
+}
 .sortable-table tbody tr:last-child td { border-bottom: 0; }
 .sortable-table tbody tr.row-main { cursor: pointer; transition: background-color .12s var(--ease); }
 .sortable-table tbody tr.row-main:hover { background: var(--row-hover); }
@@ -1612,7 +1620,11 @@ main > .page-title {
         <h2 class="sl-title" data-i18n="dash.shortlist">Strongest plans in this view</h2>
       </div>
     </div>
-    <div id="sl-list" class="sl-list"></div>
+    <div id="sl-list" class="sl-list">
+      <!-- Platzhalter in der Höhe der späteren 5 Zeilen: verhindert CLS, wenn die
+           Daten erst nach dem ersten Paint ankommen. renderShortlist ersetzt sie. -->
+      <div class="sl-ghost" aria-hidden="true"></div><div class="sl-ghost" aria-hidden="true"></div><div class="sl-ghost" aria-hidden="true"></div><div class="sl-ghost" aria-hidden="true"></div><div class="sl-ghost" aria-hidden="true"></div>
+    </div>
   </section>
 
   </div><!-- /view-overview -->

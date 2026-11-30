@@ -2032,6 +2032,47 @@ function renderReferencePlans() {
   }
 }
 
+// 100 Zeilen am Stück zu setzen kostet einen ~300 ms langen Task (4x CPU-Drossel):
+// Parsen, Style und Layout laufen in einem Block. In Blöcken einfügen und
+// dazwischen einen Frame abgeben, damit der Browser malen kann.
+// Ein neuer Render bricht den laufenden ab (Token), sonst mischen sich Zeilen.
+function fillTableRows(tbody, rowsHtml, { chunk = 25 } = {}) {
+  const token = (tbody.__renderToken = (tbody.__renderToken || 0) + 1);
+  tbody.replaceChildren();
+  if (!rowsHtml.length) return Promise.resolve();
+  tbody.insertAdjacentHTML("beforeend", rowsHtml.slice(0, chunk).join(""));
+  if (rowsHtml.length <= chunk) return Promise.resolve();
+  // scheduler.yield() gibt den Hauptthread an den Browser zurück (Paint/Input);
+  // setTimeout(0) als Fallback. Kein rAF: in Hintergrund-Tabs feuert es nicht,
+  // dann bliebe die Tabelle halb gefüllt.
+  const yieldToBrowser = () => (globalThis.scheduler?.yield
+    ? scheduler.yield()
+    : new Promise((r) => setTimeout(r, 0)));
+  return (async () => {
+    for (let i = chunk; i < rowsHtml.length; i += chunk) {
+      await yieldToBrowser();
+      if (token !== tbody.__renderToken) return;
+      tbody.insertAdjacentHTML("beforeend", rowsHtml.slice(i, i + chunk).join(""));
+    }
+  })();
+}
+
+// Zeilen-Klick (Detail auf/zu) einmal am tbody delegieren statt 100 Listener.
+function bindRowToggle(tbody) {
+  if (tbody.dataset.toggleBound) return;
+  tbody.dataset.toggleBound = "1";
+  tbody.addEventListener("click", (e) => {
+    const tr = e.target.closest("tr.row-main");
+    if (!tr) return;
+    const key = tr.dataset.key;
+    const detail = tbody.querySelector(`tr.row-detail[data-detail="${CSS.escape(key)}"]`);
+    const nowOpen = !plansOpen.has(key);
+    if (nowOpen) plansOpen.add(key); else plansOpen.delete(key);
+    tr.classList.toggle("open", nowOpen);
+    if (detail) detail.hidden = !nowOpen;
+  });
+}
+
 function renderPlans() {
   resetNoteMarks(); // "i" erscheint nur beim ersten Vorkommen eines Plans
   const tbody = $("#plans-tbody");
@@ -2090,7 +2131,7 @@ function renderPlans() {
     return;
   }
 
-  tbody.innerHTML = shown.map((c, i) => {
+  const rowsHtml = shown.map((c, i) => {
     const cells = visibleColumns.map((col) => {
       const html = renderCell(col, c);
       if (!RIGHT_COLS.has(col)) return html;
@@ -2105,18 +2146,9 @@ function renderPlans() {
     return `<tr class="row-main${open ? " open" : ""}" data-key="${escapeHtml(key)}">${cells}</tr>`
       + `<tr class="row-detail" data-detail="${escapeHtml(key)}"${open ? "" : " hidden"}>`
       + `<td colspan="${visibleColumns.length}">${detailGrid(c)}</td></tr>`;
-  }).join("");
-  // Auf- und Zuklappen (Zeile anklicken)
-  tbody.querySelectorAll("tr.row-main").forEach((tr) => {
-    tr.addEventListener("click", () => {
-      const key = tr.dataset.key;
-      const detail = tbody.querySelector(`tr.row-detail[data-detail="${CSS.escape(key)}"]`);
-      const nowOpen = !plansOpen.has(key);
-      if (nowOpen) plansOpen.add(key); else plansOpen.delete(key);
-      tr.classList.toggle("open", nowOpen);
-      if (detail) detail.hidden = !nowOpen;
-    });
   });
+  fillTableRows(tbody, rowsHtml);
+  bindRowToggle(tbody);
   const moreBtn = $("#plans-more");
   if (moreBtn) {
     const rest = combos.length - shown.length;
@@ -3530,7 +3562,7 @@ function renderPoints() {
   if (!all.length) {
     tbody.innerHTML = `<tr><td colspan="${POINTS_COLS.length}" class="points-empty">${escapeHtml(t("points.empty"))}</td></tr>`;
   } else {
-    tbody.innerHTML = shown.map(({ c, real }, i) => {
+    const rowsHtml = shown.map(({ c, real }, i) => {
       const alias = c.scoreFallback ? "~" : "";
       const score = typeof c.score === "number" ? `${alias}${fmtNum(c.score, 1)}` : "-";
       const plan = c.planLink
@@ -3550,7 +3582,8 @@ function renderPoints() {
         <td class="num" data-label="${escapeHtml(boardLabel(board))}">${score}</td>
         <td data-label="${escapeHtml(t("points.th.conf"))}">${conf}</td>
       </tr>`;
-    }).join("");
+    });
+    fillTableRows(tbody, rowsHtml);
   }
   const more = $("#points-more");
   if (more) {
