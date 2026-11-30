@@ -4,6 +4,10 @@
 # Handgeschriebene Eintraege von vorher: data/changelog-archive.yml.
 entries:
   - date: "2026-11-30"
+    commit: "17d904b"
+    text: "Reserve the chart footer height against layout shift"
+    textEn: "Reserve the chart footer height against layout shift"
+  - date: "2026-11-30"
     commit: "b165a06"
     text: "Fill table rows in chunks, reserve space for the shortlist"
     textEn: "Fill table rows in chunks, reserve space for the shortlist"
@@ -399,7 +403,3 @@ entries:
     commit: "f9d6cbc"
     text: "No-training-Kategorie wird Sammelspalte Sonstiges"
     textEn: "No-training-Kategorie wird Sammelspalte Sonstiges"
-  - date: "2026-09-14"
-    commit: "9d15af8"
-    text: "Plan-Hinweis leise statt laut"
-    textEn: "Plan-Hinweis leise statt laut"
