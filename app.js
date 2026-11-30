@@ -4160,7 +4160,10 @@ async function loadData() {
     // Kurse aus latest.json (fx-Source) → Preise in gewählter Währung rendern
     loadExchangeRates();
     renderPlans();
-    renderDashboard();
+    // Die Canvas-Messung (getBoundingClientRect) erzwingt ein volles Layout des
+    // gerade gefüllten 150-Zeilen-DOM. Im nächsten Frame kostet sie einen
+    // eigenen, kürzeren Task statt den Boot-Task um ~300 ms zu verlängern.
+    requestAnimationFrame(() => renderDashboard());
   } catch (e) {
     console.error("Coding Plan Compare: Daten konnten nicht geladen werden:", e);
     // Offline-Fallback: zuletzt gecachte Daten mit Stand-Hinweis
