@@ -1,0 +1,19 @@
+{
+  "rules": [
+    {
+      "action": "rewrite",
+      "action_parameters": {
+        "headers": {
+          "Strict-Transport-Security": { "operation": "set", "value": "max-age=31536000; includeSubDomains" },
+          "X-Content-Type-Options": { "operation": "set", "value": "nosniff" },
+          "Referrer-Policy": { "operation": "set", "value": "strict-origin-when-cross-origin" },
+          "Permissions-Policy": { "operation": "set", "value": "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()" },
+          "X-Frame-Options": { "operation": "set", "value": "DENY" },
+          "Cross-Origin-Opener-Policy": { "operation": "set", "value": "same-origin" }
+        }
+      },
+      "expression": "(http.host eq \"vibeplan.cc\")",
+      "description": "Security headers (HSTS, nosniff, referrer, permissions)"
+    }
+  ]
+}
