@@ -987,6 +987,14 @@ function applyI18n() {
     el.textContent = t(el.dataset.i18n);
   });
   document.documentElement.lang = lang;
+  // Eine explizit aufgerufene Sprachfassung verweist auf sich selbst, nicht auf
+  // die Standard-URL; sonst widerspricht <link rel=canonical> dem hreflang-Paar.
+  const explicitLang = new URLSearchParams(location.search).get("lang");
+  if (explicitLang === "de" || explicitLang === "en") {
+    const self = `https://vibeplan.cc/?lang=${explicitLang}`;
+    document.querySelector('link[rel="canonical"]')?.setAttribute("href", self);
+    document.querySelector('meta[property="og:url"]')?.setAttribute("content", self);
+  }
   $$(".lang-switch button").forEach((b) => b.classList.toggle("active", b.dataset.lang === lang));
   // Titel mit der Suchphrase, in beiden Sprachen (Suchmaschinen führen JS aus,
   // der statische <title> im HTML allein würde überschrieben).
@@ -1002,6 +1010,9 @@ function applyI18n() {
 function applyTheme() {
   document.documentElement.dataset.theme = theme;
   localStorage.setItem("cpc-theme", theme);
+  // Native UI (Scrollbars, Formularelemente) folgt dem Theme, nicht dem System.
+  const meta = document.querySelector('meta[name="color-scheme"]');
+  if (meta) meta.content = theme === "light" ? "light dark" : "dark light";
 }
 
 /* ---------------- Command Palette (Cmd/Ctrl+K) ---------------- */
