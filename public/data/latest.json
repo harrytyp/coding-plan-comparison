@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-11-30T21:11:29.735Z",
+  "generatedAt": "2026-11-30T21:16:45.550Z",
   "targetMonthlyPrice": 1,
   "methodology": {
     "basis": "Official raw data + provider credit formulas + workload patterns. '60 for 10' is only the sticker value; comparability comes from base credits (token prices) + cache model + pattern.",
@@ -99306,7 +99306,7 @@
   ],
   "aiScores": {
     "source": "LLM Stats (zeroeval.com)",
-    "fetchedAt": "2026-11-30T21:11:29.480Z",
+    "fetchedAt": "2026-11-30T21:16:44.985Z",
     "count": 478,
     "scores": {
       "claude-fable-5-2": {
@@ -115205,6 +115205,12 @@
     "entries": [
       {
         "date": "2026-11-30",
+        "commit": "9937623",
+        "text": "Draw the dashboard in the next frame",
+        "textEn": "Draw the dashboard in the next frame"
+      },
+      {
+        "date": "2026-11-30",
         "commit": "5b79c85",
         "text": "Self-canonical for explicit language URLs, color-scheme meta",
         "textEn": "Self-canonical for explicit language URLs, color-scheme meta"
@@ -115796,12 +115802,6 @@
         "commit": "d347ab2",
         "text": "Hinweis-Chip in Amber, Notiz als eigene Zeile statt Grid-Zelle",
         "textEn": "Hinweis-Chip in Amber, Notiz als eigene Zeile statt Grid-Zelle"
-      },
-      {
-        "date": "2026-09-13",
-        "commit": "dd86794",
-        "text": "Hinweis zum 1-$-Command-Code-Go (kein API-Zugang, nur CLI)",
-        "textEn": "Hinweis zum 1-$-Command-Code-Go (kein API-Zugang, nur CLI)"
       }
     ]
   },

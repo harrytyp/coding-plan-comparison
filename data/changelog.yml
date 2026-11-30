@@ -4,6 +4,10 @@
 # Handgeschriebene Eintraege von vorher: data/changelog-archive.yml.
 entries:
   - date: "2026-11-30"
+    commit: "9937623"
+    text: "Draw the dashboard in the next frame"
+    textEn: "Draw the dashboard in the next frame"
+  - date: "2026-11-30"
     commit: "5b79c85"
     text: "Self-canonical for explicit language URLs, color-scheme meta"
     textEn: "Self-canonical for explicit language URLs, color-scheme meta"
@@ -399,7 +403,3 @@ entries:
     commit: "d347ab2"
     text: "Hinweis-Chip in Amber, Notiz als eigene Zeile statt Grid-Zelle"
     textEn: "Hinweis-Chip in Amber, Notiz als eigene Zeile statt Grid-Zelle"
-  - date: "2026-09-13"
-    commit: "dd86794"
-    text: "Hinweis zum 1-$-Command-Code-Go (kein API-Zugang, nur CLI)"
-    textEn: "Hinweis zum 1-$-Command-Code-Go (kein API-Zugang, nur CLI)"
