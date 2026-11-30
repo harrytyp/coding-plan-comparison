@@ -4,6 +4,10 @@
 # Handgeschriebene Eintraege von vorher: data/changelog-archive.yml.
 entries:
   - date: "2026-11-30"
+    commit: "6496b66"
+    text: "Keep the filter bar, chart footer and chart title from pushing the view"
+    textEn: "Keep the filter bar, chart footer and chart title from pushing the view"
+  - date: "2026-11-30"
     commit: "17d904b"
     text: "Reserve the chart footer height against layout shift"
     textEn: "Reserve the chart footer height against layout shift"
@@ -399,7 +403,3 @@ entries:
     commit: "c59163e"
     text: "Privacy je Anbieter recherchiert und belegt"
     textEn: "Privacy je Anbieter recherchiert und belegt"
-  - date: "2026-09-14"
-    commit: "f9d6cbc"
-    text: "No-training-Kategorie wird Sammelspalte Sonstiges"
-    textEn: "No-training-Kategorie wird Sammelspalte Sonstiges"
