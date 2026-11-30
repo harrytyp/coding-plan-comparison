@@ -182,7 +182,8 @@ export async function loadDataset(source, options = {}) {
       throw new Error(
         `could not fetch "${resolved}": ${err.message}. ` +
           `No offline cache at "${cacheFile}" either. ` +
-          `Check the network, or pass --dataset <path-to-latest.json>`
+          `Check the network, or pass --dataset <path-to-latest.json>`,
+        { cause: err }
       );
     }
   }
@@ -196,7 +197,7 @@ export async function loadDataset(source, options = {}) {
     try {
       data = JSON.parse(raw);
     } catch (err) {
-      throw new Error(`invalid JSON: ${err.message}`);
+      throw new Error(`invalid JSON: ${err.message}`, { cause: err });
     }
     assertDataset(data, file);
     return {
@@ -211,7 +212,7 @@ export async function loadDataset(source, options = {}) {
       );
     }
     if (/^dataset at|^invalid JSON/.test(err.message)) throw err;
-    throw new Error(`could not read "${file}": ${err.message}`);
+    throw new Error(`could not read "${file}": ${err.message}`, { cause: err });
   }
 }
 

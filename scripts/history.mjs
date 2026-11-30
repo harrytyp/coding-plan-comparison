@@ -24,7 +24,7 @@ const FILE_IN_GIT = "public/data/latest.json";
 const MAX_BACKFILL_DAYS = 120;
 
 const median = (a) => {
-  const s = [...a].sort((x, y) => x - y);
+  const s = a.toSorted((x, y) => x - y);
   if (!s.length) return null;
   const m = Math.floor(s.length / 2);
   return Math.round(s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2);

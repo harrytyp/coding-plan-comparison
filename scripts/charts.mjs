@@ -92,7 +92,7 @@ export function formatSnapshot(board, data) {
 export function collectPoints(data, board) {
   const out = [];
   const seen = new Set();
-  const plans = [...(data.plans ?? [])].sort((a, b) => cmp(a.id, b.id));
+  const plans = (data.plans ?? []).toSorted((a, b) => cmp(a.id, b.id));
 
   for (const plan of plans) {
     const rows = plan.modelRows ?? [];
@@ -148,7 +148,7 @@ function comparePoints(a, b) {
  * min price / max score => sweep ascending price, keep strict score records.
  */
 export function paretoFrontier(points) {
-  const sorted = [...points].sort(comparePoints);
+  const sorted = points.toSorted(comparePoints);
   const bestAtPrice = new Map();
   for (const p of sorted) {
     const key = p.price;
@@ -443,7 +443,7 @@ export function loadData(path = DEFAULT_DATA) {
 /** Write every chart. Returns a summary { boards, files, bytes }. */
 export async function generate({ dataPath = DEFAULT_DATA, outDir = DEFAULT_OUT } = {}) {
   const data = JSON.parse(await readFile(dataPath, "utf8"));
-  const boards = [...(data.scoreBoards ?? [])].sort((a, b) => cmp(a.id, b.id));
+  const boards = (data.scoreBoards ?? []).toSorted((a, b) => cmp(a.id, b.id));
   await mkdir(outDir, { recursive: true });
 
   const files = [];

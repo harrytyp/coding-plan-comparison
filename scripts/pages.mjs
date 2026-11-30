@@ -37,7 +37,7 @@ const big = (n) => {
   if (n >= 1e3) return `${(n / 1e3).toFixed(1)}k`;
   return String(Math.round(n));
 };
-const med = (a) => { const s = [...a].sort((x, y) => x - y); if (!s.length) return NaN; const m = Math.floor(s.length / 2); return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
+const med = (a) => { const s = a.toSorted((x, y) => x - y); if (!s.length) return NaN; const m = Math.floor(s.length / 2); return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
 const slug = (s) => String(s ?? "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
 // Ein Design fuer alles: Tokens, Schriften und Basis kommen aus der App selbst
@@ -264,7 +264,7 @@ for (const [ms, alle] of modelIndex) {
   const url = `${SITE}/models/${ms}/`;
   // Sortiert nach Headroom, nicht nach Kosten: der Preis pro Request ist bei den meisten
   // Modellen in jedem Abo derselbe, unterschiedlich ist, wie viele Requests man bekommt.
-  const sorted = [...entries].sort((a, b) => (b.r.requestsPerMonth ?? 0) - (a.r.requestsPerMonth ?? 0));
+  const sorted = entries.toSorted((a, b) => (b.r.requestsPerMonth ?? 0) - (a.r.requestsPerMonth ?? 0));
   const best = sorted[0];
   const least = sorted[sorted.length - 1];
   const rates = [...new Set(entries.map((e) => e.r.costPerRequest).filter((v) => v != null))];
@@ -277,7 +277,7 @@ for (const [ms, alle] of modelIndex) {
     : sameRate
       ? `costs about <strong>${usd3(rateLow)}</strong> per request everywhere`
       : `costs between <strong>${usd3(rateLow)}</strong> and <strong>${usd3(rateHigh)}</strong> per request`;
-  const cheapestPrice = [...entries].sort((a, b) => (a.m.paid ?? 9e9) - (b.m.paid ?? 9e9))[0];
+  const cheapestPrice = entries.toSorted((a, b) => (a.m.paid ?? 9e9) - (b.m.paid ?? 9e9))[0];
   const planRows = sorted.map(({ m, r }) => `      <tr><td><a href="${SITE}/plans/${slug(m.p.id)}/">${esc(m.p.name)}</a></td><td>${esc(m.p.provider)}</td><td class="num">${usd(m.paid)}</td><td class="num">${usd3(r.costPerRequest)}</td><td class="num">${big(r.rawTokensPerMonth)}</td><td class="num">${num(r.requestsPerMonth)}</td></tr>`).join("\n");
 
   // Nachbarmodelle: stecken in denselben Plaenen, also der naechste sinnvolle Klick
@@ -363,7 +363,7 @@ ${neighbours.length ? `<h2>Other models in these plans</h2>\n<ul>${neighbours.ma
 
 // Uebersicht aller Modellseiten: der Einstieg, auf den llms.txt und Breadcrumbs zeigen
 if (modelList.length) {
-  const sorted = [...modelList].sort((a, b) => b.plans - a.plans || a.label.localeCompare(b.label));
+  const sorted = modelList.toSorted((a, b) => b.plans - a.plans || a.label.localeCompare(b.label));
   const rows = sorted.map((m) => `      <tr><td><a href="${SITE}/models/${m.ms}/">${esc(m.label)}</a></td><td class="num">${m.plans}</td><td class="num">${m.rateLow == null ? "" : usd3(m.rateLow)}</td><td><a href="${SITE}/plans/${slug(m.cheapest.m.p.id)}/">${esc(m.cheapest.m.p.name)}</a></td></tr>`).join("\n");
   const title = `Models in the tracked plans (${modelList.length})`;
   const desc = `${modelList.length} models appear in the plans on this site, with the number of plans that include each one, the rate per request and the plan that charges least for it.`;

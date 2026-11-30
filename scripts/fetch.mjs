@@ -44,18 +44,14 @@ export async function fetchWithRetry(url, makeOpts, { attempts = 3, delays = [20
       log(`  ↻ ${label}: Versuch ${i}/${attempts} in ${wait / 1000}s (${lastErr?.message ?? ""})`);
       await sleep(wait);
     }
-    const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), 30000);
     try {
-      const resp = await fetch(url, { ...makeOpts(), signal: controller.signal });
-      clearTimeout(timer);
+      const resp = await fetch(url, { ...makeOpts(), signal: AbortSignal.timeout(30000) });
       if ((resp.status === 429 || resp.status >= 500) && i < attempts) {
         lastErr = new Error(`HTTP ${resp.status}`);
         continue;
       }
       return resp;
     } catch (e) {
-      clearTimeout(timer);
       lastErr = e;
       if (i === attempts) throw e;
     }
@@ -224,7 +220,7 @@ async function fetchSource(source) {
         console.log(`  (optional, kein Snapshot, übersprungen, kein Fehler)`);
         return null;
       }
-      throw new Error(`${id}: fetch fehlgeschlagen und kein Snapshot vorhanden: ${e.message}`);
+      throw new Error(`${id}: fetch fehlgeschlagen und kein Snapshot vorhanden: ${e.message}`, { cause: e });
     }
     console.log(`  (behalte letzten Snapshot von ${manifest.sources[id].fetchedAt})`);
     return manifest.sources[id];
