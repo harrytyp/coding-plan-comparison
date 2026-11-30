@@ -4194,8 +4194,8 @@ async function loadData() {
     loadExchangeRates();
     renderPlans();
     // Die Canvas-Messung (getBoundingClientRect) erzwingt ein volles Layout des
-    // gerade gefüllten 150-Zeilen-DOM. Im nächsten Frame kostet sie einen
-    // eigenen, kürzeren Task statt den Boot-Task um ~300 ms zu verlängern.
+    // gerade gefüllten Zeilen-DOM. Im nächsten Frame kostet sie einen eigenen,
+    // kürzeren Task statt den Boot-Task um ~150 ms zu verlängern.
     requestAnimationFrame(() => renderDashboard());
   } catch (e) {
     console.error("Coding Plan Compare: Daten konnten nicht geladen werden:", e);

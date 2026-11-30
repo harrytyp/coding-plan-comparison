@@ -8,6 +8,7 @@
 <meta name="theme-color" content="#0d1115" media="(prefers-color-scheme: dark)">
 <!-- Die zwei Schriften ueber dem Falz vorladen: Inter (variabel, alle Gewichte) und Plex Mono -->
 <link rel="preload" as="font" type="font/woff2" href="fonts/Inter-400.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/IBMPlexMono-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="fonts/IBMPlexMono-500.woff2" crossorigin>
 <title>AI coding plan comparison: tokens and requests per dollar paid | vibeplan.cc</title>
 <meta name="description" content="AI coding plan comparison: which subscription gives the most tokens and requests per dollar paid. Live prices, published quotas, cache-aware rates, zero-retention flags, open JSON dataset. English &amp; Deutsch.">
@@ -317,8 +318,11 @@ main { width: 100%; max-width: var(--maxw); margin: 0 auto; padding: 0 var(--pad
 .disclaimer strong { color: var(--warn); }
 
 /* active filters: a slim chip row above the views */
-.filter-dock { margin-top: 16px; }
-.filter-dock[hidden], .filter-dock.is-empty { display: none; }
+.filter-dock { margin-top: 16px; min-height: 30px; }
+.filter-dock[hidden] { display: none; }
+/* Leer = unsichtbar, aber mit reservierter Höhe: der Balken erscheint erst mit
+   den Chips nach dem Datenladen und verschob sonst die ganze Ansicht (CLS). */
+.filter-dock.is-empty { visibility: hidden; }
 .filter-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .filter-active { display: contents; }
 .filter-count-badge {
@@ -517,7 +521,7 @@ input[type="range"] { width: 100%; min-height: 28px; margin: 0; accent-color: va
   display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 10px 16px;
   padding: 16px 18px 14px 20px; border-bottom: 1px solid var(--line-soft);
 }
-.chart-title { min-width: 0; flex: 1 1 280px; }
+.chart-title { min-width: 0; flex: 1 1 280px; /* Höhe der gesetzten Fassung reservieren: die Unterzeile springt während des Font-Ladens zwischen ein und zwei Zeilen und verschiebt sonst die Karte (CLS). */ min-height: 71px; }
 .chart-title p { margin-top: 4px; max-width: 64ch; font-size: var(--fs-md); line-height: 1.45; color: var(--text-2); }
 .chart-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
 .zoom-tools { display: inline-flex; gap: 0; }
