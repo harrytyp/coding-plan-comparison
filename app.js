@@ -126,6 +126,10 @@ const I18N = {
     "a11y.status": "{n} of {total} plans shown",
     "a11y.statusCols": ", {c} columns hidden",
     "a11y.removeChip": "Remove filter",
+    "a11y.sortable": "Sortable",
+    "a11y.themeToggle": "Toggle theme",
+    "a11y.commandPalette": "Open command palette",
+    "a11y.currency": "Currency",
     "plans.searchAria": "Filter plans",
     "plans.meterAria": "Usage meter",
     "plans.budgetAria": "Maximum plan price per month",
@@ -528,6 +532,10 @@ const I18N = {
     "a11y.status": "{n} von {total} Plänen sichtbar",
     "a11y.statusCols": ", {c} Spalten ausgeblendet",
     "a11y.removeChip": "Filter entfernen",
+    "a11y.sortable": "Sortierbar",
+    "a11y.themeToggle": "Farbschema umschalten",
+    "a11y.commandPalette": "Befehlspalette öffnen",
+    "a11y.currency": "Währung",
     "plans.searchAria": "Pläne filtern",
     "plans.meterAria": "Abrechnungsart",
     "plans.budgetAria": "Maximaler Planpreis pro Monat",
@@ -838,14 +846,28 @@ function loadExchangeRates() {
   const fx = data?.fx?.rates ?? null;
   if (fx) exchangeRates = { ...fx, USD: 1 };
 }
+// Intl.NumberFormat ist in der Konstruktion teuer (im CPU-Profil der größte
+// Einzelposten beim Erstaufbau: ~530 ms von 1,1 s bei 4x Drossel). Pro
+// Locale/Options-Kombination einmal bauen und wiederverwenden.
+const FMT_CACHE = new Map();
+function fmtCached(key, make) {
+  let f = FMT_CACHE.get(key);
+  if (!f) { f = make(); FMT_CACHE.set(key, f); }
+  return f;
+}
+const uiLocale = () => (lang === "de" ? "de-DE" : "en-US");
+
 // USD-Betrag → gewählte Währung (formatiert)
 function fmtPrice(usd) {
   if (usd === null || usd === undefined || !isFinite(usd)) return "-";
   const rate = exchangeRates[currency] ?? 1;
   const value = usd * rate;
   const loc = lang === "de" ? "de-DE" : (currency === "EUR" ? "de-DE" : "en-US");
-  const opts = { style: "currency", currency, maximumFractionDigits: currency === "JPY" ? 0 : 2 };
-  try { return value.toLocaleString(loc, opts); } catch { return `${currency} ${value.toFixed(2)}`; }
+  const digits = currency === "JPY" ? 0 : 2;
+  try {
+    return fmtCached(`price|${loc}|${currency}|${digits}`, () =>
+      new Intl.NumberFormat(loc, { style: "currency", currency, maximumFractionDigits: digits })).format(value);
+  } catch { return `${currency} ${value.toFixed(2)}`; }
 }
 // Währungssymbol für Raten-Labels ("Tokens / €"): eindeutig auch bei ¥ (CNY/JPY)
 function curSym() {
@@ -893,17 +915,18 @@ function t(key) {
 
 function fmtNum(n, digits = 0) {
   if (n === null || n === undefined || !isFinite(n)) return "-";
-  return n.toLocaleString(lang === "de" ? "de-DE" : "en-US", { maximumFractionDigits: digits });
+  return fmtCached(`num|${uiLocale()}|${digits}`, () =>
+    new Intl.NumberFormat(uiLocale(), { maximumFractionDigits: digits })).format(n);
 }
 
 // Tokens kompakt: 1.6 Mrd → "1.6B", 45 Mio → "45M", 900k → "900K"
 function fmtTokens(n) {
   if (n === null || n === undefined || !isFinite(n)) return "-";
-  const loc = lang === "de" ? "de-DE" : "en-US";
-  if (n >= 1e9) return (n / 1e9).toLocaleString(loc, { maximumFractionDigits: 1 }) + "B";
-  if (n >= 1e6) return (n / 1e6).toLocaleString(loc, { maximumFractionDigits: 0 }) + "M";
-  if (n >= 1e3) return (n / 1e3).toLocaleString(loc, { maximumFractionDigits: 0 }) + "K";
-  return Math.round(n).toLocaleString(loc);
+  const loc = uiLocale();
+  if (n >= 1e9) return fmtCached(`num|${loc}|1`, () => new Intl.NumberFormat(loc, { maximumFractionDigits: 1 })).format(n / 1e9) + "B";
+  if (n >= 1e6) return fmtCached(`num|${loc}|0`, () => new Intl.NumberFormat(loc, { maximumFractionDigits: 0 })).format(n / 1e6) + "M";
+  if (n >= 1e3) return fmtCached(`num|${loc}|0`, () => new Intl.NumberFormat(loc, { maximumFractionDigits: 0 })).format(n / 1e3) + "K";
+  return fmtCached(`num|${loc}|0`, () => new Intl.NumberFormat(loc, { maximumFractionDigits: 0 })).format(Math.round(n));
 }
 
 // Geldbeträge laufen intern als USD und werden in die gewählte Währung
@@ -949,6 +972,8 @@ function applyI18n() {
     const v = t(el.getAttribute("data-i18n-aria"));
     if (v) el.setAttribute("aria-label", v);
   });
+  // Sortier-Header tragen ihre Beschreibung als aria-description, nicht als aria-label.
+  $$("button.th-sort").forEach((b) => b.setAttribute("aria-description", t("a11y.sortable")));
   $$("[data-i18n-ph]").forEach((el) => {
     const key = el.dataset.i18nPh;
     el.placeholder = t(key);
@@ -1765,29 +1790,44 @@ function sortBy(key, dir) {
   };
 }
 
-function sortArrow(key, state) {
-  const arrow = state.key === key ? (state.dir === "asc" ? "↑" : "↓") : "↕";
-  return `<span class="sort-ind">${arrow}</span>`;
+// Sortier-Header: echter <button> im <th>, damit Tastatur und Screenreader
+// sortieren können (aria-sort bleibt am <th>, der Button trägt aria-description).
+function sortButton(th) {
+  let btn = th.querySelector(":scope > button.th-sort");
+  if (!btn) {
+    btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "th-sort";
+    while (th.firstChild) btn.append(th.firstChild);
+    th.append(btn);
+  }
+  // Auch bei statischem Markup und nach Sprachwechsel setzen.
+  btn.setAttribute("aria-description", t("a11y.sortable"));
+  return btn;
 }
 
 function bindSortHeader(tableId, state, renderFn) {
   const table = document.getElementById(tableId);
   if (!table) return;
   table.querySelectorAll("th[data-sort]").forEach((th) => {
+    const btn = sortButton(th);
     th.classList.remove("sorted");
-    th.innerHTML = th.innerHTML.replace(/\s*<span class="sort-ind">.*<\/span>/, "");
+    const ind = btn.querySelector(".sort-ind");
     if (state.key === th.dataset.sort) {
       th.classList.add("sorted");
       th.setAttribute("aria-sort", state.dir === "asc" ? "ascending" : "descending");
-      th.insertAdjacentHTML("beforeend", sortArrow(th.dataset.sort, state));
+      if (ind) ind.textContent = state.dir === "asc" ? "↑" : "↓";
     } else {
       th.removeAttribute("aria-sort");
+      if (ind) ind.textContent = "↕";
     }
-    th.addEventListener("click", () => {
+    btn.addEventListener("click", () => {
       const key = th.dataset.sort;
       if (state.key === key) state.dir = state.dir === "asc" ? "desc" : "asc";
-      else { state.key = key; state.dir = key === "name" || key === "provider" || key === "meter" || key === "family" ? "asc" : "desc"; }
+      else { state.key = key; state.dir = key === "plan" || key === "model" ? "asc" : "desc"; }
       renderFn();
+      // Der Header wird je Render neu gebaut: Fokus auf denselben Spaltenkopf zurückholen.
+      document.querySelector(`#${tableId} th[data-sort="${key}"] > button.th-sort`)?.focus();
     });
   });
 }
@@ -1960,7 +2000,7 @@ function renderReferencePlans() {
   if (ttl) ttl.textContent = t("ref.title").replace("{n}", refs.length);
   const intro = $("#reference-plans-intro");
   if (intro) intro.textContent = t("ref.intro");
-  list.innerHTML = "";
+  list.replaceChildren();
   for (const p of refs) {
     const q = (p.quotas || [])[0];
     const amount = q ? (q.min != null && q.max != null && q.min !== q.max
@@ -2187,21 +2227,15 @@ function syncColumnHeaders() {
     const sortKey = sortableMap[col];
     const i18nKey = `plans.th.${col}`;
     const label = col === "tokens" ? rateTokensLabel() : col === "req10" ? rateReqLabel() : (t(i18nKey) || col);
-    const th = document.createElement("th");
-    if (sortKey) {
-      th.dataset.sort = sortKey;
-      th.scope = "col";
-      th.innerHTML = `${label}<span class="sort-ind">${plansSort.key === sortKey ? (plansSort.dir === "asc" ? "↑" : "↓") : "↕"}</span>`;
-      if (plansSort.key === sortKey) {
-        th.classList.add("sorted");
-        th.setAttribute("aria-sort", plansSort.dir === "asc" ? "ascending" : "descending");
-      }
-    } else {
-      th.scope = "col";
-      th.textContent = label;
-    }
-    if (RIGHT_COLS.has(col)) th.classList.add("t-right");
-    return th.outerHTML;
+    const cls = RIGHT_COLS.has(col) ? ' class="t-right"' : "";
+    if (!sortKey) return `<th scope="col"${cls}>${label}</th>`;
+    const dir = plansSort.key === sortKey ? (plansSort.dir === "asc" ? "↑" : "↓") : "↕";
+    const sorted = plansSort.key === sortKey
+      ? ` aria-sort="${plansSort.dir === "asc" ? "ascending" : "descending"}"`
+      : "";
+    return `<th scope="col"${cls} data-sort="${sortKey}"${sorted}>`
+      + `<button type="button" class="th-sort" aria-description="${escapeHtml(t("a11y.sortable"))}">`
+      + `${label}<span class="sort-ind" aria-hidden="true">${dir}</span></button></th>`;
   }).join("");
   bindSortHeader("plans-table", plansSort, renderPlans);
 }
@@ -2855,8 +2889,8 @@ function renderShortlist(pts) {
   // Titel trägt die Einheit, sonst stehen nackte Zahlen ohne Bezug da
   const title = $(".sl-title");
   if (title) title.textContent = `${t("dash.shortlist")} · ${metricLabel(dashX)}`;
-  const top = [...pts].sort((a, b) => b.x - a.x).slice(0, 5);
-  if (!top.length) { host.innerHTML = ""; return; }
+  const top = pts.toSorted((a, b) => b.x - a.x).slice(0, 5);
+  if (!top.length) { host.replaceChildren(); return; }
   // Alle eingesetzten Werte sind escaped: Plan- und Modellnamen kommen aus den Daten.
   host.innerHTML = top.map((p, i) => {
     const key = `${p.combo.planId}::${p.combo.model}`;
@@ -3247,7 +3281,7 @@ function renderCalculator() {
   // Der Regler muss seinen aktuellen Wert zeigen, sonst bleibt der Filter blind
   if (scoreOut) scoreOut.textContent = calcScore === 0 ? t("calc.all") : "\u2265 " + calcScore;
   if (!top.length) {
-    list.innerHTML = "";
+    list.replaceChildren();
     calcRanks = new Map();
     renderPlans();
     if (empty) { empty.hidden = false; empty.textContent = t("calc.empty"); }
@@ -3590,17 +3624,27 @@ function downloadPointsCsv() {
 function initPoints() {
   if (initPoints.done) { renderPoints(); return; }
   initPoints.done = true;
+  const syncAriaSort = () => {
+    document.querySelectorAll("#points-table th[data-psort]").forEach((h) => {
+      if (h.dataset.psort === pointsSort.key) {
+        h.setAttribute("aria-sort", pointsSort.dir === "asc" ? "ascending" : "descending");
+      } else {
+        h.removeAttribute("aria-sort");
+      }
+    });
+  };
   document.querySelectorAll("#points-table th[data-psort]").forEach((th) => {
-    th.addEventListener("click", () => {
+    const btn = sortButton(th);
+    btn.addEventListener("click", () => {
       const key = th.dataset.psort;
       if (pointsSort.key === key) pointsSort.dir = pointsSort.dir === "asc" ? "desc" : "asc";
       else pointsSort = { key, dir: key === "score" || key === "tokens" ? "desc" : "asc" };
       renderPoints();
-      document.querySelectorAll("#points-table th[data-psort]").forEach((h) => {
-        h.setAttribute("aria-sort", h.dataset.psort === pointsSort.key ? (pointsSort.dir === "asc" ? "ascending" : "descending") : "none");
-      });
+      syncAriaSort();
+      document.querySelector(`#points-table th[data-psort="${key}"] > button.th-sort`)?.focus();
     });
   });
+  syncAriaSort();
   const more = $("#points-more");
   if (more) more.addEventListener("click", () => { pointsLimit += 100; renderPoints(); });
   const exp = $("#points-export");
@@ -3997,8 +4041,8 @@ function initMethodMore() {
 function renderFamily() {
   const list = $("#fcomp-list");
   if (!list || !data) return;
-  const rows = (data.familyComparisons ?? []).slice().sort((a, b) => b.advantagePercent - a.advantagePercent);
-  if (!rows.length) { list.innerHTML = ""; return; }
+  const rows = (data.familyComparisons ?? []).toSorted((a, b) => b.advantagePercent - a.advantagePercent);
+  if (!rows.length) { list.replaceChildren(); return; }
   const shown = rows.slice(0, famLimit);
   // planA/planB sind IDs ("opencode-go") , für die Anzeige die echten Namen nehmen
   const nameMap = new Map((data.plans ?? []).map((p) => [p.id, p.name]));
@@ -4080,7 +4124,22 @@ async function loadData() {
     if (!resp.ok) throw new Error("HTTP " + resp.status + " for " + DATA_URL);
     data = await resp.json();
     aiScoreMemo.clear(); // Scores sind neu: Memo verwerfen
-    try { localStorage.setItem("cpc-data", JSON.stringify({ at: data.generatedAt, data })); } catch (e) { /* Quota: egal */ }
+    // Der Offline-Cache ist 3,5 MB JSON. Synchron geschrieben blockiert er den
+    // ersten Render (~100 ms bei 4x CPU-Drossel); er wird nur im Fehlerfall gelesen.
+    const writeOfflineCache = () => {
+      try {
+        localStorage.setItem("cpc-data", JSON.stringify({ at: data.generatedAt, data }));
+        localStorage.setItem("cpc-data-at", data.generatedAt || "");
+      } catch (e) { /* Quota: egal */ }
+    };
+    // Nur schreiben, wenn der Datenstand neu ist: sonst kostet jeder Besuch
+    // erneut ~250 ms CPU für die 3,5 MB Serialisierung.
+    let cachedStamp = null;
+    try { cachedStamp = localStorage.getItem("cpc-data-at"); } catch (e) { /* egal */ }
+    if (cachedStamp !== (data.generatedAt || "") || !cachedStamp) {
+      if ("requestIdleCallback" in window) requestIdleCallback(writeOfflineCache, { timeout: 3000 });
+      else setTimeout(writeOfflineCache, 800);
+    }
     buildModelPrivacyMap(); // Modell-Privacy-Map aufbauen, bevor gerendert wird
     bootData(); // Board-Auswahl + eigene Anbieter, bevor die Tabellen gebaut werden
     // Loading-Note entfernen
