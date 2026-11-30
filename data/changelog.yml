@@ -3,6 +3,10 @@
 # neueste zuerst. Die CI schreibt die Datei vor jedem Build neu.
 # Handgeschriebene Eintraege von vorher: data/changelog-archive.yml.
 entries:
+  - date: "2026-11-30"
+    commit: "a07c785"
+    text: "Keyboard-sortable headers, i18n aria labels, faster first render"
+    textEn: "Keyboard-sortable headers, i18n aria labels, faster first render"
   - date: "2026-11-29"
     commit: "05affc4"
     text: "Show model capabilities, hide models without output"
@@ -399,7 +403,3 @@ entries:
     commit: "e309be5"
     text: "Detail-Panel auf dem Phone nach Tippen sichtbar, Shortlist-Werte umbruchfrei"
     textEn: "Detail-Panel auf dem Phone nach Tippen sichtbar, Shortlist-Werte umbruchfrei"
-  - date: "2026-09-13"
-    commit: "bab5f1e"
-    text: "Zielzone-Felder erst mit aktiver Zielzone bedienbar"
-    textEn: "Zielzone-Felder erst mit aktiver Zielzone bedienbar"

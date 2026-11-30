@@ -5,9 +5,16 @@
   <id>https://vibeplan.cc/</id>
   <link rel="self" href="https://vibeplan.cc/feed.xml"/>
   <link rel="alternate" href="https://vibeplan.cc/"/>
-  <updated>2026-11-29T00:00:00Z</updated>
+  <updated>2026-11-30T00:00:00Z</updated>
   <author><name>Kolja Knodel</name><uri>https://github.com/harrytyp</uri></author>
   <rights>MIT</rights>
+  <entry>
+    <title>Keyboard-sortable headers, i18n aria labels, faster first render</title>
+    <id>https://vibeplan.cc/#a07c785</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <link rel="alternate" href="https://github.com/harrytyp/coding-plan-comparison/commit/a07c785"/>
+    <summary>Keyboard-sortable headers, i18n aria labels, faster first render</summary>
+  </entry>
   <entry>
     <title>Show model capabilities, hide models without output</title>
     <id>https://vibeplan.cc/#05affc4</id>
@@ -210,12 +217,5 @@
     <updated>2026-10-18T00:00:00Z</updated>
     <link rel="alternate" href="https://github.com/harrytyp/coding-plan-comparison/commit/cdd5942"/>
     <summary>Restructure README, add the wordmark banner</summary>
-  </entry>
-  <entry>
-    <title>Also guard the root-mirror push against concurrent pushes</title>
-    <id>https://vibeplan.cc/#795c228</id>
-    <updated>2026-10-15T00:00:00Z</updated>
-    <link rel="alternate" href="https://github.com/harrytyp/coding-plan-comparison/commit/795c228"/>
-    <summary>Also guard the root-mirror push against concurrent pushes</summary>
   </entry>
 </feed>
