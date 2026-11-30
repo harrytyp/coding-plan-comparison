@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-11-30T21:16:45.550Z",
+  "generatedAt": "2026-11-30T21:52:43.439Z",
   "targetMonthlyPrice": 1,
   "methodology": {
     "basis": "Official raw data + provider credit formulas + workload patterns. '60 for 10' is only the sticker value; comparability comes from base credits (token prices) + cache model + pattern.",
@@ -99306,7 +99306,7 @@
   ],
   "aiScores": {
     "source": "LLM Stats (zeroeval.com)",
-    "fetchedAt": "2026-11-30T21:16:44.985Z",
+    "fetchedAt": "2026-11-30T21:52:41.926Z",
     "count": 478,
     "scores": {
       "claude-fable-5-2": {
@@ -115205,6 +115205,12 @@
     "entries": [
       {
         "date": "2026-11-30",
+        "commit": "b165a06",
+        "text": "Fill table rows in chunks, reserve space for the shortlist",
+        "textEn": "Fill table rows in chunks, reserve space for the shortlist"
+      },
+      {
+        "date": "2026-11-30",
         "commit": "9937623",
         "text": "Draw the dashboard in the next frame",
         "textEn": "Draw the dashboard in the next frame"
@@ -115796,12 +115802,6 @@
         "commit": "9d15af8",
         "text": "Plan-Hinweis leise statt laut",
         "textEn": "Plan-Hinweis leise statt laut"
-      },
-      {
-        "date": "2026-09-13",
-        "commit": "d347ab2",
-        "text": "Hinweis-Chip in Amber, Notiz als eigene Zeile statt Grid-Zelle",
-        "textEn": "Hinweis-Chip in Amber, Notiz als eigene Zeile statt Grid-Zelle"
       }
     ]
   },
