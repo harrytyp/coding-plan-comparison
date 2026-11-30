@@ -4,6 +4,10 @@
 # Handgeschriebene Eintraege von vorher: data/changelog-archive.yml.
 entries:
   - date: "2026-11-30"
+    commit: "5b79c85"
+    text: "Self-canonical for explicit language URLs, color-scheme meta"
+    textEn: "Self-canonical for explicit language URLs, color-scheme meta"
+  - date: "2026-11-30"
     commit: "a07c785"
     text: "Keyboard-sortable headers, i18n aria labels, faster first render"
     textEn: "Keyboard-sortable headers, i18n aria labels, faster first render"
@@ -399,7 +403,3 @@ entries:
     commit: "dd86794"
     text: "Hinweis zum 1-$-Command-Code-Go (kein API-Zugang, nur CLI)"
     textEn: "Hinweis zum 1-$-Command-Code-Go (kein API-Zugang, nur CLI)"
-  - date: "2026-09-13"
-    commit: "e309be5"
-    text: "Detail-Panel auf dem Phone nach Tippen sichtbar, Shortlist-Werte umbruchfrei"
-    textEn: "Detail-Panel auf dem Phone nach Tippen sichtbar, Shortlist-Werte umbruchfrei"
