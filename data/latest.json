@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-11-30T22:19:39.329Z",
+  "generatedAt": "2026-12-01T21:11:07.258Z",
   "targetMonthlyPrice": 1,
   "methodology": {
     "basis": "Official raw data + provider credit formulas + workload patterns. '60 for 10' is only the sticker value; comparability comes from base credits (token prices) + cache model + pattern.",
@@ -43268,15 +43268,15 @@
         "copilot-models"
       ],
       "verifiedAt": "2026-09-23",
-      "modelCount": 35,
+      "modelCount": 34,
       "modelStats": {
-        "count": 35,
+        "count": 34,
         "min": 220.58823529411762,
         "max": 45385.7791225416,
-        "mean": 4635.813613454593,
-        "median": 1207.9239813174424,
-        "p25": 547.7503818878488,
-        "p75": 2729.4043162501703
+        "mean": 4765.67318340049,
+        "median": 1212.2344967414463,
+        "p25": 567.2914657666345,
+        "p75": 2877.5614622098055
       },
       "dataTier": "A",
       "dataTierNote": "Official AI credit allowance (1500 credits = $15) and official per-model token prices from the GitHub Copilot docs",
@@ -43786,32 +43786,6 @@
           "confidenceNote": "Official AI credit allowance (1500 credits = $15) and official per-model token prices from the GitHub Copilot docs"
         },
         {
-          "model": "Claude Opus 4.8 (fast mode) (preview)",
-          "family": "claude opus 4.8 (fast mode) (preview)",
-          "allowance": 15,
-          "window": "month",
-          "windowNote": null,
-          "costPerRequest": 0.068,
-          "patternUsed": {
-            "input": 800,
-            "cachedRead": 50000,
-            "output": 162
-          },
-          "creditsPerRequest": null,
-          "providerPattern": null,
-          "unit": "requests",
-          "requestsPerMonth": 220.58823529411762,
-          "requestsRawInWindow": 220.58823529411762,
-          "normalizedPer1": 22.05882352941176,
-          "privacy": null,
-          "estimate": null,
-          "rawTokensPerMonth": 11241617.647058822,
-          "derivedTokensPerMonth": 11241617.647058822,
-          "realUsdPerMtok": 0.8895516921104615,
-          "confidence": "high",
-          "confidenceNote": "Official AI credit allowance (1500 credits = $15) and official per-model token prices from the GitHub Copilot docs"
-        },
-        {
           "model": "Claude Fable 5",
           "family": "claude fable 5",
           "allowance": 15,
@@ -44241,15 +44215,15 @@
         "copilot-models"
       ],
       "verifiedAt": "2026-09-23",
-      "modelCount": 35,
+      "modelCount": 34,
       "modelStats": {
-        "count": 35,
+        "count": 34,
         "min": 1029.4117647058822,
         "max": 211800.3025718608,
-        "mean": 21633.7968627881,
-        "median": 5636.978579481398,
-        "p25": 2556.168448809961,
-        "p75": 12737.220142500793
+        "mean": 22239.808189202282,
+        "median": 5657.0943181267485,
+        "p25": 2647.360173577628,
+        "p75": 13428.62015697909
       },
       "dataTier": "A",
       "dataTierNote": "Official AI credit allowance (7000 credits = $70) and official per-model token prices from the GitHub Copilot docs",
@@ -44759,32 +44733,6 @@
           "confidenceNote": "Official AI credit allowance (7000 credits = $70) and official per-model token prices from the GitHub Copilot docs"
         },
         {
-          "model": "Claude Opus 4.8 (fast mode) (preview)",
-          "family": "claude opus 4.8 (fast mode) (preview)",
-          "allowance": 70,
-          "window": "month",
-          "windowNote": null,
-          "costPerRequest": 0.068,
-          "patternUsed": {
-            "input": 800,
-            "cachedRead": 50000,
-            "output": 162
-          },
-          "creditsPerRequest": null,
-          "providerPattern": null,
-          "unit": "requests",
-          "requestsPerMonth": 1029.4117647058822,
-          "requestsRawInWindow": 1029.4117647058822,
-          "normalizedPer1": 26.39517345399698,
-          "privacy": null,
-          "estimate": null,
-          "rawTokensPerMonth": 52460882.35294117,
-          "derivedTokensPerMonth": 52460882.35294117,
-          "realUsdPerMtok": 0.7434110569780286,
-          "confidence": "high",
-          "confidenceNote": "Official AI credit allowance (7000 credits = $70) and official per-model token prices from the GitHub Copilot docs"
-        },
-        {
           "model": "Claude Fable 5",
           "family": "claude fable 5",
           "allowance": 70,
@@ -45214,15 +45162,15 @@
         "copilot-models"
       ],
       "verifiedAt": "2026-09-23",
-      "modelCount": 35,
+      "modelCount": 34,
       "modelStats": {
-        "count": 35,
+        "count": 34,
         "min": 2941.176470588235,
         "max": 605143.7216338881,
-        "mean": 61810.848179394576,
-        "median": 16105.653084232565,
-        "p25": 7303.338425171316,
-        "p75": 36392.05755000227
+        "mean": 63542.30911200652,
+        "median": 16163.126623219283,
+        "p25": 7563.886210221794,
+        "p75": 38367.4861627974
       },
       "dataTier": "A",
       "dataTierNote": "Official AI credit allowance (20000 credits = $200) and official per-model token prices from the GitHub Copilot docs",
@@ -45732,32 +45680,6 @@
           "confidenceNote": "Official AI credit allowance (20000 credits = $200) and official per-model token prices from the GitHub Copilot docs"
         },
         {
-          "model": "Claude Opus 4.8 (fast mode) (preview)",
-          "family": "claude opus 4.8 (fast mode) (preview)",
-          "allowance": 200,
-          "window": "month",
-          "windowNote": null,
-          "costPerRequest": 0.068,
-          "patternUsed": {
-            "input": 800,
-            "cachedRead": 50000,
-            "output": 162
-          },
-          "creditsPerRequest": null,
-          "providerPattern": null,
-          "unit": "requests",
-          "requestsPerMonth": 2941.176470588235,
-          "requestsRawInWindow": 2941.176470588235,
-          "normalizedPer1": 29.41176470588235,
-          "privacy": null,
-          "estimate": null,
-          "rawTokensPerMonth": 149888235.29411763,
-          "derivedTokensPerMonth": 149888235.29411763,
-          "realUsdPerMtok": 0.6671637690828461,
-          "confidence": "high",
-          "confidenceNote": "Official AI credit allowance (20000 credits = $200) and official per-model token prices from the GitHub Copilot docs"
-        },
-        {
           "model": "Claude Fable 5",
           "family": "claude fable 5",
           "allowance": 200,
@@ -46187,15 +46109,15 @@
         "copilot-models"
       ],
       "verifiedAt": "2026-09-23",
-      "modelCount": 35,
+      "modelCount": 34,
       "modelStats": {
-        "count": 35,
+        "count": 34,
         "min": 279.4117647058823,
         "max": 57488.65355521936,
-        "mean": 5872.030577042485,
-        "median": 1530.0370430020937,
-        "p25": 693.8171503912752,
-        "p75": 3457.2454672502154
+        "mean": 6036.519365640621,
+        "median": 1535.497029205832,
+        "p25": 718.5691899710705,
+        "p75": 3644.911185465753
       },
       "dataTier": "A",
       "dataTierNote": "Official seat price and 1,900 AI credits per user per month from the GitHub Copilot docs",
@@ -46705,32 +46627,6 @@
           "confidenceNote": "Official seat price and 1,900 AI credits per user per month from the GitHub Copilot docs"
         },
         {
-          "model": "Claude Opus 4.8 (fast mode) (preview)",
-          "family": "claude opus 4.8 (fast mode) (preview)",
-          "allowance": 19,
-          "window": "month",
-          "windowNote": null,
-          "costPerRequest": 0.068,
-          "patternUsed": {
-            "input": 800,
-            "cachedRead": 50000,
-            "output": 162
-          },
-          "creditsPerRequest": null,
-          "providerPattern": null,
-          "unit": "requests",
-          "requestsPerMonth": 279.4117647058823,
-          "requestsRawInWindow": 279.4117647058823,
-          "normalizedPer1": 14.705882352941174,
-          "privacy": null,
-          "estimate": null,
-          "rawTokensPerMonth": 14239382.352941174,
-          "derivedTokensPerMonth": 14239382.352941174,
-          "realUsdPerMtok": 1.3343275381656923,
-          "confidence": "high",
-          "confidenceNote": "Official seat price and 1,900 AI credits per user per month from the GitHub Copilot docs"
-        },
-        {
           "model": "Claude Fable 5",
           "family": "claude fable 5",
           "allowance": 19,
@@ -47160,15 +47056,15 @@
         "copilot-models"
       ],
       "verifiedAt": "2026-09-23",
-      "modelCount": 35,
+      "modelCount": 34,
       "modelStats": {
-        "count": 35,
+        "count": 34,
         "min": 573.5294117647059,
         "max": 118003.02571860817,
-        "mean": 12053.115394981944,
-        "median": 3140.60235142535,
-        "p25": 1424.1509929084068,
-        "p75": 7096.451222250442
+        "mean": 12390.750276841274,
+        "median": 3151.80969152776,
+        "p25": 1474.95781099325,
+        "p75": 7481.6598017454935
       },
       "dataTier": "A",
       "dataTierNote": "Official seat price and 3,900 AI credits per user per month from the GitHub Copilot docs",
@@ -47674,32 +47570,6 @@
           "rawTokensPerMonth": 231106744.1860465,
           "derivedTokensPerMonth": 231106744.1860465,
           "realUsdPerMtok": 0.16875318865036693,
-          "confidence": "high",
-          "confidenceNote": "Official seat price and 3,900 AI credits per user per month from the GitHub Copilot docs"
-        },
-        {
-          "model": "Claude Opus 4.8 (fast mode) (preview)",
-          "family": "claude opus 4.8 (fast mode) (preview)",
-          "allowance": 39,
-          "window": "month",
-          "windowNote": null,
-          "costPerRequest": 0.068,
-          "patternUsed": {
-            "input": 800,
-            "cachedRead": 50000,
-            "output": 162
-          },
-          "creditsPerRequest": null,
-          "providerPattern": null,
-          "unit": "requests",
-          "requestsPerMonth": 573.5294117647059,
-          "requestsRawInWindow": 573.5294117647059,
-          "normalizedPer1": 14.705882352941176,
-          "privacy": null,
-          "estimate": null,
-          "rawTokensPerMonth": 29228205.88235294,
-          "derivedTokensPerMonth": 29228205.88235294,
-          "realUsdPerMtok": 1.3343275381656923,
           "confidence": "high",
           "confidenceNote": "Official seat price and 3,900 AI credits per user per month from the GitHub Copilot docs"
         },
@@ -50078,9 +49948,9 @@
   ],
   "modelMeta": {
     "counts": {
-      "total": 155,
+      "total": 154,
       "nonGenerating": 8,
-      "vision": 67,
+      "vision": 66,
       "audio": 13
     },
     "byFamily": {
@@ -51391,7 +51261,7 @@
           "text"
         ],
         "kind": "chat",
-        "source": "models.dev:anthropic/claude-haiku-4-5",
+        "source": "models.dev:anthropic/claude-haiku-4-5-20251001",
         "note": null,
         "generates": true,
         "verified": true,
@@ -52475,25 +52345,6 @@
         "generates": true,
         "verified": false,
         "vision": false,
-        "audioIn": false,
-        "audioOut": false,
-        "imageOut": false
-      },
-      "claude opus 4.8 (fast mode) (preview)": {
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ],
-        "kind": "chat",
-        "source": "models.dev:anthropic/claude-opus-4-8",
-        "note": null,
-        "generates": true,
-        "verified": true,
-        "vision": true,
         "audioIn": false,
         "audioOut": false,
         "imageOut": false
@@ -53657,40 +53508,40 @@
       "planA": "opencode-go",
       "planB": "copilot-pro",
       "meanRequestsA": 55518.36602319324,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 1097.597027241592,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 1064.9637708387456,
       "winner": "opencode-go"
     },
     {
       "planA": "opencode-go",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 55518.36602319324,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 156.62793440891264,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 149.63509375115981,
       "winner": "opencode-go"
     },
     {
       "planA": "opencode-go",
       "planB": "copilot-max",
       "meanRequestsA": 55518.36602319324,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 10.180222956880591,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 12.627717187094067,
       "winner": "copilot-max"
     },
     {
       "planA": "opencode-go",
       "planB": "copilot-business",
       "meanRequestsA": 55518.36602319324,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 845.4713372959936,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 819.7082401358518,
       "winner": "opencode-go"
     },
     {
       "planA": "opencode-go",
       "planB": "copilot-enterprise",
       "meanRequestsA": 55518.36602319324,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 360.6142412467661,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 348.06298878413287,
       "winner": "opencode-go"
     },
     {
@@ -54393,40 +54244,40 @@
       "planA": "opencode-go-plus",
       "planB": "copilot-pro",
       "meanRequestsA": 132821.8507058972,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 2765.124911847325,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 2687.05327861202,
       "winner": "opencode-go-plus"
     },
     {
       "planA": "opencode-go-plus",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 132821.8507058972,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 513.9553382529983,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 497.22570255971885,
       "winner": "opencode-go-plus"
     },
     {
       "planA": "opencode-go-plus",
       "planB": "copilot-max",
       "meanRequestsA": 132821.8507058972,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 114.88436838854939,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 109.02899589590156,
       "winner": "opencode-go-plus"
     },
     {
       "planA": "opencode-go-plus",
       "planB": "copilot-business",
       "meanRequestsA": 132821.8507058972,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 2161.940719879467,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 2100.3052199568583,
       "winner": "opencode-go-plus"
     },
     {
       "planA": "opencode-go-plus",
       "planB": "copilot-enterprise",
       "meanRequestsA": 132821.8507058972,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 1001.9711199412787,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 971.9435686969309,
       "winner": "opencode-go-plus"
     },
     {
@@ -55121,40 +54972,40 @@
       "planA": "opencode-go-teams",
       "planB": "copilot-pro",
       "meanRequestsA": 60658.21451928925,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 1208.469657693743,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 1172.8152390006587,
       "winner": "opencode-go-teams"
     },
     {
       "planA": "opencode-go-teams",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 60658.21451928925,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 180.3863552200878,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 172.74612264299836,
       "winner": "opencode-go-teams"
     },
     {
       "planA": "opencode-go-teams",
       "planB": "copilot-max",
       "meanRequestsA": 60658.21451928925,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 1.8647756729692766,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 4.538857074950576,
       "winner": "draw"
     },
     {
       "planA": "opencode-go-teams",
       "planB": "copilot-business",
       "meanRequestsA": 60658.21451928925,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 933.0023613371654,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 904.8541360531516,
       "winner": "opencode-go-teams"
     },
     {
       "planA": "opencode-go-teams",
       "planB": "copilot-enterprise",
       "meanRequestsA": 60658.21451928925,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 403.2575606514396,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 389.5443226925611,
       "winner": "opencode-go-teams"
     },
     {
@@ -55841,40 +55692,40 @@
       "planA": "command-code-go",
       "planB": "copilot-pro",
       "meanRequestsA": 2853.6182577966756,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 38.44406838284923,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 40.1214026229027,
       "winner": "copilot-pro"
     },
     {
       "planA": "command-code-go",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 2853.6182577966756,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 86.80944322489626,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 87.168871990622,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "command-code-go",
       "planB": "copilot-max",
       "meanRequestsA": 2853.6182577966756,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 95.38330512871369,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 95.5091051967177,
       "winner": "copilot-max"
     },
     {
       "planA": "command-code-go",
       "planB": "copilot-business",
       "meanRequestsA": 2853.6182577966756,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 51.40321188119677,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 52.72742312334423,
       "winner": "copilot-business"
     },
     {
       "planA": "command-code-go",
       "planB": "copilot-enterprise",
       "meanRequestsA": 2853.6182577966756,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 76.32464168571124,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 76.96977023957797,
       "winner": "copilot-enterprise"
     },
     {
@@ -56553,40 +56404,40 @@
       "planA": "command-code-goat",
       "planB": "copilot-pro",
       "meanRequestsA": 28536.18257796676,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 515.5593161715078,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 498.7859737709731,
       "winner": "command-code-goat"
     },
     {
       "planA": "command-code-goat",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 28536.18257796676,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 31.90556775103741,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 28.311280093779988,
       "winner": "command-code-goat"
     },
     {
       "planA": "command-code-goat",
       "planB": "copilot-max",
       "meanRequestsA": 28536.18257796676,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 53.83305128713691,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 55.09105196717701,
       "winner": "copilot-max"
     },
     {
       "planA": "command-code-goat",
       "planB": "copilot-business",
       "meanRequestsA": 28536.18257796676,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 385.96788118803244,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 372.72576876655774,
       "winner": "command-code-goat"
     },
     {
       "planA": "command-code-goat",
       "planB": "copilot-enterprise",
       "meanRequestsA": 28536.18257796676,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 136.75358314288758,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 130.30229760422043,
       "winner": "command-code-goat"
     },
     {
@@ -57257,40 +57108,40 @@
       "planA": "command-code-pro",
       "planB": "copilot-pro",
       "meanRequestsA": 39222.40268854687,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 746.0737630760453,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 723.0191450216103,
       "winner": "command-code-pro"
     },
     {
       "planA": "command-code-pro",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 39222.40268854687,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 81.30152065915259,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 76.36124536177367,
       "winner": "command-code-pro"
     },
     {
       "planA": "command-code-pro",
       "planB": "copilot-max",
       "meanRequestsA": 39222.40268854687,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 36.544467769296595,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 38.273564123379224,
       "winner": "copilot-max"
     },
     {
       "planA": "command-code-pro",
       "planB": "copilot-business",
       "meanRequestsA": 39222.40268854687,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 567.9529708495094,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 549.7519565960081,
       "winner": "command-code-pro"
     },
     {
       "planA": "command-code-pro",
       "planB": "copilot-enterprise",
       "meanRequestsA": 39222.40268854687,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 225.41298579847893,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 216.54582500831165,
       "winner": "command-code-pro"
     },
     {
@@ -57953,40 +57804,40 @@
       "planA": "command-code-max10",
       "planB": "copilot-pro",
       "meanRequestsA": 42804.27386695013,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 823.3389742572614,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 798.1789606564594,
       "winner": "command-code-max10"
     },
     {
       "planA": "command-code-max10",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 42804.27386695013,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 97.85835162655604,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 92.46692014066993,
       "winner": "command-code-max10"
     },
     {
       "planA": "command-code-max10",
       "planB": "copilot-max",
       "meanRequestsA": 42804.27386695013,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 30.74957693070539,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 32.63657795076552,
       "winner": "copilot-max"
     },
     {
       "planA": "command-code-max10",
       "planB": "copilot-business",
       "meanRequestsA": 42804.27386695013,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 628.9518217820485,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 609.0886531498364,
       "winner": "command-code-max10"
     },
     {
       "planA": "command-code-max10",
       "planB": "copilot-enterprise",
       "meanRequestsA": 42804.27386695013,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 255.13037471433128,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 245.45344640633058,
       "winner": "command-code-max10"
     },
     {
@@ -58641,40 +58492,40 @@
       "planA": "command-code-max20",
       "planB": "copilot-pro",
       "meanRequestsA": 85608.54773390025,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 1746.6779485145228,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 1696.3579213129187,
       "winner": "command-code-max20"
     },
     {
       "planA": "command-code-max20",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 85608.54773390025,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 295.7167032531121,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 284.9338402813399,
       "winner": "command-code-max20"
     },
     {
       "planA": "command-code-max20",
       "planB": "copilot-max",
       "meanRequestsA": 85608.54773390025,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 38.50084613858922,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 34.72684409846896,
       "winner": "command-code-max20"
     },
     {
       "planA": "command-code-max20",
       "planB": "copilot-business",
       "meanRequestsA": 85608.54773390025,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 1357.903643564097,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 1318.1773062996729,
       "winner": "command-code-max20"
     },
     {
       "planA": "command-code-max20",
       "planB": "copilot-enterprise",
       "meanRequestsA": 85608.54773390025,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 610.2607494286626,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 590.9068928126611,
       "winner": "command-code-max20"
     },
     {
@@ -59321,40 +59172,40 @@
       "planA": "command-code-team-pro",
       "planB": "copilot-pro",
       "meanRequestsA": 11414.473031186702,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 146.22372646860308,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 139.5143895083892,
       "winner": "command-code-team-pro"
     },
     {
       "planA": "command-code-team-pro",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 11414.473031186702,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 47.23777289958504,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 48.675487962488006,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "command-code-team-pro",
       "planB": "copilot-max",
       "meanRequestsA": 11414.473031186702,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 81.53322051485476,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 82.0364207868708,
       "winner": "copilot-max"
     },
     {
       "planA": "command-code-team-pro",
       "planB": "copilot-business",
       "meanRequestsA": 11414.473031186702,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 94.38715247521297,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 89.09030750662308,
       "winner": "command-code-team-pro"
     },
     {
       "planA": "command-code-team-pro",
       "planB": "copilot-enterprise",
       "meanRequestsA": 11414.473031186702,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 5.298566742844979,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 7.879080958311835,
       "winner": "draw"
     },
     {
@@ -59993,40 +59844,40 @@
       "planA": "glm-lite",
       "planB": "copilot-pro",
       "meanRequestsA": 5826.662590275106,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 25.6880253633212,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 22.26315918116648,
       "winner": "glm-lite"
     },
     {
       "planA": "glm-lite",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 5826.662590275106,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 73.06685170785974,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 73.80075160403574,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "glm-lite",
       "planB": "copilot-max",
       "meanRequestsA": 5826.662590275106,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 90.57339809775091,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 90.83026306141251,
       "winner": "copilot-max"
     },
     {
       "planA": "glm-lite",
       "planB": "copilot-business",
       "meanRequestsA": 5826.662590275106,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 0.7726115552727397,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 3.476453278026459,
       "winner": "draw"
     },
     {
       "planA": "glm-lite",
       "planB": "copilot-enterprise",
       "meanRequestsA": 5826.662590275106,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 51.65845178333801,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 52.97570800724365,
       "winner": "copilot-enterprise"
     },
     {
@@ -60657,40 +60508,40 @@
       "planA": "glm-pro",
       "planB": "copilot-pro",
       "meanRequestsA": 34959.97554165064,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 654.1281521799273,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 633.578955086999,
       "winner": "glm-pro"
     },
     {
       "planA": "glm-pro",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 34959.97554165064,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 61.59888975284158,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 57.19549037578555,
       "winner": "glm-pro"
     },
     {
       "planA": "glm-pro",
       "planB": "copilot-max",
       "meanRequestsA": 34959.97554165064,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 43.44038858650546,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 44.98157836847506,
       "winner": "copilot-max"
     },
     {
       "planA": "glm-pro",
       "planB": "copilot-business",
       "meanRequestsA": 34959.97554165064,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 495.3643306683636,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 479.1412803318413,
       "winner": "glm-pro"
     },
     {
       "planA": "glm-pro",
       "planB": "copilot-enterprise",
       "meanRequestsA": 34959.97554165064,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 190.04928929997197,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 182.1457519565381,
       "winner": "glm-pro"
     },
     {
@@ -61313,40 +61164,40 @@
       "planA": "glm-max",
       "planB": "copilot-pro",
       "meanRequestsA": 81573.27626385148,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 1659.632355086497,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 1611.684228536331,
       "winner": "glm-max"
     },
     {
       "planA": "glm-max",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 81573.27626385148,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 277.06407608996363,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 266.7894775434996,
       "winner": "glm-max"
     },
     {
       "planA": "glm-max",
       "planB": "copilot-max",
       "meanRequestsA": 81573.27626385148,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 31.97242663148725,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 28.376317140224838,
       "winner": "glm-max"
     },
     {
       "planA": "glm-max",
       "planB": "copilot-business",
       "meanRequestsA": 81573.27626385148,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 1289.1834382261816,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 1251.3296541076297,
       "winner": "glm-max"
     },
     {
       "planA": "glm-max",
       "planB": "copilot-enterprise",
       "meanRequestsA": 81573.27626385148,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 576.7816750332679,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 558.3400878985889,
       "winner": "glm-max"
     },
     {
@@ -61961,40 +61812,40 @@
       "planA": "qwen-coding-pro",
       "planB": "copilot-pro",
       "meanRequestsA": 90000,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 1841.4067843191888,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 1788.5054962115878,
       "winner": "qwen-coding-pro"
     },
     {
       "planA": "qwen-coding-pro",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 90000,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 316.01573949696905,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 304.6797491881975,
       "winner": "qwen-coding-pro"
     },
     {
       "planA": "qwen-coding-pro",
       "planB": "copilot-max",
       "meanRequestsA": 90000,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 45.60550882393915,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 41.63791221586912,
       "winner": "qwen-coding-pro"
     },
     {
       "planA": "qwen-coding-pro",
       "planB": "copilot-business",
       "meanRequestsA": 90000,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 1432.6895665677805,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 1390.9253917459903,
       "winner": "qwen-coding-pro"
     },
     {
       "planA": "qwen-coding-pro",
       "planB": "copilot-enterprise",
       "meanRequestsA": 90000,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 646.6949170458416,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 626.3482677736877,
       "winner": "qwen-coding-pro"
     },
     {
@@ -62601,40 +62452,40 @@
       "planA": "kimi-moderato",
       "planB": "copilot-pro",
       "meanRequestsA": 3300,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 28.81508457496308,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 30.754798472241784,
       "winner": "copilot-pro"
     },
     {
       "planA": "kimi-moderato",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 3300,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 84.7460895517778,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 85.16174252976609,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "kimi-moderato",
       "planB": "copilot-max",
       "meanRequestsA": 3300,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 94.66113134312224,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 94.80660988541814,
       "winner": "copilot-max"
     },
     {
       "planA": "kimi-moderato",
       "planB": "copilot-business",
       "meanRequestsA": 3300,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 43.80138255918138,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 45.33273563598035,
       "winner": "copilot-business"
     },
     {
       "planA": "kimi-moderato",
       "planB": "copilot-enterprise",
       "meanRequestsA": 3300,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 72.6211863749858,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 73.36723018163144,
       "winner": "copilot-enterprise"
     },
     {
@@ -63233,40 +63084,40 @@
       "planA": "kimi-allegretto",
       "planB": "copilot-pro",
       "meanRequestsA": 6633.333333333334,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 43.0888703998217,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 39.18984953559481,
       "winner": "kimi-allegretto"
     },
     {
       "planA": "kimi-allegretto",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 6633.333333333334,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 69.3380992000382,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 70.17360367094396,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "kimi-allegretto",
       "planB": "copilot-max",
       "meanRequestsA": 6633.333333333334,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 89.26833472001337,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 89.56076128483039,
       "winner": "copilot-max"
     },
     {
       "planA": "kimi-allegretto",
       "planB": "copilot-business",
       "meanRequestsA": 6633.333333333334,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 12.964897684069765,
-      "winner": "kimi-allegretto"
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 9.886723317574852,
+      "winner": "draw"
     },
     {
       "planA": "kimi-allegretto",
       "planB": "copilot-enterprise",
       "meanRequestsA": 6633.333333333334,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 44.965819076991664,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 46.46544248630968,
       "winner": "copilot-enterprise"
     },
     {
@@ -63857,40 +63708,40 @@
       "planA": "kimi-allegro",
       "planB": "copilot-pro",
       "meanRequestsA": 23300,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 402.6086452737455,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 388.9130895747777,
       "winner": "kimi-allegro"
     },
     {
       "planA": "kimi-allegro",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 23300,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 7.701852558659761,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 4.767090623166692,
       "winner": "draw"
     },
     {
       "planA": "kimi-allegro",
       "planB": "copilot-max",
       "meanRequestsA": 23300,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 62.30435160446909,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 63.33151828189166,
       "winner": "copilot-max"
     },
     {
       "planA": "kimi-allegro",
       "planB": "copilot-business",
       "meanRequestsA": 23300,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 296.7962989003254,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 285.98401808535084,
       "winner": "kimi-allegro"
     },
     {
       "planA": "kimi-allegro",
       "planB": "copilot-enterprise",
       "meanRequestsA": 23300,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 93.31101741297903,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 88.04349599029912,
       "winner": "kimi-allegro"
     },
     {
@@ -64473,40 +64324,40 @@
       "planA": "kimi-vivace",
       "planB": "copilot-pro",
       "meanRequestsA": 47381.00000000001,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 922.0643871980833,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 894.2142101777916,
       "winner": "kimi-vivace"
     },
     {
       "planA": "kimi-vivace",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 47381.00000000001,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 119.01379725673218,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 113.04590218095542,
       "winner": "kimi-vivace"
     },
     {
       "planA": "kimi-vivace",
       "planB": "copilot-max",
       "meanRequestsA": 47381.00000000001,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 23.345170960143758,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 25.4339342366656,
       "winner": "copilot-max"
     },
     {
       "planA": "kimi-vivace",
       "planB": "copilot-business",
       "meanRequestsA": 47381.00000000001,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 706.8929372616446,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 684.9059554035198,
       "winner": "kimi-vivace"
     },
     {
       "planA": "kimi-vivace",
       "planB": "copilot-enterprise",
       "meanRequestsA": 47381.00000000001,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 293.10168738387813,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 282.39008083761223,
       "winner": "kimi-vivace"
     },
     {
@@ -65081,40 +64932,40 @@
       "planA": "claude-max-20x",
       "planB": "copilot-pro",
       "meanRequestsA": 165682,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 3473.957320439687,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 3376.570751370314,
       "winner": "claude-max-20x"
     },
     {
       "planA": "claude-max-20x",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 165682,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 665.8479972370759,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 644.9794467222105,
       "winner": "claude-max-20x"
     },
     {
       "planA": "claude-max-20x",
       "planB": "copilot-max",
       "meanRequestsA": 165682,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 168.0467990329765,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 160.74280635277364,
       "winner": "claude-max-20x"
     },
     {
       "planA": "claude-max-20x",
       "planB": "copilot-business",
       "meanRequestsA": 165682,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 2721.5452529787,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 2644.66111950288,
       "winner": "claude-max-20x"
     },
     {
       "planA": "claude-max-20x",
       "planB": "copilot-enterprise",
       "meanRequestsA": 165682,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 1274.5989693998795,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 1237.1425966808902,
       "winner": "claude-max-20x"
     },
     {
@@ -65681,40 +65532,40 @@
       "planA": "kiro-pro",
       "planB": "copilot-pro",
       "meanRequestsA": 3231.5,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 30.292710849694902,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 32.19216098880282,
       "winner": "copilot-pro"
     },
     {
       "planA": "kiro-pro",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 3231.5,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 85.06272375350605,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 85.46974878331488,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "kiro-pro",
       "planB": "copilot-max",
       "meanRequestsA": 3231.5,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 94.77195331372712,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 94.91441207416021,
       "winner": "copilot-max"
     },
     {
       "planA": "kiro-pro",
       "planB": "copilot-business",
       "meanRequestsA": 3231.5,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 44.96792961818019,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 46.46749551747591,
       "winner": "copilot-business"
     },
     {
       "planA": "kiro-pro",
       "planB": "copilot-enterprise",
       "meanRequestsA": 3231.5,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 73.18950417295959,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 73.92006191877032,
       "winner": "copilot-enterprise"
     },
     {
@@ -66273,40 +66124,40 @@
       "planA": "kiro-pro-plus",
       "planB": "copilot-pro",
       "meanRequestsA": 6462.9,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 39.41242118196093,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 35.61357968295411,
       "winner": "kiro-pro-plus"
     },
     {
       "planA": "kiro-pro-plus",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 6462.9,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 70.12590974672266,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 70.93994721079554,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "kiro-pro-plus",
       "planB": "copilot-max",
       "meanRequestsA": 6462.9,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 89.54406841135292,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 89.82898152377844,
       "winner": "copilot-max"
     },
     {
       "planA": "kiro-pro-plus",
       "planB": "copilot-business",
       "meanRequestsA": 6462.9,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 10.062437775232302,
-      "winner": "kiro-pro-plus"
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 7.063352381279553,
+      "winner": "draw"
     },
     {
       "planA": "kiro-pro-plus",
       "planB": "copilot-enterprise",
       "meanRequestsA": 6462.9,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 46.379838006938115,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 47.840930891171496,
       "winner": "copilot-enterprise"
     },
     {
@@ -66857,40 +66708,40 @@
       "planA": "kiro-pro-max",
       "planB": "copilot-pro",
       "meanRequestsA": 16157.3,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 248.53213151422696,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 239.0349983771054,
       "winner": "kiro-pro-max"
     },
     {
       "planA": "kiro-pro-max",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 16157.3,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 25.31454324695136,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 27.34964320490597,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "kiro-pro-max",
       "planB": "copilot-max",
       "meanRequestsA": 16157.3,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 73.86009013643297,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 74.57237512171709,
       "winner": "copilot-max"
     },
     {
       "planA": "kiro-pro-max",
       "planB": "copilot-business",
       "meanRequestsA": 16157.3,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 175.1569459322844,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 167.65920924508322,
       "winner": "kiro-pro-max"
     },
     {
       "planA": "kiro-pro-max",
       "planB": "copilot-enterprise",
       "meanRequestsA": 16157.3,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 34.0508198131642,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 30.39807629888669,
       "winner": "kiro-pro-max"
     },
     {
@@ -67433,40 +67284,40 @@
       "planA": "kiro-power",
       "planB": "copilot-pro",
       "meanRequestsA": 32314.6,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 597.0642630284539,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 578.0699967542108,
       "winner": "kiro-power"
     },
     {
       "planA": "kiro-power",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 32314.6,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 49.37091350609728,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 45.30071359018806,
       "winner": "kiro-power"
     },
     {
       "planA": "kiro-power",
       "planB": "copilot-max",
       "meanRequestsA": 32314.6,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 47.72018027286595,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 49.144750243434174,
       "winner": "copilot-max"
     },
     {
       "planA": "kiro-power",
       "planB": "copilot-business",
       "meanRequestsA": 32314.6,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 450.3138918645688,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 435.31841849016644,
       "winner": "kiro-power"
     },
     {
       "planA": "kiro-power",
       "planB": "copilot-enterprise",
       "meanRequestsA": 32314.6,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 168.1016396263284,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 160.79615259777339,
       "winner": "kiro-power"
     },
     {
@@ -68001,40 +67852,40 @@
       "planA": "amazon-q-free",
       "planB": "copilot-pro",
       "meanRequestsA": 50,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 98.92144067537822,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 98.95083027988245,
       "winner": "copilot-pro"
     },
     {
       "planA": "amazon-q-free",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 50,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 99.76888014472391,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 99.77517791711766,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "amazon-q-free",
       "planB": "copilot-max",
       "meanRequestsA": 50,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 99.91910805065338,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 99.92131227099118,
       "winner": "copilot-max"
     },
     {
       "planA": "amazon-q-free",
       "planB": "copilot-business",
       "meanRequestsA": 50,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 99.14850579635124,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 99.17170811569667,
       "winner": "copilot-business"
     },
     {
       "planA": "amazon-q-free",
       "planB": "copilot-enterprise",
       "meanRequestsA": 50,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 99.58516949053009,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 99.59647318457017,
       "winner": "copilot-enterprise"
     },
     {
@@ -68561,40 +68412,40 @@
       "planA": "amazon-q-pro",
       "planB": "copilot-pro",
       "meanRequestsA": 1000,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 78.42881350756457,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 79.01660559764903,
       "winner": "copilot-pro"
     },
     {
       "planA": "amazon-q-pro",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 1000,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 95.37760289447812,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 95.50355834235336,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "amazon-q-pro",
       "planB": "copilot-max",
       "meanRequestsA": 1000,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 98.38216101306733,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 98.42624541982367,
       "winner": "copilot-max"
     },
     {
       "planA": "amazon-q-pro",
       "planB": "copilot-business",
       "meanRequestsA": 1000,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 82.97011592702465,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 83.43416231393344,
       "winner": "copilot-business"
     },
     {
       "planA": "amazon-q-pro",
       "planB": "copilot-enterprise",
       "meanRequestsA": 1000,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 91.70338981060175,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 91.92946369140347,
       "winner": "copilot-enterprise"
     },
     {
@@ -69113,40 +68964,40 @@
       "planA": "jetbrains-ai-free",
       "planB": "copilot-pro",
       "meanRequestsA": 278.7277701778386,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 93.98751128887316,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 94.15134526747057,
       "winner": "copilot-pro"
     },
     {
       "planA": "jetbrains-ai-free",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 278.7277701778386,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 98.7116095619014,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 98.7467168430294,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "jetbrains-ai-free",
       "planB": "copilot-max",
       "meanRequestsA": 278.7277701778386,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 99.54906334666549,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 99.5613508950603,
       "winner": "copilot-max"
     },
     {
       "planA": "jetbrains-ai-free",
       "planB": "copilot-business",
       "meanRequestsA": 278.7277701778386,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 95.2532983859525,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 95.38264100063466,
       "winner": "copilot-business"
     },
     {
       "planA": "jetbrains-ai-free",
       "planB": "copilot-enterprise",
       "meanRequestsA": 278.7277701778386,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 97.6875043418743,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 97.7505174105656,
       "winner": "copilot-enterprise"
     },
     {
@@ -69657,40 +69508,40 @@
       "planA": "jetbrains-ai-pro",
       "planB": "copilot-pro",
       "meanRequestsA": 929.092567259462,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 79.95837096291054,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 80.5044842249019,
       "winner": "copilot-pro"
     },
     {
       "planA": "jetbrains-ai-pro",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 929.092567259462,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 95.70536520633797,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 95.8223894767647,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "jetbrains-ai-pro",
       "planB": "copilot-max",
       "meanRequestsA": 929.092567259462,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 98.49687782221828,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 98.53783631686764,
       "winner": "copilot-max"
     },
     {
       "planA": "jetbrains-ai-pro",
       "planB": "copilot-business",
       "meanRequestsA": 929.092567259462,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 84.17766128650833,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 84.60880333544887,
       "winner": "copilot-business"
     },
     {
       "planA": "jetbrains-ai-pro",
       "planB": "copilot-enterprise",
       "meanRequestsA": 929.092567259462,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 92.29168113958097,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 92.50172470188535,
       "winner": "copilot-enterprise"
     },
     {
@@ -70193,40 +70044,40 @@
       "planA": "jetbrains-ai-ultimate",
       "planB": "copilot-pro",
       "meanRequestsA": 3251.8239854081166,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 29.854298370186882,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 31.765694787156683,
       "winner": "copilot-pro"
     },
     {
       "planA": "jetbrains-ai-ultimate",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 3251.8239854081166,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 84.9687782221829,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 85.37836316867643,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "jetbrains-ai-ultimate",
       "planB": "copilot-max",
       "meanRequestsA": 3251.8239854081166,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 94.73907237776402,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 94.88242710903675,
       "winner": "copilot-max"
     },
     {
       "planA": "jetbrains-ai-ultimate",
       "planB": "copilot-business",
       "meanRequestsA": 3251.8239854081166,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 44.621814502779124,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 46.13081167407107,
       "winner": "copilot-business"
     },
     {
       "planA": "jetbrains-ai-ultimate",
       "planB": "copilot-enterprise",
       "meanRequestsA": 3251.8239854081166,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 73.02088398853341,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 73.75603645659872,
       "winner": "copilot-enterprise"
     },
     {
@@ -70721,40 +70572,40 @@
       "planA": "gemini-code-assist-individual",
       "planB": "copilot-pro",
       "meanRequestsA": 7305,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 57.57751732724081,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 53.283696109173874,
       "winner": "gemini-code-assist-individual"
     },
     {
       "planA": "gemini-code-assist-individual",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 7305,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 66.23338914416269,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 67.1534936908913,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "gemini-code-assist-individual",
       "planB": "copilot-max",
       "meanRequestsA": 7305,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 88.18168620045694,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 88.50372279181195,
       "winner": "copilot-max"
     },
     {
       "planA": "gemini-code-assist-individual",
       "planB": "copilot-business",
       "meanRequestsA": 7305,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 24.403303153084856,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 21.01344429671621,
       "winner": "gemini-code-assist-individual"
     },
     {
       "planA": "gemini-code-assist-individual",
       "planB": "copilot-enterprise",
       "meanRequestsA": 7305,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 39.393262566445856,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 41.04473226570236,
       "winner": "copilot-enterprise"
     },
     {
@@ -71241,40 +71092,40 @@
       "planA": "gemini-code-assist-standard",
       "planB": "copilot-pro",
       "meanRequestsA": 45660,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 884.9403752446017,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 858.1017884113455,
       "winner": "gemini-code-assist-standard"
     },
     {
       "planA": "gemini-code-assist-standard",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 45660,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 111.05865183812895,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 105.30752608814554,
       "winner": "gemini-code-assist-standard"
     },
     {
       "planA": "gemini-code-assist-standard",
       "planB": "copilot-max",
       "meanRequestsA": 45660,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 26.129471856654874,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 28.142365869149067,
       "winner": "copilot-max"
     },
     {
       "planA": "gemini-code-assist-standard",
       "planB": "copilot-business",
       "meanRequestsA": 45660,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 677.5845067720539,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 656.3961487457991,
       "winner": "gemini-code-assist-standard"
     },
     {
       "planA": "gemini-code-assist-standard",
       "planB": "copilot-enterprise",
       "meanRequestsA": 45660,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 278.8232212479237,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 268.5006878505175,
       "winner": "gemini-code-assist-standard"
     },
     {
@@ -71753,40 +71604,40 @@
       "planA": "gemini-code-assist-enterprise",
       "planB": "copilot-pro",
       "meanRequestsA": 60880,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 1213.253833659469,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 1177.4690512151274,
       "winner": "gemini-code-assist-enterprise"
     },
     {
       "planA": "gemini-code-assist-enterprise",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 60880,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 181.41153578417195,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 173.74336811752738,
       "winner": "gemini-code-assist-enterprise"
     },
     {
       "planA": "gemini-code-assist-enterprise",
       "planB": "copilot-max",
       "meanRequestsA": 60880,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 1.5059624755398238,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 4.189821158865426,
       "winner": "draw"
     },
     {
       "planA": "gemini-code-assist-enterprise",
       "planB": "copilot-business",
       "meanRequestsA": 60880,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 936.7793423627386,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 908.5281983277321,
       "winner": "gemini-code-assist-enterprise"
     },
     {
       "planA": "gemini-code-assist-enterprise",
       "planB": "copilot-enterprise",
       "meanRequestsA": 60880,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 405.09762833056493,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 391.3342504673567,
       "winner": "gemini-code-assist-enterprise"
     },
     {
@@ -72257,40 +72108,40 @@
       "planA": "augment-standard",
       "planB": "copilot-pro",
       "meanRequestsA": 1858.185134518924,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 59.91674192582107,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 61.00896844980382,
       "winner": "copilot-pro"
     },
     {
       "planA": "augment-standard",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 1858.185134518924,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 91.41073041267595,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 91.64477895352938,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "augment-standard",
       "planB": "copilot-max",
       "meanRequestsA": 1858.185134518924,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 96.99375564443659,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 97.0756726337353,
       "winner": "copilot-max"
     },
     {
       "planA": "augment-standard",
       "planB": "copilot-business",
       "meanRequestsA": 1858.185134518924,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 68.35532257301664,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 69.21760667089775,
       "winner": "copilot-business"
     },
     {
       "planA": "augment-standard",
       "planB": "copilot-enterprise",
       "meanRequestsA": 1858.185134518924,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 84.58336227916196,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 85.00344940377069,
       "winner": "copilot-enterprise"
     },
     {
@@ -72753,40 +72604,40 @@
       "planA": "augment-business",
       "planB": "copilot-pro",
       "meanRequestsA": 9290.92567259462,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 100.41629037089463,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 94.95515775098092,
       "winner": "augment-business"
     },
     {
       "planA": "augment-business",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 9290.92567259462,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 57.053652063379715,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 58.22389476764693,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "augment-business",
       "planB": "copilot-max",
       "meanRequestsA": 9290.92567259462,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 84.9687782221829,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 85.37836316867643,
       "winner": "copilot-max"
     },
     {
       "planA": "augment-business",
       "planB": "copilot-business",
       "meanRequestsA": 9290.92567259462,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 58.22338713491679,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 53.91196664551126,
       "winner": "augment-business"
     },
     {
       "planA": "augment-business",
       "planB": "copilot-enterprise",
       "meanRequestsA": 9290.92567259462,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 22.916811395809766,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 25.017247018853496,
       "winner": "copilot-enterprise"
     },
     {
@@ -73241,40 +73092,40 @@
       "planA": "cursor-pro",
       "planB": "copilot-pro",
       "meanRequestsA": 2738.3327277104277,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 40.93091405221896,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 42.54048436958654,
       "winner": "copilot-pro"
     },
     {
       "planA": "cursor-pro",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 2738.3327277104277,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 87.34233872547549,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 87.68724665062568,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "cursor-pro",
       "planB": "copilot-max",
       "meanRequestsA": 2738.3327277104277,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 95.56981855391642,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 95.69053632771899,
       "winner": "copilot-max"
     },
     {
       "planA": "cursor-pro",
       "planB": "copilot-business",
       "meanRequestsA": 2738.3327277104277,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 53.36651109385707,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 54.63722450230516,
       "winner": "copilot-business"
     },
     {
       "planA": "cursor-pro",
       "planB": "copilot-enterprise",
       "meanRequestsA": 2738.3327277104277,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 77.28112078931498,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 77.90018629599483,
       "winner": "copilot-enterprise"
     },
     {
@@ -73721,40 +73572,40 @@
       "planA": "cursor-ultra",
       "planB": "copilot-pro",
       "meanRequestsA": 54766.65455420856,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 1081.3817189556212,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 1049.1903126082693,
       "winner": "cursor-ultra"
     },
     {
       "planA": "cursor-ultra",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 54766.65455420856,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 153.15322549049023,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 146.25506698748637,
       "winner": "cursor-ultra"
     },
     {
       "planA": "cursor-ultra",
       "planB": "copilot-max",
       "meanRequestsA": 54766.65455420856,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 11.396371078328427,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 13.810726554379771,
       "winner": "copilot-max"
     },
     {
       "planA": "cursor-ultra",
       "planB": "copilot-business",
       "meanRequestsA": 54766.65455420856,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 832.6697781228587,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 807.2555099538969,
       "winner": "cursor-ultra"
     },
     {
       "planA": "cursor-ultra",
       "planB": "copilot-enterprise",
       "meanRequestsA": 54766.65455420856,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 354.3775842137003,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 341.99627408010366,
       "winner": "cursor-ultra"
     },
     {
@@ -74193,40 +74044,40 @@
       "planA": "trae-pro",
       "planB": "copilot-pro",
       "meanRequestsA": 3179.7866942949618,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 31.408228211198608,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 33.277281678261,
       "winner": "copilot-pro"
     },
     {
       "planA": "trae-pro",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 3179.7866942949618,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 85.301763188114,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 85.70227464534163,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "trae-pro",
       "planB": "copilot-max",
       "meanRequestsA": 3179.7866942949618,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 94.85561711583989,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 94.99579612586957,
       "winner": "copilot-max"
     },
     {
       "planA": "trae-pro",
       "planB": "copilot-business",
       "meanRequestsA": 3179.7866942949618,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 45.848601219367325,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 47.32416974599551,
       "winner": "copilot-business"
     },
     {
       "planA": "trae-pro",
       "planB": "copilot-enterprise",
       "meanRequestsA": 3179.7866942949618,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 73.61854931199947,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 74.33741603010037,
       "winner": "copilot-enterprise"
     },
     {
@@ -74657,40 +74508,40 @@
       "planA": "trae-pro-plus",
       "planB": "copilot-pro",
       "meanRequestsA": 9539.360082884887,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 105.77531536640419,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 100.16815496521704,
       "winner": "trae-pro-plus"
     },
     {
       "planA": "trae-pro-plus",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 9539.360082884887,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 55.905289564341956,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 57.10682393602491,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "trae-pro-plus",
       "planB": "copilot-max",
       "meanRequestsA": 9539.360082884887,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 84.56685134751969,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 84.98738837760872,
       "winner": "copilot-max"
     },
     {
       "planA": "trae-pro-plus",
       "planB": "copilot-business",
       "meanRequestsA": 9539.360082884887,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 62.45419634189804,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 58.02749076201348,
       "winner": "trae-pro-plus"
     },
     {
       "planA": "trae-pro-plus",
       "planB": "copilot-enterprise",
       "meanRequestsA": 9539.360082884887,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 20.8556479359984,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 23.012248090301124,
       "winner": "copilot-enterprise"
     },
     {
@@ -75113,40 +74964,40 @@
       "planA": "trae-ultra",
       "planB": "copilot-pro",
       "meanRequestsA": 31797.866942949622,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 585.917717888014,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 567.2271832173901,
       "winner": "trae-ultra"
     },
     {
       "planA": "trae-ultra",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 31797.866942949622,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 46.982368118860165,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 42.97725354658366,
       "winner": "trae-ultra"
     },
     {
       "planA": "trae-ultra",
       "planB": "copilot-max",
       "meanRequestsA": 31797.866942949622,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 48.55617115839895,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 49.957961258695725,
       "winner": "copilot-max"
     },
     {
       "planA": "trae-ultra",
       "planB": "copilot-business",
       "meanRequestsA": 31797.866942949622,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 441.51398780632684,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 426.7583025400449,
       "winner": "trae-ultra"
     },
     {
       "planA": "trae-ultra",
       "planB": "copilot-enterprise",
       "meanRequestsA": 31797.866942949622,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 163.81450688000535,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 156.62583969899626,
       "winner": "trae-ultra"
     },
     {
@@ -75561,40 +75412,40 @@
       "planA": "zed-pro",
       "planB": "copilot-pro",
       "meanRequestsA": 2669.288645690834,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 42.42027682166262,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 43.989263573751934,
       "winner": "copilot-pro"
     },
     {
       "planA": "zed-pro",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 2669.288645690834,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 87.66148789035627,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 87.99769933723256,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "zed-pro",
       "planB": "copilot-max",
       "meanRequestsA": 2669.288645690834,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 95.6815207616247,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 95.7991947680314,
       "winner": "copilot-max"
     },
     {
       "planA": "zed-pro",
       "planB": "copilot-business",
       "meanRequestsA": 2669.288645690834,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 54.54232380657575,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 55.78099755822521,
       "winner": "copilot-business"
     },
     {
       "planA": "zed-pro",
       "planB": "copilot-enterprise",
       "meanRequestsA": 2669.288645690834,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 77.8539526237164,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 78.45740906682767,
       "winner": "copilot-enterprise"
     },
     {
@@ -76001,40 +75852,40 @@
       "planA": "warp-build",
       "planB": "copilot-pro",
       "meanRequestsA": 968.8119514738097,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 79.10157671865814,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 79.67103672051374,
       "winner": "copilot-pro"
     },
     {
       "planA": "warp-build",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 968.8119514738097,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 95.52176643971247,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 95.64379358296723,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "warp-build",
       "planB": "copilot-max",
       "meanRequestsA": 968.8119514738097,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 98.43261825389936,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 98.47532775403853,
       "winner": "copilot-max"
     },
     {
       "planA": "warp-build",
       "planB": "copilot-business",
       "meanRequestsA": 968.8119514738097,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 83.501244777888,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 83.95081846356346,
       "winner": "copilot-business"
     },
     {
       "planA": "warp-build",
       "planB": "copilot-enterprise",
       "meanRequestsA": 968.8119514738097,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 91.9621448917916,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 92.18116796942836,
       "winner": "copilot-enterprise"
     },
     {
@@ -76433,40 +76284,40 @@
       "planA": "warp-max",
       "planB": "copilot-pro",
       "meanRequestsA": 9688.119514738097,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 108.98423281341852,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 103.28963279486261,
       "winner": "warp-max"
     },
     {
       "planA": "warp-max",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 9688.119514738097,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 55.21766439712459,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 56.437935829672284,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "warp-max",
       "planB": "copilot-max",
       "meanRequestsA": 9688.119514738097,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 84.3261825389936,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 84.7532775403853,
       "winner": "copilot-max"
     },
     {
       "planA": "warp-max",
       "planB": "copilot-business",
       "meanRequestsA": 9688.119514738097,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 64.9875522211199,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 60.49181536436523,
       "winner": "warp-max"
     },
     {
       "planA": "warp-max",
       "planB": "copilot-enterprise",
       "meanRequestsA": 9688.119514738097,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 19.621448917915963,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 21.811679694283605,
       "winner": "copilot-enterprise"
     },
     {
@@ -76857,40 +76708,40 @@
       "planA": "replit-core",
       "planB": "copilot-pro",
       "meanRequestsA": 3179.7866942949618,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 31.408228211198608,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 33.277281678261,
       "winner": "copilot-pro"
     },
     {
       "planA": "replit-core",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 3179.7866942949618,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 85.301763188114,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 85.70227464534163,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "replit-core",
       "planB": "copilot-max",
       "meanRequestsA": 3179.7866942949618,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 94.85561711583989,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 94.99579612586957,
       "winner": "copilot-max"
     },
     {
       "planA": "replit-core",
       "planB": "copilot-business",
       "meanRequestsA": 3179.7866942949618,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 45.848601219367325,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 47.32416974599551,
       "winner": "copilot-business"
     },
     {
       "planA": "replit-core",
       "planB": "copilot-enterprise",
       "meanRequestsA": 3179.7866942949618,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 73.61854931199947,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 74.33741603010037,
       "winner": "copilot-enterprise"
     },
     {
@@ -77273,40 +77124,40 @@
       "planA": "kilo-pass",
       "planB": "copilot-pro",
       "meanRequestsA": 3020.7973595802137,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 34.83781680063868,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 36.61341759434794,
       "winner": "copilot-pro"
     },
     {
       "planA": "kilo-pass",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 3020.7973595802137,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 86.03667502870829,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 86.41716091307455,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "kilo-pass",
       "planB": "copilot-max",
       "meanRequestsA": 3020.7973595802137,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 95.1128362600479,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 95.2460063195761,
       "winner": "copilot-max"
     },
     {
       "planA": "kilo-pass",
       "planB": "copilot-business",
       "meanRequestsA": 3020.7973595802137,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 48.55617115839897,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 49.95796125869574,
       "winner": "copilot-business"
     },
     {
       "planA": "kilo-pass",
       "planB": "copilot-enterprise",
       "meanRequestsA": 3020.7973595802137,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 74.9376218463995,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 75.62054522859536,
       "winner": "copilot-enterprise"
     },
     {
@@ -77681,40 +77532,40 @@
       "planA": "v0-plus",
       "planB": "copilot-pro",
       "meanRequestsA": 4769.680041442443,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 2.887657683202094,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 0.08407748260852443,
       "winner": "draw"
     },
     {
       "planA": "v0-plus",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 4769.680041442443,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 77.95264478217098,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 78.55341196801245,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "v0-plus",
       "planB": "copilot-max",
       "meanRequestsA": 4769.680041442443,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 92.28342567375985,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 92.49369418880435,
       "winner": "copilot-max"
     },
     {
       "planA": "v0-plus",
       "planB": "copilot-business",
       "meanRequestsA": 4769.680041442443,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 18.77290182905098,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 20.98625461899326,
       "winner": "copilot-business"
     },
     {
       "planA": "v0-plus",
       "planB": "copilot-enterprise",
       "meanRequestsA": 4769.680041442443,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 60.427823967999196,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 61.50612404515057,
       "winner": "copilot-enterprise"
     },
     {
@@ -78081,40 +77932,40 @@
       "planA": "bolt-pro",
       "planB": "copilot-pro",
       "meanRequestsA": 196.22463796554297,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 95.76720174003465,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 95.88254103011047,
       "winner": "copilot-pro"
     },
     {
       "planA": "bolt-pro",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 196.22463796554297,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 99.092971801436,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 99.1176873635951,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "bolt-pro",
       "planB": "copilot-max",
       "meanRequestsA": 196.22463796554297,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 99.68254013050259,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 99.69119057725828,
       "winner": "copilot-max"
     },
     {
       "planA": "bolt-pro",
       "planB": "copilot-business",
       "meanRequestsA": 196.22463796554297,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 96.65831716318525,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 96.74937449745565,
       "winner": "copilot-business"
     },
     {
       "planA": "bolt-pro",
       "planB": "copilot-enterprise",
       "meanRequestsA": 196.22463796554297,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 98.3720006692441,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 98.41636193465789,
       "winner": "copilot-enterprise"
     },
     {
@@ -78473,40 +78324,40 @@
       "planA": "copilot-free",
       "planB": "copilot-pro",
       "meanRequestsA": 2000,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 56.85762701512914,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 58.03321119529805,
       "winner": "copilot-pro"
     },
     {
       "planA": "copilot-free",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 2000,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 90.75520578895623,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 91.00711668470673,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "copilot-free",
       "planB": "copilot-max",
       "meanRequestsA": 2000,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 96.76432202613469,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 96.85249083964736,
       "winner": "copilot-max"
     },
     {
       "planA": "copilot-free",
       "planB": "copilot-business",
       "meanRequestsA": 2000,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 65.94023185404933,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 66.86832462786688,
       "winner": "copilot-business"
     },
     {
       "planA": "copilot-free",
       "planB": "copilot-enterprise",
       "meanRequestsA": 2000,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 83.40677962120353,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 83.85892738280694,
       "winner": "copilot-enterprise"
     },
     {
@@ -78857,40 +78708,40 @@
       "planA": "bolt-free",
       "planB": "copilot-pro",
       "meanRequestsA": 19.622463796554296,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 99.57672017400347,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 99.58825410301104,
       "winner": "copilot-pro"
     },
     {
       "planA": "bolt-free",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 19.622463796554296,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 99.9092971801436,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 99.9117687363595,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "bolt-free",
       "planB": "copilot-max",
       "meanRequestsA": 19.622463796554296,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 99.96825401305026,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 99.96911905772583,
       "winner": "copilot-max"
     },
     {
       "planA": "bolt-free",
       "planB": "copilot-business",
       "meanRequestsA": 19.622463796554296,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 99.66583171631852,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 99.67493744974556,
       "winner": "copilot-business"
     },
     {
       "planA": "bolt-free",
       "planB": "copilot-enterprise",
       "meanRequestsA": 19.622463796554296,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 99.83720006692441,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 99.84163619346579,
       "winner": "copilot-enterprise"
     },
     {
@@ -79233,40 +79084,40 @@
       "planA": "bolt-teams",
       "planB": "copilot-pro",
       "meanRequestsA": 196.22463796554297,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 95.76720174003465,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 95.88254103011047,
       "winner": "copilot-pro"
     },
     {
       "planA": "bolt-teams",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 196.22463796554297,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 99.092971801436,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 99.1176873635951,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "bolt-teams",
       "planB": "copilot-max",
       "meanRequestsA": 196.22463796554297,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 99.68254013050259,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 99.69119057725828,
       "winner": "copilot-max"
     },
     {
       "planA": "bolt-teams",
       "planB": "copilot-business",
       "meanRequestsA": 196.22463796554297,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 96.65831716318525,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 96.74937449745565,
       "winner": "copilot-business"
     },
     {
       "planA": "bolt-teams",
       "planB": "copilot-enterprise",
       "meanRequestsA": 196.22463796554297,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 98.3720006692441,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 98.41636193465789,
       "winner": "copilot-enterprise"
     },
     {
@@ -79601,40 +79452,40 @@
       "planA": "v0-business",
       "planB": "copilot-pro",
       "meanRequestsA": 4769.680041442443,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 2.887657683202094,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 0.08407748260852443,
       "winner": "draw"
     },
     {
       "planA": "v0-business",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 4769.680041442443,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 77.95264478217098,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 78.55341196801245,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "v0-business",
       "planB": "copilot-max",
       "meanRequestsA": 4769.680041442443,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 92.28342567375985,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 92.49369418880435,
       "winner": "copilot-max"
     },
     {
       "planA": "v0-business",
       "planB": "copilot-business",
       "meanRequestsA": 4769.680041442443,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 18.77290182905098,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 20.98625461899326,
       "winner": "copilot-business"
     },
     {
       "planA": "v0-business",
       "planB": "copilot-enterprise",
       "meanRequestsA": 4769.680041442443,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 60.427823967999196,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 61.50612404515057,
       "winner": "copilot-enterprise"
     },
     {
@@ -79961,40 +79812,40 @@
       "planA": "qoder-pro",
       "planB": "copilot-pro",
       "meanRequestsA": 3179.7866942949618,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 31.408228211198608,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 33.277281678261,
       "winner": "copilot-pro"
     },
     {
       "planA": "qoder-pro",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 3179.7866942949618,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 85.301763188114,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 85.70227464534163,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "qoder-pro",
       "planB": "copilot-max",
       "meanRequestsA": 3179.7866942949618,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 94.85561711583989,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 94.99579612586957,
       "winner": "copilot-max"
     },
     {
       "planA": "qoder-pro",
       "planB": "copilot-business",
       "meanRequestsA": 3179.7866942949618,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 45.848601219367325,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 47.32416974599551,
       "winner": "copilot-business"
     },
     {
       "planA": "qoder-pro",
       "planB": "copilot-enterprise",
       "meanRequestsA": 3179.7866942949618,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 73.61854931199947,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 74.33741603010037,
       "winner": "copilot-enterprise"
     },
     {
@@ -80313,40 +80164,40 @@
       "planA": "qoder-pro-plus",
       "planB": "copilot-pro",
       "meanRequestsA": 9539.360082884887,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 105.77531536640419,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 100.16815496521704,
       "winner": "qoder-pro-plus"
     },
     {
       "planA": "qoder-pro-plus",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 9539.360082884887,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 55.905289564341956,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 57.10682393602491,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "qoder-pro-plus",
       "planB": "copilot-max",
       "meanRequestsA": 9539.360082884887,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 84.56685134751969,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 84.98738837760872,
       "winner": "copilot-max"
     },
     {
       "planA": "qoder-pro-plus",
       "planB": "copilot-business",
       "meanRequestsA": 9539.360082884887,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 62.45419634189804,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 58.02749076201348,
       "winner": "qoder-pro-plus"
     },
     {
       "planA": "qoder-pro-plus",
       "planB": "copilot-enterprise",
       "meanRequestsA": 9539.360082884887,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 20.8556479359984,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 23.012248090301124,
       "winner": "copilot-enterprise"
     },
     {
@@ -80657,40 +80508,40 @@
       "planA": "qoder-ultra",
       "planB": "copilot-pro",
       "meanRequestsA": 31797.866942949622,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 585.917717888014,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 567.2271832173901,
       "winner": "qoder-ultra"
     },
     {
       "planA": "qoder-ultra",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 31797.866942949622,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 46.982368118860165,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 42.97725354658366,
       "winner": "qoder-ultra"
     },
     {
       "planA": "qoder-ultra",
       "planB": "copilot-max",
       "meanRequestsA": 31797.866942949622,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 48.55617115839895,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 49.957961258695725,
       "winner": "copilot-max"
     },
     {
       "planA": "qoder-ultra",
       "planB": "copilot-business",
       "meanRequestsA": 31797.866942949622,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 441.51398780632684,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 426.7583025400449,
       "winner": "qoder-ultra"
     },
     {
       "planA": "qoder-ultra",
       "planB": "copilot-enterprise",
       "meanRequestsA": 31797.866942949622,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 163.81450688000535,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 156.62583969899626,
       "winner": "qoder-ultra"
     },
     {
@@ -80993,40 +80844,40 @@
       "planA": "qoder-teams",
       "planB": "copilot-pro",
       "meanRequestsA": 6359.5733885899235,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 37.183543577602784,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 33.44543664347801,
       "winner": "qoder-teams"
     },
     {
       "planA": "qoder-teams",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 6359.5733885899235,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 70.60352637622798,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 71.40454929068328,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "qoder-teams",
       "planB": "copilot-max",
       "meanRequestsA": 6359.5733885899235,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 89.7112342316798,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 89.99159225173915,
       "winner": "copilot-max"
     },
     {
       "planA": "qoder-teams",
       "planB": "copilot-business",
       "meanRequestsA": 6359.5733885899235,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 8.30279756126535,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 5.351660508008971,
       "winner": "draw"
     },
     {
       "planA": "qoder-teams",
       "planB": "copilot-enterprise",
       "meanRequestsA": 6359.5733885899235,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 47.23709862399894,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 48.67483206020076,
       "winner": "copilot-enterprise"
     },
     {
@@ -81321,40 +81172,40 @@
       "planA": "lovable-pro",
       "planB": "copilot-pro",
       "meanRequestsA": 3974.7333678687028,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 14.260285263998252,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 16.596602097826228,
       "winner": "copilot-pro"
     },
     {
       "planA": "lovable-pro",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 3974.7333678687028,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 81.62720398514249,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 82.12784330667704,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "lovable-pro",
       "planB": "copilot-max",
       "meanRequestsA": 3974.7333678687028,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 93.56952139479986,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 93.74474515733696,
       "winner": "copilot-max"
     },
     {
       "planA": "lovable-pro",
       "planB": "copilot-business",
       "meanRequestsA": 3974.7333678687028,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 32.310751524209145,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 34.15521218249439,
       "winner": "copilot-business"
     },
     {
       "planA": "lovable-pro",
       "planB": "copilot-enterprise",
       "meanRequestsA": 3974.7333678687028,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 67.02318663999934,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 67.92177003762548,
       "winner": "copilot-enterprise"
     },
     {
@@ -81641,40 +81492,40 @@
       "planA": "replit-pro",
       "planB": "copilot-pro",
       "meanRequestsA": 15898.933471474811,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 242.958858944007,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 233.6135916086951,
       "winner": "replit-pro"
     },
     {
       "planA": "replit-pro",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 15898.933471474811,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 26.508815940569917,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 28.51137322670817,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "replit-pro",
       "planB": "copilot-max",
       "meanRequestsA": 15898.933471474811,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 74.27808557919948,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 74.97898062934787,
       "winner": "copilot-max"
     },
     {
       "planA": "replit-pro",
       "planB": "copilot-business",
       "meanRequestsA": 15898.933471474811,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 170.75699390316342,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 163.37915127002245,
       "winner": "replit-pro"
     },
     {
       "planA": "replit-pro",
       "planB": "copilot-enterprise",
       "meanRequestsA": 15898.933471474811,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 31.90725344000267,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 28.31291984949813,
       "winner": "replit-pro"
     },
     {
@@ -81953,40 +81804,40 @@
       "planA": "warp-business",
       "planB": "copilot-pro",
       "meanRequestsA": 968.8119514738097,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 79.10157671865814,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 79.67103672051374,
       "winner": "copilot-pro"
     },
     {
       "planA": "warp-business",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 968.8119514738097,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 95.52176643971247,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 95.64379358296723,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "warp-business",
       "planB": "copilot-max",
       "meanRequestsA": 968.8119514738097,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 98.43261825389936,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 98.47532775403853,
       "winner": "copilot-max"
     },
     {
       "planA": "warp-business",
       "planB": "copilot-business",
       "meanRequestsA": 968.8119514738097,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 83.501244777888,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 83.95081846356346,
       "winner": "copilot-business"
     },
     {
       "planA": "warp-business",
       "planB": "copilot-enterprise",
       "meanRequestsA": 968.8119514738097,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 91.9621448917916,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 92.18116796942836,
       "winner": "copilot-enterprise"
     },
     {
@@ -82257,40 +82108,40 @@
       "planA": "jetbrains-ai-business-pro",
       "planB": "copilot-pro",
       "meanRequestsA": 1858.185134518924,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 59.91674192582107,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 61.00896844980382,
       "winner": "copilot-pro"
     },
     {
       "planA": "jetbrains-ai-business-pro",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 1858.185134518924,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 91.41073041267595,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 91.64477895352938,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "jetbrains-ai-business-pro",
       "planB": "copilot-max",
       "meanRequestsA": 1858.185134518924,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 96.99375564443659,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 97.0756726337353,
       "winner": "copilot-max"
     },
     {
       "planA": "jetbrains-ai-business-pro",
       "planB": "copilot-business",
       "meanRequestsA": 1858.185134518924,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 68.35532257301664,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 69.21760667089775,
       "winner": "copilot-business"
     },
     {
       "planA": "jetbrains-ai-business-pro",
       "planB": "copilot-enterprise",
       "meanRequestsA": 1858.185134518924,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 84.58336227916196,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 85.00344940377069,
       "winner": "copilot-enterprise"
     },
     {
@@ -82553,40 +82404,40 @@
       "planA": "jetbrains-ai-business-ultimate",
       "planB": "copilot-pro",
       "meanRequestsA": 6503.647970816233,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 40.291403259626236,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 36.468610425686634,
       "winner": "jetbrains-ai-business-ultimate"
     },
     {
       "planA": "jetbrains-ai-business-ultimate",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 6503.647970816233,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 69.93755644436581,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 70.75672633735286,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "jetbrains-ai-business-ultimate",
       "planB": "copilot-max",
       "meanRequestsA": 6503.647970816233,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 89.47814475552804,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 89.7648542180735,
       "winner": "copilot-max"
     },
     {
       "planA": "jetbrains-ai-business-ultimate",
       "planB": "copilot-business",
       "meanRequestsA": 6503.647970816233,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 10.756370994441756,
-      "winner": "jetbrains-ai-business-ultimate"
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 7.738376651857859,
+      "winner": "draw"
     },
     {
       "planA": "jetbrains-ai-business-ultimate",
       "planB": "copilot-enterprise",
       "meanRequestsA": 6503.647970816233,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 46.04176797706684,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 47.51207291319744,
       "winner": "copilot-enterprise"
     },
     {
@@ -82841,40 +82692,40 @@
       "planA": "kiro-free",
       "planB": "copilot-pro",
       "meanRequestsA": 161.5,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 96.51625338147167,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 96.61118180402032,
       "winner": "copilot-pro"
     },
     {
       "planA": "kiro-free",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 161.5,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 99.25348286745822,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 99.27382467229006,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "kiro-free",
       "planB": "copilot-max",
       "meanRequestsA": 161.5,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 99.73871900361037,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 99.74583863530152,
       "winner": "copilot-max"
     },
     {
       "planA": "kiro-free",
       "planB": "copilot-business",
       "meanRequestsA": 161.5,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 97.24967372221448,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 97.32461721370025,
       "winner": "copilot-business"
     },
     {
       "planA": "kiro-free",
       "planB": "copilot-enterprise",
       "meanRequestsA": 161.5,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 98.66009745441218,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 98.69660838616166,
       "winner": "copilot-enterprise"
     },
     {
@@ -83121,40 +82972,40 @@
       "planA": "trae-free",
       "planB": "copilot-pro",
       "meanRequestsA": 5000,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 7.855932462177151,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 4.916972011754872,
       "winner": "draw"
     },
     {
       "planA": "trae-free",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 5000,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 76.88801447239061,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 77.5177917117668,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "trae-free",
       "planB": "copilot-max",
       "meanRequestsA": 5000,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 91.9108050653367,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 92.13122709911839,
       "winner": "copilot-max"
     },
     {
       "planA": "trae-free",
       "planB": "copilot-business",
       "meanRequestsA": 5000,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 14.850579635123307,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 17.1708115696672,
       "winner": "copilot-business"
     },
     {
       "planA": "trae-free",
       "planB": "copilot-enterprise",
       "meanRequestsA": 5000,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 58.516949053008794,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 59.64731845701735,
       "winner": "copilot-enterprise"
     },
     {
@@ -83393,40 +83244,40 @@
       "planA": "lovable-business",
       "planB": "copilot-pro",
       "meanRequestsA": 3974.7333678687028,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 14.260285263998252,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 16.596602097826228,
       "winner": "copilot-pro"
     },
     {
       "planA": "lovable-business",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 3974.7333678687028,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 81.62720398514249,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 82.12784330667704,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "lovable-business",
       "planB": "copilot-max",
       "meanRequestsA": 3974.7333678687028,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 93.56952139479986,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 93.74474515733696,
       "winner": "copilot-max"
     },
     {
       "planA": "lovable-business",
       "planB": "copilot-business",
       "meanRequestsA": 3974.7333678687028,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 32.310751524209145,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 34.15521218249439,
       "winner": "copilot-business"
     },
     {
       "planA": "lovable-business",
       "planB": "copilot-enterprise",
       "meanRequestsA": 3974.7333678687028,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 67.02318663999934,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 67.92177003762548,
       "winner": "copilot-enterprise"
     },
     {
@@ -83657,40 +83508,40 @@
       "planA": "codebuddy-free",
       "planB": "copilot-pro",
       "meanRequestsA": 5000,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 7.855932462177151,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 4.916972011754872,
       "winner": "draw"
     },
     {
       "planA": "codebuddy-free",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 5000,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 76.88801447239061,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 77.5177917117668,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "codebuddy-free",
       "planB": "copilot-max",
       "meanRequestsA": 5000,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 91.9108050653367,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 92.13122709911839,
       "winner": "copilot-max"
     },
     {
       "planA": "codebuddy-free",
       "planB": "copilot-business",
       "meanRequestsA": 5000,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 14.850579635123307,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 17.1708115696672,
       "winner": "copilot-business"
     },
     {
       "planA": "codebuddy-free",
       "planB": "copilot-enterprise",
       "meanRequestsA": 5000,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 58.516949053008794,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 59.64731845701735,
       "winner": "copilot-enterprise"
     },
     {
@@ -83913,40 +83764,40 @@
       "planA": "kilo-pass-49",
       "planB": "copilot-pro",
       "meanRequestsA": 7790.477401022657,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 68.04984088256343,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 63.47065988826059,
       "winner": "kilo-pass-49"
     },
     {
       "planA": "kilo-pass-49",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 7790.477401022657,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 63.989319810879266,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 64.97057288108701,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "kilo-pass-49",
       "planB": "copilot-max",
       "meanRequestsA": 7790.477401022657,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 87.39626193380774,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 87.73970050838045,
       "winner": "copilot-max"
     },
     {
       "planA": "kilo-pass-49",
       "planB": "copilot-business",
       "meanRequestsA": 7790.477401022657,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 32.67092701255005,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 29.055784122311003,
       "winner": "kilo-pass-49"
     },
     {
       "planA": "kilo-pass-49",
       "planB": "copilot-enterprise",
       "meanRequestsA": 7790.477401022657,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 35.36544581439869,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 37.12666927374592,
       "winner": "copilot-enterprise"
     },
     {
@@ -84161,40 +84012,40 @@
       "planA": "kilo-pass-199",
       "planB": "copilot-pro",
       "meanRequestsA": 31638.87760823487,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 582.4881292985739,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 563.8910473013032,
       "winner": "kilo-pass-199"
     },
     {
       "planA": "kilo-pass-199",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 31638.87760823487,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 46.24745627826583,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 42.26236727885073,
       "winner": "kilo-pass-199"
     },
     {
       "planA": "kilo-pass-199",
       "planB": "copilot-max",
       "meanRequestsA": 31638.87760823487,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 48.81339030260696,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 50.20817145240225,
       "winner": "copilot-max"
     },
     {
       "planA": "kilo-pass-199",
       "planB": "copilot-business",
       "meanRequestsA": 31638.87760823487,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 438.8064178672951,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 424.1245110273446,
       "winner": "kilo-pass-199"
     },
     {
       "planA": "kilo-pass-199",
       "planB": "copilot-enterprise",
       "meanRequestsA": 31638.87760823487,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 162.49543434560528,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 155.34271050050123,
       "winner": "kilo-pass-199"
     },
     {
@@ -84401,40 +84252,40 @@
       "planA": "standardcompute-starter",
       "planB": "copilot-pro",
       "meanRequestsA": 9422.354885807366,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 103.25137443966086,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 97.71298876781465,
       "winner": "standardcompute-starter"
     },
     {
       "planA": "standardcompute-starter",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 9422.354885807366,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 56.44613404864409,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 57.632930978325426,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "standardcompute-starter",
       "planB": "copilot-max",
       "meanRequestsA": 9422.354885807366,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 84.75614691702545,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 85.1715258424139,
       "winner": "copilot-max"
     },
     {
       "planA": "standardcompute-starter",
       "planB": "copilot-business",
       "meanRequestsA": 9422.354885807366,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 60.46161139973223,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 56.089201658801045,
       "winner": "standardcompute-starter"
     },
     {
       "planA": "standardcompute-starter",
       "planB": "copilot-enterprise",
       "meanRequestsA": 9422.354885807366,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 21.826394446284304,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 23.95654278160975,
       "winner": "copilot-enterprise"
     },
     {
@@ -84633,40 +84484,40 @@
       "planA": "standardcompute-economy",
       "planB": "copilot-pro",
       "meanRequestsA": 19315.8275159051,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 316.6653176013047,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 305.31162697402,
       "winner": "standardcompute-economy"
     },
     {
       "planA": "standardcompute-economy",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 19315.8275159051,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 10.714574799720411,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 13.147508505567107,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "standardcompute-economy",
       "planB": "copilot-max",
       "meanRequestsA": 19315.8275159051,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 68.75010117990215,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 69.60162797694849,
       "winner": "copilot-max"
     },
     {
       "planA": "standardcompute-economy",
       "planB": "copilot-business",
       "meanRequestsA": 19315.8275159051,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 228.94630336945107,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 219.98286340054216,
       "winner": "standardcompute-economy"
     },
     {
       "planA": "standardcompute-economy",
       "planB": "copilot-enterprise",
       "meanRequestsA": 19315.8275159051,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 60.25589138511718,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 55.889087297700016,
       "winner": "standardcompute-economy"
     },
     {
@@ -84857,40 +84708,40 @@
       "planA": "standardcompute-standard",
       "planB": "copilot-pro",
       "meanRequestsA": 44756.18570758498,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 865.4440285883886,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 839.1366966471193,
       "winner": "standardcompute-standard"
     },
     {
       "planA": "standardcompute-standard",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 44756.18570758498,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 106.88086326894046,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 101.24357785295422,
       "winner": "standardcompute-standard"
     },
     {
       "planA": "standardcompute-standard",
       "planB": "copilot-max",
       "meanRequestsA": 44756.18570758498,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 27.591697855870844,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 29.564747751466037,
       "winner": "copilot-max"
     },
     {
       "planA": "standardcompute-standard",
       "planB": "copilot-business",
       "meanRequestsA": 44756.18570758498,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 662.1926541487279,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 641.4237078793047,
       "winner": "standardcompute-standard"
     },
     {
       "planA": "standardcompute-standard",
       "planB": "copilot-enterprise",
       "meanRequestsA": 44756.18570758498,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 271.3246263801495,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 261.2064217873536,
       "winner": "standardcompute-standard"
     },
     {
@@ -85073,40 +84924,40 @@
       "planA": "standardcompute-pro",
       "planB": "copilot-pro",
       "meanRequestsA": 126730.67321410905,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 2633.7309862134375,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 2559.239698927106,
       "winner": "standardcompute-pro"
     },
     {
       "planA": "standardcompute-pro",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 126730.67321410905,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 485.79949704573676,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 469.83707834152295,
       "winner": "standardcompute-pro"
     },
     {
       "planA": "standardcompute-pro",
       "planB": "copilot-max",
       "meanRequestsA": 126730.67321410905,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 105.02982396600783,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 99.44297741953304,
       "winner": "standardcompute-pro"
     },
     {
       "planA": "standardcompute-pro",
       "planB": "copilot-business",
       "meanRequestsA": 126730.67321410905,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 2058.208673326398,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 1999.3997623108737,
       "winner": "standardcompute-pro"
     },
     {
       "planA": "standardcompute-pro",
       "planB": "copilot-enterprise",
       "meanRequestsA": 126730.67321410905,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 951.4349946974759,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 922.7844995873486,
       "winner": "standardcompute-pro"
     },
     {
@@ -85281,40 +85132,40 @@
       "planA": "standardcompute-proplus",
       "planB": "copilot-pro",
       "meanRequestsA": 258643.64161541214,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 5479.250228368689,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 5327.22154167651,
       "winner": "standardcompute-proplus"
     },
     {
       "planA": "standardcompute-proplus",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 258643.64161541214,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 1095.553620364719,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 1062.976044644967,
       "winner": "standardcompute-proplus"
     },
     {
       "planA": "standardcompute-proplus",
       "planB": "copilot-max",
       "meanRequestsA": 258643.64161541214,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 318.4437671276516,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 307.04161562573836,
       "winner": "standardcompute-proplus"
     },
     {
       "planA": "standardcompute-proplus",
       "planB": "copilot-business",
       "meanRequestsA": 258643.64161541214,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 4304.671232922648,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 4184.648585534087,
       "winner": "standardcompute-proplus"
     },
     {
       "planA": "standardcompute-proplus",
       "planB": "copilot-enterprise",
       "meanRequestsA": 258643.64161541214,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 2045.8654724494952,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 1987.3929006448118,
       "winner": "standardcompute-proplus"
     },
     {
@@ -85481,40 +85332,40 @@
       "planA": "standardcompute-growth",
       "planB": "copilot-pro",
       "meanRequestsA": 527180.7558609222,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 11271.914399899024,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 10962.04172155923,
       "winner": "standardcompute-growth"
     },
     {
       "planA": "standardcompute-growth",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 527180.7558609222,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 2336.8387999783627,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 2270.437511762693,
       "winner": "standardcompute-growth"
     },
     {
       "planA": "standardcompute-growth",
       "planB": "copilot-max",
       "meanRequestsA": 527180.7558609222,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 752.8935799924268,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 729.6531291169424,
       "winner": "standardcompute-growth"
     },
     {
       "planA": "standardcompute-growth",
       "planB": "copilot-business",
       "meanRequestsA": 527180.7558609222,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 8877.827157815018,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 8633.19083280992,
       "winner": "standardcompute-growth"
     },
     {
       "planA": "standardcompute-growth",
       "planB": "copilot-enterprise",
       "meanRequestsA": 527180.7558609222,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 4273.813230730393,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 4154.631431368935,
       "winner": "standardcompute-growth"
     },
     {
@@ -85673,40 +85524,40 @@
       "planA": "standardcompute-scale",
       "planB": "copilot-pro",
       "meanRequestsA": 1342214.453483259,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 28853.158288929684,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 28064.21524997519,
       "winner": "standardcompute-scale"
     },
     {
       "planA": "standardcompute-scale",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 1342214.453483259,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 6104.248204770646,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 5935.188982137543,
       "winner": "standardcompute-scale"
     },
     {
       "planA": "standardcompute-scale",
       "planB": "copilot-max",
       "meanRequestsA": 1342214.453483259,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 2071.486871669726,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 2012.31614374814,
       "winner": "standardcompute-scale"
     },
     {
       "planA": "standardcompute-scale",
       "planB": "copilot-business",
       "meanRequestsA": 1342214.453483259,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 22757.756543891854,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 22134.906776296204,
       "winner": "standardcompute-scale"
     },
     {
       "planA": "standardcompute-scale",
       "planB": "copilot-enterprise",
       "meanRequestsA": 1342214.453483259,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 11035.8301111268,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 10732.390480759688,
       "winner": "standardcompute-scale"
     },
     {
@@ -85857,40 +85708,40 @@
       "planA": "freebuff-starter",
       "planB": "copilot-pro",
       "meanRequestsA": 98471.79409374151,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 2024.1534346407998,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 1966.2724929760734,
       "winner": "freebuff-starter"
     },
     {
       "planA": "freebuff-starter",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 98471.79409374151,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 355.1757359944571,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 342.7726770663016,
       "winner": "freebuff-starter"
     },
     {
       "planA": "freebuff-starter",
       "planB": "copilot-max",
       "meanRequestsA": 98471.79409374151,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 59.31150759805999,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 54.97043697320554,
       "winner": "freebuff-starter"
     },
     {
       "planA": "freebuff-starter",
       "planB": "copilot-business",
       "meanRequestsA": 98471.79409374151,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 1576.9632378743158,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 1531.2677576126894,
       "winner": "freebuff-starter"
     },
     {
       "planA": "freebuff-starter",
       "planB": "copilot-enterprise",
       "meanRequestsA": 98471.79409374151,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 716.9820902464613,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 694.7201896061821,
       "winner": "freebuff-starter"
     },
     {
@@ -86033,40 +85884,40 @@
       "planA": "freebuff-plus",
       "planB": "copilot-pro",
       "meanRequestsA": 156825.44985299572,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 3282.911025539051,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 3190.730266591524,
       "winner": "freebuff-plus"
     },
     {
       "planA": "freebuff-plus",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 156825.44985299572,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 624.9095054726539,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 605.1564856981839,
       "winner": "freebuff-plus"
     },
     {
       "planA": "freebuff-plus",
       "planB": "copilot-max",
       "meanRequestsA": 156825.44985299572,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 153.71832691542883,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 146.80476999436434,
       "winner": "freebuff-plus"
     },
     {
       "planA": "freebuff-plus",
       "planB": "copilot-business",
       "meanRequestsA": 156825.44985299572,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 2570.7192306887246,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 2497.944947309098,
       "winner": "freebuff-plus"
     },
     {
       "planA": "freebuff-plus",
       "planB": "copilot-enterprise",
       "meanRequestsA": 156825.44985299572,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 1201.1196252073273,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 1165.6654871505862,
       "winner": "freebuff-plus"
     },
     {
@@ -86201,40 +86052,40 @@
       "planA": "freebuff-pro",
       "planB": "copilot-pro",
       "meanRequestsA": 255297.24394673726,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 5407.064460179852,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 5257.002759567598,
       "winner": "freebuff-pro"
     },
     {
       "planA": "freebuff-pro",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 255297.24394673726,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 1080.0852414671112,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 1047.9291627644855,
       "winner": "freebuff-pro"
     },
     {
       "planA": "freebuff-pro",
       "planB": "copilot-max",
       "meanRequestsA": 255297.24394673726,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 313.0298345134888,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 301.77520696756994,
       "winner": "freebuff-pro"
     },
     {
       "planA": "freebuff-pro",
       "planB": "copilot-business",
       "meanRequestsA": 255297.24394673726,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 4247.682468563041,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 4129.212704921788,
       "winner": "freebuff-pro"
     },
     {
       "planA": "freebuff-pro",
       "planB": "copilot-enterprise",
       "meanRequestsA": 255297.24394673726,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 2018.1017154537888,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 1960.3856767567684,
       "winner": "freebuff-pro"
     },
     {
@@ -86361,40 +86212,40 @@
       "planA": "opendesign-go",
       "planB": "copilot-pro",
       "meanRequestsA": 76920.73808288555,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 1559.2715863217045,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 1514.0581849131263,
       "winner": "opendesign-go"
     },
     {
       "planA": "opendesign-go",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 76920.73808288555,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 255.55819706893672,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 245.86961105281287,
       "winner": "opendesign-go"
     },
     {
       "planA": "opendesign-go",
       "planB": "copilot-max",
       "meanRequestsA": 76920.73808288555,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 24.445368974127835,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 21.054363868484494,
       "winner": "opendesign-go"
     },
     {
       "planA": "opendesign-go",
       "planB": "copilot-business",
       "meanRequestsA": 76920.73808288555,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 1209.9512523592402,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 1174.2564617735206,
       "winner": "opendesign-go"
     },
     {
       "planA": "opendesign-go",
       "planB": "copilot-enterprise",
       "meanRequestsA": 76920.73808288555,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 538.1813793545017,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 520.7916095819717,
       "winner": "opendesign-go"
     },
     {
@@ -86513,40 +86364,40 @@
       "planA": "opendesign-plus",
       "planB": "copilot-pro",
       "meanRequestsA": 102560.9841105141,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 2112.3621150956064,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 2052.0775798841687,
       "winner": "opendesign-plus"
     },
     {
       "planA": "opendesign-plus",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 102560.9841105141,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 374.07759609191567,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 361.1594814037506,
       "winner": "opendesign-plus"
     },
     {
       "planA": "opendesign-plus",
       "planB": "copilot-max",
       "meanRequestsA": 102560.9841105141,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 65.92715863217047,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 61.4058184913127,
       "winner": "opendesign-plus"
     },
     {
       "planA": "opendesign-plus",
       "planB": "copilot-business",
       "meanRequestsA": 102560.9841105141,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 1646.6016698123208,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 1599.0086156980278,
       "winner": "opendesign-plus"
     },
     {
       "planA": "opendesign-plus",
       "planB": "copilot-enterprise",
       "meanRequestsA": 102560.9841105141,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 750.9085058060023,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 727.7221461092956,
       "winner": "opendesign-plus"
     },
     {
@@ -86657,40 +86508,40 @@
       "planA": "opendesign-pro",
       "planB": "copilot-pro",
       "meanRequestsA": 230762.21424865667,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 4877.8147589651135,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 4742.174554739379,
       "winner": "opendesign-pro"
     },
     {
       "planA": "opendesign-pro",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 230762.21424865667,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 966.6745912068102,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 937.6088331584386,
       "winner": "opendesign-pro"
     },
     {
       "planA": "opendesign-pro",
       "planB": "copilot-max",
       "meanRequestsA": 230762.21424865667,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 273.3361069223835,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 263.16309160545353,
       "winner": "opendesign-pro"
     },
     {
       "planA": "opendesign-pro",
       "planB": "copilot-business",
       "meanRequestsA": 230762.21424865667,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 3829.853757077721,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 3722.7693853205624,
       "winner": "opendesign-pro"
     },
     {
       "planA": "opendesign-pro",
       "planB": "copilot-enterprise",
       "meanRequestsA": 230762.21424865667,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 1814.5441380635048,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 1762.374828745915,
       "winner": "opendesign-pro"
     },
     {
@@ -86793,40 +86644,40 @@
       "planA": "opendesign-max",
       "planB": "copilot-pro",
       "meanRequestsA": 384603.6904144278,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 8196.357931608523,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 7970.290924565632,
       "winner": "opendesign-max"
     },
     {
       "planA": "opendesign-max",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 384603.6904144278,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 1677.7909853446836,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 1629.3480552640642,
       "winner": "opendesign-max"
     },
     {
       "planA": "opendesign-max",
       "planB": "copilot-max",
       "meanRequestsA": 384603.6904144278,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 522.2268448706392,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 505.2718193424225,
       "winner": "opendesign-max"
     },
     {
       "planA": "opendesign-max",
       "planB": "copilot-business",
       "meanRequestsA": 384603.6904144278,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 6449.756261796202,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 6271.282308867604,
       "winner": "opendesign-max"
     },
     {
       "planA": "opendesign-max",
       "planB": "copilot-enterprise",
       "meanRequestsA": 384603.6904144278,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 3090.9068967725084,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 3003.958047909858,
       "winner": "opendesign-max"
     },
     {
@@ -86921,40 +86772,40 @@
       "planA": "mimo-lite",
       "planB": "copilot-pro",
       "meanRequestsA": 14086.910143170182,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 203.8713658005043,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 195.59119144461837,
       "winner": "mimo-lite"
     },
     {
       "planA": "mimo-lite",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 14086.910143170182,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 34.884707328463364,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 36.65903040472461,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "mimo-lite",
       "planB": "copilot-max",
       "meanRequestsA": 14086.910143170182,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 77.20964756496218,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 77.83066064165361,
       "winner": "copilot-max"
     },
     {
       "planA": "mimo-lite",
       "planB": "copilot-business",
       "meanRequestsA": 14086.910143170182,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 139.89844668460861,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 133.36146692996186,
       "winner": "mimo-lite"
     },
     {
       "planA": "mimo-lite",
       "planB": "copilot-enterprise",
       "meanRequestsA": 14086.910143170182,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 16.87360223096317,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 13.688919786391684,
       "winner": "mimo-lite"
     },
     {
@@ -87041,40 +86892,40 @@
       "planA": "mimo-standard",
       "planB": "copilot-pro",
       "meanRequestsA": 37794.149164602924,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 715.2646399525723,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 693.0495380221467,
       "winner": "mimo-standard"
     },
     {
       "planA": "mimo-standard",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 37794.149164602924,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 74.69956570412268,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 69.9391867190315,
       "winner": "mimo-standard"
     },
     {
       "planA": "mimo-standard",
       "planB": "copilot-max",
       "meanRequestsA": 37794.149164602924,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 38.855152003557066,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 40.52128464833898,
       "winner": "copilot-max"
     },
     {
       "planA": "mimo-standard",
       "planB": "copilot-business",
       "meanRequestsA": 37794.149164602924,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 543.6299789099255,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 526.0917405438001,
       "winner": "mimo-standard"
     },
     {
       "planA": "mimo-standard",
       "planB": "copilot-enterprise",
       "meanRequestsA": 37794.149164602924,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 213.56332305868168,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 205.01905308544107,
       "winner": "mimo-standard"
     },
     {
@@ -87153,40 +87004,40 @@
       "planA": "mimo-pro",
       "planB": "copilot-pro",
       "meanRequestsA": 130561.60620499193,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 2716.368756199796,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 2639.6256768037797,
       "winner": "mimo-pro"
     },
     {
       "planA": "mimo-pro",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 130561.60620499193,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 503.50759061424196,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 487.0626450293816,
       "winner": "mimo-pro"
     },
     {
       "planA": "mimo-pro",
       "planB": "copilot-max",
       "meanRequestsA": 130561.60620499193,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 111.22765671498468,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 105.47192576028354,
       "winner": "mimo-pro"
     },
     {
       "planA": "mimo-pro",
       "planB": "copilot-business",
       "meanRequestsA": 130561.60620499193,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 2123.4490180524704,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 2062.862376424037,
       "winner": "mimo-pro"
     },
     {
       "planA": "mimo-pro",
       "planB": "copilot-enterprise",
       "meanRequestsA": 130561.60620499193,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 983.2187523845366,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 953.7021833860692,
       "winner": "mimo-pro"
     },
     {
@@ -87257,40 +87108,40 @@
       "planA": "mimo-max",
       "planB": "copilot-pro",
       "meanRequestsA": 281738.20286340365,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 5977.4273160100865,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 5811.823828892368,
       "winner": "mimo-max"
     },
     {
       "planA": "mimo-max",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 281738.20286340365,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 1202.305853430733,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 1166.8193919055077,
       "winner": "mimo-max"
     },
     {
       "planA": "mimo-max",
       "planB": "copilot-max",
       "meanRequestsA": 281738.20286340365,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 355.8070487007564,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 343.38678716692766,
       "winner": "mimo-max"
     },
     {
       "planA": "mimo-max",
       "planB": "copilot-business",
       "meanRequestsA": 281738.20286340365,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 4697.968933692173,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 4567.229338599238,
       "winner": "mimo-max"
     },
     {
       "planA": "mimo-max",
       "planB": "copilot-enterprise",
       "meanRequestsA": 281738.20286340365,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 2237.4720446192637,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 2173.778395727834,
       "winner": "mimo-max"
     },
     {
@@ -87353,40 +87204,40 @@
       "planA": "stepfun-flash-plus",
       "planB": "copilot-pro",
       "meanRequestsA": 150695.09034089494,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 3150.67189723785,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 3062.0945151209094,
       "winner": "stepfun-flash-plus"
     },
     {
       "planA": "stepfun-flash-plus",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 150695.09034089494,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 596.5725494081107,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 577.5916818116236,
       "winner": "stepfun-flash-plus"
     },
     {
       "planA": "stepfun-flash-plus",
       "planB": "copilot-max",
       "meanRequestsA": 150695.09034089494,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 143.80039229283872,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 137.15708863406823,
       "winner": "stepfun-flash-plus"
     },
     {
       "planA": "stepfun-flash-plus",
       "planB": "copilot-business",
       "meanRequestsA": 150695.09034089494,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 2466.3199188719864,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 2396.390406674402,
       "winner": "stepfun-flash-plus"
     },
     {
       "planA": "stepfun-flash-plus",
       "planB": "copilot-enterprise",
       "meanRequestsA": 150695.09034089494,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 1150.2584220145573,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 1116.1901981234269,
       "winner": "stepfun-flash-plus"
     },
     {
@@ -87441,40 +87292,40 @@
       "planA": "stepfun-flash-pro",
       "planB": "copilot-pro",
       "meanRequestsA": 753475.4517044746,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 16153.359486189249,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 15710.472575604545,
       "winner": "stepfun-flash-pro"
     },
     {
       "planA": "stepfun-flash-pro",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 753475.4517044746,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 3382.8627470405536,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 3287.9584090581175,
       "winner": "stepfun-flash-pro"
     },
     {
       "planA": "stepfun-flash-pro",
       "planB": "copilot-max",
       "meanRequestsA": 753475.4517044746,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 1119.0019614641935,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 1085.7854431703413,
       "winner": "stepfun-flash-pro"
     },
     {
       "planA": "stepfun-flash-pro",
       "planB": "copilot-business",
       "meanRequestsA": 753475.4517044746,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 12731.599594359932,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 12381.952033372008,
       "winner": "stepfun-flash-pro"
     },
     {
       "planA": "stepfun-flash-pro",
       "planB": "copilot-enterprise",
       "meanRequestsA": 753475.4517044746,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 6151.292110072786,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 5980.950990617132,
       "winner": "stepfun-flash-pro"
     },
     {
@@ -87521,40 +87372,40 @@
       "planA": "stepfun-flash-max",
       "planB": "copilot-pro",
       "meanRequestsA": 1883688.6292611863,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 40533.398715473115,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 39426.18143901136,
       "winner": "stepfun-flash-max"
     },
     {
       "planA": "stepfun-flash-max",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 1883688.6292611863,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 8607.156867601383,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 8369.896022645295,
       "winner": "stepfun-flash-max"
     },
     {
       "planA": "stepfun-flash-max",
       "planB": "copilot-max",
       "meanRequestsA": 1883688.6292611863,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 2947.5049036604833,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 2864.4636079258526,
       "winner": "stepfun-flash-max"
     },
     {
       "planA": "stepfun-flash-max",
       "planB": "copilot-business",
       "meanRequestsA": 1883688.6292611863,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 31978.998985899823,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 31104.88008343002,
       "winner": "stepfun-flash-max"
     },
     {
       "planA": "stepfun-flash-max",
       "planB": "copilot-enterprise",
       "meanRequestsA": 1883688.6292611863,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 15528.230275181966,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 15102.37747654283,
       "winner": "stepfun-flash-max"
     },
     {
@@ -87593,40 +87444,40 @@
       "planA": "cerebras-code-pro",
       "planB": "copilot-pro",
       "meanRequestsA": 14335.387151210707,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 209.2313096800288,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 200.80508250424884,
       "winner": "cerebras-code-pro"
     },
     {
       "planA": "cerebras-code-pro",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 14335.387151210707,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 33.7361479257081,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 35.5417680348038,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "cerebras-code-pro",
       "planB": "copilot-max",
       "meanRequestsA": 14335.387151210707,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 76.80765177399785,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 77.43961881218134,
       "winner": "copilot-max"
     },
     {
       "planA": "cerebras-code-pro",
       "planB": "copilot-business",
       "meanRequestsA": 14335.387151210707,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 144.12998132633854,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 137.47769671388065,
       "winner": "cerebras-code-pro"
     },
     {
       "planA": "cerebras-code-pro",
       "planB": "copilot-enterprise",
       "meanRequestsA": 14335.387151210707,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 18.93511910770338,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 15.69426250163417,
       "winner": "cerebras-code-pro"
     },
     {
@@ -87657,40 +87508,40 @@
       "planA": "cerebras-code-max",
       "planB": "copilot-pro",
       "meanRequestsA": 71676.93575605353,
-      "meanRequestsB": 4635.813613454593,
-      "advantagePercent": 1446.156548400144,
+      "meanRequestsB": 4765.67318340049,
+      "advantagePercent": 1404.025412521244,
       "winner": "cerebras-code-max"
     },
     {
       "planA": "cerebras-code-max",
       "planB": "copilot-pro-plus",
       "meanRequestsA": 71676.93575605353,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 231.31926037145948,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 222.29115982598097,
       "winner": "cerebras-code-max"
     },
     {
       "planA": "cerebras-code-max",
       "planB": "copilot-max",
       "meanRequestsA": 71676.93575605353,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 15.961741130010786,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 12.801905939093338,
       "winner": "cerebras-code-max"
     },
     {
       "planA": "cerebras-code-max",
       "planB": "copilot-business",
       "meanRequestsA": 71676.93575605353,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 1120.6499066316926,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 1087.3884835694032,
       "winner": "cerebras-code-max"
     },
     {
       "planA": "cerebras-code-max",
       "planB": "copilot-enterprise",
       "meanRequestsA": 71676.93575605353,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 494.6755955385168,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 478.47131250817085,
       "winner": "cerebras-code-max"
     },
     {
@@ -87720,201 +87571,201 @@
     {
       "planA": "copilot-pro",
       "planB": "copilot-pro-plus",
-      "meanRequestsA": 4635.813613454593,
-      "meanRequestsB": 21633.7968627881,
-      "advantagePercent": 78.57142857142857,
+      "meanRequestsA": 4765.67318340049,
+      "meanRequestsB": 22239.808189202282,
+      "advantagePercent": 78.57142857142856,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "copilot-pro",
       "planB": "copilot-max",
-      "meanRequestsA": 4635.813613454593,
-      "meanRequestsB": 61810.848179394576,
+      "meanRequestsA": 4765.67318340049,
+      "meanRequestsB": 63542.30911200652,
       "advantagePercent": 92.5,
       "winner": "copilot-max"
     },
     {
       "planA": "copilot-pro",
       "planB": "copilot-business",
-      "meanRequestsA": 4635.813613454593,
-      "meanRequestsB": 5872.030577042485,
+      "meanRequestsA": 4765.67318340049,
+      "meanRequestsB": 6036.519365640621,
       "advantagePercent": 21.052631578947366,
       "winner": "copilot-business"
     },
     {
       "planA": "copilot-pro",
       "planB": "copilot-enterprise",
-      "meanRequestsA": 4635.813613454593,
-      "meanRequestsB": 12053.115394981944,
+      "meanRequestsA": 4765.67318340049,
+      "meanRequestsB": 12390.750276841274,
       "advantagePercent": 61.53846153846154,
       "winner": "copilot-enterprise"
     },
     {
       "planA": "copilot-pro",
       "planB": "ollama-pro",
-      "meanRequestsA": 4635.813613454593,
+      "meanRequestsA": 4765.67318340049,
       "meanRequestsB": 37354.244963964426,
-      "advantagePercent": 87.58959358453971,
+      "advantagePercent": 87.24195017728795,
       "winner": "ollama-pro"
     },
     {
       "planA": "copilot-pro",
       "planB": "ollama-max",
-      "meanRequestsA": 4635.813613454593,
+      "meanRequestsA": 4765.67318340049,
       "meanRequestsB": 186771.22481982212,
-      "advantagePercent": 97.51791871690794,
+      "advantagePercent": 97.44839003545759,
       "winner": "ollama-max"
     },
     {
       "planA": "copilot-pro",
       "planB": "ollama-team",
-      "meanRequestsA": 4635.813613454593,
+      "meanRequestsA": 4765.67318340049,
       "meanRequestsB": 622570.7493994071,
-      "advantagePercent": 99.25537561507238,
+      "advantagePercent": 99.23451701063728,
       "winner": "ollama-team"
     },
     {
       "planA": "copilot-pro-plus",
       "planB": "copilot-max",
-      "meanRequestsA": 21633.7968627881,
-      "meanRequestsB": 61810.848179394576,
-      "advantagePercent": 65.00000000000001,
+      "meanRequestsA": 22239.808189202282,
+      "meanRequestsB": 63542.30911200652,
+      "advantagePercent": 65,
       "winner": "copilot-max"
     },
     {
       "planA": "copilot-pro-plus",
       "planB": "copilot-business",
-      "meanRequestsA": 21633.7968627881,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 268.4210526315789,
+      "meanRequestsA": 22239.808189202282,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 268.42105263157885,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "copilot-pro-plus",
       "planB": "copilot-enterprise",
-      "meanRequestsA": 21633.7968627881,
-      "meanRequestsB": 12053.115394981944,
+      "meanRequestsA": 22239.808189202282,
+      "meanRequestsB": 12390.750276841274,
       "advantagePercent": 79.48717948717945,
       "winner": "copilot-pro-plus"
     },
     {
       "planA": "copilot-pro-plus",
       "planB": "ollama-pro",
-      "meanRequestsA": 21633.7968627881,
+      "meanRequestsA": 22239.808189202282,
       "meanRequestsB": 37354.244963964426,
-      "advantagePercent": 42.08477006118533,
+      "advantagePercent": 40.462434160677084,
       "winner": "ollama-pro"
     },
     {
       "planA": "copilot-pro-plus",
       "planB": "ollama-max",
-      "meanRequestsA": 21633.7968627881,
+      "meanRequestsA": 22239.808189202282,
       "meanRequestsB": 186771.22481982212,
-      "advantagePercent": 88.41695401223706,
+      "advantagePercent": 88.09248683213542,
       "winner": "ollama-max"
     },
     {
       "planA": "copilot-pro-plus",
       "planB": "ollama-team",
-      "meanRequestsA": 21633.7968627881,
+      "meanRequestsA": 22239.808189202282,
       "meanRequestsB": 622570.7493994071,
-      "advantagePercent": 96.52508620367112,
+      "advantagePercent": 96.42774604964063,
       "winner": "ollama-team"
     },
     {
       "planA": "copilot-max",
       "planB": "copilot-business",
-      "meanRequestsA": 61810.848179394576,
-      "meanRequestsB": 5872.030577042485,
-      "advantagePercent": 952.6315789473686,
+      "meanRequestsA": 63542.30911200652,
+      "meanRequestsB": 6036.519365640621,
+      "advantagePercent": 952.6315789473681,
       "winner": "copilot-max"
     },
     {
       "planA": "copilot-max",
       "planB": "copilot-enterprise",
-      "meanRequestsA": 61810.848179394576,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 412.82051282051276,
+      "meanRequestsA": 63542.30911200652,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 412.8205128205127,
       "winner": "copilot-max"
     },
     {
       "planA": "copilot-max",
       "planB": "ollama-pro",
-      "meanRequestsA": 61810.848179394576,
+      "meanRequestsA": 63542.30911200652,
       "meanRequestsB": 37354.244963964426,
-      "advantagePercent": 65.47208553947053,
+      "advantagePercent": 70.10733096949404,
       "winner": "copilot-max"
     },
     {
       "planA": "copilot-max",
       "planB": "ollama-max",
-      "meanRequestsA": 61810.848179394576,
+      "meanRequestsA": 63542.30911200652,
       "meanRequestsB": 186771.22481982212,
-      "advantagePercent": 66.90558289210588,
+      "advantagePercent": 65.9785338061012,
       "winner": "ollama-max"
     },
     {
       "planA": "copilot-max",
       "planB": "ollama-team",
-      "meanRequestsA": 61810.848179394576,
+      "meanRequestsA": 63542.30911200652,
       "meanRequestsB": 622570.7493994071,
-      "advantagePercent": 90.07167486763177,
+      "advantagePercent": 89.79356014183035,
       "winner": "ollama-team"
     },
     {
       "planA": "copilot-business",
       "planB": "copilot-enterprise",
-      "meanRequestsA": 5872.030577042485,
-      "meanRequestsB": 12053.115394981944,
-      "advantagePercent": 51.28205128205129,
+      "meanRequestsA": 6036.519365640621,
+      "meanRequestsB": 12390.750276841274,
+      "advantagePercent": 51.28205128205128,
       "winner": "copilot-enterprise"
     },
     {
       "planA": "copilot-business",
       "planB": "ollama-pro",
-      "meanRequestsA": 5872.030577042485,
+      "meanRequestsA": 6036.519365640621,
       "meanRequestsB": 37354.244963964426,
-      "advantagePercent": 84.2801518737503,
+      "advantagePercent": 83.83980355789807,
       "winner": "ollama-pro"
     },
     {
       "planA": "copilot-business",
       "planB": "ollama-max",
-      "meanRequestsA": 5872.030577042485,
+      "meanRequestsA": 6036.519365640621,
       "meanRequestsB": 186771.22481982212,
-      "advantagePercent": 96.85603037475006,
+      "advantagePercent": 96.76796071157962,
       "winner": "ollama-max"
     },
     {
       "planA": "copilot-business",
       "planB": "ollama-team",
-      "meanRequestsA": 5872.030577042485,
+      "meanRequestsA": 6036.519365640621,
       "meanRequestsB": 622570.7493994071,
-      "advantagePercent": 99.05680911242501,
+      "advantagePercent": 99.03038821347388,
       "winner": "ollama-team"
     },
     {
       "planA": "copilot-enterprise",
       "planB": "ollama-pro",
-      "meanRequestsA": 12053.115394981944,
+      "meanRequestsA": 12390.750276841274,
       "meanRequestsB": 37354.244963964426,
-      "advantagePercent": 67.73294331980324,
+      "advantagePercent": 66.82907046094866,
       "winner": "ollama-pro"
     },
     {
       "planA": "copilot-enterprise",
       "planB": "ollama-max",
-      "meanRequestsA": 12053.115394981944,
+      "meanRequestsA": 12390.750276841274,
       "meanRequestsB": 186771.22481982212,
-      "advantagePercent": 93.54658866396065,
+      "advantagePercent": 93.36581409218974,
       "winner": "ollama-max"
     },
     {
       "planA": "copilot-enterprise",
       "planB": "ollama-team",
-      "meanRequestsA": 12053.115394981944,
+      "meanRequestsA": 12390.750276841274,
       "meanRequestsB": 622570.7493994071,
-      "advantagePercent": 98.0639765991882,
+      "advantagePercent": 98.00974422765691,
       "winner": "ollama-team"
     },
     {
@@ -96513,13 +96364,6 @@
     },
     {
       "planId": "copilot-pro",
-      "family": "claude opus 4.8 (fast mode) (preview)",
-      "modelCount": 1,
-      "normalizedPer1Median": 22.05882352941176,
-      "normalizedPer1Mean": 22.05882352941176
-    },
-    {
-      "planId": "copilot-pro",
       "family": "claude fable 5",
       "modelCount": 1,
       "normalizedPer1Median": 22.05882352941176,
@@ -96755,13 +96599,6 @@
       "modelCount": 1,
       "normalizedPer1Median": 208.70602265951104,
       "normalizedPer1Mean": 208.70602265951104
-    },
-    {
-      "planId": "copilot-pro-plus",
-      "family": "claude opus 4.8 (fast mode) (preview)",
-      "modelCount": 1,
-      "normalizedPer1Median": 26.39517345399698,
-      "normalizedPer1Mean": 26.39517345399698
     },
     {
       "planId": "copilot-pro-plus",
@@ -97003,13 +96840,6 @@
     },
     {
       "planId": "copilot-max",
-      "family": "claude opus 4.8 (fast mode) (preview)",
-      "modelCount": 1,
-      "normalizedPer1Median": 29.41176470588235,
-      "normalizedPer1Mean": 29.41176470588235
-    },
-    {
-      "planId": "copilot-max",
       "family": "claude fable 5",
       "modelCount": 1,
       "normalizedPer1Median": 29.41176470588235,
@@ -97248,13 +97078,6 @@
     },
     {
       "planId": "copilot-business",
-      "family": "claude opus 4.8 (fast mode) (preview)",
-      "modelCount": 1,
-      "normalizedPer1Median": 14.705882352941174,
-      "normalizedPer1Mean": 14.705882352941174
-    },
-    {
-      "planId": "copilot-business",
       "family": "claude fable 5",
       "modelCount": 1,
       "normalizedPer1Median": 14.705882352941174,
@@ -97490,13 +97313,6 @@
       "modelCount": 1,
       "normalizedPer1Median": 116.27906976744187,
       "normalizedPer1Mean": 116.27906976744187
-    },
-    {
-      "planId": "copilot-enterprise",
-      "family": "claude opus 4.8 (fast mode) (preview)",
-      "modelCount": 1,
-      "normalizedPer1Median": 14.705882352941176,
-      "normalizedPer1Mean": 14.705882352941176
     },
     {
       "planId": "copilot-enterprise",
@@ -99306,8 +99122,8 @@
   ],
   "aiScores": {
     "source": "LLM Stats (zeroeval.com)",
-    "fetchedAt": "2026-11-30T22:19:39.086Z",
-    "count": 478,
+    "fetchedAt": "2026-12-01T21:11:07.019Z",
+    "count": 477,
     "scores": {
       "claude-fable-5-2": {
         "intelligence": 60.61
@@ -99408,10 +99224,10 @@
       "deepseek-v4-pro-0813": {
         "intelligence": 48.28
       },
-      "gpt-5-6-terra": {
+      "hy4-preview": {
         "intelligence": 47.78
       },
-      "hy4-preview": {
+      "gpt-5-6-terra": {
         "intelligence": 47.78
       },
       "glm-5-3-flash": {
@@ -99591,10 +99407,10 @@
       "laguna-s-2-1": {
         "intelligence": 38.26
       },
-      "qwen3-6-plus": {
+      "glm-5-1": {
         "intelligence": 38.17
       },
-      "glm-5-1": {
+      "qwen3-6-plus": {
         "intelligence": 38.17
       },
       "deepseek-v4-flash-max": {
@@ -99636,10 +99452,10 @@
       "claude-sonnet-4-6": {
         "intelligence": 36.02
       },
-      "glm-5": {
+      "minimax-m2-5": {
         "intelligence": 36.01
       },
-      "minimax-m2-5": {
+      "glm-5": {
         "intelligence": 36.01
       },
       "gemini-3-flash-preview": {
@@ -100005,10 +99821,10 @@
       "kimi-k2-0905": {
         "intelligence": 21.13
       },
-      "nemotron-3-5-lightning-30b-a3b": {
+      "gemma-4-12b-it": {
         "intelligence": 21.07
       },
-      "gemma-4-12b-it": {
+      "nemotron-3-5-lightning-30b-a3b": {
         "intelligence": 21.07
       },
       "k2-horizon-3-7b": {
@@ -100026,10 +99842,10 @@
       "kimi-k2-instruct-0905": {
         "intelligence": 20.66
       },
-      "minimax-m1-80k": {
+      "o3-mini": {
         "intelligence": 20.49
       },
-      "o3-mini": {
+      "minimax-m1-80k": {
         "intelligence": 20.49
       },
       "qwen3-coder-480b-a35b-instruct": {
@@ -100329,10 +100145,10 @@
       "nova-lite": {
         "intelligence": 6.92
       },
-      "qwen-2-5-32b-instruct": {
+      "mistral-large-2-2407": {
         "intelligence": 6.87
       },
-      "mistral-large-2-2407": {
+      "qwen-2-5-32b-instruct": {
         "intelligence": 6.87
       },
       "qwen2-5-vl-7b": {
@@ -100799,11 +100615,6 @@
         "aliasOf": "claude-sonnet-4-6",
         "fallback": true
       },
-      "claude-opus-4-8-fast-mode-preview": {
-        "intelligence": 48.69,
-        "aliasOf": "claude-opus-4-8",
-        "fallback": true
-      },
       "gemini-3-8-flash-1": {
         "intelligence": 47.58,
         "aliasOf": "gemini-3-8-flash",
@@ -100866,7 +100677,7 @@
       "note": "Kombinierter Index über 10 Evals. Version wechselt ohne Vorwarnung; Werte sind nur innerhalb einer Version vergleichbar.",
       "version": null,
       "modelCount": 72,
-      "snapshot": "2026-11-30",
+      "snapshot": "2026-12-01",
       "snapshotKind": "captured"
     },
     {
@@ -100882,8 +100693,8 @@
       "sourceLabel": "Artificial Analysis",
       "note": "66 Terminal-Aufgaben, von Artificial Analysis auf eigenem Harness nachgefahren. Nicht identisch mit dem offiziellen Board.",
       "version": null,
-      "modelCount": 106,
-      "snapshot": "2026-11-30",
+      "modelCount": 105,
+      "snapshot": "2026-12-01",
       "snapshotKind": "captured"
     },
     {
@@ -100900,7 +100711,7 @@
       "note": "Ältere, schwerere Terminal-Aufgaben. Vorgänger von TB 4.0, eigene Skala.",
       "version": null,
       "modelCount": 111,
-      "snapshot": "2026-11-30",
+      "snapshot": "2026-12-01",
       "snapshotKind": "captured"
     },
     {
@@ -100917,7 +100728,7 @@
       "note": "Expertenfragen aus allen Disziplinen, kein Coding.",
       "version": null,
       "modelCount": 99,
-      "snapshot": "2026-11-30",
+      "snapshot": "2026-12-01",
       "snapshotKind": "captured"
     },
     {
@@ -100933,8 +100744,8 @@
       "sourceLabel": "Artificial Analysis",
       "note": null,
       "version": null,
-      "modelCount": 154,
-      "snapshot": "2026-11-30",
+      "modelCount": 155,
+      "snapshot": "2026-12-01",
       "snapshotKind": "captured"
     },
     {
@@ -100951,7 +100762,7 @@
       "note": null,
       "version": null,
       "modelCount": 111,
-      "snapshot": "2026-11-30",
+      "snapshot": "2026-12-01",
       "snapshotKind": "captured"
     },
     {
@@ -100967,8 +100778,8 @@
       "sourceLabel": "Artificial Analysis",
       "note": "Halten von Instruktionen, besonders bei vielen gleichzeitigen Constraints.",
       "version": null,
-      "modelCount": 114,
-      "snapshot": "2026-11-30",
+      "modelCount": 115,
+      "snapshot": "2026-12-01",
       "snapshotKind": "captured"
     },
     {
@@ -100984,8 +100795,8 @@
       "sourceLabel": "Artificial Analysis",
       "note": null,
       "version": null,
-      "modelCount": 175,
-      "snapshot": "2026-11-30",
+      "modelCount": 174,
+      "snapshot": "2026-12-01",
       "snapshotKind": "captured"
     },
     {
@@ -101001,8 +100812,8 @@
       "sourceLabel": "Artificial Analysis",
       "note": null,
       "version": null,
-      "modelCount": 171,
-      "snapshot": "2026-11-30",
+      "modelCount": 170,
+      "snapshot": "2026-12-01",
       "snapshotKind": "captured"
     },
     {
@@ -101019,7 +100830,7 @@
       "note": null,
       "version": null,
       "modelCount": 73,
-      "snapshot": "2026-11-30",
+      "snapshot": "2026-12-01",
       "snapshotKind": "captured"
     },
     {
@@ -101035,8 +100846,8 @@
       "sourceLabel": "Artificial Analysis",
       "note": null,
       "version": null,
-      "modelCount": 90,
-      "snapshot": "2026-11-30",
+      "modelCount": 89,
+      "snapshot": "2026-12-01",
       "snapshotKind": "captured"
     },
     {
@@ -101053,7 +100864,7 @@
       "note": null,
       "version": null,
       "modelCount": 61,
-      "snapshot": "2026-11-30",
+      "snapshot": "2026-12-01",
       "snapshotKind": "captured"
     },
     {
@@ -101070,7 +100881,7 @@
       "note": "0-100 Durchschnitt aus Requirements (30) und Design-Qualität (70). Kein allgemeiner Coding-Test.",
       "version": null,
       "modelCount": 23,
-      "snapshot": "2026-11-30",
+      "snapshot": "2026-12-01",
       "snapshotKind": "captured"
     },
     {
@@ -101087,7 +100898,7 @@
       "note": null,
       "version": null,
       "modelCount": 21,
-      "snapshot": "2026-11-30",
+      "snapshot": "2026-12-01",
       "snapshotKind": "captured"
     },
     {
@@ -101104,7 +100915,7 @@
       "note": null,
       "version": "4.1",
       "modelCount": 54,
-      "snapshot": "2026-11-30",
+      "snapshot": "2026-12-01",
       "snapshotKind": "captured"
     },
     {
@@ -101121,7 +100932,7 @@
       "note": "Aggregat aus mehreren Benchmarks, konservative Schätzung. Unabhängig von AA.",
       "version": null,
       "modelCount": 425,
-      "snapshot": "2026-11-30",
+      "snapshot": "2026-12-01",
       "snapshotKind": "captured"
     }
   ],
@@ -101214,14 +101025,9 @@
       "scicode": 41.3194,
       "llm-stats": 28.83
     },
-    "step-5-preview": {
-      "aa-intelligence": 28.5162,
-      "tb4-aa": 33.3333,
-      "hle": 24.3,
-      "critpt": 20.8571,
-      "aa-lcr": 88.3333,
-      "frontiercode": 11.5834,
-      "scicode": 58.912
+    "nemotron-3-5-bolt-e4b-q4km": {
+      "gpqa": 55.7576,
+      "ifbench": 57.8231
     },
     "qwen3-5-2b": {
       "tbench-hard": 3.7879,
@@ -102755,6 +102561,11 @@
       "livecodebench": 64.127,
       "llm-stats": 18.26
     },
+    "amazon-ergo": {
+      "aa-intelligence": 37.9124,
+      "hle": 20.5,
+      "frontiercode": 28.5075
+    },
     "tencent-hy4": {
       "aa-intelligence": 34.5714,
       "tb4-aa": 37.3737,
@@ -103268,10 +103079,10 @@
     "laguna-s-2-1": {
       "llm-stats": 38.26
     },
-    "qwen3-6-plus": {
+    "glm-5-1": {
       "llm-stats": 38.17
     },
-    "glm-5-1": {
+    "qwen3-6-plus": {
       "llm-stats": 38.17
     },
     "deepseek-v4-flash-max": {
@@ -103298,10 +103109,10 @@
     "claude-sonnet-4-6": {
       "llm-stats": 36.02
     },
-    "glm-5": {
+    "minimax-m2-5": {
       "llm-stats": 36.01
     },
-    "minimax-m2-5": {
+    "glm-5": {
       "llm-stats": 36.01
     },
     "gemini-3-flash-preview": {
@@ -103610,10 +103421,10 @@
     "kimi-k2-0905": {
       "llm-stats": 21.13
     },
-    "nemotron-3-5-lightning-30b-a3b": {
+    "gemma-4-12b-it": {
       "llm-stats": 21.07
     },
-    "gemma-4-12b-it": {
+    "nemotron-3-5-lightning-30b-a3b": {
       "llm-stats": 21.07
     },
     "kimi-k2-instruct": {
@@ -103628,10 +103439,10 @@
     "kimi-k2-instruct-0905": {
       "llm-stats": 20.66
     },
-    "minimax-m1-80k": {
+    "o3-mini": {
       "llm-stats": 20.49
     },
-    "o3-mini": {
+    "minimax-m1-80k": {
       "llm-stats": 20.49
     },
     "qwen3-coder-480b-a35b-instruct": {
@@ -103895,10 +103706,10 @@
     "nova-lite": {
       "llm-stats": 6.92
     },
-    "qwen-2-5-32b-instruct": {
+    "mistral-large-2-2407": {
       "llm-stats": 6.87
     },
-    "mistral-large-2-2407": {
+    "qwen-2-5-32b-instruct": {
       "llm-stats": 6.87
     },
     "qwen2-5-vl-7b": {
@@ -104328,10 +104139,6 @@
     "claude-sonnet-4": {
       "llm-stats": 36.02
     },
-    "claude-opus-4-8-fast-mode-preview": {
-      "deepswe": 59,
-      "llm-stats": 48.69
-    },
     "gemini-3-8-flash-1": {
       "open-design": 68.9,
       "deepswe": 74,
@@ -104499,6 +104306,14 @@
       },
       "scicode": {
         "variant": "Max, Default Fallback"
+      }
+    },
+    "nemotron-3-5-bolt-e4b-q4km": {
+      "gpqa": {
+        "variant": "64K Context"
+      },
+      "ifbench": {
+        "variant": "64K Context"
       }
     },
     "qwen3-5-2b": {
@@ -106740,16 +106555,6 @@
     "claude-sonnet-4": {
       "llm-stats": {
         "aliasOf": "claude-sonnet-4-6",
-        "fallback": true
-      }
-    },
-    "claude-opus-4-8-fast-mode-preview": {
-      "deepswe": {
-        "aliasOf": "claude-opus-4-8",
-        "fallback": true
-      },
-      "llm-stats": {
-        "aliasOf": "claude-opus-4-8",
         "fallback": true
       }
     },
@@ -115056,24 +114861,6 @@
     },
     {
       "channel": "api",
-      "provider": "GitHub Copilot (token API)",
-      "model": "Claude Opus 4.8 (fast mode) (preview)",
-      "usdPerMtok": 1.33432754,
-      "listPrice": {
-        "input": 10,
-        "cachedRead": 1,
-        "output": 50,
-        "currency": "USD"
-      },
-      "pattern": {
-        "input": 800,
-        "cachedRead": 50000,
-        "output": 162
-      },
-      "sourceId": "copilot-models"
-    },
-    {
-      "channel": "api",
       "provider": "Command Code (token API)",
       "model": "GPT-6 Astra",
       "usdPerMtok": 1.33432754,
@@ -115120,7 +114907,7 @@
       "retentionDays": 30,
       "retentionNote": "hed files, code snippets, model outputs, and related request data, is retained for up to thirty (30) days unless you enable zero data retention or a different retention period is required by",
       "sourceUrl": "https://commandcode.ai/privacy",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-01",
       "crawled": true
     },
     {
@@ -115807,12 +115594,12 @@
   },
   "fx": {
     "base": "USD",
-    "updatedAt": "Mon, 30 Nov 2026 00:02:32 +0000",
+    "updatedAt": "Tue, 01 Dec 2026 00:02:31 +0000",
     "rates": {
-      "EUR": 0.914315,
-      "CNY": 6.663913,
-      "GBP": 0.763443,
-      "JPY": 159.541396
+      "EUR": 0.918265,
+      "CNY": 6.667649,
+      "GBP": 0.766688,
+      "JPY": 159.631828
     }
   },
   "statistics": {
