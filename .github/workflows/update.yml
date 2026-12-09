@@ -171,7 +171,7 @@ jobs:
           mkdir -p preview
           cp -r public/preview/. ./preview/
           sed -i "s/__VERSION__/$VERSION/g" ./preview/index.html
-          git add index.html app.js data/latest.json .nojekyll fonts preview vendor favicon.svg favicon.ico apple-touch-icon.png og-image.png robots.txt sitemap.xml feed.xml llms.txt charts coding-plan-comparison plans providers models de 404.html 8f3c1a94d7b25e60af4183c95d7b2e10.txt
+          git add index.html app.js data/latest.json data/go-links.json .nojekyll fonts preview vendor favicon.svg favicon.ico apple-touch-icon.png og-image.png robots.txt sitemap.xml feed.xml llms.txt charts coding-plan-comparison plans providers models de 404.html 8f3c1a94d7b25e60af4183c95d7b2e10.txt
           if git diff --cached --quiet; then
             echo "Website unverändert"
           else
