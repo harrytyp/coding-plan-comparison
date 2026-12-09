@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-09T16:50:37.240Z",
+  "generatedAt": "2026-12-09T21:22:23.210Z",
   "targetMonthlyPrice": 1,
   "methodology": {
     "basis": "Official raw data + provider credit formulas + workload patterns. '60 for 10' is only the sticker value; comparability comes from base credits (token prices) + cache model + pattern.",
@@ -52391,7 +52391,7 @@
           "text"
         ],
         "kind": "chat",
-        "source": "models.dev:anthropic/claude-haiku-4-5",
+        "source": "models.dev:anthropic/claude-haiku-4-5-20251001",
         "note": null,
         "generates": true,
         "verified": true,
@@ -52855,13 +52855,15 @@
       },
       "muse ember 1.1": {
         "input": [
-          "text"
+          "text",
+          "image",
+          "pdf"
         ],
         "output": [
           "text"
         ],
         "kind": "chat",
-        "source": "default",
+        "source": "models.dev",
         "note": null,
         "generates": true,
         "verified": false,
@@ -100671,7 +100673,7 @@
   ],
   "aiScores": {
     "source": "LLM Stats (zeroeval.com)",
-    "fetchedAt": "2026-12-09T16:50:37.022Z",
+    "fetchedAt": "2026-12-09T21:22:22.953Z",
     "count": 482,
     "scores": {
       "claude-fable-5-2": {
@@ -102239,15 +102241,15 @@
       "source": "https://artificialanalysis.ai/leaderboards/models",
       "sourceLabel": "Artificial Analysis",
       "note": "Kombinierter Index über 10 Evals. Version wechselt ohne Vorwarnung; Werte sind nur innerhalb einer Version vergleichbar.",
-      "version": null,
+      "version": "5.0.2",
       "modelCount": 76,
       "snapshot": "2026-12-09",
       "snapshotKind": "captured"
     },
     {
       "id": "tb4-aa",
-      "label": "Terminal-Bench 4.0 (AA)",
-      "labelDe": "Terminal-Bench 4.0 (AA)",
+      "label": "Terminal-Bench 4.1 (AA)",
+      "labelDe": "Terminal-Bench 4.1 (AA)",
       "unit": "%",
       "decimals": 1,
       "min": 0,
@@ -102255,9 +102257,9 @@
       "group": "agentic",
       "source": "https://artificialanalysis.ai/leaderboards/models",
       "sourceLabel": "Artificial Analysis",
-      "note": "66 Terminal-Aufgaben, von Artificial Analysis auf eigenem Harness nachgefahren. Nicht identisch mit dem offiziellen Board.",
-      "version": null,
-      "modelCount": 101,
+      "note": "Von Artificial Analysis auf eigenem Harness nachgefahren, seit Intelligence Index v5.0.2 in Fassung 4.1. Nicht identisch mit dem offiziellen Board.",
+      "version": "5.0.2",
+      "modelCount": 109,
       "snapshot": "2026-12-09",
       "snapshotKind": "captured"
     },
@@ -102273,7 +102275,7 @@
       "source": "https://artificialanalysis.ai/leaderboards/models",
       "sourceLabel": "Artificial Analysis",
       "note": "Ältere, schwerere Terminal-Aufgaben. Vorgänger von TB 4.0, eigene Skala.",
-      "version": null,
+      "version": "5.0.2",
       "modelCount": 106,
       "snapshot": "2026-12-09",
       "snapshotKind": "captured"
@@ -102290,7 +102292,7 @@
       "source": "https://artificialanalysis.ai/leaderboards/models",
       "sourceLabel": "Artificial Analysis",
       "note": "Expertenfragen aus allen Disziplinen, kein Coding.",
-      "version": null,
+      "version": "5.0.2",
       "modelCount": 102,
       "snapshot": "2026-12-09",
       "snapshotKind": "captured"
@@ -102307,7 +102309,7 @@
       "source": "https://artificialanalysis.ai/leaderboards/models",
       "sourceLabel": "Artificial Analysis",
       "note": null,
-      "version": null,
+      "version": "5.0.2",
       "modelCount": 147,
       "snapshot": "2026-12-09",
       "snapshotKind": "captured"
@@ -102324,7 +102326,7 @@
       "source": "https://artificialanalysis.ai/leaderboards/models",
       "sourceLabel": "Artificial Analysis",
       "note": null,
-      "version": null,
+      "version": "5.0.2",
       "modelCount": 106,
       "snapshot": "2026-12-09",
       "snapshotKind": "captured"
@@ -102341,7 +102343,7 @@
       "source": "https://artificialanalysis.ai/leaderboards/models",
       "sourceLabel": "Artificial Analysis",
       "note": "Halten von Instruktionen, besonders bei vielen gleichzeitigen Constraints.",
-      "version": null,
+      "version": "5.0.2",
       "modelCount": 110,
       "snapshot": "2026-12-09",
       "snapshotKind": "captured"
@@ -102358,7 +102360,7 @@
       "source": "https://artificialanalysis.ai/leaderboards/models",
       "sourceLabel": "Artificial Analysis",
       "note": null,
-      "version": null,
+      "version": "5.0.2",
       "modelCount": 165,
       "snapshot": "2026-12-09",
       "snapshotKind": "captured"
@@ -102375,7 +102377,7 @@
       "source": "https://artificialanalysis.ai/leaderboards/models",
       "sourceLabel": "Artificial Analysis",
       "note": null,
-      "version": null,
+      "version": "5.0.2",
       "modelCount": 161,
       "snapshot": "2026-12-09",
       "snapshotKind": "captured"
@@ -102392,7 +102394,7 @@
       "source": "https://artificialanalysis.ai/leaderboards/models",
       "sourceLabel": "Artificial Analysis",
       "note": null,
-      "version": null,
+      "version": "5.0.2",
       "modelCount": 77,
       "snapshot": "2026-12-09",
       "snapshotKind": "captured"
@@ -102409,7 +102411,7 @@
       "source": "https://artificialanalysis.ai/leaderboards/models",
       "sourceLabel": "Artificial Analysis",
       "note": null,
-      "version": null,
+      "version": "5.0.2",
       "modelCount": 83,
       "snapshot": "2026-12-09",
       "snapshotKind": "captured"
@@ -102426,7 +102428,7 @@
       "source": "https://artificialanalysis.ai/leaderboards/models",
       "sourceLabel": "Artificial Analysis",
       "note": null,
-      "version": null,
+      "version": "5.0.2",
       "modelCount": 59,
       "snapshot": "2026-12-09",
       "snapshotKind": "captured"
@@ -102511,6 +102513,7 @@
     },
     "minimax-m4": {
       "aa-intelligence": 46.6983,
+      "tb4-aa": 56.0606,
       "hle": 43.7,
       "frontiercode": 32.9196,
       "llm-stats": 41.67
@@ -102556,7 +102559,7 @@
     },
     "claude-sonnet-5-5": {
       "aa-intelligence": 54.7282,
-      "tb4-aa": 63.6364,
+      "tb4-aa": 65.1515,
       "hle": 53.3,
       "critpt": 31.4286,
       "aa-lcr": 82.6667,
@@ -102576,7 +102579,7 @@
     },
     "apodex-1-1": {
       "aa-intelligence": 13.7218,
-      "tb4-aa": 0,
+      "tb4-aa": 0.5051,
       "hle": 11.6,
       "gpqa": 86.3636,
       "critpt": 4.5714,
@@ -102610,7 +102613,7 @@
     },
     "gemini-4-neon": {
       "aa-intelligence": 61.5498,
-      "tb4-aa": 63.6364,
+      "tb4-aa": 65.1515,
       "hle": 71.3,
       "frontiercode": 44.4105,
       "terminal-bench": 61.21,
@@ -102652,7 +102655,7 @@
     },
     "gpt-6-1-terra": {
       "aa-intelligence": 51.3908,
-      "tb4-aa": 55.5556,
+      "tb4-aa": 56.5657,
       "hle": 47.3,
       "critpt": 28,
       "aa-lcr": 82.6667,
@@ -102664,7 +102667,7 @@
     },
     "gemini-4-carbon": {
       "aa-intelligence": 60.1267,
-      "tb4-aa": 65.1515,
+      "tb4-aa": 66.1616,
       "hle": 69.1,
       "frontiercode": 40.5606,
       "terminal-bench": 64.55,
@@ -102681,7 +102684,7 @@
     },
     "inkling": {
       "aa-intelligence": 12.5287,
-      "tb4-aa": 1.0101,
+      "tb4-aa": 1.5152,
       "hle": 10.6,
       "gpqa": 87.1717,
       "critpt": 5.4286,
@@ -102725,7 +102728,7 @@
     },
     "mimo-v2-6-flash": {
       "aa-intelligence": 26.8287,
-      "tb4-aa": 22.7273,
+      "tb4-aa": 23.7374,
       "hle": 13.7,
       "critpt": 12,
       "aa-lcr": 74.3333,
@@ -102781,12 +102784,13 @@
     },
     "step-5": {
       "aa-intelligence": 40.3986,
+      "tb4-aa": 44.4444,
       "hle": 43.5,
       "frontiercode": 25.0502
     },
     "quasar-1-2-358b": {
       "aa-intelligence": 23.0789,
-      "tb4-aa": 28.7879,
+      "tb4-aa": 28.2828,
       "hle": 13.1,
       "frontiercode": 13.9938
     },
@@ -102827,7 +102831,7 @@
     },
     "north-mini-code": {
       "aa-intelligence": 3.3742,
-      "tb4-aa": 0.5051,
+      "tb4-aa": 0,
       "tbench-hard": 31.0606,
       "hle": 4.2,
       "gpqa": 75.6566,
@@ -102849,7 +102853,7 @@
     },
     "claude-haiku-5-5": {
       "aa-intelligence": 36.535,
-      "tb4-aa": 32.8283,
+      "tb4-aa": 33.3333,
       "hle": 29.6,
       "critpt": 22.5714,
       "aa-lcr": 82.6667,
@@ -102860,7 +102864,7 @@
     },
     "grok-4-7": {
       "aa-intelligence": 35.3663,
-      "tb4-aa": 25.7576,
+      "tb4-aa": 24.7475,
       "hle": 23.6,
       "critpt": 18,
       "aa-lcr": 80,
@@ -102905,7 +102909,7 @@
     },
     "mimo-v2-6-pro": {
       "aa-intelligence": 29.9403,
-      "tb4-aa": 34.8485,
+      "tb4-aa": 35.3535,
       "hle": 15.2,
       "critpt": 26.5714,
       "aa-lcr": 86.3333,
@@ -102953,6 +102957,7 @@
     },
     "glm-5-4": {
       "aa-intelligence": 41.6819,
+      "tb4-aa": 46.4646,
       "hle": 36.9,
       "frontiercode": 28.2369,
       "terminal-bench": 44.24
@@ -103085,7 +103090,7 @@
     },
     "muse-wonder": {
       "aa-intelligence": 43.7263,
-      "tb4-aa": 52.0202,
+      "tb4-aa": 53.5354,
       "hle": 39,
       "frontiercode": 27.8753,
       "critpt": 28.2857,
@@ -103146,7 +103151,6 @@
       "llm-stats": -7.28
     },
     "ling-3-0-flash-vl": {
-      "tb4-aa": 0,
       "hle": 7.6,
       "gpqa": 86.1616,
       "critpt": 2,
@@ -103198,7 +103202,7 @@
     },
     "gemini-4-argon": {
       "aa-intelligence": 50.5132,
-      "tb4-aa": 57.0707,
+      "tb4-aa": 58.0808,
       "hle": 56.7,
       "critpt": 27.1429,
       "aa-lcr": 79.6667,
@@ -103218,7 +103222,7 @@
     },
     "nanbeige4-3-33b": {
       "aa-intelligence": 20.3566,
-      "tb4-aa": 29.798,
+      "tb4-aa": 29.2929,
       "hle": 6.9,
       "frontiercode": 10.7177
     },
@@ -103266,7 +103270,7 @@
     },
     "deepseek-v4-1-flash-1017": {
       "aa-intelligence": 32.4042,
-      "tb4-aa": 33.8384,
+      "tb4-aa": 32.3232,
       "hle": 25.3,
       "critpt": 24,
       "aa-lcr": 82.6667,
@@ -103287,7 +103291,7 @@
     },
     "gpt-6-2-astra": {
       "aa-intelligence": 62.1893,
-      "tb4-aa": 64.1414,
+      "tb4-aa": 66.1616,
       "hle": 72.2,
       "frontiercode": 48.9513,
       "terminal-bench": 62.12,
@@ -103350,7 +103354,7 @@
     },
     "joyai-vl": {
       "aa-intelligence": 27.9178,
-      "tb4-aa": 23.2323,
+      "tb4-aa": 22.7273,
       "hle": 26.7,
       "frontiercode": 18.5517
     },
@@ -103394,6 +103398,7 @@
     },
     "nanbeige4-3-3b": {
       "aa-intelligence": 14.8909,
+      "tb4-aa": 9.596,
       "hle": 11.5,
       "frontiercode": 3.9112
     },
@@ -103423,7 +103428,7 @@
     },
     "kimi-k3-1-pro": {
       "aa-intelligence": 46.5536,
-      "tb4-aa": 67.1717,
+      "tb4-aa": 68.1818,
       "hle": 37.3,
       "critpt": 24.5714,
       "aa-lcr": 86.3333,
@@ -103541,6 +103546,7 @@
     },
     "ling-3-2-flash": {
       "aa-intelligence": 32.6594,
+      "tb4-aa": 35.3535,
       "hle": 18.5,
       "frontiercode": 17.3891
     },
@@ -103552,7 +103558,7 @@
       "scicode": 38.5417
     },
     "deepseek-v4-flash-vision": {
-      "tb4-aa": 12.1212,
+      "tb4-aa": 11.1111,
       "hle": 21.1,
       "gpqa": 91.3131,
       "critpt": 10.8571,
@@ -103561,6 +103567,7 @@
     },
     "muse-ember-1-1": {
       "aa-intelligence": 40.7613,
+      "tb4-aa": 54.0404,
       "hle": 29,
       "frontiercode": 29.7313
     },
@@ -103674,7 +103681,7 @@
     },
     "gemini-4-hydrogen": {
       "aa-intelligence": 54.0707,
-      "tb4-aa": 54.0404,
+      "tb4-aa": 56.0606,
       "hle": 58.8,
       "frontiercode": 38.9592,
       "terminal-bench": 56.36,
@@ -103789,7 +103796,7 @@
     },
     "qwen3-8-flash-next": {
       "aa-intelligence": 28.474,
-      "tb4-aa": 25.2525,
+      "tb4-aa": 24.2424,
       "hle": 16.3,
       "gpqa": 92.3232,
       "critpt": 11.1429,
@@ -104025,6 +104032,7 @@
     },
     "solar-mini-4-5": {
       "aa-intelligence": 24.4526,
+      "tb4-aa": 11.6162,
       "hle": 16.4,
       "frontiercode": 16.7754
     },
@@ -104092,14 +104100,16 @@
     },
     "amazon-ergo": {
       "aa-intelligence": 38.0206,
+      "tb4-aa": 48.9899,
       "hle": 20.5,
       "frontiercode": 28.7525
     },
     "tencent-hy4": {
       "aa-intelligence": 34.5714,
-      "tb4-aa": 37.3737,
+      "tb4-aa": 37.8788,
       "hle": 32.7,
       "frontiercode": 31.2184,
+      "llm-stats": 47.6,
       "open-design": 90,
       "terminal-bench": 37.88
     },
@@ -104116,7 +104126,7 @@
     },
     "agnes-2-5-pro-theta": {
       "aa-intelligence": 24.0795,
-      "tb4-aa": 10.101,
+      "tb4-aa": 10.6061,
       "hle": 16.8,
       "critpt": 15.1429,
       "aa-lcr": 84.6667,
@@ -104164,6 +104174,7 @@
     },
     "qwen4-35b-a3b": {
       "aa-intelligence": 24.7146,
+      "tb4-aa": 21.2121,
       "hle": 11.1,
       "frontiercode": 16.0554,
       "llm-stats": 41.27
@@ -104194,7 +104205,7 @@
     },
     "inkling-2-small": {
       "aa-intelligence": 30.6792,
-      "tb4-aa": 13.1313,
+      "tb4-aa": 13.6364,
       "hle": 28.7,
       "aa-lcr": 83.3333,
       "frontiercode": 25.3526,
@@ -104216,7 +104227,7 @@
     },
     "muse-wonder-full": {
       "aa-intelligence": 49.9257,
-      "tb4-aa": 57.0707,
+      "tb4-aa": 55.5556,
       "hle": 48.5,
       "critpt": 32.8571,
       "aa-lcr": 83.6667,
@@ -104254,7 +104265,7 @@
     },
     "ling-3-2-air": {
       "aa-intelligence": 23.4383,
-      "tb4-aa": 26.7677,
+      "tb4-aa": 27.2727,
       "hle": 10.6,
       "frontiercode": 8.0725
     },
@@ -104304,7 +104315,7 @@
     },
     "qwen4-max": {
       "aa-intelligence": 42.7904,
-      "tb4-aa": 48.4848,
+      "tb4-aa": 47.4747,
       "hle": 44.9,
       "frontiercode": 26.4535,
       "terminal-bench": 45.15,
@@ -104319,9 +104330,10 @@
       "open-design": 90,
       "terminal-bench": 37.88,
       "aa-intelligence": 34.5714,
+      "tb4-aa": 37.8788,
       "hle": 32.7,
       "frontiercode": 31.2184,
-      "tb4-aa": 37.3737
+      "llm-stats": 47.6
     },
     "gpt-6-sol": {
       "open-design": 89.9,
@@ -104343,9 +104355,9 @@
       "critpt": 24,
       "aa-lcr": 82.6667,
       "aa-intelligence": 32.4042,
+      "tb4-aa": 32.3232,
       "hle": 25.3,
       "frontiercode": 28.2448,
-      "tb4-aa": 33.8384,
       "scicode": 55.9028,
       "terminal-bench": 38.48
     },
@@ -104510,7 +104522,11 @@
     },
     "hy4-flash": {
       "terminal-bench": 11.82,
-      "llm-stats": 40.76
+      "llm-stats": 40.76,
+      "aa-intelligence": 24.3039,
+      "tb4-aa": 17.1717,
+      "hle": 17.9,
+      "frontiercode": 19.9554
     },
     "minimax-m3": {
       "terminal-bench": 7.58,
@@ -104524,7 +104540,17 @@
       "terminal-bench": 6.36
     },
     "gemini-3-1-pro": {
-      "terminal-bench": 2.73
+      "terminal-bench": 2.73,
+      "tbench-hard": 53.7879,
+      "gpqa": 94.1414,
+      "tau2": 95.614,
+      "ifbench": 77.1429,
+      "critpt": 17.7143,
+      "aa-lcr": 82,
+      "tb4-aa": 4.0404,
+      "hle": 31.4,
+      "llm-stats": 42.06,
+      "scicode": 58.6806
     },
     "gpt-5-4-mini": {
       "terminal-bench": 1.82,
@@ -105523,10 +105549,10 @@
     },
     "tencent-hy4-preview": {
       "aa-intelligence": 34.5714,
+      "tb4-aa": 37.8788,
       "hle": 32.7,
       "frontiercode": 31.2184,
       "llm-stats": 47.6,
-      "tb4-aa": 37.3737,
       "open-design": 74.6,
       "terminal-bench": 19.09
     },
@@ -105540,9 +105566,9 @@
       "ifbench": 63.1293,
       "critpt": 10,
       "aa-lcr": 79.3333,
+      "tb4-aa": 1.0101,
       "hle": 14.8,
       "llm-stats": 37.5,
-      "tb4-aa": 1.0101,
       "scicode": 47.8009
     },
     "glm-5-3-flashx": {
@@ -105557,10 +105583,10 @@
       "critpt": 18.5714,
       "aa-lcr": 80.3333,
       "aa-intelligence": 23.0633,
+      "tb4-aa": 14.1414,
       "hle": 20.5,
       "frontiercode": 17.0743,
       "llm-stats": 48.09,
-      "tb4-aa": 14.1414,
       "scicode": 51.7361,
       "terminal-bench": 6.67,
       "deepswe": 63
@@ -105575,10 +105601,10 @@
       "critpt": 24,
       "aa-lcr": 82.6667,
       "aa-intelligence": 32.4042,
+      "tb4-aa": 32.3232,
       "hle": 25.3,
       "frontiercode": 28.2448,
       "llm-stats": 48.15,
-      "tb4-aa": 33.8384,
       "scicode": 55.9028,
       "open-design": 81.2,
       "terminal-bench": 38.48
@@ -105587,20 +105613,20 @@
       "critpt": 24,
       "aa-lcr": 82.6667,
       "aa-intelligence": 32.4042,
+      "tb4-aa": 32.3232,
       "hle": 25.3,
       "frontiercode": 28.2448,
       "llm-stats": 48.15,
-      "tb4-aa": 33.8384,
       "scicode": 55.9028,
       "open-design": 81.2,
       "terminal-bench": 38.48
     },
     "qwen-4-max": {
       "aa-intelligence": 42.7904,
+      "tb4-aa": 47.4747,
       "hle": 44.9,
       "frontiercode": 26.4535,
       "llm-stats": 49.94,
-      "tb4-aa": 48.4848,
       "terminal-bench": 45.15
     },
     "qwen-3-8-omni-flash": {
@@ -105625,25 +105651,34 @@
       "ifbench": 77.9592,
       "critpt": 9.1429,
       "aa-lcr": 73,
+      "tb4-aa": 1.0101,
       "hle": 13.9,
       "llm-stats": 41.15,
-      "tb4-aa": 1.0101,
       "scicode": 46.0648
     },
     "qwen-3-8-flash": {
       "llm-stats": 46.76
     },
+    "claude-haiku-4-5": {
+      "llm-stats": 24.18
+    },
+    "gemini-3-1-flash-lite": {
+      "llm-stats": 29.85
+    },
     "deepseek-v4-1-flash-fast": {
       "critpt": 24,
       "aa-lcr": 82.6667,
       "aa-intelligence": 32.4042,
+      "tb4-aa": 32.3232,
       "hle": 25.3,
       "frontiercode": 28.2448,
       "llm-stats": 48.15,
-      "tb4-aa": 33.8384,
       "scicode": 55.9028,
       "open-design": 81.2,
       "terminal-bench": 38.48
+    },
+    "claude-sonnet-4": {
+      "llm-stats": 23.42
     },
     "gpt-oss120b": {
       "tbench-hard": 23.4848,
@@ -105653,11 +105688,11 @@
       "critpt": 1.1429,
       "aa-lcr": 52,
       "aa-intelligence": 3.8198,
+      "tb4-aa": 0,
       "hle": 3.8,
       "frontiercode": 0,
       "llm-stats": 27.87,
       "livecodebench": 87.8307,
-      "tb4-aa": 0,
       "scicode": 34.0278
     },
     "gpt-oss20b": {
@@ -105667,16 +105702,39 @@
       "ifbench": 65.102,
       "critpt": 1.4286,
       "aa-lcr": 34.6667,
+      "tb4-aa": 0,
       "hle": 4.8,
       "llm-stats": 17.01,
       "livecodebench": 77.672,
-      "tb4-aa": 0,
       "scicode": 38.8889
+    },
+    "nemotron-3-ultra": {
+      "aa-intelligence": 11.7593,
+      "tb4-aa": 0.5051,
+      "tbench-hard": 36.3636,
+      "hle": 8.5,
+      "gpqa": 86.6667,
+      "tau2": 83.3333,
+      "ifbench": 81.3605,
+      "critpt": 3.1429,
+      "aa-lcr": 79.3333,
+      "frontiercode": 1.0901,
+      "scicode": 40.2778,
+      "llm-stats": 35.42
+    },
+    "nemotron-3-super": {
+      "llm-stats": 25.69
+    },
+    "qwen3-coder-480b": {
+      "llm-stats": 20.22
     }
   },
   "scoreMeta": {
     "minimax-m4": {
       "aa-intelligence": {
+        "variant": "Max"
+      },
+      "tb4-aa": {
         "variant": "Max"
       },
       "hle": {
@@ -105837,7 +105895,7 @@
         "variant": "Max, Default Fallback"
       },
       "tb4-aa": {
-        "variant": "Xhigh, Default Fallback"
+        "variant": "Max, Default Fallback"
       },
       "hle": {
         "variant": "Max, Default Fallback"
@@ -106148,7 +106206,7 @@
         "variant": "Xhigh"
       },
       "tb4-aa": {
-        "variant": "Xhigh"
+        "variant": "High"
       },
       "hle": {
         "variant": "High"
@@ -106299,6 +106357,9 @@
       "aa-intelligence": {
         "variant": "Max"
       },
+      "tb4-aa": {
+        "variant": "Max"
+      },
       "hle": {
         "variant": "Max"
       },
@@ -106337,7 +106398,7 @@
         "variant": "Max, Default Fallback"
       },
       "tb4-aa": {
-        "variant": "Max, Default Fallback"
+        "variant": "Xhigh, Default Fallback"
       },
       "hle": {
         "variant": "Max, Default Fallback"
@@ -106671,7 +106732,7 @@
         "variant": "Max"
       },
       "tb4-aa": {
-        "variant": "Max"
+        "variant": "Xhigh"
       },
       "hle": {
         "variant": "Max"
@@ -106913,6 +106974,9 @@
       "aa-intelligence": {
         "variant": "Max"
       },
+      "tb4-aa": {
+        "variant": "Max"
+      },
       "hle": {
         "variant": "Max"
       },
@@ -107150,6 +107214,9 @@
       "aa-intelligence": {
         "variant": "Xhigh"
       },
+      "tb4-aa": {
+        "variant": "Xhigh"
+      },
       "hle": {
         "variant": "Xhigh"
       },
@@ -107248,6 +107315,10 @@
         "aliasOf": "tencent-hy4",
         "fallback": true
       },
+      "tb4-aa": {
+        "aliasOf": "tencent-hy4",
+        "fallback": true
+      },
       "hle": {
         "aliasOf": "tencent-hy4",
         "fallback": true
@@ -107256,8 +107327,8 @@
         "aliasOf": "tencent-hy4",
         "fallback": true
       },
-      "tb4-aa": {
-        "aliasOf": "tencent-hy4",
+      "llm-stats": {
+        "aliasOf": "hy4-preview",
         "fallback": true
       }
     },
@@ -107404,6 +107475,22 @@
     "hy4-flash": {
       "terminal-bench": {
         "variant": "mini-swe-agent"
+      },
+      "aa-intelligence": {
+        "aliasOf": "tencent-hy4-flash",
+        "fallback": true
+      },
+      "tb4-aa": {
+        "aliasOf": "tencent-hy4-flash",
+        "fallback": true
+      },
+      "hle": {
+        "aliasOf": "tencent-hy4-flash",
+        "fallback": true
+      },
+      "frontiercode": {
+        "aliasOf": "tencent-hy4-flash",
+        "fallback": true
       }
     },
     "minimax-m3": {
@@ -107424,6 +107511,46 @@
     "gemini-3-1-pro": {
       "terminal-bench": {
         "variant": "Antigravity CLI"
+      },
+      "tbench-hard": {
+        "aliasOf": "gemini-3-1-pro-preview",
+        "fallback": true
+      },
+      "gpqa": {
+        "aliasOf": "gemini-3-1-pro-preview",
+        "fallback": true
+      },
+      "tau2": {
+        "aliasOf": "gemini-3-1-pro-preview",
+        "fallback": true
+      },
+      "ifbench": {
+        "aliasOf": "gemini-3-1-pro-preview",
+        "fallback": true
+      },
+      "critpt": {
+        "aliasOf": "gemini-3-1-pro-preview",
+        "fallback": true
+      },
+      "aa-lcr": {
+        "aliasOf": "gemini-3-1-pro-preview",
+        "fallback": true
+      },
+      "tb4-aa": {
+        "aliasOf": "gemini-3-1-pro-preview",
+        "fallback": true
+      },
+      "hle": {
+        "aliasOf": "gemini-3-1-pro-preview",
+        "fallback": true
+      },
+      "llm-stats": {
+        "aliasOf": "gemini-3-1-pro-preview",
+        "fallback": true
+      },
+      "scicode": {
+        "aliasOf": "gemini-3-1-pro-preview",
+        "fallback": true
       }
     },
     "gpt-5-4-mini": {
@@ -107449,15 +107576,15 @@
         "aliasOf": "deepseek-v4-1-flash-1017",
         "fallback": true
       },
+      "tb4-aa": {
+        "aliasOf": "deepseek-v4-1-flash-1017",
+        "fallback": true
+      },
       "hle": {
         "aliasOf": "deepseek-v4-1-flash-1017",
         "fallback": true
       },
       "frontiercode": {
-        "aliasOf": "deepseek-v4-1-flash-1017",
-        "fallback": true
-      },
-      "tb4-aa": {
         "aliasOf": "deepseek-v4-1-flash-1017",
         "fallback": true
       },
@@ -107515,6 +107642,10 @@
       }
     },
     "tencent-hy4": {
+      "llm-stats": {
+        "aliasOf": "hy4-preview",
+        "fallback": true
+      },
       "open-design": {
         "aliasOf": "hy4",
         "fallback": true
@@ -107529,6 +107660,10 @@
         "aliasOf": "tencent-hy4",
         "fallback": true
       },
+      "tb4-aa": {
+        "aliasOf": "tencent-hy4",
+        "fallback": true
+      },
       "hle": {
         "aliasOf": "tencent-hy4",
         "fallback": true
@@ -107539,10 +107674,6 @@
       },
       "llm-stats": {
         "aliasOf": "hy4-preview",
-        "fallback": true
-      },
-      "tb4-aa": {
-        "aliasOf": "tencent-hy4",
         "fallback": true
       },
       "open-design": {
@@ -107585,15 +107716,15 @@
         "aliasOf": "kimi-k2-7-code",
         "fallback": true
       },
+      "tb4-aa": {
+        "aliasOf": "kimi-k2-7-code",
+        "fallback": true
+      },
       "hle": {
         "aliasOf": "kimi-k2-7-code",
         "fallback": true
       },
       "llm-stats": {
-        "aliasOf": "kimi-k2-7-code",
-        "fallback": true
-      },
-      "tb4-aa": {
         "aliasOf": "kimi-k2-7-code",
         "fallback": true
       },
@@ -107635,6 +107766,10 @@
         "aliasOf": "deepseek-v4-pro",
         "fallback": true
       },
+      "tb4-aa": {
+        "aliasOf": "deepseek-v4-pro",
+        "fallback": true
+      },
       "hle": {
         "aliasOf": "deepseek-v4-pro",
         "fallback": true
@@ -107645,10 +107780,6 @@
       },
       "llm-stats": {
         "aliasOf": "deepseek-v4-pro-0813",
-        "fallback": true
-      },
-      "tb4-aa": {
-        "aliasOf": "deepseek-v4-pro",
         "fallback": true
       },
       "scicode": {
@@ -107689,6 +107820,10 @@
         "aliasOf": "deepseek-v4-1-flash-1017",
         "fallback": true
       },
+      "tb4-aa": {
+        "aliasOf": "deepseek-v4-1-flash-1017",
+        "fallback": true
+      },
       "hle": {
         "aliasOf": "deepseek-v4-1-flash-1017",
         "fallback": true
@@ -107699,10 +107834,6 @@
       },
       "llm-stats": {
         "aliasOf": "deepseek-v4-1-flash",
-        "fallback": true
-      },
-      "tb4-aa": {
-        "aliasOf": "deepseek-v4-1-flash-1017",
         "fallback": true
       },
       "scicode": {
@@ -107731,6 +107862,10 @@
         "aliasOf": "deepseek-v4-1-flash-1017",
         "fallback": true
       },
+      "tb4-aa": {
+        "aliasOf": "deepseek-v4-1-flash-1017",
+        "fallback": true
+      },
       "hle": {
         "aliasOf": "deepseek-v4-1-flash-1017",
         "fallback": true
@@ -107741,10 +107876,6 @@
       },
       "llm-stats": {
         "aliasOf": "deepseek-v4-1-flash",
-        "fallback": true
-      },
-      "tb4-aa": {
-        "aliasOf": "deepseek-v4-1-flash-1017",
         "fallback": true
       },
       "scicode": {
@@ -107765,6 +107896,10 @@
         "aliasOf": "qwen4-max",
         "fallback": true
       },
+      "tb4-aa": {
+        "aliasOf": "qwen4-max",
+        "fallback": true
+      },
       "hle": {
         "aliasOf": "qwen4-max",
         "fallback": true
@@ -107774,10 +107909,6 @@
         "fallback": true
       },
       "llm-stats": {
-        "aliasOf": "qwen4-max",
-        "fallback": true
-      },
-      "tb4-aa": {
         "aliasOf": "qwen4-max",
         "fallback": true
       },
@@ -107851,15 +107982,15 @@
         "aliasOf": "qwen3-7-plus",
         "fallback": true
       },
+      "tb4-aa": {
+        "aliasOf": "qwen3-7-plus",
+        "fallback": true
+      },
       "hle": {
         "aliasOf": "qwen3-7-plus",
         "fallback": true
       },
       "llm-stats": {
-        "aliasOf": "qwen3-7-plus",
-        "fallback": true
-      },
-      "tb4-aa": {
         "aliasOf": "qwen3-7-plus",
         "fallback": true
       },
@@ -107871,6 +108002,18 @@
     "qwen-3-8-flash": {
       "llm-stats": {
         "aliasOf": "qwen3-8-flash",
+        "fallback": true
+      }
+    },
+    "claude-haiku-4-5": {
+      "llm-stats": {
+        "aliasOf": "claude-haiku-4-5-20251001",
+        "fallback": true
+      }
+    },
+    "gemini-3-1-flash-lite": {
+      "llm-stats": {
+        "aliasOf": "gemini-3-1-flash-lite-preview",
         "fallback": true
       }
     },
@@ -107893,6 +108036,10 @@
         "aliasOf": "deepseek-v4-1-flash-1017",
         "fallback": true
       },
+      "tb4-aa": {
+        "aliasOf": "deepseek-v4-1-flash-1017",
+        "fallback": true
+      },
       "hle": {
         "aliasOf": "deepseek-v4-1-flash-1017",
         "fallback": true
@@ -107905,10 +108052,6 @@
         "aliasOf": "deepseek-v4-1-flash",
         "fallback": true
       },
-      "tb4-aa": {
-        "aliasOf": "deepseek-v4-1-flash-1017",
-        "fallback": true
-      },
       "scicode": {
         "aliasOf": "deepseek-v4-1-flash-1017",
         "fallback": true
@@ -107919,6 +108062,12 @@
       },
       "terminal-bench": {
         "aliasOf": "deepseek-v4-1-flash-1017",
+        "fallback": true
+      }
+    },
+    "claude-sonnet-4": {
+      "llm-stats": {
+        "aliasOf": "claude-sonnet-4-20250514",
         "fallback": true
       }
     },
@@ -107951,6 +108100,10 @@
         "aliasOf": "gpt-oss-120b",
         "fallback": true
       },
+      "tb4-aa": {
+        "aliasOf": "gpt-oss-120b",
+        "fallback": true
+      },
       "hle": {
         "aliasOf": "gpt-oss-120b",
         "fallback": true
@@ -107964,10 +108117,6 @@
         "fallback": true
       },
       "livecodebench": {
-        "aliasOf": "gpt-oss-120b",
-        "fallback": true
-      },
-      "tb4-aa": {
         "aliasOf": "gpt-oss-120b",
         "fallback": true
       },
@@ -108001,6 +108150,10 @@
         "aliasOf": "gpt-oss-20b",
         "fallback": true
       },
+      "tb4-aa": {
+        "aliasOf": "gpt-oss-20b",
+        "fallback": true
+      },
       "hle": {
         "aliasOf": "gpt-oss-20b",
         "fallback": true
@@ -108013,13 +108166,85 @@
         "aliasOf": "gpt-oss-20b",
         "fallback": true
       },
-      "tb4-aa": {
-        "aliasOf": "gpt-oss-20b",
-        "fallback": true
-      },
       "scicode": {
         "aliasOf": "gpt-oss-20b",
         "fallback": true
+      }
+    },
+    "nemotron-3-ultra": {
+      "aa-intelligence": {
+        "aliasOf": "nemotron-3-ultra-550b-a55b",
+        "fallback": true,
+        "note": "NVIDIA führt Nemotron 3 Ultra nur als 550B A55B; der Feed nennt die Größe nicht"
+      },
+      "tb4-aa": {
+        "aliasOf": "nemotron-3-ultra-550b-a55b",
+        "fallback": true,
+        "note": "NVIDIA führt Nemotron 3 Ultra nur als 550B A55B; der Feed nennt die Größe nicht"
+      },
+      "tbench-hard": {
+        "aliasOf": "nemotron-3-ultra-550b-a55b",
+        "fallback": true,
+        "note": "NVIDIA führt Nemotron 3 Ultra nur als 550B A55B; der Feed nennt die Größe nicht"
+      },
+      "hle": {
+        "aliasOf": "nemotron-3-ultra-550b-a55b",
+        "fallback": true,
+        "note": "NVIDIA führt Nemotron 3 Ultra nur als 550B A55B; der Feed nennt die Größe nicht"
+      },
+      "gpqa": {
+        "aliasOf": "nemotron-3-ultra-550b-a55b",
+        "fallback": true,
+        "note": "NVIDIA führt Nemotron 3 Ultra nur als 550B A55B; der Feed nennt die Größe nicht"
+      },
+      "tau2": {
+        "aliasOf": "nemotron-3-ultra-550b-a55b",
+        "fallback": true,
+        "note": "NVIDIA führt Nemotron 3 Ultra nur als 550B A55B; der Feed nennt die Größe nicht"
+      },
+      "ifbench": {
+        "aliasOf": "nemotron-3-ultra-550b-a55b",
+        "fallback": true,
+        "note": "NVIDIA führt Nemotron 3 Ultra nur als 550B A55B; der Feed nennt die Größe nicht"
+      },
+      "critpt": {
+        "aliasOf": "nemotron-3-ultra-550b-a55b",
+        "fallback": true,
+        "note": "NVIDIA führt Nemotron 3 Ultra nur als 550B A55B; der Feed nennt die Größe nicht"
+      },
+      "aa-lcr": {
+        "aliasOf": "nemotron-3-ultra-550b-a55b",
+        "fallback": true,
+        "note": "NVIDIA führt Nemotron 3 Ultra nur als 550B A55B; der Feed nennt die Größe nicht"
+      },
+      "frontiercode": {
+        "aliasOf": "nemotron-3-ultra-550b-a55b",
+        "fallback": true,
+        "note": "NVIDIA führt Nemotron 3 Ultra nur als 550B A55B; der Feed nennt die Größe nicht"
+      },
+      "scicode": {
+        "aliasOf": "nemotron-3-ultra-550b-a55b",
+        "fallback": true,
+        "note": "NVIDIA führt Nemotron 3 Ultra nur als 550B A55B; der Feed nennt die Größe nicht"
+      },
+      "llm-stats": {
+        "aliasOf": "nemotron-3-ultra-550b-a55b",
+        "fallback": true,
+        "note": "NVIDIA führt Nemotron 3 Ultra nur als 550B A55B; der Feed nennt die Größe nicht"
+      }
+    },
+    "nemotron-3-super": {
+      "llm-stats": {
+        "aliasOf": "nemotron-3-super-120b-a12b",
+        "fallback": true,
+        "note": "Nemotron 3 Super existiert nur als 120B A12B"
+      }
+    },
+    "qwen3-coder-480b": {
+      "llm-stats": {
+        "aliasOf": "qwen3-coder-480b-a35b-instruct",
+        "fallback": true,
+        "note": "Qwen3-Coder-480B gibt es nur als A35B Instruct"
       }
     }
   },
@@ -108249,11 +108474,11 @@
       ],
       "tb4-aa": [
         [
-          63.6364,
+          65.1515,
           "Max, Default Fallback"
         ],
         [
-          57.0707,
+          56.5657,
           "Xhigh, Default Fallback"
         ],
         [
@@ -108261,11 +108486,11 @@
           "High, Default Fallback"
         ],
         [
-          29.798,
+          30.303,
           "Medium, Default Fallback"
         ],
         [
-          20.7071,
+          20.202,
           "Low, Default Fallback"
         ]
       ],
@@ -108443,15 +108668,15 @@
       ],
       "tb4-aa": [
         [
-          63.6364,
+          65.1515,
           "Xhigh"
         ],
         [
-          61.6162,
+          63.6364,
           "High"
         ],
         [
-          54.5455,
+          55.0505,
           "Medium"
         ],
         [
@@ -108522,15 +108747,11 @@
       "tb4-aa": [
         [
           61.6162,
-          "Xhigh, Default Fallback"
+          "Max, Default Fallback"
         ],
         [
-          59.596,
+          60.101,
           "High, Default Fallback"
-        ],
-        [
-          55.0505,
-          "Medium, Default Fallback"
         ],
         [
           54.5455,
@@ -108669,7 +108890,7 @@
       ],
       "tb4-aa": [
         [
-          55.5556,
+          56.5657,
           "Max"
         ],
         [
@@ -108677,15 +108898,15 @@
           "Xhigh"
         ],
         [
-          41.9192,
+          42.9293,
           "High"
         ],
         [
-          32.3232,
+          31.8182,
           "Medium"
         ],
         [
-          26.7677,
+          26.2626,
           "Non-reasoning"
         ],
         [
@@ -108837,15 +109058,15 @@
       ],
       "tb4-aa": [
         [
-          65.1515,
+          66.1616,
           "High"
         ],
         [
-          62.6263,
+          62.1212,
           "Low"
         ],
         [
-          60.6061,
+          61.6162,
           "Medium"
         ]
       ],
@@ -108977,7 +109198,7 @@
       ],
       "tb4-aa": [
         [
-          1.0101,
+          1.5152,
           "Xhigh"
         ],
         [
@@ -109241,7 +109462,7 @@
           "Xhigh"
         ],
         [
-          4.5455,
+          5.0505,
           "High"
         ],
         [
@@ -109413,15 +109634,15 @@
       ],
       "tb4-aa": [
         [
-          32.8283,
+          33.3333,
           "Max"
         ],
         [
-          29.2929,
+          28.7879,
           "Xhigh"
         ],
         [
-          21.7172,
+          22.7273,
           "High"
         ],
         [
@@ -109557,12 +109778,12 @@
       ],
       "tb4-aa": [
         [
-          25.7576,
-          "Xhigh"
-        ],
-        [
           24.7475,
           "High"
+        ],
+        [
+          24.2424,
+          "Xhigh"
         ],
         [
           16.1616,
@@ -109853,7 +110074,7 @@
           "High"
         ],
         [
-          23.2323,
+          22.7273,
           "Medium"
         ]
       ],
@@ -109917,11 +110138,15 @@
           "Max"
         ],
         [
-          58.5859,
+          58.0808,
           "High"
         ],
         [
-          56.0606,
+          55.0505,
+          "Xhigh"
+        ],
+        [
+          53.5354,
           "Medium"
         ],
         [
@@ -109986,6 +110211,20 @@
         ],
         [
           31.019,
+          "Low"
+        ]
+      ],
+      "tb4-aa": [
+        [
+          46.4646,
+          "Max"
+        ],
+        [
+          37.3737,
+          "High"
+        ],
+        [
+          33.8384,
           "Low"
         ]
       ],
@@ -110106,14 +110345,18 @@
       "tb4-aa": [
         [
           59.596,
+          "Xhigh, Default Fallback"
+        ],
+        [
+          59.0909,
           "Max, Default Fallback"
         ],
         [
-          56.5657,
+          56.0606,
           "High, Default Fallback"
         ],
         [
-          52.5253,
+          53.0303,
           "Medium, Default Fallback"
         ],
         [
@@ -110289,7 +110532,7 @@
       ],
       "tb4-aa": [
         [
-          52.0202,
+          53.5354,
           "Max"
         ],
         [
@@ -110373,11 +110616,11 @@
       ],
       "tb4-aa": [
         [
-          57.0707,
+          58.0808,
           "High"
         ],
         [
-          55.0505,
+          56.0606,
           "Medium"
         ]
       ],
@@ -110511,11 +110754,11 @@
       ],
       "tb4-aa": [
         [
-          33.8384,
+          32.3232,
           "Max"
         ],
         [
-          28.7879,
+          29.798,
           "High"
         ],
         [
@@ -110607,15 +110850,19 @@
       ],
       "tb4-aa": [
         [
-          64.1414,
+          66.1616,
+          "Xhigh"
+        ],
+        [
+          64.6465,
           "Max"
         ],
         [
-          60.101,
+          62.1212,
           "High"
         ],
         [
-          58.5859,
+          59.0909,
           "Medium"
         ],
         [
@@ -111221,15 +111468,15 @@
       ],
       "tb4-aa": [
         [
-          54.0404,
+          56.0606,
           "High"
         ],
         [
-          53.5354,
+          55.0505,
           "Xhigh"
         ],
         [
-          29.2929,
+          28.2828,
           "Medium"
         ],
         [
@@ -111497,11 +111744,11 @@
       ],
       "tb4-aa": [
         [
-          33.8384,
+          32.3232,
           "Max"
         ],
         [
-          28.7879,
+          29.798,
           "High"
         ],
         [
@@ -111685,11 +111932,11 @@
       ],
       "tb4-aa": [
         [
-          33.8384,
+          32.3232,
           "Max"
         ],
         [
-          28.7879,
+          29.798,
           "High"
         ],
         [
@@ -111773,11 +112020,11 @@
       ],
       "tb4-aa": [
         [
-          33.8384,
+          32.3232,
           "Max"
         ],
         [
-          28.7879,
+          29.798,
           "High"
         ],
         [
@@ -111861,11 +112108,11 @@
       ],
       "tb4-aa": [
         [
-          33.8384,
+          32.3232,
           "Max"
         ],
         [
-          28.7879,
+          29.798,
           "High"
         ],
         [
@@ -115948,6 +116195,18 @@
     "entries": [
       {
         "date": "2026-12-09",
+        "commit": "e6ebe42d",
+        "text": "Source tb4-aa from Terminal-Bench 4.1, stamp index version",
+        "textEn": "Source tb4-aa from Terminal-Bench 4.1, stamp index version"
+      },
+      {
+        "date": "2026-12-09",
+        "commit": "35d3bd0f",
+        "text": "Fill every board a model actually has, plus curated aliases",
+        "textEn": "Fill every board a model actually has, plus curated aliases"
+      },
+      {
+        "date": "2026-12-09",
         "commit": "4f59ccd5",
         "text": "Describe per-board alias resolution",
         "textEn": "Describe per-board alias resolution"
@@ -116533,18 +116792,6 @@
         "commit": "14d907ed",
         "text": "CLI-only attribute filter keyed on the tag text",
         "textEn": "CLI-only attribute filter keyed on the tag text"
-      },
-      {
-        "date": "2026-09-21",
-        "commit": "7c17c14d",
-        "text": "Ad-funded free tier plus paid tiers",
-        "textEn": "Ad-funded free tier plus paid tiers"
-      },
-      {
-        "date": "2026-09-21",
-        "commit": "6398d96b",
-        "text": "Tier names follow the sources again",
-        "textEn": "Tier names follow the sources again"
       }
     ]
   },
