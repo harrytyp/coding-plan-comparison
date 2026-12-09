@@ -109,28 +109,23 @@ export function loadScores(root, resolve) {
     }
   }
 
-  // ---- Alias-Auflösung für Katalogmodelle, die das Leaderboard anders schreibt ----
-  // Jeder Treffer zeigt auf den Original-Key (nie auf einen anderen Alias), damit
-  // Ketten und Versionssprünge ausgeschlossen sind.
+  // ---- Katalogmodelle auf die Tafeln legen, Tafel für Tafel ----
+  // Ein Leaderboard schreibt ein Modell oft anders als der Feed (Datums-Snapshot
+  // "…-1017", Suffix "Fast"/"latest", andere Trenner). Die Auflösung war früher
+  // alles-oder-nichts pro Slug und riss damit ganze Tafeln mit, sobald eine andere
+  // Quelle denselben Slug schon belegt hatte. Jetzt entscheidet jede Tafel für sich:
+  // ein direkter Wert gewinnt immer, eine fehlende Tafel wird nur aus genau einem
+  // eindeutigen Kandidaten nachgezogen und trägt danach aliasOf + fallback.
+  // Mehrere Kandidaten auf einer Tafel heißen nicht raten, die Tafel bleibt leer.
   const keys = Object.keys(scores);
+  const resolution = { filled: [], ambiguous: [] };
   if (resolve && keys.length) {
-    const probe = Object.fromEntries(keys.map((k) => [k, {}]));
-    for (const row of resolve.rows) {
-      const name = row.model;
-      if (!name) continue;
-      const direct = slugify(name);
-      if (scores[direct]) continue;
-      const match = resolve.fuzzy(name, row.family, probe);
-      if (!match) continue;
-      const rootSlug = meta[match]?.aliasOf ?? match;
-      const src = scores[rootSlug];
-      if (!src) continue;
-      scores[direct] = { ...src };
-      meta[direct] = meta[direct] ?? {};
-      for (const board of Object.keys(src)) {
-        meta[direct][board] = { ...(meta[direct][board] ?? {}), aliasOf: rootSlug, fallback: true };
-      }
-      if (all[rootSlug]) all[direct] = all[rootSlug];
+    resolveCatalogBoards(scores, meta, resolve.rows ?? [], resolution, all);
+    if (resolution.filled.length) {
+      console.log(`[scores] ${resolution.filled.length} Tafelwerte aus Katalog-Auflösung nachgezogen`);
+    }
+    for (const a of resolution.ambiguous) {
+      console.warn(`[scores] ${a.model}: ${a.board} bleibt leer, ${a.candidates.length} datierte Kandidaten (${a.candidates.join(", ")})`);
     }
   }
 
@@ -160,6 +155,114 @@ export function loadScores(root, resolve) {
   }
 
   return { boards, scores, meta, all };
+}
+
+/**
+ * Katalogmodell auf jede Tafel abbilden, die es noch nicht hat.
+ *
+ * Kandidatenbasis je Zeile: der eigene Slug, dann der Familien-Slug (gleiche
+ * Gewichte, anderer Servierpfad wie "Fast" oder "latest"), jeweils auch ohne
+ * Anbieter-Prefix ("Hy4" vs "tencent-hy4"). Je Tafel gilt:
+ *   1. direkter Wert der Basis gewinnt (nie überschreiben)
+ *   2. sonst Datums-Snapshot derselben Zeile "<basis>-<3..4 Ziffern>", aber nur
+ *      wenn genau einer auf dieser Tafel bewertet ist
+ *   3. sonst dieselbe Schreibweise ohne Trennzeichen ("gpt-oss:20b" ↔ "gpt-oss-20b"),
+ *      wieder nur bei genau einem Treffer
+ *   4. sonst leer lassen und als mehrdeutig melden (kein Raten)
+ *
+ * Jeder nachgezogene Wert bekommt meta.aliasOf (immer der originale
+ * Leaderboard-Key, keine Kette) und fallback: true, damit die Oberfläche ihn
+ * mit "~" ausweist. Mutiert scores/meta und protokolliert in resolution.
+ */
+export function resolveCatalogBoards(scores, meta, rows, resolution = { filled: [], ambiguous: [] }, all = null) {
+  const boards = new Set();
+  for (const entry of Object.values(scores)) for (const b of Object.keys(entry ?? {})) boards.add(b);
+  if (!boards.size) return resolution;
+
+  // Datums-Snapshots vorab indexieren: "<basis>" → [keys]
+  const dated = new Map();
+  // Trennzeichen-insensitive Form für Schreibweisen wie "gpt-oss:20b" vs "gpt-oss-20b"
+  const compact = new Map();
+  for (const key of Object.keys(scores)) {
+    const m = /^(.+)-\d{3,4}$/.exec(key);
+    if (m) (dated.get(m[1]) ?? dated.set(m[1], []).get(m[1])).push(key);
+    const c = key.replace(/[^a-z0-9]/g, "");
+    if (c.length >= 4) (compact.get(c) ?? compact.set(c, []).get(c)).push(key);
+  }
+  const rootOf = (key, board) => meta?.[key]?.[board]?.aliasOf ?? key;
+  // Nur Keys, die auf dieser Tafel selbst bewertet und keine Alias-Kopie sind
+  // (sonst entstehen Ketten), und die mehrfach nur einmal gezählt werden.
+  const uniqueOwned = (cands, board) => [...new Set(cands)]
+    .filter((k) => typeof scores[k]?.[board] === "number" && !meta?.[k]?.[board]?.aliasOf);
+
+  // Zeilen kommen pro Plan mehrfach; je Modell+Familie einmal auflösen und
+  // Mehrdeutigkeiten einmal melden, sonst rauscht das Build-Log zu.
+  const seen = new Set();
+  const ambiguousSeen = new Set();
+  for (const row of rows) {
+    const name = row?.model;
+    if (!name) continue;
+    const dedupe = `${name}\u0000${row.family ?? ""}`;
+    if (seen.has(dedupe)) continue;
+    seen.add(dedupe);
+    const own = slugify(name);
+    const famSlug = row.family ? slugify(row.family) : null;
+    // Anbieter-Prefixe sind kein Modellunterschied ("Hy4" vs "tencent-hy4").
+    const PREFIXES = ["tencent-", "alibaba-", "google-", "openai-", "anthropic-", "meta-", "bytedance-", "zhipu-", "moonshot-"];
+    const strip = (s) => { for (const p of PREFIXES) if (s.startsWith(p)) return s.slice(p.length); return s; };
+    // Die Familie ist nur eine Kandidatenbasis, wenn das Modell sich von ihr
+    // ausschließlich durch Anbieter-Prefix oder Servier-Suffixe unterscheidet
+    // ("-fast", "Fast (latest)"). Sonst wären "…-vision-exp" oder "Sonnet 5.5"
+    // Fälle für "…-flash" bzw. "Sonnet 5" und würden fremde Werte erben.
+    const SERVE = "(latest|preview|exp|fast|highspeed|ultrafast|contributor)";
+    const baseOwn = strip(own);
+    const baseFam = famSlug ? strip(famSlug) : null;
+    const famOK = baseFam && famSlug !== own
+      && (baseFam === baseOwn || new RegExp(`^${baseFam}(-${SERVE})+$`).test(baseOwn));
+    const bases = [...new Set([own, baseOwn, ...(famOK ? [famSlug, baseFam] : [])].filter(Boolean))];
+    const have = scores[own] ?? {};
+    const add = [];
+    for (const board of boards) {
+      if (typeof have[board] === "number") continue;
+      // 1. exakter Wert einer Basis (eigener Slug, Familie, ohne Anbieter-Prefix)
+      let hit = null;
+      for (const base of bases) {
+        const v = scores[base]?.[board];
+        if (typeof v === "number") {
+          // Bei zwei Schreibweisen desselben Modells (hy4 / tencent-hy4) zeigt
+          // aliasOf sonst im Kreis auf die Zeile selbst. Dann die Quelle nennen.
+          const root = rootOf(base, board);
+          hit = { value: v, root: root === own ? base : root };
+          break;
+        }
+      }
+      // 2. eindeutiger Datums-Snapshot derselben Zeile
+      if (!hit) {
+        const uniq = uniqueOwned(bases.flatMap((b) => dated.get(b) ?? []), board);
+        if (uniq.length === 1) hit = { value: scores[uniq[0]][board], root: uniq[0] };
+        else if (uniq.length > 1 && !ambiguousSeen.has(`${name}\u0000${board}`)) {
+          ambiguousSeen.add(`${name}\u0000${board}`);
+          resolution.ambiguous.push({ model: name, board, candidates: uniq });
+        }
+      }
+      // 3. gleiche Schreibweise ohne Trennzeichen ("gpt-oss:20b" ↔ "gpt-oss-20b")
+      if (!hit) {
+        const uniq = uniqueOwned(bases.flatMap((b) => compact.get(b.replace(/[^a-z0-9]/g, "")) ?? []), board);
+        if (uniq.length === 1) hit = { value: scores[uniq[0]][board], root: uniq[0] };
+      }
+      if (hit) add.push([board, hit]);
+    }
+    if (!add.length) continue;
+    const target = (scores[own] ??= {});
+    meta[own] = meta[own] ?? {};
+    for (const [board, hit] of add) {
+      target[board] = hit.value;
+      meta[own][board] = { ...(meta[own][board] ?? {}), aliasOf: hit.root, fallback: true };
+      resolution.filled.push({ model: name, board, value: hit.value, aliasOf: hit.root });
+    }
+    if (all && all[add[0][1].root]) all[own] = all[[...new Set(add.map(([, h]) => h.root))][0]];
+  }
+  return resolution;
 }
 
 function slugify(s) {

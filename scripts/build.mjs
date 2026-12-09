@@ -1599,10 +1599,9 @@ async function main() {
   }
 
   // Score-Boards: alle unabhängigen Leaderboards, je Modell der beste Konfigurationswert.
-  // Alias-Auflösung nutzt denselben Fuzzy-Matcher wie die bisherige Score-Anbindung.
+  // Katalogmodelle werden je Tafel zugeordnet (scores.mjs: resolveCatalogBoards).
   const scoreData = loadScores(ROOT, {
     rows: planSummaries.flatMap((p) => p.modelRows ?? []),
-    fuzzy: fuzzyScoreMatch,
   });
 
   // Quellen, deren Snapshot zu alt ist (Fetch fehlgeschlagen und Fallback auf den letzten
