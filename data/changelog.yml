@@ -3,6 +3,10 @@
 # neueste zuerst. Die CI schreibt die Datei vor jedem Build neu.
 # Handgeschriebene Eintraege von vorher: data/changelog-archive.yml.
 entries:
+  - date: "2026-12-09"
+    commit: "a3c9116"
+    text: "Resolve catalogue models per leaderboard board"
+    textEn: "Resolve catalogue models per leaderboard board"
   - date: "2026-11-30"
     commit: "6496b66"
     text: "Keep the filter bar, chart footer and chart title from pushing the view"
@@ -399,7 +403,3 @@ entries:
     commit: "487f00d"
     text: "Attribut-Filter als Haken, ZDR-Vorbehalt"
     textEn: "Attribut-Filter als Haken, ZDR-Vorbehalt"
-  - date: "2026-09-14"
-    commit: "c59163e"
-    text: "Privacy je Anbieter recherchiert und belegt"
-    textEn: "Privacy je Anbieter recherchiert und belegt"
