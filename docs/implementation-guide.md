@@ -30,7 +30,7 @@ erfunden.
 
 ```jsonc
 "scoreBoards": [{
-  "id": "tb4-aa", "label": "Terminal-Bench 4.0 (AA)", "labelDe": "…",
+  "id": "tb4-aa", "label": "Terminal-Bench 4.1 (AA)", "labelDe": "…", "version": "5.0.2",
   "unit": "%", "decimals": 1, "min": 0, "max": 100,
   "group": "agentic", "source": "https://…", "sourceLabel": "Artificial Analysis",
   "note": "…", "modelCount": 99, "snapshot": "2026-11-19", "snapshotKind": "captured"
@@ -53,6 +53,10 @@ Regeln:
   `fallback: true` und `aliasOf` auf den Original-Key, die Oberfläche markiert
   sie mit `~`. Ketten sind ausgeschlossen, zwei konkurrierende Kandidaten auf
   einer Tafel bleiben leer und stehen als Warnung im Build-Log.
+- **Kuratierte Ausnahmen** stehen in `data/model-aliases.yml` (`key`, `aliasOf`,
+  `note`) und werden nach den Regeln angewandt: nur fehlende Tafeln, immer mit
+  `fallback` und Begründung. Das ist der Ort für Namensfälle wie
+  `nemotron-3-ultra` → `nemotron-3-ultra-550b-a55b`.
 - **Kein Ersatzwert.** Fehlt ein Modell auf einem Board, fehlt der Punkt. Werte
   werden nie von einer anderen Tafel übernommen, nur innerhalb derselben Tafel
   von einer anderen Schreibweise desselben Modells. Das ist der Unterschied

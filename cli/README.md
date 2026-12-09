@@ -137,7 +137,7 @@ dataset: 2026-11-19T07:16:25.519Z | schema v3 | 141 plans
 ID               LABEL                      UNIT   MODELS  SNAPSHOT    SOURCE
 ---------------  -------------------------  -----  ------  ----------  ------------------------
 aa-intelligence  AA Intelligence Index      index      68  2026-11-19  Artificial Analysis
-tb4-aa           Terminal-Bench 4.0 (AA)    %          99  2026-11-19  Artificial Analysis
+tb4-aa           Terminal-Bench 4.1 (AA)    %          99  2026-11-19  Artificial Analysis
 tbench-hard      Terminal-Bench Hard        %         111  2026-11-19  Artificial Analysis
 hle              Humanity's Last Exam       %          93  2026-11-19  Artificial Analysis
 gpqa             GPQA Diamond               %         154  2026-11-19  Artificial Analysis

@@ -14,7 +14,9 @@ import { nextFlight, jsonArrayAfter, slugify, round } from "./lib.mjs";
 // boardId → [Feld in `scores` bzw. Top-Level, Faktor]
 export const AA_BOARDS = {
   "aa-intelligence": ["intelligenceIndex", 1],
-  "tb4-aa": ["terminalbench-4-0", 100],
+  // Seit Intelligence Index v5.0.2 (Dezember 2026) ersetzt Terminal-Bench 4.1
+  // die 4.0 im Index. Die 4.0 liefert AA nur noch als Altbestand (weniger Modelle).
+  "tb4-aa": ["terminalbench-4-1", 100],
   "tbench-hard": ["terminalbench-hard", 100],
   hle: ["hle-diamond", 100],
   gpqa: ["gpqa-diamond", 100],
@@ -26,6 +28,26 @@ export const AA_BOARDS = {
   scicode: ["scicode", 100],
   livecodebench: ["livecodebench", 100],
 };
+
+// Fassung der Intelligence Index aus der Payload. Strukturell steht sie in den
+// generalEvaluations ("name": "Artificial Analysis Intelligence Index v5.0.2");
+// Blog-Titel nennen aeltere Fassungen (v4.1, v4.2, v4.3), deshalb wird zuerst die
+// Evaluations-Stelle gelesen und erst als Rueckfall die hoechste Fundstelle genommen.
+export function indexVersion(raw) {
+  const text = String(raw).replace(/\\"/g, '"');
+  const tagged = /"name"\s*:\s*"Artificial Analysis Intelligence Index v(\d+\.\d+(?:\.\d+)?)"/.exec(text);
+  if (tagged) return tagged[1];
+  const all = [...text.matchAll(/Artificial Analysis Intelligence Index v(\d+(?:\.\d+)*)/g)]
+    .map((m) => m[1])
+    .sort((a, b) => {
+      const pa = a.split(".").map(Number), pb = b.split(".").map(Number);
+      for (let i = 0; i < Math.max(pa.length, pb.length); i++) {
+        if ((pa[i] ?? 0) !== (pb[i] ?? 0)) return (pb[i] ?? 0) - (pa[i] ?? 0);
+      }
+      return 0;
+    });
+  return all[0] ?? null;
+}
 
 export function parse(raw) {
   const flight = nextFlight(String(raw));
@@ -67,6 +89,7 @@ export function parse(raw) {
   if (!models.length) throw new Error("AA: keine Modelle mit Scores");
   return {
     sourceId: "aa-models",
+    version: indexVersion(raw),
     snapshot: null,
     snapshotKind: "captured",
     models,

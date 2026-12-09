@@ -37,6 +37,17 @@ async function main() {
     console.log(`  [${status.padEnd(7)}] ${e.id.padEnd(24)} ${e.httpStatus} ${(e.bytes / 1024).toFixed(0)}KB  sha=${e.sha256.slice(0, 10)}  fetched=${e.fetchedAt.slice(0, 19)}`);
   }
 
+  // Fassung der Intelligence Index: ein Sprung ändert die Vergleichbarkeit aller
+  // AA-Tafeln, deshalb steht er im Report und nicht nur im Datensatz.
+  try {
+    const parsed = JSON.parse(await readFile(join(ROOT, "parsed/aa-models.json"), "utf8"));
+    const built = JSON.parse(await readFile(join(ROOT, "data/latest.json"), "utf8"));
+    const was = built?.scoreBoards?.find((b) => b.id === "aa-intelligence")?.version ?? null;
+    const now = parsed?.version ?? null;
+    const mark = was && was !== now ? `  ← geändert (gebaut mit ${was})` : "";
+    console.log(`\nAA Intelligence Index: v${now ?? "?"}${mark}`);
+  } catch { /* ohne Parsed-Daten kein Report */ }
+
   if (changed.length) {
     console.log(`\n⚠  ${changed.length} Quelle(n) geändert → node scripts/parse-all.mjs && node scripts/build.mjs`);
     process.exit(2);

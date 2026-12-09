@@ -14,14 +14,14 @@ boards:
     note: "Kombinierter Index über 10 Evals. Version wechselt ohne Vorwarnung; Werte sind nur innerhalb einer Version vergleichbar."
 
   - id: tb4-aa
-    label: Terminal-Bench 4.0 (AA)
-    labelDe: Terminal-Bench 4.0 (AA)
+    label: Terminal-Bench 4.1 (AA)
+    labelDe: Terminal-Bench 4.1 (AA)
     unit: "%"
     decimals: 1
     group: agentic
     source: https://artificialanalysis.ai/leaderboards/models
     sourceLabel: Artificial Analysis
-    note: "66 Terminal-Aufgaben, von Artificial Analysis auf eigenem Harness nachgefahren. Nicht identisch mit dem offiziellen Board."
+    note: "Von Artificial Analysis auf eigenem Harness nachgefahren, seit Intelligence Index v5.0.2 in Fassung 4.1. Nicht identisch mit dem offiziellen Board."
 
   - id: tbench-hard
     label: Terminal-Bench Hard

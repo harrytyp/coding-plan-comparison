@@ -57,8 +57,17 @@ Leaderboards. Werte kommen aus `parsed/<quelle>.json`, Anzeige-Metadaten aus
   einen anderen Alias, und `fallback: true`; das Frontend markiert sie mit `~`.
   Zwei konkurrierende Kandidaten: Tafel bleibt leer, Warnung im Build-Log.
   `fuzzyScoreMatch` lebt nur noch für die alte `aiScores`-Projektion.
+- **Kuratierte Ausnahmen:** `data/model-aliases.yml` (key → aliasOf + note) füllt die
+  Fälle, die keine Regel sicher trifft (z.B. `nemotron-3-ultra` →
+  `nemotron-3-ultra-550b-a55b`). Nur eintragen, wenn es dasselbe Modell ist; im
+  Zweifel bleibt die Lücke. Der Build übernimmt nur fehlende Tafeln und markiert sie
+  mit `~`.
 - **Kein Ersatzwert:** fehlt ein Modell auf dem Board, fehlt der Punkt. Für
   fremde Boards nie den LLM-Stats-Wert einsetzen.
+- **Index-Fassung:** `scoreBoards[].version` trägt bei den AA-Tafeln die Fassung der
+  Intelligence Index (aus der Payload, derzeit 5.0.2). Ein Major-Sprung heißt neue
+  Skala, `check.mjs` gibt die Fassung aus. `tb4-aa` hängt seit v5.0.2 an
+  `terminalbench-4-1` (die 4.0 liefert AA nur noch als Altbestand).
 - `aiScores` bleibt als Projektion des LLM-Stats-Boards im JSON (Abnehmer wie CLI
   und Fremdcode), neue Leser nutzen `scores`.
 - Ein neues Board braucht: Parser in `scripts/scoreboards/<id>.mjs`

@@ -35,7 +35,7 @@ Live site: https://vibeplan.cc/ &nbsp;·&nbsp; German: https://vibeplan.cc/de/ &
 ## Charts
 
 One static SVG per score board, regenerated on every daily build:
-[Terminal-Bench 4.0 (AA)](public/charts/tb4-aa.svg) ·
+[Terminal-Bench 4.1 (AA)](public/charts/tb4-aa.svg) ·
 [AA Intelligence Index](public/charts/aa-intelligence.svg) ·
 [Humanity's Last Exam](public/charts/hle.svg) ·
 [all boards](public/charts/) ·
