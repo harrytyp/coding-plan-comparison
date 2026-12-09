@@ -177,8 +177,9 @@ export function loadScores(root, resolve) {
  * Leaderboard-Key, keine Kette) und fallback: true, damit die Oberfläche ihn
  * mit "~" ausweist. Mutiert scores/meta und protokolliert in resolution.
  */
-const SERVE_TOKENS = ["latest", "preview", "exp", "fast", "highspeed", "ultrafast", "contributor"];
-const PREFIXES = ["tencent-", "alibaba-", "google-", "openai-", "anthropic-", "meta-", "bytedance-", "zhipu-", "moonshot-"];
+const SERVE_TOKENS = ["latest", "preview", "exp", "fast", "highspeed", "ultrafast", "ultraspeed", "contributor"];
+const PREFIXES = ["tencent-", "alibaba-", "google-", "openai-", "anthropic-", "meta-", "bytedance-", "zhipu-",
+  "moonshot-", "amazon-", "nvidia-", "microsoft-", "mistral-"];
 
 export function resolveCatalogBoards(scores, meta, rows, resolution = { filled: [], ambiguous: [] }, all = null) {
   const boards = new Set();
@@ -232,6 +233,10 @@ export function resolveCatalogBoards(scores, meta, rows, resolution = { filled: 
     for (const b of [baseOwn, ...(famOK ? [baseFam] : [])]) {
       for (const t of SERVE_TOKENS) variants.push(`${b}-${t}`);
       for (const p of PREFIXES) variants.push(`${p}${b}`);
+      // Servier-Suffix hinten abschneiden ("…-ultraspeed" → Basiszeile)
+      let stripped = b;
+      for (const t of SERVE_TOKENS) if (stripped.endsWith(`-${t}`)) { stripped = stripped.slice(0, -t.length - 1); break; }
+      if (stripped !== b) variants.push(stripped);
     }
     const bases = [...new Set([own, baseOwn, ...variants, ...(famOK ? [famSlug, baseFam] : [])].filter(Boolean))];
     const have = scores[own] ?? {};

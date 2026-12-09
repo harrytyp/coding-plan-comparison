@@ -27,3 +27,15 @@ aliases:
   - key: qwen3-coder-480b
     aliasOf: qwen3-coder-480b-a35b-instruct
     note: "Qwen3-Coder-480B gibt es nur als A35B Instruct"
+
+  - key: gemini-3-8-flash-1
+    aliasOf: gemini-3-8-flash
+    note: "Der Feed führt Gemini 3.8 Flash mit Zähler-Suffix, das Leaderboard ohne"
+
+  - key: deepseek-3-2
+    aliasOf: deepseek-v3-2
+    note: "Leaderboard schreibt das v mit (deepseek-v3-2), der Feed nicht"
+
+  - key: beam
+    aliasOf: reflection-beam
+    note: "Leaderboard führt Beam 1.0 unter dem Labornamen Reflection"
