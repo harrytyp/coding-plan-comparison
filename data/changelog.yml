@@ -4,6 +4,10 @@
 # Handgeschriebene Eintraege von vorher: data/changelog-archive.yml.
 entries:
   - date: "2026-12-09"
+    commit: "261985df"
+    text: "Strip serving suffixes, add amazon/nvidia prefixes, curate four names"
+    textEn: "Strip serving suffixes, add amazon/nvidia prefixes, curate four names"
+  - date: "2026-12-09"
     commit: "e6ebe42d"
     text: "Source tb4-aa from Terminal-Bench 4.1, stamp index version"
     textEn: "Source tb4-aa from Terminal-Bench 4.1, stamp index version"
@@ -399,7 +403,3 @@ entries:
     commit: "123fa808"
     text: "No API access is an attribute, not prose"
     textEn: "No API access is an attribute, not prose"
-  - date: "2026-09-21"
-    commit: "14d907ed"
-    text: "CLI-only attribute filter keyed on the tag text"
-    textEn: "CLI-only attribute filter keyed on the tag text"
