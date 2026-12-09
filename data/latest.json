@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-09T22:01:30.568Z",
+  "generatedAt": "2026-12-09T22:04:46.206Z",
   "targetMonthlyPrice": 1,
   "methodology": {
     "basis": "Official raw data + provider credit formulas + workload patterns. '60 for 10' is only the sticker value; comparability comes from base credits (token prices) + cache model + pattern.",
@@ -100673,7 +100673,7 @@
   ],
   "aiScores": {
     "source": "LLM Stats (zeroeval.com)",
-    "fetchedAt": "2026-12-09T22:01:30.275Z",
+    "fetchedAt": "2026-12-09T22:04:45.988Z",
     "count": 482,
     "scores": {
       "claude-fable-5-2": {
@@ -116533,6 +116533,12 @@
     "entries": [
       {
         "date": "2026-12-09",
+        "commit": "ed48b5a6",
+        "text": "Mirror go-links.json to the root copy that Pages serves",
+        "textEn": "Mirror go-links.json to the root copy that Pages serves"
+      },
+      {
+        "date": "2026-12-09",
         "commit": "5213a4d1",
         "text": "Provider links through /go/<plan-id> with a first-party click counter",
         "textEn": "Provider links through /go/<plan-id> with a first-party click counter"
@@ -117124,12 +117130,6 @@
         "commit": "5ca5df94",
         "text": "Hide no-API plans by default, show all tags on mobile",
         "textEn": "Hide no-API plans by default, show all tags on mobile"
-      },
-      {
-        "date": "2026-09-22",
-        "commit": "29528e68",
-        "text": "Design preview build at /preview/ (contrast, measure, focus)",
-        "textEn": "Design preview build at /preview/ (contrast, measure, focus)"
       }
     ]
   },
