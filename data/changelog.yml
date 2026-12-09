@@ -4,6 +4,10 @@
 # Handgeschriebene Eintraege von vorher: data/changelog-archive.yml.
 entries:
   - date: "2026-12-09"
+    commit: "2a4ce249"
+    text: "Mark the click counter as live"
+    textEn: "Mark the click counter as live"
+  - date: "2026-12-09"
     commit: "ed48b5a6"
     text: "Mirror go-links.json to the root copy that Pages serves"
     textEn: "Mirror go-links.json to the root copy that Pages serves"
@@ -399,7 +403,3 @@ entries:
     commit: "7970c377"
     text: "No-API filter logic in the source file, not the root mirror"
     textEn: "No-API filter logic in the source file, not the root mirror"
-  - date: "2026-09-22"
-    commit: "5ca5df94"
-    text: "Hide no-API plans by default, show all tags on mobile"
-    textEn: "Hide no-API plans by default, show all tags on mobile"
