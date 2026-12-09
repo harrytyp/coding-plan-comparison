@@ -48,7 +48,7 @@ Tabelle. Bei ~50 echten Besuchern/Tag sind das realistisch 20 bis 80 Klicks im
 Monat gesamt, nicht pro Anbieter. Das reicht fuer eine Rangfolge, nicht fuer
 Argumente in einer Verkaufsmail.
 
-**Stand 09.12.2026: gebaut, Deploy offen.** Der Worker
+**Stand 09.12.2026: live.** Der Worker
 (`worker/feedback-worker.js`) bedient jetzt drei Routen: `api/feedback*`,
 `api/clicks*` und `go/*`. `GET /go/<plan-id>` antwortet mit 302 auf die
 Tarifseite und zaehlt `cl:<YYYY-MM>:<provider>` in derselben KV. Bot- und
