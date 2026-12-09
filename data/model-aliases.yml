@@ -1,0 +1,29 @@
+# Explizite Zuordnungen für Katalogmodelle, die keine Regel sicher trifft.
+#
+# Der Build löst Namen je Tafel automatisch auf (scripts/scores.mjs,
+# resolveCatalogBoards): exakter Slug, Anbieter-Prefix, Servier-Suffix,
+# Datums-Snapshot, Schreibweise ohne Trennzeichen. Bleibt danach eine Lücke, obwohl
+# ein Leaderboard das Modell unter einem anderen Key führt, gehört der Fall hier
+# hinein, nicht in eine breitere Regel.
+#
+# Regeln:
+# - Nur eintragen, wenn es dasselbe Modell ist. Im Zweifel leer lassen: eine
+#   Lücke ist ehrlicher als eine falsche Zahl.
+# - `key` ist der Katalog-Slug (Kleinschreibung, Punkte als Bindestrich).
+# - `aliasOf` ist der Key, unter dem das Leaderboard das Modell führt.
+# - `note` begründet die Zuordnung, sie erscheint im Build-Report.
+# - Der Build übernimmt nur Tafeln, die dem Katalogmodell fehlen, und markiert
+#   jeden übernommenen Wert mit fallback (Anzeige "~"). Vorhandene Werte bleiben.
+
+aliases:
+  - key: nemotron-3-ultra
+    aliasOf: nemotron-3-ultra-550b-a55b
+    note: "NVIDIA führt Nemotron 3 Ultra nur als 550B A55B; der Feed nennt die Größe nicht"
+
+  - key: nemotron-3-super
+    aliasOf: nemotron-3-super-120b-a12b
+    note: "Nemotron 3 Super existiert nur als 120B A12B"
+
+  - key: qwen3-coder-480b
+    aliasOf: qwen3-coder-480b-a35b-instruct
+    note: "Qwen3-Coder-480B gibt es nur als A35B Instruct"

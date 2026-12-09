@@ -3,7 +3,8 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { resolveCatalogBoards } from "../scripts/scores.mjs";
+import { resolveCatalogBoards, applyCuratedAliases } from "../scripts/scores.mjs";
+import { indexVersion } from "../scripts/scoreboards/aa-models.mjs";
 
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
 
@@ -83,4 +84,50 @@ test("latest.json: DeepSeek V4.1 Flash trägt den AA-Score mit Herkunft", () => 
   assert.match(m.aliasOf, /^deepseek-v4-1-flash/);
   // Direkte Leaderboard-Werte bleiben unangetastet
   assert.equal(d.scoreMeta["deepseek-v4-pro"]?.["aa-intelligence"]?.fallback, undefined);
+});
+
+test("achtstellige Datums-Snapshots zählen als dieselbe Zeile", () => {
+  const scores = { "claude-haiku-4-5": {}, "claude-haiku-4-5-20251001": { "llm-stats": 40.1 } };
+  const meta = {};
+  resolveCatalogBoards(scores, meta, [{ model: "Claude Haiku 4.5", family: "claude haiku 4.5" }]);
+  assert.equal(scores["claude-haiku-4-5"]["llm-stats"], 40.1);
+  assert.equal(meta["claude-haiku-4-5"]["llm-stats"].aliasOf, "claude-haiku-4-5-20251001");
+});
+
+test("kuratierte Zuordnung füllt nur Lücken und trägt die Begründung", () => {
+  const scores = {
+    "nemotron-3-ultra-550b-a55b": { "aa-intelligence": 55, hle: 20 },
+    "nemotron-3-ultra": { hle: 99 },
+  };
+  const meta = {};
+  applyCuratedAliases(scores, meta, [{ key: "nemotron-3-ultra", aliasOf: "nemotron-3-ultra-550b-a55b", note: "nur als 550B" }]);
+  assert.equal(scores["nemotron-3-ultra"]["aa-intelligence"], 55);
+  assert.equal(scores["nemotron-3-ultra"].hle, 99, "vorhandener Wert bleibt");
+  assert.deepEqual(meta["nemotron-3-ultra"]["aa-intelligence"], { aliasOf: "nemotron-3-ultra-550b-a55b", fallback: true, note: "nur als 550B" });
+});
+
+test("kuratierte Zuordnung ohne Zielkey ändert nichts", () => {
+  const scores = { "x-model": {} };
+  const meta = {};
+  applyCuratedAliases(scores, meta, [{ key: "x-model", aliasOf: "gibt-es-nicht" }]);
+  assert.deepEqual(scores["x-model"], {});
+});
+
+test("AA-Boards tragen die Index-Fassung, tb4-aa ist die 4.1", () => {
+  const d = JSON.parse(readFileSync(join(ROOT, "public/data/latest.json"), "utf8"));
+  const tb = d.scoreBoards.find((b) => b.id === "tb4-aa");
+  assert.match(tb.label, /4\.1/);
+  assert.equal(tb.version, "5.0.2");
+  const aaIds = ["aa-intelligence", "tb4-aa", "hle", "gpqa", "critpt"];
+  for (const id of aaIds) {
+    assert.equal(d.scoreBoards.find((b) => b.id === id).version, "5.0.2", `${id} ohne Fassung`);
+  }
+});
+
+test("indexVersion liest die Evaluations-Stelle, nicht den Blog-Titel", () => {
+  const html = '{"title":"Announcing the Artificial Analysis Intelligence Index v4.3"},'
+    + '{"name":"Artificial Analysis Intelligence Index v5.0.2"}';
+  assert.equal(indexVersion(html), "5.0.2");
+  // Ohne strukturelle Stelle: höchste gefundene Fassung
+  assert.equal(indexVersion("Artificial Analysis Intelligence Index v4.1 ... Artificial Analysis Intelligence Index v5 ..."), "5");
 });

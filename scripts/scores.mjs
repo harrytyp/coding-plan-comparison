@@ -128,6 +128,9 @@ export function loadScores(root, resolve) {
       console.warn(`[scores] ${a.model}: ${a.board} bleibt leer, ${a.candidates.length} datierte Kandidaten (${a.candidates.join(", ")})`);
     }
   }
+  // Kuratierte Zuordnungen (data/model-aliases.yml) zuletzt: sie füllen nur, was
+  // nach den Regeln offen blieb, und tragen ihre Begründung mit.
+  applyCuratedAliases(scores, meta, loadCuratedAliases(root), resolution);
 
   // ---- Board-Metadaten + Snapshot + Abdeckung ----
   const boards = [];
@@ -174,6 +177,9 @@ export function loadScores(root, resolve) {
  * Leaderboard-Key, keine Kette) und fallback: true, damit die Oberfläche ihn
  * mit "~" ausweist. Mutiert scores/meta und protokolliert in resolution.
  */
+const SERVE_TOKENS = ["latest", "preview", "exp", "fast", "highspeed", "ultrafast", "contributor"];
+const PREFIXES = ["tencent-", "alibaba-", "google-", "openai-", "anthropic-", "meta-", "bytedance-", "zhipu-", "moonshot-"];
+
 export function resolveCatalogBoards(scores, meta, rows, resolution = { filled: [], ambiguous: [] }, all = null) {
   const boards = new Set();
   for (const entry of Object.values(scores)) for (const b of Object.keys(entry ?? {})) boards.add(b);
@@ -184,12 +190,13 @@ export function resolveCatalogBoards(scores, meta, rows, resolution = { filled: 
   // Trennzeichen-insensitive Form für Schreibweisen wie "gpt-oss:20b" vs "gpt-oss-20b"
   const compact = new Map();
   for (const key of Object.keys(scores)) {
-    const m = /^(.+)-\d{3,4}$/.exec(key);
+    const m = /^(.+)-\d{3,8}$/.exec(key);
     if (m) (dated.get(m[1]) ?? dated.set(m[1], []).get(m[1])).push(key);
     const c = key.replace(/[^a-z0-9]/g, "");
     if (c.length >= 4) (compact.get(c) ?? compact.set(c, []).get(c)).push(key);
   }
   const rootOf = (key, board) => meta?.[key]?.[board]?.aliasOf ?? key;
+
   // Nur Keys, die auf dieser Tafel selbst bewertet und keine Alias-Kopie sind
   // (sonst entstehen Ketten), und die mehrfach nur einmal gezählt werden.
   const uniqueOwned = (cands, board) => [...new Set(cands)]
@@ -208,18 +215,25 @@ export function resolveCatalogBoards(scores, meta, rows, resolution = { filled: 
     const own = slugify(name);
     const famSlug = row.family ? slugify(row.family) : null;
     // Anbieter-Prefixe sind kein Modellunterschied ("Hy4" vs "tencent-hy4").
-    const PREFIXES = ["tencent-", "alibaba-", "google-", "openai-", "anthropic-", "meta-", "bytedance-", "zhipu-", "moonshot-"];
     const strip = (s) => { for (const p of PREFIXES) if (s.startsWith(p)) return s.slice(p.length); return s; };
     // Die Familie ist nur eine Kandidatenbasis, wenn das Modell sich von ihr
     // ausschließlich durch Anbieter-Prefix oder Servier-Suffixe unterscheidet
     // ("-fast", "Fast (latest)"). Sonst wären "…-vision-exp" oder "Sonnet 5.5"
     // Fälle für "…-flash" bzw. "Sonnet 5" und würden fremde Werte erben.
-    const SERVE = "(latest|preview|exp|fast|highspeed|ultrafast|contributor)";
     const baseOwn = strip(own);
     const baseFam = famSlug ? strip(famSlug) : null;
     const famOK = baseFam && famSlug !== own
-      && (baseFam === baseOwn || new RegExp(`^${baseFam}(-${SERVE})+$`).test(baseOwn));
-    const bases = [...new Set([own, baseOwn, ...(famOK ? [famSlug, baseFam] : [])].filter(Boolean))];
+      && (baseFam === baseOwn || new RegExp(`^${baseFam}(-(${SERVE_TOKENS.join("|")}))+$`).test(baseOwn));
+    // Verschiedene Schreibweisen derselben Zeile: Anbieter-Prefix vorangestellt
+    // ("hy4-flash" → "tencent-hy4-flash") und Servier-Suffix angehängt
+    // ("step-5" → "step-5-preview"). Beide sind nur Kandidaten, und der direkte
+    // Wert der eigenen Zeile steht immer vorne.
+    const variants = [];
+    for (const b of [baseOwn, ...(famOK ? [baseFam] : [])]) {
+      for (const t of SERVE_TOKENS) variants.push(`${b}-${t}`);
+      for (const p of PREFIXES) variants.push(`${p}${b}`);
+    }
+    const bases = [...new Set([own, baseOwn, ...variants, ...(famOK ? [famSlug, baseFam] : [])].filter(Boolean))];
     const have = scores[own] ?? {};
     const add = [];
     for (const board of boards) {
@@ -261,6 +275,38 @@ export function resolveCatalogBoards(scores, meta, rows, resolution = { filled: 
       resolution.filled.push({ model: name, board, value: hit.value, aliasOf: hit.root });
     }
     if (all && all[add[0][1].root]) all[own] = all[[...new Set(add.map(([, h]) => h.root))][0]];
+  }
+  return resolution;
+}
+
+/** Kuratierte Zuordnungen aus data/model-aliases.yml (optional, ohne Datei leer). */
+function loadCuratedAliases(root) {
+  try {
+    const doc = parseYaml(readFileSync(join(root, "data/model-aliases.yml"), "utf8"));
+    return (doc?.aliases ?? []).filter((a) => a?.key && a?.aliasOf)
+      .map((a) => ({ key: slugify(a.key), aliasOf: slugify(a.aliasOf), note: a.note ?? null }));
+  } catch { return []; }
+}
+
+/**
+ * Kuratierte Zuordnung anwenden: nur fehlende Tafeln, nur wenn der Zielkey
+ * existiert. Jeder übernommene Wert bekommt aliasOf + fallback + note.
+ */
+export function applyCuratedAliases(scores, meta, aliases, resolution = { filled: [], ambiguous: [] }) {
+  for (const { key, aliasOf, note } of aliases ?? []) {
+    const src = scores[aliasOf];
+    if (!src) {
+      console.warn(`[scores] model-aliases: ${key} → ${aliasOf} fehlt im Leaderboard, übersprungen`);
+      continue;
+    }
+    const target = (scores[key] ??= {});
+    meta[key] = meta[key] ?? {};
+    for (const [board, value] of Object.entries(src)) {
+      if (typeof target[board] === "number") continue;
+      target[board] = value;
+      meta[key][board] = { ...(meta[key][board] ?? {}), aliasOf, fallback: true, ...(note ? { note } : {}) };
+      resolution.filled.push({ model: key, board, value, aliasOf, curated: true });
+    }
   }
   return resolution;
 }
