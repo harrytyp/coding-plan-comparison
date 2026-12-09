@@ -49,9 +49,14 @@ Leaderboards. Werte kommen aus `parsed/<quelle>.json`, Anzeige-Metadaten aus
 - `scores[slug][board]` = bester Konfigurationswert des Modells,
   `scoreMeta` = gewählte Variante + `aliasOf`/`fallback`, `scoreAll` = alle
   Varianten. Ein Board ohne Modelle erscheint **nicht** (kein leerer Kasten).
-- **Aliase** löst der Build über `fuzzyScoreMatch` (`scores.mjs` bekommt die
-  Funktion als `resolve` von `build.mjs`). Ein Alias zeigt immer auf den
-  Original-Key, nie auf einen anderen Alias; das Frontend markiert ihn mit `~`.
+- **Aliase** löst der Build je Tafel (`scores.mjs`, `resolveCatalogBoards`). Ein
+  direkter Wert gewinnt immer; eine fehlende Tafel wird nur bei genau einem
+  Kandidaten nachgezogen (exakter Slug, Familien-Slug bei reinen
+  Servier-Suffixen, Anbieter-Prefix, Datums-Snapshot, gleiche Schreibweise ohne
+  Trennzeichen). Jede Nachziehung trägt `aliasOf` auf den Original-Key, nie auf
+  einen anderen Alias, und `fallback: true`; das Frontend markiert sie mit `~`.
+  Zwei konkurrierende Kandidaten: Tafel bleibt leer, Warnung im Build-Log.
+  `fuzzyScoreMatch` lebt nur noch für die alte `aiScores`-Projektion.
 - **Kein Ersatzwert:** fehlt ein Modell auf dem Board, fehlt der Punkt. Für
   fremde Boards nie den LLM-Stats-Wert einsetzen.
 - `aiScores` bleibt als Projektion des LLM-Stats-Boards im JSON (Abnehmer wie CLI

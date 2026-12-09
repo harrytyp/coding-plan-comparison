@@ -44,12 +44,19 @@ Regeln:
 
 - **Ein Wert je Modell und Board** = die beste Konfiguration (Reasoning-Effort,
   Harness). Alle Varianten stehen in `scoreAll`, die gewählte in `scoreMeta`.
-- **Aliase** entstehen im Build (`scripts/scores.mjs`, `fuzzyScoreMatch`): ein
-  Katalogmodell, dessen Name nicht exakt einem Leaderboard-Key entspricht,
-  bekommt eine Kopie mit `fallback: true` und `aliasOf` auf den Original-Key.
-  Die Oberfläche markiert das mit `~`. Ketten sind ausgeschlossen.
-- **Kein Ersatzwert.** Fehlt ein Modell auf einem Board, fehlt der Punkt. Das ist
-  der Unterschied zwischen einer Lücke und einer Lüge.
+- **Aliase** entstehen im Build, und zwar je Tafel (`scripts/scores.mjs`,
+  `resolveCatalogBoards`). Ein direkter Wert gewinnt immer; eine fehlende Tafel
+  wird nur nachgezogen, wenn genau ein Kandidat übrig bleibt: exakter Slug,
+  Familien-Slug bei reinen Servier-Suffixen (`-fast`, `-latest`), Anbieter-Prefix
+  (`Hy4` vs `tencent-hy4`), Datums-Snapshot (`…-1017`) oder dieselbe Schreibweise
+  ohne Trennzeichen (`gpt-oss:20b` vs `gpt-oss-20b`). Jede Nachziehung trägt
+  `fallback: true` und `aliasOf` auf den Original-Key, die Oberfläche markiert
+  sie mit `~`. Ketten sind ausgeschlossen, zwei konkurrierende Kandidaten auf
+  einer Tafel bleiben leer und stehen als Warnung im Build-Log.
+- **Kein Ersatzwert.** Fehlt ein Modell auf einem Board, fehlt der Punkt. Werte
+  werden nie von einer anderen Tafel übernommen, nur innerhalb derselben Tafel
+  von einer anderen Schreibweise desselben Modells. Das ist der Unterschied
+  zwischen einer Lücke und einer Lüge.
 - **`aiScores`** bleibt als Projektion des alten LLM-Stats-Boards im JSON, damit
   bestehende Abnehmer (CLI, Fremdcode) nicht brechen. Neu ist `scores`.
 
