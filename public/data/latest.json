@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-09T21:25:06.759Z",
+  "generatedAt": "2026-12-09T22:01:30.568Z",
   "targetMonthlyPrice": 1,
   "methodology": {
     "basis": "Official raw data + provider credit formulas + workload patterns. '60 for 10' is only the sticker value; comparability comes from base credits (token prices) + cache model + pattern.",
@@ -100673,7 +100673,7 @@
   ],
   "aiScores": {
     "source": "LLM Stats (zeroeval.com)",
-    "fetchedAt": "2026-12-09T21:25:06.561Z",
+    "fetchedAt": "2026-12-09T22:01:30.275Z",
     "count": 482,
     "scores": {
       "claude-fable-5-2": {
@@ -116533,6 +116533,12 @@
     "entries": [
       {
         "date": "2026-12-09",
+        "commit": "5213a4d1",
+        "text": "Provider links through /go/<plan-id> with a first-party click counter",
+        "textEn": "Provider links through /go/<plan-id> with a first-party click counter"
+      },
+      {
+        "date": "2026-12-09",
         "commit": "261985df",
         "text": "Strip serving suffixes, add amazon/nvidia prefixes, curate four names",
         "textEn": "Strip serving suffixes, add amazon/nvidia prefixes, curate four names"
@@ -117124,12 +117130,6 @@
         "commit": "29528e68",
         "text": "Design preview build at /preview/ (contrast, measure, focus)",
         "textEn": "Design preview build at /preview/ (contrast, measure, focus)"
-      },
-      {
-        "date": "2026-09-21",
-        "commit": "123fa808",
-        "text": "No API access is an attribute, not prose",
-        "textEn": "No API access is an attribute, not prose"
       }
     ]
   },
