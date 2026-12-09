@@ -1,0 +1,190 @@
+[
+  {
+    "provider": "moonshot",
+    "brand": "Kimi (Moonshot AI)",
+    "status": "program",
+    "types": [
+      "referral",
+      "partner"
+    ],
+    "payout": "Referral: je erfolgreicher Einladung (Freund abonniert Kimi-Mitgliedschaft binnen 24 h) erhalten beide 1 Losziehung für Kimi-Go-Mitgliedschafts-Guthaben (3 Tage bis 1 Jahr). Ambassadors: Kimi-API-Credits. Keine Geldprovision.",
+    "apply_url": "https://www.kimi.com/activities/invite",
+    "evidence_url": "https://www.kimi.com/activities/invite",
+    "evidence_quote": "邀请好友来 Kimi，100% 得会员权益",
+    "hints": [
+      "https://kimi.ai/help/kimi-blackboard/moon-companion-plan (eigene Domain kimi.ai: Moon Companion Plan, Registrierungs-Task beendet, Abo-Task läuft)",
+      "https://kimi.ai/lp/kimi-ambassador (Kimi Ambassador Program, Bewerbung über kimi.ai/activities/surveys/ambassador)",
+      "https://thestandard.com.hk/innovation/article/342426/Moonshot-AI-unveils-partner-program-driving-custom-AI-integration (Kimi Enterprise Partner Program, Presse)",
+      "https://caixinglobal.com/2026-09-11/moonshot-ai-expands-enterprise-push-through-it-services-partnerships-102483755.html",
+      "https://referral.wiki/kimi"
+    ],
+    "checked_at": "2026-12-09",
+    "notes": "Kampagne 'Moon Companion Plan / 登月同行计划' (Lotterie, kein Cashback). Ambassador-Programm (Community, API-Credits) auf kimi.ai. Enterprise-Partnerprogramm nur aus Presse belegt. Kein Affiliate mit Geldprovision gefunden."
+  },
+  {
+    "provider": "ollama",
+    "brand": "Ollama",
+    "status": "unclear",
+    "types": [],
+    "payout": null,
+    "apply_url": null,
+    "evidence_url": null,
+    "evidence_quote": null,
+    "hints": [
+      "https://openaffiliate.dev/programs/ollama (selbst als 'Unconfirmed: not yet checked against the program's own page' markiert)",
+      "https://devpicks.dev/affiliate/ollama",
+      "https://clickaffiliate.net/programs/ollama",
+      "https://github.com/Affitor/open-affiliate/blob/main/programs/ollama.yaml",
+      "Suchtreffer ollama.ai/?ps_partner_key=… (PartnerStack-Trackingparameter, kein Programm auf eigener Seite auffindbar)"
+    ],
+    "checked_at": "2026-12-09",
+    "notes": "Verzeichnisse behaupten ein Programm ohne Konditionen; auf ollama.com nichts gefunden (/partners, /affiliates, /affiliate, /refer, /referral, /partner, /partner-program = 404). 'Partner' auf ollama.com/pricing meint nur Hosting-Provider (NVIDIA Cloud Providers)."
+  },
+  {
+    "provider": "openai",
+    "brand": "OpenAI (ChatGPT / Codex)",
+    "status": "program",
+    "types": [
+      "partner",
+      "referral"
+    ],
+    "payout": "Keine Geldprovision. Partner Network: Co-Sell/Enablement für Beratungen und Integratoren (keine Provision veröffentlicht). Referral: nur produktinterne Einladungen für ausgewählte Nutzer (Free-Trials, Usage-Credits, Rate-Limit-Resets), nicht in Geld einlösbar.",
+    "apply_url": "https://partners.openai.com/",
+    "evidence_url": "https://openai.com/business/partners",
+    "evidence_quote": "Join the OpenAI Partner Network to build, co-sell, and deliver with OpenAI—helping organizations turn ambition into business impact with AI.",
+    "hints": [
+      "https://help.openai.com/en/articles/8381046-chatgpt-promotional-subscriptions-free-trial-invites-faq (Referral-Codes 'not valid for cash or other credits or points')",
+      "https://help.openai.com/en/articles/20001271-chatgpt-desktop-referral-promotions (Desktop-Referral: Usage-Credits/Rate-Limit-Reset, auch Codex)",
+      "https://help.openai.com/en/articles/20001479-chatgpt-free-referral-campaign (zeitlich begrenzt, Indien/Indonesien/Mexiko)",
+      "https://zplatform.ai/ai-affiliate-programs/chatgpt-affiliate-program (sagt: kein Affiliate)"
+    ],
+    "checked_at": "2026-12-09",
+    "notes": "Kein öffentliches Affiliate-Programm (openai.com/affiliates, /referral = 404). Partner Network ist B2B (Consultancies/SIs). Referrals nur für ausgewählte Nutzer/Regionen, in-product."
+  },
+  {
+    "provider": "opencode",
+    "brand": "OpenCode (Go / Zen)",
+    "status": "closed",
+    "types": [
+      "referral"
+    ],
+    "payout": "Früher $5 Guthaben für Werber und Geworbenen beim Go-Abo; laut Hersteller-Code beendet.",
+    "apply_url": null,
+    "evidence_url": null,
+    "evidence_quote": null,
+    "hints": [
+      "https://github.com/anomalyco/opencode/blob/dev/packages/console/app/src/i18n/en.ts (offizieller Quellcode: 'The referral program has ended. Referral links no longer earn credit for you or the person who shared them.')",
+      "https://reddit.com/r/opencode/comments/1voospp/opencode_redeem_coupon_to_invite_friends_how_to ('Earn $5 when a friend subscribes. They'll get $5 too.')",
+      "https://reddit.com/r/opencodeCLI/comments/1vea4bm/you_cant_activate_referrals_anymore_all_just_says",
+      "https://creacosas.com/en/blogs/technology/opencode-go-facturacion-suscripcion (Blog: Referral-Programm beendet)",
+      "https://tokenplans.dev/changelog/2026-10-20-opencode--policy"
+    ],
+    "checked_at": "2026-12-09",
+    "notes": "opencode.ai/zen (→ /console/models) und /go (→ /console/go) verkaufen Modellzugang weiter, aber kein Reseller-/Partnerprogramm für Dritte gefunden. /partners, /affiliates, /refer, /referral = 404. Ende nur im eigenen GitHub-Repo belegt, nicht auf opencode.ai lesbar (Konsole hinter Login)."
+  },
+  {
+    "provider": "opendesign",
+    "brand": "OpenDesign (OpenDesign Go)",
+    "status": "program",
+    "types": [
+      "affiliate"
+    ],
+    "payout": "10% auf Erstabo oder Credit-Top-up, 5% auf alle Folgezahlungen innerhalb von 12 Monaten; Freigabe nach 30 Tagen, Auszahlung monatlich ab $50 Guthaben.",
+    "apply_url": "https://open-design.ai/affiliates",
+    "evidence_url": "https://open-design.ai/affiliates",
+    "evidence_quote": "Share your referral link with creators and developers; when they subscribe or top up, cash commissions land in your withdrawable balance.",
+    "hints": [],
+    "checked_at": "2026-12-09",
+    "notes": "Bewerbung per Formular (Kanal-URL, Reichweite), Antwort in 1–2 Werktagen. Kein Bidding auf Markenbegriffe. Navigation listet zusätzlich ein Ambassadors-Programm."
+  },
+  {
+    "provider": "openhands",
+    "brand": "OpenHands (All Hands AI)",
+    "status": "none_found",
+    "types": [],
+    "payout": null,
+    "apply_url": null,
+    "evidence_url": null,
+    "evidence_quote": null,
+    "hints": [
+      "https://openhands.dev/blog/openhands-cloud-oss-credit-program-supporting-open-source-maintainers (OSS-Credit-Programm $100–$500 für Maintainer, kein Affiliate)",
+      "https://openhands.dev/services (Professional Services, kein Partnerprogramm)"
+    ],
+    "checked_at": "2026-12-09",
+    "notes": "/partners, /affiliates, /refer, /referral, /partner, /partner-program = 404; keine Verzeichnis-Einträge gefunden. Nur Sales-Kontakt (openhands.dev/contact)."
+  },
+  {
+    "provider": "qoder",
+    "brand": "Qoder (Alibaba)",
+    "status": "program",
+    "types": [
+      "referral",
+      "partner"
+    ],
+    "payout": "Referral (seit 29.10.2026, Ende offen): bis 1.150 Credits je Freund (50 Registrierung, 100 Aktivität, 1.000 Erstabo), Geworbener 500 Credits bei Erstabo; max. 50 Einladungen; nicht in Geld einlösbar. Partner: keine Konditionen veröffentlicht.",
+    "apply_url": "https://qoder.com/en/partners",
+    "evidence_url": "https://docs.qoder.com/events/invite-friends",
+    "evidence_quote": "Invite friends to experience Qoder and discover a new way to collaborate with AI: earn up to 1150 Credits when your friends complete registration, activity, and subscription tasks.",
+    "hints": [
+      "https://qoder.com/referral (→ docs.qoder.com/events/referral: altes Referral-Programm 'ends on January 30, 2026')",
+      "https://qoder.com/en/partners (Global Partner Program: Formular, Prüfung, Vertrag, Zertifizierung; Channel-Partner gesucht)",
+      "https://docs.qoder.com/developers/partners/overview (Marketplace-/Ökosystem-Partner)"
+    ],
+    "checked_at": "2026-12-09",
+    "notes": "Altes Referral-Programm (bis 40.000 Credits/Monat) am 30.01.2026 beendet; neue Invite-Friends-Kampagne läuft. Global Partner Program für Enterprise-Channel-Partner (regional). Kein Cash-Affiliate."
+  },
+  {
+    "provider": "refact",
+    "brand": "Refact.ai",
+    "status": "none_found",
+    "types": [],
+    "payout": null,
+    "apply_url": null,
+    "evidence_url": null,
+    "evidence_quote": null,
+    "hints": [
+      "https://5app.ai/app/refact-ai (Verzeichnis: 'Affiliate Program: No')",
+      "https://refact.ai/write-for-us (Gastautoren-Aufruf, kein Affiliate)",
+      "https://refact.ai/blog/2025/deploy-refact-ai-via-aws-marketplace (Vertrieb über AWS Marketplace)"
+    ],
+    "checked_at": "2026-12-09",
+    "notes": "/partners, /affiliates, /affiliate, /refer, /referral, /partner, /partner-program, /reseller = 404. refact.co/partners ist eine andere Firma."
+  },
+  {
+    "provider": "replit",
+    "brand": "Replit",
+    "status": "program",
+    "types": [
+      "referral",
+      "partner",
+      "reseller"
+    ],
+    "payout": "Referral: $20 Replit-Credits für Werber und Geworbenen je neuem zahlenden Kunden (5 Referrals = $100, 50 = $1.000 Credits); keine Geldprovision. Partnerprogramm kostenlos, keine Provision veröffentlicht.",
+    "apply_url": "https://replit.com/partners/solutions-partners/apply",
+    "evidence_url": "https://replit.com/refer",
+    "evidence_quote": "For every new paying customer you refer, you both get $20 in Replit credits — instantly.",
+    "hints": [
+      "https://replit.com/partners ('Provide consulting, implementation, and reseller services to help customers build and succeed on Replit.' / 'Lead Referrals & Reselling')",
+      "https://replit.com/blog/introducing-replit-solutions-partners",
+      "https://replit.com/startups (Startup-Credits bis $25K, kein Affiliate)",
+      "https://aiaffiliateprograms.net/replit-affiliate-program"
+    ],
+    "checked_at": "2026-12-09",
+    "notes": "Referral-Link im Account (Settings → Promotions/Referrals). Partner-Tracks: Integration, Solutions Partners (Beratung/Implementierung/Reselling), Government, Education. /affiliates = 404, kein Cash-Affiliate."
+  },
+  {
+    "provider": "roocode",
+    "brand": "Roo Code / Roomote",
+    "status": "none_found",
+    "types": [],
+    "payout": null,
+    "apply_url": null,
+    "evidence_url": null,
+    "evidence_quote": null,
+    "hints": [
+      "https://github.com/RooCodeInc/Roomote (README enthält nur Railways Referral-Link, kein eigenes Programm)"
+    ],
+    "checked_at": "2026-12-09",
+    "notes": "Roo-Code-Extension eingestellt, roocode.com leitet auf roomote.dev. /partners, /affiliates, /refer, /referral, /partner-program = 404; nichts in Docs oder Cloud-Terms gefunden."
+  }
+]

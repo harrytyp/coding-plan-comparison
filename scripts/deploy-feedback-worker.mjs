@@ -22,7 +22,7 @@ const SCRIPT_NAME = "vibeplan-feedback";
 const KV_TITLE = "vibeplan-feedback";
 const ZONE_ID = "fe1f0f8bf150fc972bb26a821f3a56e8";
 const ZONE_NAME = "vibeplan.cc";
-const ROUTE = `${ZONE_NAME}/api/feedback*`;
+const ROUTES = [`${ZONE_NAME}/api/feedback*`, `${ZONE_NAME}/api/clicks*`, `${ZONE_NAME}/go/*`];
 const MAIL_FROM = `feedback@${ZONE_NAME}`;
 const MAIL_TO = process.env.FEEDBACK_MAIL_TO || "kolja.knodel@live.de";
 const API = "https://api.cloudflare.com/client/v4";
@@ -126,22 +126,24 @@ if (apply) {
   step(`Worker "${SCRIPT_NAME}" wuerde hochgeladen (${source.length} Bytes, Bindings: FEEDBACK/Mail/READ_KEY)`);
 }
 
-/* ---- 4) Route ---- */
+/* ---- 4) Routen: Feedback, Klickzaehler-Abfrage, Weiterleitung ---- */
 {
   const routes = await cf(`/zones/${ZONE_ID}/workers/routes`);
-  const found = routes.find((r) => r.pattern === ROUTE);
-  if (found) {
-    if (apply && found.script !== SCRIPT_NAME) {
-      await cf(`/zones/${ZONE_ID}/workers/routes/${found.id}`, { method: "PUT", body: { pattern: ROUTE, script: SCRIPT_NAME } });
-      step(`Route ${ROUTE} auf "${SCRIPT_NAME}" umgebogen`);
+  for (const route of ROUTES) {
+    const found = routes.find((r) => r.pattern === route);
+    if (found) {
+      if (apply && found.script !== SCRIPT_NAME) {
+        await cf(`/zones/${ZONE_ID}/workers/routes/${found.id}`, { method: "PUT", body: { pattern: route, script: SCRIPT_NAME } });
+        step(`Route ${route} auf "${SCRIPT_NAME}" umgebogen`);
+      } else {
+        step(`Route ${route} zeigt schon auf "${SCRIPT_NAME}"`);
+      }
+    } else if (apply) {
+      await cf(`/zones/${ZONE_ID}/workers/routes`, { method: "POST", body: { pattern: route, script: SCRIPT_NAME } });
+      step(`Route ${route} angelegt`);
     } else {
-      step(`Route ${ROUTE} zeigt schon auf "${SCRIPT_NAME}"`);
+      step(`Route ${route} wuerde angelegt`);
     }
-  } else if (apply) {
-    await cf(`/zones/${ZONE_ID}/workers/routes`, { method: "POST", body: { pattern: ROUTE, script: SCRIPT_NAME } });
-    step(`Route ${ROUTE} angelegt`);
-  } else {
-    step(`Route ${ROUTE} wuerde angelegt`);
   }
 }
 

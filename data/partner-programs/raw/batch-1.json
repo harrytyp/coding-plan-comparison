@@ -1,0 +1,172 @@
+[
+  {
+    "provider": "alibaba",
+    "brand": "Alibaba Cloud",
+    "status": "program",
+    "types": [
+      "referral",
+      "partner",
+      "reseller"
+    ],
+    "payout": "Invite & Earn (Credits, gegen Coupons einlösbar): 10 Credits je neu geworbenem Nutzer; 10% der Zahlungen des Neukunden in den ersten 3 Monaten als Referral-Credits; 1 Credit je Free-Trial-Nutzer (max. 50/Monat). Channel-Partner-Konditionen nicht veröffentlicht.",
+    "apply_url": "https://www.alibabacloud.com/en/referral",
+    "evidence_url": "https://www.alibabacloud.com/blog/601414",
+    "evidence_quote": "If a first-time user uses Alibaba Cloud for three months, 10% of the payment amount of the first-time user is used as your referral credits.",
+    "hints": [],
+    "checked_at": "2026-12-09",
+    "notes": "Invite & Earn Plan (Credits statt Cash). Partner-Netz ACPN mit Channel Partner (Weiterverkauf), ISV, MSP: https://www.alibabacloud.com/en/partner/become_partner. Früheres Cash-Affiliate über Rakuten (4% Basis, Blog 593701) wirkt beendet: /affiliate leitet heute auf die Startseite um. Referral-Seite ist JS-gerendert; Konditionen aus offiziellem Blog-Guide (Datum nicht geprüft)."
+  },
+  {
+    "provider": "anthropic",
+    "brand": "Anthropic (Claude)",
+    "status": "program",
+    "types": [
+      "referral",
+      "partner"
+    ],
+    "payout": "Referral Fee laut 'Referral Fee Table' (Höhe nicht öffentlich), nur auf das initiale Order Form, keine Renewals/Upgrades. Consumer: Guest Passes (7 Tage gratis Claude für Eingeladene), keine Cash-Provision.",
+    "apply_url": "https://claude.com/form/cpn-partner-application",
+    "evidence_url": "https://assets.claude.com/98e558fbb5853df1042025d9dce55fa4d41a13be.pdf",
+    "evidence_quote": "Partner may refer third parties interested in purchasing Anthropic’s products and services (the “Anthropic Services”) (each a “Referral”) to Anthropic.",
+    "hints": [],
+    "checked_at": "2026-12-09",
+    "notes": "B2B Referral Partner Program (AGB gültig ab 26.03.2025) plus Claude Partner Network: nur registrierte Firmen mit 10+ Mitarbeitern, die Consulting/Implementierung/Managed Services anbieten. Kein öffentliches Affiliate-Programm für Publisher; /affiliate etc. liefern 403/404. Guest Passes: https://support.claude.com/en/articles/13456702-claude-code-guest-passes"
+  },
+  {
+    "provider": "augment",
+    "brand": "Augment Code",
+    "status": "none_found",
+    "types": [],
+    "payout": null,
+    "apply_url": null,
+    "evidence_url": null,
+    "evidence_quote": null,
+    "hints": [
+      "https://agentpickr.dev/tools/augment",
+      "https://dirr.ai/tools/augment-code",
+      "https://reddit.com/r/AugmentCodeAI/comments/1pjk6nr/suggestion_add_a_referral_program_for_new_users"
+    ],
+    "checked_at": "2026-12-09",
+    "notes": "Pfade /partners, /affiliate(s), /refer, /referral, /partner-program, /partner → 404. Alte Seite /thank-you/referral (Waitlist-Teaminvite) jetzt 404. Nur Technologie-Partnerschaften im Blog (Snyk, Jellyfish), kein Programm. Augment ist laut LinkedIn Teil von Harness."
+  },
+  {
+    "provider": "aws",
+    "brand": "AWS (Amazon Web Services)",
+    "status": "program",
+    "types": [
+      "partner",
+      "reseller"
+    ],
+    "payout": "Nicht beziffert: SPP-Partner erhalten laut Seite Rabatte/finanzielle Anreize, keine veröffentlichten Prozentsätze.",
+    "apply_url": "https://aws.amazon.com/partners/solution-provider",
+    "evidence_url": "https://aws.amazon.com/partners/solution-provider",
+    "evidence_quote": "The AWS Solution Provider Program (SPP) enables partners to resell and deliver AWS services as part of their own offerings, creating greater customer value through integrated solutions.",
+    "hints": [],
+    "checked_at": "2026-12-09",
+    "notes": "AWS Partner Network (APN, kostenloser Beitritt über Partner Central, partnercentral.awspartner.com) + Solution Provider Program (Reseller) + Distribution Program (Reseller über Distributoren; Distributor-Track ist invite-only). Kein Consumer-Affiliate für AWS-Cloud gefunden (Amazon Associates ist Retail, nicht AWS)."
+  },
+  {
+    "provider": "baidu",
+    "brand": "Baidu AI Cloud (百度智能云)",
+    "status": "program",
+    "types": [
+      "affiliate",
+      "reseller",
+      "partner"
+    ],
+    "payout": "云推广大使: 基础返佣20%, 叠加最高34%, 单月累计封顶8万元 (单用户最高5万元, 单笔订单最高1.7万元). Reseller-Konditionen (代理销售伙伴) nicht beziffert.",
+    "apply_url": "https://cloud.baidu.com/partner/partner_agent/home",
+    "evidence_url": "https://qianfan.cloud.baidu.com/qianfandev/topic/361467",
+    "evidence_quote": "1. 基础返佣20%：推荐成功即可获得，积跬步至千里！",
+    "hints": [
+      "https://cnyxk.com/program/%E7%99%BE%E5%BA%A6%E6%99%BA%E8%83%BD%E4%BA%91-%E5%8D%83%E5%B8%86-c1f604"
+    ],
+    "checked_at": "2026-12-09",
+    "notes": "Affiliate 'Cloud Promotion Ambassador' (云推广大使), nur real-name-verifizierte Konten, 30 Tage Attribution; Regeln (Stand-Update 01.08.2024): https://cloud.baidu.com/doc/Yundashi/s/2ltqy0ovp. Quote stammt aus offiziellem Qianfan-Community-Post (Datum nicht geprüft), aktuelle Sätze können abweichen. Reseller: 代理销售伙伴/城市服务商 mit Kaution. Pfade /partners etc. → 404."
+  },
+  {
+    "provider": "bytedance",
+    "brand": "TRAE (ByteDance)",
+    "status": "unclear",
+    "types": [
+      "referral"
+    ],
+    "payout": "Kein Geld: Wenn ein Geworbener über den Link auf Pro upgradet, erhalten beide unbegrenzten SOLO-Zugang bis zu einem (auf der Seite leeren) Enddatum.",
+    "apply_url": "https://www.trae.ai/fission/inviter",
+    "evidence_url": "https://www.trae.ai/fission/inviter",
+    "evidence_quote": "If a friend upgrades to Pro through your link, you’ll both get unlimited SOLO access (SOLO Coder + Builder) until --.",
+    "hints": [
+      "https://x.com/Trae_ai/status/1991290029277143448",
+      "https://aipromonow.com/en/promos/trae-cn-invite-friends-3500-credits-kfc-coupon"
+    ],
+    "checked_at": "2026-12-09",
+    "notes": "Zeitlich begrenzte Invite-Aktion nur für Pro-Nutzer; Enddatum auf Seite als '--' gerendert, X-Post nannte 'until 12/10' → Laufzeit unklar, ggf. abgelaufen. Kein Affiliate/Partner-Programm gefunden; /affiliate(s), /partners usw. liefern SPA-200 ohne Inhalt (kein Beleg)."
+  },
+  {
+    "provider": "cerebras",
+    "brand": "Cerebras",
+    "status": "program",
+    "types": [
+      "partner"
+    ],
+    "payout": "Keine Provision veröffentlicht; Partner-Benefits: Fast Deployment, Flexible Rate Limits, Personalized Onboarding. Ambassadors: Compute-Credits + Event-Budget.",
+    "apply_url": "https://www.cerebras.ai/partneronboarding",
+    "evidence_url": "https://www.cerebras.ai/partneronboarding",
+    "evidence_quote": "Speed isn’t just performance — it’s your competitive advantage. Become a Cerebras partner and get:",
+    "hints": [],
+    "checked_at": "2026-12-09",
+    "notes": "Technologie-/Integrationspartner (Partner Registration, API Certification Partner Program für LLM-API-Anbieter: https://www.cerebras.ai/api-certification-partner-program) plus Ambassador-Programm (Community/Events, https://www.cerebras.ai/ambassadors). Kein Affiliate/Referral mit Provision; /affiliate(s), /refer(ral) → 404."
+  },
+  {
+    "provider": "cline",
+    "brand": "Cline",
+    "status": "unclear",
+    "types": [],
+    "payout": null,
+    "apply_url": null,
+    "evidence_url": null,
+    "evidence_quote": null,
+    "hints": [
+      "https://x.com/cline/status/2100323362853834793",
+      "https://linkedin.com/posts/clinebot_were-launching-the-cline-ambassador-program-activity-7506092336360316929-pcte",
+      "https://vibeledger.dev/tools/cline"
+    ],
+    "checked_at": "2026-12-09",
+    "notes": "Ambassador-Programm nur auf X/LinkedIn angekündigt (laut Drittquelle: Top-Ambassadors werden zu 'paid partners'); keine Seite auf cline.bot gefunden (/ambassador(s), /partners, /affiliate(s), /refer(ral) → 404). Auf cline.bot nur OSS-Grants (Credits) – kein Affiliate/Referral."
+  },
+  {
+    "provider": "cognition",
+    "brand": "Devin (Cognition)",
+    "status": "program",
+    "types": [
+      "partner",
+      "referral"
+    ],
+    "payout": "Partner: nicht beziffert. Referral (Windsurf, Cognition-Produkt): beide erhalten 500 Flex Credits, wenn Geworbener ein Paid-Abo abschließt.",
+    "apply_url": "https://devin.ai/contact",
+    "evidence_url": "https://devin.ai/partners",
+    "evidence_quote": "Cognition partners with the most ambitious teams to put autonomous software engineering to work in the enterprise.",
+    "hints": [
+      "https://select.keenable.ai/r/devin-for-startups-referral-code/5q2aGbxCi_VYk_YKgTZ6LA"
+    ],
+    "checked_at": "2026-12-09",
+    "notes": "Partnerprogramm (Cloud/Marketplace-Co-Sell, Technology, Ecosystem, Solution/SI-Partner), Bewerbung über Kontaktformular. Referral-Beleg auf devin.ai betrifft Windsurf (devin.ai/blog/windsurf-wave-4; devin.ai/referral leitet auf windsurf.com/refer). Devin-eigene Invite-Links (app.devin.ai/invite/…, laut Suchsnippet $20/$200 Bonus) nicht lesbar verifiziert. Startup-Credits (devin.ai/startups) sind kein Partnerprogramm."
+  },
+  {
+    "provider": "command-code",
+    "brand": "Command Code",
+    "status": "program",
+    "types": [
+      "sponsorship"
+    ],
+    "payout": "Keine Provision: Ambassadors erhalten monatliche Command-Code-Credits, Reichweite, Swag, Event-Kostenübernahme.",
+    "apply_url": "https://commandcode.ai/community/ambassadors",
+    "evidence_url": "https://commandcode.ai/community/ambassadors",
+    "evidence_quote": "Monthly Command Code credits to ship real products and side projects, so you teach from what you actually build.",
+    "hints": [
+      "https://facebook.com/CommandCodeAI/posts/command-code-goat-plan-is-the-best-low-cost-coding-plan-on-the-market-today-best/122273621180175606"
+    ],
+    "checked_at": "2026-12-09",
+    "notes": "Nur Ambassador-/Creator-Programm (Bewerbung offen, rolling, via Google Form) – als 'sponsorship' eingeordnet, kein Affiliate. Invite-Link mit 10% Rabatt nur in Facebook-Post erwähnt, auf commandcode.ai nicht belegt. /partners, /affiliate(s), /refer(ral) → 404."
+  }
+]

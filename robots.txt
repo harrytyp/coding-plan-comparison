@@ -1,6 +1,8 @@
 # vibeplan.cc — alles erlaubt, auch AI-Crawler (die Seite will zitiert werden).
 User-agent: *
 Allow: /
+# Weiterleitungen zaehlen nur Klicks, sind kein Inhalt:
+Disallow: /go/
 
 Sitemap: https://vibeplan.cc/sitemap.xml
 # Aktualisierungen als Feed:

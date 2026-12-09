@@ -130,6 +130,8 @@ jobs:
           cp public/app.js ./app.js
           mkdir -p data
           cp public/data/latest.json data/latest.json
+          # Klick-Weiterleitung (/go/<plan-id>) im Worker liest diese Karte
+          cp public/data/go-links.json data/go-links.json
           # Offene Tabellen (Entscheidungsprotokoll, Konfigurations-Archiv) mitspiegeln
           cp public/data/*.csv data/
           cp public/data/points.json data/points.json

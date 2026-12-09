@@ -966,6 +966,15 @@ function buildBenchmarkPointsCsv(rows, boards) {
   return lines.join("\n") + "\n";
 }
 
+function buildGoLinks(plans) {
+  const out = {};
+  for (const plan of plans) {
+    const url = plan.links?.overview;
+    if (typeof url === "string" && /^https:\/\//.test(url)) out[plan.id] = [url, plan.provider];
+  }
+  return out;
+}
+
 function buildAdoptedCsv(plans) {
   const lines = ["plan_id,plan,provider,model,monthly_usd,tokens_per_month,real_usd_per_mtok,confidence,data_tier,source_ids,verified_at,decision_note"];
   const rows = [];
@@ -1677,6 +1686,10 @@ async function main() {
   const outPath = join(ROOT, "public/data/latest.json");
   await mkdir(dirname(outPath), { recursive: true });
   await writeFile(outPath, JSON.stringify(output, null, 2) + "\n");
+  // Winzige Karte Plan-ID -> [Tarifseite, Anbieter] fuer die Klick-Weiterleitung
+  // (/go/<id> im Worker). latest.json ist 3,5 MB und sprengt das CPU-Budget des
+  // Workers beim Kaltstart; diese Datei bleibt bei rund 15 KB.
+  await writeFile(join(ROOT, "public/data/go-links.json"), JSON.stringify(buildGoLinks(planSummaries)) + "\n");
   // Zwei offene Tabellen neben dem JSON: das Konfigurations-Archiv der Boards und
   // das Entscheidungsprotokoll je Plan-Modell-Zeile. Deterministisch, sortiert.
   await writeFile(join(ROOT, "public/data/configurations.csv"), buildConfigurationCsv(scoreData.boards, scoreData.all));

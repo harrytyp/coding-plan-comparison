@@ -1,19 +1,27 @@
 /**
- * vibeplan.cc feedback endpoint.
+ * vibeplan.cc feedback endpoint and provider link redirect.
  *
- * Runs as a Cloudflare Worker route on https://vibeplan.cc/api/feedback, so the
- * submission stays on the site's own origin: the page keeps its promise of "no
- * connections to third parties" and no cookie is involved.
+ * Runs as a Cloudflare Worker route on https://vibeplan.cc/api/feedback and
+ * https://vibeplan.cc/go/<plan-id>, so every request stays on the site's own
+ * origin: the page keeps its promise of "no connections to third parties" and
+ * no cookie is involved.
  *
  *   POST /api/feedback   { message, contact?, context?, hp? }  -> { ok: true }
  *   GET  /api/feedback?key=<READ_KEY>[&since=<ms>][&limit=<n>]  -> { ok, count, items }
+ *   GET  /api/clicks?key=<READ_KEY>[&month=YYYY-MM]  -> { ok, month, total, providers }
+ *   GET  /go/<plan-id>  -> 302 to the provider's own pricing page
+ *
+ * The redirect counts clicks per provider and month in KV (key
+ * cl:<YYYY-MM>:<provider>). It stores no IP, no cookie and no per-visitor row,
+ * and the redirect itself never waits for the write.
  *
  * Bindings (created by scripts/deploy-feedback-worker.mjs):
- *   FEEDBACK   KV namespace, one entry per submission
+ *   FEEDBACK   KV namespace, one entry per submission, one counter per click
  *   MAIL       send_email binding (Cloudflare Email Routing / Email Service)
  *   MAIL_TO    verified destination address
  *   MAIL_FROM  sender on this zone, e.g. feedback@vibeplan.cc
- *   READ_KEY   secret for the read endpoint (also salts the IP hash)
+ *   READ_KEY   secret for the read endpoints (also salts the IP hash)
+ *   LINKS_URL  optional override for the plan link source (tests only)
  *
  * No IP address is stored: only sha256(ip + READ_KEY) truncated, for rate limiting.
  */
@@ -23,18 +31,119 @@ const MAX_CONTACT = 200;
 const MAX_BODY = 16384;
 const RATE_MAX = 6; // submissions per address and hour
 const LIST_LIMIT = 200;
+// Erste Quelle ist die kleine Karte aus dem Build, zweite die volle Datei als
+// Rueckfall (falls die Karte beim Deploy noch nicht ausgeliefert wird).
+const LINK_SOURCES = ["https://vibeplan.cc/data/go-links.json", "https://vibeplan.cc/data/latest.json"];
+const LINKS_TTL_MS = 5 * 60 * 1000;
+const PLAN_ID = /^[a-z0-9][a-z0-9-]{0,63}$/;
+const BOT_UA = /bot|crawl|spider|slurp|python-|curl\/|wget|httpclient|headless|phantom|scrap|monitor|uptime|preview|facebookexternalhit|go-http|okhttp|java\/|libwww|axios/i;
 
 export default {
   async fetch(request, env, ctx) {
     try {
+      const url = new URL(request.url);
+      if (url.pathname.startsWith("/go/")) return await redirect(url, request, env, ctx);
+      if (url.pathname === "/api/clicks") return await clicks(url, env);
       if (request.method === "POST") return await submit(request, env, ctx);
-      if (request.method === "GET") return await read(new URL(request.url), env);
+      if (request.method === "GET") return await read(url, env);
       return json({ ok: false, error: "method not allowed" }, 405, { allow: "GET, POST" });
     } catch (e) {
       return json({ ok: false, error: "server error" }, 500);
     }
   },
 };
+
+/** 302 to the provider page, with a fire-and-forget counter. */
+async function redirect(url, request, env, ctx) {
+  const id = url.pathname.slice("/go/".length).replace(/\/+$/, "");
+  const plan = PLAN_ID.test(id) ? (await linkMap(env)).get(id) : null;
+  if (!plan) return Response.redirect(`${url.origin}/`, 302);
+  const ua = request.headers.get("user-agent") || "";
+  const prefetch = /prefetch|preview/i.test(request.headers.get("purpose") || "") || /prefetch/i.test(request.headers.get("sec-purpose") || "");
+  if (!prefetch && !BOT_UA.test(ua)) ctx.waitUntil(countClick(env, plan.provider));
+  return new Response(null, {
+    status: 302,
+    headers: { location: plan.url, "cache-control": "no-store", "referrer-policy": "no-referrer" },
+  });
+}
+
+async function countClick(env, provider) {
+  const month = new Date().toISOString().slice(0, 7);
+  const key = `cl:${month}:${provider}`;
+  try {
+    const seen = Number((await env.FEEDBACK.get(key)) || 0);
+    await env.FEEDBACK.put(key, String(seen + 1));
+  } catch (e) {
+    // A counter must never break a redirect; the logs carry the miss.
+    console.error("click count failed", key, e?.message || String(e));
+  }
+}
+
+let linksCache = { at: 0, map: null };
+
+/** plan id -> { url, provider }, cached per isolate for a few minutes. */
+function linkSources(env) {
+  const override = env.LINKS_URLS || env.LINKS_URL;
+  return override ? String(override).split(",").map((s) => s.trim()).filter(Boolean) : LINK_SOURCES;
+}
+
+async function linkMap(env) {
+  if (linksCache.map && Date.now() - linksCache.at < LINKS_TTL_MS) return linksCache.map;
+  for (const source of linkSources(env)) {
+    try {
+      const res = await fetch(source);
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const map = parseLinks(await res.json());
+      if (map.size) {
+        linksCache = { at: Date.now(), map };
+        return map;
+      }
+      console.error("link map empty", source);
+    } catch (e) {
+      console.error("link map failed", source, e?.message || String(e));
+    }
+  }
+  return linksCache.map || new Map();
+}
+
+/**
+ * go-links.json ist { plan-id: [url, provider] }; die aeltere Form mit
+ * data.plans bleibt lesbar, damit ein altes Artefakt im Cache nichts bricht.
+ */
+function parseLinks(data) {
+  const map = new Map();
+  const pairs = Array.isArray(data?.plans)
+    ? data.plans.map((plan) => [plan?.id, plan?.links?.overview, plan?.provider])
+    : Object.entries(data || {}).map(([id, entry]) => [id, entry?.[0] ?? entry?.url, entry?.[1] ?? entry?.provider]);
+  for (const [id, target, provider] of pairs) {
+    if (typeof id === "string" && typeof target === "string" && /^https:\/\//.test(target)) {
+      map.set(id, { url: target, provider: typeof provider === "string" ? provider : "unknown" });
+    }
+  }
+  return map;
+}
+
+/** Click totals per provider for one month; the read key is the only thing that changes the answer. */
+async function clicks(url, env) {
+  const key = url.searchParams.get("key") || "";
+  if (!env.READ_KEY || key !== env.READ_KEY) return json({ ok: false, error: "unauthorized" }, 401);
+  const month = (url.searchParams.get("month") || new Date().toISOString().slice(0, 7)).slice(0, 7);
+  if (!/^\d{4}-\d{2}$/.test(month)) return json({ ok: false, error: "invalid month" }, 400);
+  const prefix = `cl:${month}:`;
+  const providers = [];
+  let cursor;
+  do {
+    const page = await env.FEEDBACK.list({ prefix, limit: 1000, cursor });
+    for (const entry of page.keys) {
+      const raw = await env.FEEDBACK.get(entry.name);
+      providers.push({ provider: entry.name.slice(prefix.length), clicks: Number(raw) || 0 });
+    }
+    cursor = page.list_complete ? undefined : page.cursor;
+  } while (cursor);
+  providers.sort((a, b) => b.clicks - a.clicks || a.provider.localeCompare(b.provider));
+  return json({ ok: true, month, total: providers.reduce((s, p) => s + p.clicks, 0), providers });
+}
+
 
 function json(body, status = 200, headers = {}) {
   return new Response(JSON.stringify(body), {

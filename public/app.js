@@ -409,7 +409,7 @@ const I18N = {
     "legal.h2": "Legal",
     "legal.sub": "Privacy, imprint and liability information.",
     "legal.privacy.h3": "Privacy",
-    "legal.privacy.body": "<p>This site sets no cookies and makes no connections to third parties. All data, including anything you send, is served from this domain itself.</p><p>Your preferences (language, theme, currency, visible columns) are stored in your browser's localStorage so the page remembers them between visits. This data never leaves your device, and localStorage is not a cookie and is not used for tracking.</p><p>The site is hosted by GitHub Pages. As with any web host, GitHub's servers process technical access data (IP address, user agent, requested files) in server logs, which GitHub's privacy policy covers.</p><p>We use no analytics tools, advertising networks or third-party embeds.</p><p>If you use the feedback button, the text you write, the page you were on, the language and the time are transmitted to this site's own endpoint on vibeplan.cc and stored there. An optional contact address you enter is used only to answer you. No third-party service is involved and no cookie is set.</p><p>For any privacy request, use the contact details in the imprint.</p>",
+    "legal.privacy.body": "<p>This site sets no cookies and makes no connections to third parties. All data, including anything you send, is served from this domain itself.</p><p>Your preferences (language, theme, currency, visible columns) are stored in your browser's localStorage so the page remembers them between visits. This data never leaves your device, and localStorage is not a cookie and is not used for tracking.</p><p>The site is hosted by GitHub Pages and sits behind Cloudflare as a proxy. Both process technical access data (IP address, user agent, requested files) in server logs, which their privacy policies cover.</p><p>We use no analytics tools, advertising networks or third-party embeds. The only counting on this site is our own click counter on provider links, described next.</p><p>If you open a provider's pricing page through a link on this site, that link goes through this domain first (<code>/go/…</code>). The request increments a counter per provider and month. Stored is only that number: no IP address, no cookie, no identifier, no per-visitor record. The counter runs on this site's own Cloudflare Worker.</p><p>If you use the feedback button, the text you write, the page you were on, the language and the time are transmitted to this site's own endpoint on vibeplan.cc and stored there. An optional contact address you enter is used only to answer you. No third-party service is involved and no cookie is set.</p><p>For any privacy request, use the contact details in the imprint.</p>",
     "legal.imprint.h3": "Imprint / Provider identification",
     "legal.imprint.body": "<p>This website is operated by an individual maintainer on a non-commercial, informational basis.</p><p>Operator: Kolja Knodel<br>Contact: <a href=https://github.com/harrytyp>GitHub: harrytyp</a></p><p>As a private, non-commercial website, a full postal address is not required. If this service becomes commercial or targets the DACH region, the imprint must be extended (e.g. §5 DDG in Germany) with your full name and address.</p>",
     "legal.disclaimer.h3": "Disclaimer",
@@ -799,7 +799,7 @@ const I18N = {
     "legal.h2": "Rechtliches",
     "legal.sub": "Datenschutz, Impressum und Haftungsinformationen.",
     "legal.privacy.h3": "Datenschutz",
-    "legal.privacy.body": "<p>Diese Seite setzt keine Cookies und stellt keine Verbindungen zu Dritten her. Alle Daten, auch das, was du selbst sendest, werden von dieser Domain selbst ausgeliefert.</p><p>Deine Einstellungen (Sprache, Theme, Währung, sichtbare Spalten) liegen im localStorage deines Browsers, damit sich die Seite beim nächsten Besuch daran erinnert. Diese Daten verlassen dein Gerät nie, und localStorage ist kein Cookie und dient nicht dem Tracking.</p><p>Die Seite wird von GitHub Pages gehostet. Wie bei jedem Webhost verarbeiten GitHub-Server technische Zugriffsdaten (IP-Adresse, User-Agent, angeforderte Dateien) in Server-Logs; die Datenschutzerklärung von GitHub deckt das ab.</p><p>Wir nutzen keine Analysetools, Werbenetzwerke oder Drittanbieter-Embeds.</p><p>Wenn du den Feedback-Button nutzt, werden dein Text, die Seite auf der du warst, die Sprache und der Zeitpunkt an den eigenen Endpunkt dieser Seite auf vibeplan.cc übertragen und dort gespeichert. Eine optionale Kontaktadresse nutze ich nur, um dir zu antworten. Ein Drittanbieter ist nicht beteiligt, und es wird kein Cookie gesetzt.</p><p>Für Datenschutzanfragen nutze die Kontaktdaten im Impressum.</p>",
+    "legal.privacy.body": "<p>Diese Seite setzt keine Cookies und stellt keine Verbindungen zu Dritten her. Alle Daten, auch das, was du selbst sendest, werden von dieser Domain selbst ausgeliefert.</p><p>Deine Einstellungen (Sprache, Theme, Währung, sichtbare Spalten) liegen im localStorage deines Browsers, damit sich die Seite beim nächsten Besuch daran erinnert. Diese Daten verlassen dein Gerät nie, und localStorage ist kein Cookie und dient nicht dem Tracking.</p><p>Die Seite wird von GitHub Pages gehostet und läuft hinter Cloudflare als Proxy. Beide verarbeiten technische Zugriffsdaten (IP-Adresse, User-Agent, angeforderte Dateien) in Server-Logs; ihre Datenschutzerklärungen decken das ab.</p><p>Wir nutzen keine Analysetools, Werbenetzwerke oder Drittanbieter-Embeds. Das einzige Mitzählen auf dieser Seite ist ein eigener Klickzähler auf den Anbieter-Links, beschrieben im nächsten Absatz.</p><p>Wenn du über einen Link auf dieser Seite die Tarifseite eines Anbieters öffnest, läuft dieser Link zuerst über diese Domain (<code>/go/…</code>). Die Anfrage erhöht einen Zähler pro Anbieter und Monat. Gespeichert wird nur diese Zahl: keine IP-Adresse, kein Cookie, keine Kennung, kein Datensatz pro Besuch. Der Zähler läuft auf dem eigenen Cloudflare Worker dieser Seite.</p><p>Wenn du den Feedback-Button nutzt, werden dein Text, die Seite auf der du warst, die Sprache und der Zeitpunkt an den eigenen Endpunkt dieser Seite auf vibeplan.cc übertragen und dort gespeichert. Eine optionale Kontaktadresse nutze ich nur, um dir zu antworten. Ein Drittanbieter ist nicht beteiligt, und es wird kein Cookie gesetzt.</p><p>Für Datenschutzanfragen nutze die Kontaktdaten im Impressum.</p>",
     "legal.imprint.h3": "Impressum / Anbieterkennzeichnung",
     "legal.imprint.body": "<p>Diese Website wird von einem einzelnen Betreiber auf nicht-kommerzieller, informativer Basis betrieben.</p><p>Betreiber: Kolja Knodel<br>Kontakt: <a href=https://github.com/harrytyp>GitHub: harrytyp</a></p><p>Als private, nicht-kommerzielle Website ist eine vollständige Postanschrift nicht erforderlich. Falls dieses Angebot kommerziell wird oder die DACH-Region anvisiert, muss das Impressum (z.B. §5 DDG in Deutschland) um deinen vollständigen Namen und deine Anschrift erweitert werden.</p>",
     "legal.disclaimer.h3": "Haftungsausschluss",
@@ -1908,13 +1908,18 @@ function detailGrid(c) {
 
 // Direktlink zur Tarifseite des Anbieters, in der Detailansicht als eigene
 // Zeile unter dem Raster. Der Host steht daneben, damit vor dem Klick klar ist,
-// wohin es geht (kein Affiliate, keine Weiterleitung).
+// wohin es geht (kein Affiliate). Der Klick laeuft ueber den eigenen Worker
+// (/go/<plan-id>), der pro Anbieter und Monat mitzaehlt, ohne Cookie und ohne IP.
+function clickPath(planId) {
+  return `/go/${encodeURIComponent(planId)}`;
+}
+
 function detailPlanLink(c) {
   if (!c.planLink) return "";
   let host = "";
   try { host = new URL(c.planLink).hostname.replace(/^www\./, ""); } catch (e) { host = ""; }
   const label = `${t("plans.overviewCta")} ${host}`.trim();
-  return `<div class="detail-link"><a class="plan-link" href="${escapeHtml(c.planLink)}" target="_blank" rel="noopener noreferrer"`
+  return `<div class="detail-link"><a class="plan-link" href="${escapeHtml(clickPath(c.planId))}" target="_blank" rel="noopener noreferrer nofollow"`
     + ` title="${escapeHtml(label)}" aria-label="${escapeHtml(label)}">${escapeHtml(t("plans.overviewCta"))}`
     + `<span class="plan-link-arrow" aria-hidden="true">&#8599;</span></a>`
     + (host ? `<span class="detail-link-host">${escapeHtml(host)}</span>` : "")
@@ -3566,7 +3571,7 @@ function renderPoints() {
       const alias = c.scoreFallback ? "~" : "";
       const score = typeof c.score === "number" ? `${alias}${fmtNum(c.score, 1)}` : "-";
       const plan = c.planLink
-        ? `<a href="${escapeHtml(c.planLink)}" target="_blank" rel="noopener">${escapeHtml(c.planName)}</a>`
+        ? `<a href="${escapeHtml(clickPath(c.planId))}" target="_blank" rel="noopener noreferrer nofollow">${escapeHtml(c.planName)}</a>`
         : escapeHtml(c.planName);
       const channelChip = c.metered ? ` <span class="chip-own" title="${escapeHtml(t("points.apiTip"))}">${escapeHtml(t("points.api"))}</span>` : "";
       const conf = c.confidence
