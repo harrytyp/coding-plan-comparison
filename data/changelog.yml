@@ -4,6 +4,10 @@
 # Handgeschriebene Eintraege von vorher: data/changelog-archive.yml.
 entries:
   - date: "2026-12-09"
+    commit: "ed48b5a6"
+    text: "Mirror go-links.json to the root copy that Pages serves"
+    textEn: "Mirror go-links.json to the root copy that Pages serves"
+  - date: "2026-12-09"
     commit: "5213a4d1"
     text: "Provider links through /go/<plan-id> with a first-party click counter"
     textEn: "Provider links through /go/<plan-id> with a first-party click counter"
@@ -399,7 +403,3 @@ entries:
     commit: "5ca5df94"
     text: "Hide no-API plans by default, show all tags on mobile"
     textEn: "Hide no-API plans by default, show all tags on mobile"
-  - date: "2026-09-22"
-    commit: "29528e68"
-    text: "Design preview build at /preview/ (contrast, measure, focus)"
-    textEn: "Design preview build at /preview/ (contrast, measure, focus)"
