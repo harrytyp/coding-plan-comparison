@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-10T18:19:04.300Z",
+  "generatedAt": "2026-12-11T19:40:14.049Z",
   "targetMonthlyPrice": 1,
   "methodology": {
     "basis": "Official raw data + provider credit formulas + workload patterns. '60 for 10' is only the sticker value; comparability comes from base credits (token prices) + cache model + pattern.",
@@ -52391,7 +52391,7 @@
           "text"
         ],
         "kind": "chat",
-        "source": "models.dev:anthropic/claude-haiku-4-5",
+        "source": "models.dev:anthropic/claude-haiku-4-5-20251001",
         "note": null,
         "generates": true,
         "verified": true,
@@ -52857,7 +52857,9 @@
         "input": [
           "text",
           "image",
-          "pdf"
+          "video",
+          "pdf",
+          "audio"
         ],
         "output": [
           "text"
@@ -100673,1556 +100675,1575 @@
   ],
   "aiScores": {
     "source": "LLM Stats (zeroeval.com)",
-    "fetchedAt": "2026-12-10T18:19:03.945Z",
-    "count": 482,
+    "fetchedAt": "2026-12-11T19:40:13.774Z",
+    "count": 489,
     "scores": {
       "claude-fable-5-2": {
-        "intelligence": 60.56
+        "intelligence": 60.15
       },
       "claude-mythos-5-2": {
-        "intelligence": 58.65
+        "intelligence": 58.24
       },
       "gemini-4-neon": {
-        "intelligence": 58.39
-      },
-      "claude-opus-5-5": {
-        "intelligence": 57.93
+        "intelligence": 58.2
       },
       "gpt-6-2-astra": {
-        "intelligence": 57.67
+        "intelligence": 57.53
+      },
+      "claude-opus-5-5": {
+        "intelligence": 57.39
       },
       "gemini-4-carbon": {
-        "intelligence": 56.39
+        "intelligence": 56.15
       },
       "claude-sonnet-5-5": {
-        "intelligence": 56.22
+        "intelligence": 55.72
       },
       "gpt-6-astra": {
-        "intelligence": 55.32
+        "intelligence": 55.12
       },
       "kimi-k3-1-pro": {
-        "intelligence": 53.92
+        "intelligence": 53.6
       },
       "gpt-6-2-sol": {
-        "intelligence": 53.4
+        "intelligence": 53.26
       },
       "claude-mythos-preview": {
-        "intelligence": 53.18
+        "intelligence": 52.92
       },
       "gemini-4-argon": {
-        "intelligence": 52.7
+        "intelligence": 52.46
       },
       "claude-opus-5": {
-        "intelligence": 52.09
+        "intelligence": 51.73
       },
       "muse-wonder-full-1-0": {
-        "intelligence": 51.83
+        "intelligence": 51.6
       },
       "gpt-6-1-sol": {
-        "intelligence": 51.72
+        "intelligence": 51.53
       },
       "claude-fable-5-1": {
-        "intelligence": 51.58
+        "intelligence": 51.33
       },
       "claude-fable-5": {
-        "intelligence": 51.46
+        "intelligence": 51.13
       },
       "gpt-5-6-sol": {
-        "intelligence": 51.28
+        "intelligence": 51.13
       },
       "muse-wonder-full": {
-        "intelligence": 51.24
+        "intelligence": 51.02
       },
       "ernie-5-5-flash-preview": {
-        "intelligence": 51.11
+        "intelligence": 50.66
       },
       "muse-spark-1-3": {
-        "intelligence": 50.58
+        "intelligence": 50.5
       },
       "qwen4-max": {
-        "intelligence": 49.94
+        "intelligence": 49.78
       },
       "kimi-k3": {
-        "intelligence": 49.76
-      },
-      "deepseek-v4-1-flash-1017": {
         "intelligence": 49.59
       },
+      "deepseek-v4-1-flash-1017": {
+        "intelligence": 49.46
+      },
       "qwen3-8-max": {
-        "intelligence": 49.24
+        "intelligence": 49.01
       },
       "glm-5-3": {
-        "intelligence": 49.1
+        "intelligence": 48.97
       },
       "longcat-2-5": {
-        "intelligence": 48.77
+        "intelligence": 48.69
       },
       "muse-wonder-1-0": {
-        "intelligence": 48.73
+        "intelligence": 48.37
       },
       "claude-opus-4-8": {
-        "intelligence": 48.53
-      },
-      "claude-haiku-5-5": {
-        "intelligence": 48.45
-      },
-      "muse-wonder": {
-        "intelligence": 48.19
+        "intelligence": 48.24
       },
       "deepseek-v4-1-flash": {
-        "intelligence": 48.15
+        "intelligence": 48.1
       },
       "deepseek-v4-pro-0813": {
-        "intelligence": 48.09
+        "intelligence": 48.07
+      },
+      "claude-haiku-5-5": {
+        "intelligence": 47.89
+      },
+      "muse-wonder": {
+        "intelligence": 47.81
       },
       "gpt-5-6-terra": {
-        "intelligence": 47.62
-      },
-      "hy4-preview": {
-        "intelligence": 47.6
-      },
-      "glm-5-3-flash": {
-        "intelligence": 47.53
-      },
-      "gemini-4-hydrogen": {
         "intelligence": 47.47
       },
-      "gemini-3-8-flash": {
-        "intelligence": 47.42
-      },
-      "mimo-v2-6-pro": {
+      "hy4-preview": {
         "intelligence": 47.39
       },
+      "glm-5-3-flash": {
+        "intelligence": 47.36
+      },
+      "gemini-3-8-flash": {
+        "intelligence": 47.33
+      },
+      "mimo-v2-6-pro": {
+        "intelligence": 47.29
+      },
+      "gemini-4-hydrogen": {
+        "intelligence": 47.23
+      },
       "minimax-m3-1-flash": {
-        "intelligence": 47.27
+        "intelligence": 47.14
       },
       "muse-spark-1-1": {
-        "intelligence": 47.21
-      },
-      "qwen3-8-flash-next": {
-        "intelligence": 46.82
-      },
-      "qwen3-8-flash": {
-        "intelligence": 46.76
-      },
-      "inkling-2-small": {
-        "intelligence": 46.73
+        "intelligence": 46.9
       },
       "swe-2": {
-        "intelligence": 46.67
+        "intelligence": 46.57
+      },
+      "inkling-2-small": {
+        "intelligence": 46.57
+      },
+      "qwen3-8-flash-next": {
+        "intelligence": 46.49
+      },
+      "qwen3-8-flash": {
+        "intelligence": 46.43
       },
       "gpt-5-5": {
-        "intelligence": 46.14
-      },
-      "ergo-1-0": {
-        "intelligence": 46.08
-      },
-      "gpt-6-1-terra": {
-        "intelligence": 45.89
-      },
-      "claude-sonnet-5": {
-        "intelligence": 45.83
+        "intelligence": 45.94
       },
       "gemini-3-7-flash": {
-        "intelligence": 45.63
+        "intelligence": 45.62
+      },
+      "gpt-6-1-terra": {
+        "intelligence": 45.6
+      },
+      "claude-sonnet-5": {
+        "intelligence": 45.52
+      },
+      "ergo-1-0": {
+        "intelligence": 45.48
       },
       "gpt-6-sol": {
-        "intelligence": 45.59
-      },
-      "mistral-large-4": {
         "intelligence": 45.32
       },
+      "mistral-large-4": {
+        "intelligence": 45.21
+      },
       "gpt-5-5-pro": {
-        "intelligence": 45.04
+        "intelligence": 44.96
+      },
+      "muse-ember-1-1": {
+        "intelligence": 44.86
       },
       "grok-4-7": {
-        "intelligence": 44.75
-      },
-      "muse-ember-1-0": {
-        "intelligence": 44.63
+        "intelligence": 44.49
       },
       "seed-2-1-pro": {
-        "intelligence": 44.46
+        "intelligence": 44.2
       },
       "muse-spark-open": {
-        "intelligence": 44.4
+        "intelligence": 44.01
+      },
+      "muse-ember-1-0": {
+        "intelligence": 43.77
       },
       "qwen3-7-max": {
-        "intelligence": 43.86
-      },
-      "glm-5-2": {
-        "intelligence": 43.64
-      },
-      "claude-opus-4-6": {
-        "intelligence": 43.58
+        "intelligence": 43.65
       },
       "mimo-v2-6-flash": {
-        "intelligence": 43.4
+        "intelligence": 43.44
+      },
+      "claude-opus-4-6": {
+        "intelligence": 43.41
+      },
+      "glm-5-2": {
+        "intelligence": 43.38
+      },
+      "gpt-6-2-astra-law": {
+        "intelligence": 43.36
       },
       "claude-opus-4-7": {
-        "intelligence": 43.37
+        "intelligence": 43.14
       },
       "swe-2-flash": {
-        "intelligence": 43.18
+        "intelligence": 43.11
       },
       "claude-mythos-5-1": {
-        "intelligence": 43.07
+        "intelligence": 42.93
       },
       "qwen3-8-27b": {
-        "intelligence": 43.04
+        "intelligence": 42.66
       },
       "beam-1-0-501b-a23b": {
-        "intelligence": 42.99
+        "intelligence": 42.63
       },
       "gpt-5-6-luna": {
-        "intelligence": 42.76
+        "intelligence": 42.63
       },
       "grok-4-6": {
-        "intelligence": 42.74
+        "intelligence": 42.58
       },
       "grok-4-5": {
-        "intelligence": 42.62
+        "intelligence": 42.54
       },
       "kimi-k2-6": {
-        "intelligence": 42.49
-      },
-      "gemini-3-1-pro-preview": {
-        "intelligence": 42.06
+        "intelligence": 42.31
       },
       "gpt-5-2-pro-2025-12-11": {
-        "intelligence": 42.05
+        "intelligence": 41.98
+      },
+      "gemini-3-1-pro-preview": {
+        "intelligence": 41.88
       },
       "deepseek-v4-pro-max": {
-        "intelligence": 41.94
-      },
-      "gemini-3-5-flash": {
-        "intelligence": 41.82
-      },
-      "deepseek-v4-flash-vision-exp": {
-        "intelligence": 41.79
+        "intelligence": 41.78
       },
       "ember-1": {
-        "intelligence": 41.79
+        "intelligence": 41.77
+      },
+      "deepseek-v4-flash-vision-exp": {
+        "intelligence": 41.7
+      },
+      "solar-mini-4-5": {
+        "intelligence": 41.57
+      },
+      "gemini-3-5-flash": {
+        "intelligence": 41.56
       },
       "minimax-m4": {
-        "intelligence": 41.67
-      },
-      "gemini-3-6-flash": {
-        "intelligence": 41.61
-      },
-      "ling-3-0-flash-fin": {
-        "intelligence": 41.6
+        "intelligence": 41.43
       },
       "gpt-6-luna": {
-        "intelligence": 41.4
+        "intelligence": 41.19
+      },
+      "gemini-3-6-flash": {
+        "intelligence": 41.17
       },
       "hy3": {
-        "intelligence": 41.38
+        "intelligence": 41.16
       },
       "seed-2-1-turbo": {
-        "intelligence": 41.31
+        "intelligence": 41.07
       },
-      "qwen4-35b-a3b": {
-        "intelligence": 41.27
+      "ling-3-0-flash-fin": {
+        "intelligence": 41.02
       },
       "qwen3-7-plus": {
-        "intelligence": 41.15
+        "intelligence": 40.94
       },
-      "sakana-namazu": {
-        "intelligence": 41
-      },
-      "deepseek-v4-flash-0731": {
-        "intelligence": 40.89
-      },
-      "muse-spark": {
+      "qwen4-35b-a3b": {
         "intelligence": 40.87
       },
-      "hy4-flash": {
-        "intelligence": 40.76
+      "sakana-namazu": {
+        "intelligence": 40.86
       },
-      "gpt-5-4": {
+      "deepseek-v4-flash-0731": {
+        "intelligence": 40.81
+      },
+      "muse-spark": {
         "intelligence": 40.71
       },
-      "glm-5-3-flashx-legal": {
-        "intelligence": 40.55
+      "mai-code-2": {
+        "intelligence": 40.56
+      },
+      "hy4-flash": {
+        "intelligence": 40.54
+      },
+      "gpt-5-4": {
+        "intelligence": 40.51
       },
       "gpt-5-2-2025-12-11": {
-        "intelligence": 40.3
-      },
-      "minimax-m3": {
-        "intelligence": 40.15
+        "intelligence": 40.17
       },
       "gpt-6-cyber": {
-        "intelligence": 40.06
+        "intelligence": 40.03
+      },
+      "minimax-m3": {
+        "intelligence": 39.9
+      },
+      "glm-5-3-flashx-legal": {
+        "intelligence": 39.78
       },
       "grok-4-heavy": {
-        "intelligence": 39.69
+        "intelligence": 39.57
       },
       "inkling-2-mini": {
-        "intelligence": 39.33
+        "intelligence": 38.88
+      },
+      "step-5": {
+        "intelligence": 38.48
+      },
+      "daisyrose-27b": {
+        "intelligence": 38.1
       },
       "seed-2-0-pro": {
-        "intelligence": 38.23
-      },
-      "laguna-s-2-1": {
-        "intelligence": 38.09
-      },
-      "qwen3-6-plus": {
         "intelligence": 38.07
       },
-      "glm-5-1": {
-        "intelligence": 38.05
+      "flint-1-1": {
+        "intelligence": 38.03
+      },
+      "qwen3-6-plus": {
+        "intelligence": 37.92
       },
       "deepseek-v4-flash-max": {
-        "intelligence": 38.05
+        "intelligence": 37.9
+      },
+      "glm-5-1": {
+        "intelligence": 37.83
       },
       "gemini-3-8-flash-cyber": {
-        "intelligence": 37.84
+        "intelligence": 37.73
       },
       "kimi-k2-5": {
-        "intelligence": 37.67
+        "intelligence": 37.53
+      },
+      "laguna-s-2-1": {
+        "intelligence": 37.52
       },
       "gemini-3-pro-preview": {
-        "intelligence": 37.54
-      },
-      "kimi-k2-7-code": {
-        "intelligence": 37.5
-      },
-      "k2-horizon-375b-a23b": {
-        "intelligence": 37.42
+        "intelligence": 37.39
       },
       "qwen3-5-397b-a17b": {
-        "intelligence": 37.41
+        "intelligence": 37.27
+      },
+      "k2-horizon-375b-a23b": {
+        "intelligence": 37.26
       },
       "claude-opus-4-5-20251101": {
-        "intelligence": 37.29
+        "intelligence": 37.16
+      },
+      "kimi-k2-7-code": {
+        "intelligence": 37.13
       },
       "inkling-small": {
-        "intelligence": 37.17
+        "intelligence": 36.88
       },
       "qwen3-8-omni-flash": {
-        "intelligence": 37.07
+        "intelligence": 36.81
       },
-      "inkling": {
-        "intelligence": 36.06
-      },
-      "step-3-5-flash": {
-        "intelligence": 35.97
+      "mai-code-2-flash": {
+        "intelligence": 36.51
       },
       "glm-5": {
-        "intelligence": 35.93
+        "intelligence": 35.84
+      },
+      "step-3-5-flash": {
+        "intelligence": 35.82
       },
       "minimax-m2-5": {
-        "intelligence": 35.92
+        "intelligence": 35.81
+      },
+      "inkling": {
+        "intelligence": 35.73
       },
       "claude-sonnet-4-6": {
-        "intelligence": 35.91
+        "intelligence": 35.72
       },
       "gemini-3-flash-preview": {
-        "intelligence": 35.8
+        "intelligence": 35.65
       },
       "gpt-5-1-thinking-2025-11-12": {
-        "intelligence": 35.74
+        "intelligence": 35.58
       },
       "gemini-3-5-flash-cyber": {
-        "intelligence": 35.68
+        "intelligence": 35.56
       },
       "gpt-5-1-instant-2025-11-12": {
-        "intelligence": 35.63
-      },
-      "muse-spark-1-2": {
-        "intelligence": 35.59
+        "intelligence": 35.47
       },
       "gpt-5-1-2025-11-13": {
-        "intelligence": 35.5
-      },
-      "gpt-5-3-codex": {
-        "intelligence": 35.49
-      },
-      "nemotron-3-ultra-550b-a55b": {
-        "intelligence": 35.42
+        "intelligence": 35.34
       },
       "mercury-3": {
-        "intelligence": 35.23
+        "intelligence": 35.28
       },
-      "mimo-v2-5": {
-        "intelligence": 35.13
+      "gpt-5-3-codex": {
+        "intelligence": 35.25
       },
-      "deepseek-v4-flash-0423": {
-        "intelligence": 35.04
+      "nemotron-3-ultra-550b-a55b": {
+        "intelligence": 35.25
+      },
+      "muse-spark-1-2": {
+        "intelligence": 35.24
       },
       "minimax-m2-7": {
-        "intelligence": 34.98
+        "intelligence": 34.96
       },
-      "kimi-k2-thinking-0905": {
+      "mimo-v2-5": {
         "intelligence": 34.91
       },
+      "deepseek-v4-flash-0423": {
+        "intelligence": 34.91
+      },
+      "kimi-k2-thinking-0905": {
+        "intelligence": 34.77
+      },
       "mimo-v2-pro": {
-        "intelligence": 34.56
+        "intelligence": 34.43
       },
       "ling-3-0-flash": {
-        "intelligence": 34.49
-      },
-      "qwen3-6-27b": {
         "intelligence": 34.34
       },
-      "muse-glimmer-30b": {
-        "intelligence": 34.24
+      "qwen3-6-27b": {
+        "intelligence": 34.19
       },
       "longcat-flash-thinking-2601": {
-        "intelligence": 34.17
+        "intelligence": 34.04
+      },
+      "muse-glimmer-30b": {
+        "intelligence": 34.03
       },
       "gpt-5-1-high-2025-11-12": {
-        "intelligence": 34.12
-      },
-      "nemotron-3-5-super-vl-120b-a12b": {
         "intelligence": 33.98
       },
+      "nemotron-3-5-super-vl-120b-a12b": {
+        "intelligence": 33.75
+      },
       "qwen3-5-122b-a10b": {
-        "intelligence": 33.82
+        "intelligence": 33.66
       },
       "gpt-5-2-codex": {
-        "intelligence": 33.4
+        "intelligence": 33.16
       },
       "solar-pro4": {
-        "intelligence": 33.36
+        "intelligence": 33.12
       },
       "glm-4-7": {
-        "intelligence": 33.25
+        "intelligence": 33.11
       },
       "seed-1-8": {
-        "intelligence": 33.17
+        "intelligence": 33.01
       },
       "gpt-5-high-2025-08-07": {
-        "intelligence": 32.92
+        "intelligence": 32.8
       },
       "deepseek-v3-2-speciale": {
-        "intelligence": 32.82
+        "intelligence": 32.67
       },
       "gpt-5-2025-08-07": {
-        "intelligence": 32.78
+        "intelligence": 32.63
       },
       "grok-4": {
-        "intelligence": 32.72
+        "intelligence": 32.59
       },
       "ernie-5-0": {
-        "intelligence": 32.66
+        "intelligence": 32.56
       },
       "qwen3-5-27b": {
-        "intelligence": 32.65
+        "intelligence": 32.5
       },
       "deepseek-v3-2": {
-        "intelligence": 32.17
+        "intelligence": 32.03
       },
       "gemma-4-31b-it": {
-        "intelligence": 32.12
+        "intelligence": 31.98
       },
       "mai-thinking-1": {
-        "intelligence": 31.93
+        "intelligence": 31.75
       },
       "qwen3-max-thinking": {
-        "intelligence": 31.66
+        "intelligence": 31.46
       },
       "deepseek-reasoner": {
-        "intelligence": 31.51
+        "intelligence": 31.37
       },
       "particle-1": {
-        "intelligence": 31.43
+        "intelligence": 31.27
       },
       "qwen3-6-35b-a3b": {
-        "intelligence": 31.28
-      },
-      "gpt-5-5-instant": {
-        "intelligence": 31.25
+        "intelligence": 31.12
       },
       "claude-sonnet-4-5-20250929": {
-        "intelligence": 31.25
+        "intelligence": 31.12
       },
-      "solar-mini4": {
-        "intelligence": 31.15
+      "gpt-5-5-instant": {
+        "intelligence": 31.05
       },
       "seed-2-0-lite": {
-        "intelligence": 30.97
+        "intelligence": 30.81
+      },
+      "solar-mini4": {
+        "intelligence": 30.6
       },
       "minimax-m2-1": {
-        "intelligence": 30.66
+        "intelligence": 30.51
       },
       "grok-4-fast": {
-        "intelligence": 30.49
+        "intelligence": 30.38
       },
       "gpt-5-1-medium-2025-11-12": {
-        "intelligence": 30.31
+        "intelligence": 30.21
       },
       "grok-3-mini": {
-        "intelligence": 30.3
+        "intelligence": 30.19
       },
       "gpt-rosalind-research": {
-        "intelligence": 30.28
+        "intelligence": 30.17
       },
       "o3-2025-04-16": {
-        "intelligence": 30.08
+        "intelligence": 29.93
       },
       "gemini-3-1-flash-lite-preview": {
-        "intelligence": 29.85
+        "intelligence": 29.69
       },
       "nova-2-pro": {
-        "intelligence": 29.82
+        "intelligence": 29.67
       },
       "k2-horizon-32b": {
-        "intelligence": 29.7
+        "intelligence": 29.67
       },
       "mimo-v2-flash": {
-        "intelligence": 29.64
+        "intelligence": 29.5
       },
       "qwen3-5-35b-a3b": {
-        "intelligence": 29.62
+        "intelligence": 29.47
       },
       "grok-3": {
-        "intelligence": 29.38
+        "intelligence": 29.27
       },
       "k2-horizon-mova-36b-a4b": {
-        "intelligence": 29.24
+        "intelligence": 29.27
       },
       "glm-5v-turbo": {
-        "intelligence": 29.08
+        "intelligence": 28.93
       },
       "claude-opus-4-1-20250805": {
-        "intelligence": 29.05
-      },
-      "step-3-7-flash": {
-        "intelligence": 28.99
+        "intelligence": 28.9
       },
       "gemini-2-5-pro-preview-06-05": {
-        "intelligence": 28.95
+        "intelligence": 28.81
       },
       "gpt-5-4-mini": {
-        "intelligence": 28.85
+        "intelligence": 28.68
       },
       "gpt-5-1-codex": {
-        "intelligence": 28.74
+        "intelligence": 28.55
       },
-      "gemini-3-5-flash-lite": {
-        "intelligence": 28.73
+      "step-3-7-flash": {
+        "intelligence": 28.53
       },
       "gemma-4-26b-a4b-it": {
-        "intelligence": 28.66
+        "intelligence": 28.53
       },
       "gpt-5-3-chat-latest": {
-        "intelligence": 28.61
+        "intelligence": 28.47
       },
       "gpt-5-medium-2025-08-07": {
-        "intelligence": 28.56
+        "intelligence": 28.43
       },
       "gpt-5-1-codex-high": {
-        "intelligence": 28.52
+        "intelligence": 28.42
+      },
+      "gemini-3-5-flash-lite": {
+        "intelligence": 28.38
       },
       "nemotron-3-5-bolt-74b-a9b-24gb": {
-        "intelligence": 28.41
+        "intelligence": 28.22
       },
       "mai-code-1-flash": {
-        "intelligence": 28.04
+        "intelligence": 27.86
       },
       "glm-4-6": {
-        "intelligence": 27.94
+        "intelligence": 27.81
       },
       "gpt-oss-120b": {
-        "intelligence": 27.87
+        "intelligence": 27.75
       },
       "longcat-flash-thinking": {
-        "intelligence": 27.7
+        "intelligence": 27.57
       },
       "seed-2-0-mini": {
-        "intelligence": 27.21
+        "intelligence": 27.06
       },
       "deepseek-v3-2-exp": {
-        "intelligence": 27.16
+        "intelligence": 27.04
       },
       "qwen3-235b-a22b-thinking-2507": {
-        "intelligence": 27.05
-      },
-      "mai-code-1-1-flash": {
         "intelligence": 26.93
       },
       "gemini-2-5-pro": {
-        "intelligence": 26.88
+        "intelligence": 26.75
       },
       "claude-opus-4-20250514": {
-        "intelligence": 26.88
-      },
-      "glm-4-5": {
-        "intelligence": 26.78
+        "intelligence": 26.74
       },
       "gpt-oss-20b-high": {
-        "intelligence": 26.77
+        "intelligence": 26.66
+      },
+      "glm-4-5": {
+        "intelligence": 26.65
+      },
+      "mai-code-1-1-flash": {
+        "intelligence": 26.39
       },
       "o4-mini": {
-        "intelligence": 26.44
+        "intelligence": 26.32
       },
       "gpt-5-mini-2025-08-07": {
-        "intelligence": 26.38
+        "intelligence": 26.26
       },
       "mimo-v2-omni": {
-        "intelligence": 26.05
+        "intelligence": 25.86
       },
       "gpt-5-codex-2025-09-15": {
-        "intelligence": 26.04
+        "intelligence": 25.81
       },
       "minimax-m2": {
-        "intelligence": 25.88
+        "intelligence": 25.75
       },
       "qwen3-vl-235b-a22b-thinking": {
-        "intelligence": 25.71
+        "intelligence": 25.58
       },
       "nemotron-3-super-120b-a12b": {
-        "intelligence": 25.69
+        "intelligence": 25.56
       },
       "k2-horizon-7b": {
-        "intelligence": 25.42
+        "intelligence": 25.22
       },
       "mistral-medium-3-5": {
-        "intelligence": 25.3
+        "intelligence": 25.2
       },
       "k-exaone-236b-a23b": {
-        "intelligence": 25.18
+        "intelligence": 25.06
       },
       "exaone-4-5-33b": {
-        "intelligence": 24.96
+        "intelligence": 24.84
       },
       "lfm3-1-7b": {
-        "intelligence": 24.94
+        "intelligence": 24.8
       },
       "gpt-5-4-nano": {
-        "intelligence": 24.93
+        "intelligence": 24.78
       },
       "mimo-v2-5-pro": {
-        "intelligence": 24.75
+        "intelligence": 24.62
       },
       "step3-vl-10b": {
-        "intelligence": 24.71
+        "intelligence": 24.6
       },
       "nova-2-omni": {
-        "intelligence": 24.67
+        "intelligence": 24.54
       },
       "sarvam-105b": {
-        "intelligence": 24.55
+        "intelligence": 24.43
       },
       "gpt-oss-120b-high": {
-        "intelligence": 24.44
+        "intelligence": 24.32
       },
       "nova-2-lite": {
-        "intelligence": 24.2
+        "intelligence": 24.07
       },
       "claude-haiku-4-5-20251001": {
-        "intelligence": 24.18
+        "intelligence": 24.04
       },
       "chatgpt-4o-latest": {
-        "intelligence": 24.12
-      },
-      "laguna-xs-2-1": {
-        "intelligence": 23.8
+        "intelligence": 24.01
       },
       "qwen3-vl-235b-a22b-instruct": {
-        "intelligence": 23.73
+        "intelligence": 23.62
+      },
+      "laguna-xs-2-1": {
+        "intelligence": 23.61
       },
       "qwen3-5-9b": {
-        "intelligence": 23.56
+        "intelligence": 23.43
       },
       "claude-sonnet-4-20250514": {
-        "intelligence": 23.42
+        "intelligence": 23.29
       },
       "glm-4-5-air": {
-        "intelligence": 23.36
+        "intelligence": 23.23
       },
       "qwen3-235b-a22b-instruct-2507": {
-        "intelligence": 23.2
+        "intelligence": 23.08
       },
       "deepseek-r1-0528": {
-        "intelligence": 23.19
+        "intelligence": 23.08
       },
       "command-a-plus-05-2026": {
-        "intelligence": 23.19
+        "intelligence": 23.05
       },
       "claude-3-7-sonnet-20250219": {
-        "intelligence": 23.03
+        "intelligence": 22.9
       },
       "qwen3-next-80b-a3b-thinking": {
-        "intelligence": 22.85
+        "intelligence": 22.74
       },
       "granite-4-2-30b": {
-        "intelligence": 22.8
+        "intelligence": 22.64
       },
       "mercury-2": {
-        "intelligence": 22.77
+        "intelligence": 22.63
       },
       "qwen3-vl-32b-thinking": {
-        "intelligence": 22.73
+        "intelligence": 22.61
       },
       "grok-4-20-beta-0309-reasoning": {
-        "intelligence": 22.72
+        "intelligence": 22.57
       },
       "glm-4-7-flash": {
-        "intelligence": 22.32
+        "intelligence": 22.19
       },
       "grok-4-3": {
-        "intelligence": 21.33
+        "intelligence": 21.19
       },
       "nemotron-labs-dory-1-0-4b": {
-        "intelligence": 21.33
+        "intelligence": 21.14
       },
       "north-mini-code-1-0": {
-        "intelligence": 21.24
-      },
-      "u2": {
-        "intelligence": 21.12
+        "intelligence": 21.08
       },
       "kimi-k2-0905": {
-        "intelligence": 21.11
+        "intelligence": 21.01
+      },
+      "u2": {
+        "intelligence": 20.98
       },
       "deepseek-v3-1": {
-        "intelligence": 21.09
-      },
-      "nemotron-3-5-lightning-30b-a3b": {
-        "intelligence": 21.02
+        "intelligence": 20.98
       },
       "gemma-4-12b-it": {
-        "intelligence": 21.02
+        "intelligence": 20.9
+      },
+      "nemotron-3-5-lightning-30b-a3b": {
+        "intelligence": 20.85
       },
       "kimi-k2-instruct": {
-        "intelligence": 20.92
-      },
-      "k2-horizon-3-7b": {
-        "intelligence": 20.91
-      },
-      "gemini-2-5-flash": {
-        "intelligence": 20.83
-      },
-      "qwen3-max": {
         "intelligence": 20.8
       },
+      "k2-horizon-3-7b": {
+        "intelligence": 20.71
+      },
+      "gemini-2-5-flash": {
+        "intelligence": 20.71
+      },
+      "qwen3-max": {
+        "intelligence": 20.67
+      },
       "kimi-k2-instruct-0905": {
-        "intelligence": 20.62
+        "intelligence": 20.5
       },
       "minimax-m1-80k": {
-        "intelligence": 20.45
+        "intelligence": 20.33
       },
       "o3-mini": {
-        "intelligence": 20.45
+        "intelligence": 20.32
       },
       "qwen3-coder-480b-a35b-instruct": {
-        "intelligence": 20.22
+        "intelligence": 20.09
       },
       "o1-2024-12-17": {
-        "intelligence": 20.12
+        "intelligence": 20
       },
       "nemotron-3-nano-30b-a3b": {
-        "intelligence": 20.08
+        "intelligence": 19.96
       },
       "grok-code-fast-1": {
-        "intelligence": 19.97
+        "intelligence": 19.78
       },
       "ministral-14b-latest": {
-        "intelligence": 19.67
+        "intelligence": 19.56
       },
       "minimax-m1-40k": {
-        "intelligence": 19.55
+        "intelligence": 19.43
       },
       "qwen3-vl-32b-instruct": {
-        "intelligence": 19.39
+        "intelligence": 19.28
       },
       "qwen3-next-80b-a3b-instruct": {
-        "intelligence": 19.24
+        "intelligence": 19.13
       },
       "gpt-4-5": {
-        "intelligence": 19.17
+        "intelligence": 19.06
       },
       "granite-4-2-8b": {
-        "intelligence": 19.16
+        "intelligence": 19.01
       },
       "longcat-flash-chat": {
-        "intelligence": 18.98
+        "intelligence": 18.87
       },
       "o1-pro": {
-        "intelligence": 18.92
-      },
-      "grok-4-1-2025-11-17": {
         "intelligence": 18.82
       },
+      "grok-4-1-2025-11-17": {
+        "intelligence": 18.71
+      },
       "sarvam-30b": {
-        "intelligence": 18.55
+        "intelligence": 18.44
       },
       "qwen3-5-4b": {
-        "intelligence": 18.52
-      },
-      "gpt-5-nano-2025-08-07": {
-        "intelligence": 18.41
+        "intelligence": 18.4
       },
       "diffusiongemma-26b-a4b-it": {
-        "intelligence": 18.41
+        "intelligence": 18.3
+      },
+      "gpt-5-nano-2025-08-07": {
+        "intelligence": 18.29
       },
       "llama-3-1-nemotron-ultra-253b-v1": {
-        "intelligence": 18.24
+        "intelligence": 18.13
       },
       "claude-3-5-sonnet-20241022": {
-        "intelligence": 18.19
+        "intelligence": 18.09
       },
       "mistral-small-latest": {
-        "intelligence": 17.91
+        "intelligence": 17.8
       },
       "longcat-flash-lite": {
-        "intelligence": 17.81
+        "intelligence": 17.69
       },
       "qwen3-32b": {
-        "intelligence": 17.6
+        "intelligence": 17.49
       },
       "nvidia-nemotron-nano-9b-v2": {
-        "intelligence": 17.54
+        "intelligence": 17.44
       },
       "qwen3-vl-30b-a3b-thinking": {
-        "intelligence": 17.47
+        "intelligence": 17.36
       },
       "lfm-2-5-2-6b": {
-        "intelligence": 17.38
+        "intelligence": 17.24
       },
       "qwen3-14b": {
-        "intelligence": 17.2
+        "intelligence": 17.1
       },
       "gpt-oss-20b": {
-        "intelligence": 17.01
+        "intelligence": 16.9
       },
       "gpt-4-1-2025-04-14": {
-        "intelligence": 16.98
+        "intelligence": 16.86
       },
       "qwen3-30b-a3b": {
-        "intelligence": 16.43
+        "intelligence": 16.32
       },
       "kimi-k1-5": {
-        "intelligence": 16.34
+        "intelligence": 16.24
       },
       "gemini-2-0-flash-thinking": {
-        "intelligence": 15.98
-      },
-      "o1-preview": {
-        "intelligence": 15.79
+        "intelligence": 15.88
       },
       "gemini-2-0-flash": {
-        "intelligence": 15.79
+        "intelligence": 15.69
+      },
+      "o1-preview": {
+        "intelligence": 15.68
       },
       "ministral-8b-latest": {
-        "intelligence": 15.7
+        "intelligence": 15.59
       },
       "qwen3-vl-30b-a3b-instruct": {
-        "intelligence": 15.53
+        "intelligence": 15.43
       },
       "qwen3-vl-8b-thinking": {
-        "intelligence": 15.42
+        "intelligence": 15.31
       },
       "grok-4-1-thinking-2025-11-17": {
-        "intelligence": 15.34
+        "intelligence": 15.26
       },
       "claude-3-5-sonnet-20240620": {
-        "intelligence": 15.28
+        "intelligence": 15.19
       },
       "deepseek-r1-zero": {
-        "intelligence": 15.21
+        "intelligence": 15.11
       },
       "lfm3-vl-2b": {
-        "intelligence": 15.18
+        "intelligence": 15.07
       },
       "qwen3-235b-a22b": {
-        "intelligence": 14.85
+        "intelligence": 14.75
       },
       "deepseek-v3": {
-        "intelligence": 14.72
+        "intelligence": 14.61
       },
       "granite-4-2-3b": {
-        "intelligence": 14.41
+        "intelligence": 14.27
       },
       "phi-4-reasoning-plus": {
-        "intelligence": 14.22
+        "intelligence": 14.12
       },
       "llama-3-1-405b-instruct": {
-        "intelligence": 14.1
+        "intelligence": 14.01
       },
       "llama-4-maverick": {
-        "intelligence": 13.89
-      },
-      "qwq-32b": {
-        "intelligence": 13.83
-      },
-      "minicpm-sala": {
         "intelligence": 13.79
       },
+      "qwq-32b": {
+        "intelligence": 13.72
+      },
+      "minicpm-sala": {
+        "intelligence": 13.69
+      },
       "deepseek-r1-distill-llama-70b": {
-        "intelligence": 13.67
+        "intelligence": 13.57
       },
       "qwen2-vl-72b": {
-        "intelligence": 13.42
+        "intelligence": 13.32
       },
       "llama-3-3-70b-instruct": {
-        "intelligence": 13.13
+        "intelligence": 13.04
       },
       "gpt-4o-2024-08-06": {
-        "intelligence": 13.09
+        "intelligence": 12.98
       },
       "qwen3-vl-8b-instruct": {
-        "intelligence": 13.02
+        "intelligence": 12.92
       },
       "gpt-4-1-mini-2025-04-14": {
-        "intelligence": 12.95
+        "intelligence": 12.84
       },
       "devstral-medium-2507": {
-        "intelligence": 12.77
-      },
-      "deepseek-v3-0324": {
         "intelligence": 12.61
       },
+      "deepseek-v3-0324": {
+        "intelligence": 12.52
+      },
       "kimi-k2-base": {
-        "intelligence": 12.58
+        "intelligence": 12.48
       },
       "gemma-4-e4b-it": {
-        "intelligence": 12.47
+        "intelligence": 12.37
       },
       "llama-3-3-nemotron-super-49b-v1": {
-        "intelligence": 12.45
+        "intelligence": 12.35
       },
       "qwen2-5-vl-72b": {
-        "intelligence": 12.19
+        "intelligence": 12.1
       },
       "deepseek-r1-distill-qwen-32b": {
-        "intelligence": 12.17
+        "intelligence": 12.07
       },
       "qwen3-vl-4b-thinking": {
-        "intelligence": 12.12
+        "intelligence": 12.01
       },
       "magistral-medium": {
-        "intelligence": 12.05
+        "intelligence": 11.95
       },
       "gemini-2-0-flash-lite": {
-        "intelligence": 11.68
+        "intelligence": 11.58
       },
       "nova-pro": {
-        "intelligence": 11.64
+        "intelligence": 11.55
       },
       "qwen-2-5-72b-instruct": {
-        "intelligence": 11.42
+        "intelligence": 11.33
       },
       "gemini-1-5-pro": {
-        "intelligence": 11.38
+        "intelligence": 11.29
       },
       "phi-4-reasoning": {
-        "intelligence": 11.24
+        "intelligence": 11.14
       },
       "pixtral-large": {
-        "intelligence": 11
+        "intelligence": 10.91
       },
       "gpt-4o-2024-05-13": {
-        "intelligence": 10.95
-      },
-      "grok-2": {
         "intelligence": 10.86
       },
+      "grok-2": {
+        "intelligence": 10.77
+      },
       "ministral-3b-latest": {
-        "intelligence": 10.35
+        "intelligence": 10.24
       },
       "medgemma-2-26b-a4b-it": {
-        "intelligence": 10.1
+        "intelligence": 10.06
       },
       "deepseek-r1-distill-qwen-14b": {
-        "intelligence": 10.07
+        "intelligence": 9.97
       },
       "qwen3-vl-4b-instruct": {
-        "intelligence": 10.02
+        "intelligence": 9.92
       },
       "magistral-small-2506": {
-        "intelligence": 9.94
+        "intelligence": 9.84
       },
       "mistral-large-3-2509": {
-        "intelligence": 9.93
+        "intelligence": 9.84
       },
       "ministral-3-14b-instruct-2512": {
-        "intelligence": 9.79
+        "intelligence": 9.7
       },
       "gemini-2-5-flash-lite": {
-        "intelligence": 9.46
+        "intelligence": 9.35
       },
       "claude-3-opus-20240229": {
-        "intelligence": 9.34
+        "intelligence": 9.25
       },
       "qwen2-5-vl-32b": {
-        "intelligence": 9.29
+        "intelligence": 9.2
       },
       "o1-mini": {
-        "intelligence": 9.29
+        "intelligence": 9.2
       },
       "medgemma-4b-it": {
-        "intelligence": 8.73
+        "intelligence": 8.69
       },
       "gpt-4-turbo-2024-04-09": {
-        "intelligence": 8.56
+        "intelligence": 8.47
       },
       "qwq-32b-preview": {
-        "intelligence": 8.22
+        "intelligence": 8.12
       },
       "mistral-large-latest": {
-        "intelligence": 8.2
-      },
-      "devstral-small-2507": {
-        "intelligence": 8.13
+        "intelligence": 8.1
       },
       "mistral-large-3-675b-instruct-2512-nvfp4": {
-        "intelligence": 8.09
-      },
-      "nova-2-sonic": {
-        "intelligence": 8.05
-      },
-      "grok-2-mini": {
-        "intelligence": 8.04
-      },
-      "mistral-large-3-675b-base-2512": {
         "intelligence": 7.99
       },
-      "mistral-large-3-675b-instruct-2512-eagle": {
+      "devstral-small-2507": {
+        "intelligence": 7.98
+      },
+      "grok-2-mini": {
+        "intelligence": 7.95
+      },
+      "nova-2-sonic": {
+        "intelligence": 7.95
+      },
+      "mistral-large-3-675b-base-2512": {
         "intelligence": 7.89
       },
+      "mistral-large-3-675b-instruct-2512-eagle": {
+        "intelligence": 7.79
+      },
       "mistral-small-3-2-24b-instruct-2506": {
-        "intelligence": 7.81
+        "intelligence": 7.71
       },
       "gemma-3-27b-it": {
-        "intelligence": 7.65
+        "intelligence": 7.55
       },
       "deepseek-r1-distill-qwen-7b": {
-        "intelligence": 7.59
+        "intelligence": 7.49
       },
       "deepseek-v2-5": {
-        "intelligence": 7.53
+        "intelligence": 7.44
       },
       "qvq-72b-preview": {
-        "intelligence": 7.39
+        "intelligence": 7.3
       },
       "ministral-3-8b-instruct-2512": {
-        "intelligence": 7.34
+        "intelligence": 7.26
       },
       "llama-4-scout": {
-        "intelligence": 7.13
+        "intelligence": 7.04
       },
       "llama-3-1-70b-instruct": {
-        "intelligence": 6.96
+        "intelligence": 6.87
       },
       "nova-lite": {
-        "intelligence": 6.9
+        "intelligence": 6.82
       },
       "mistral-large-2-2407": {
-        "intelligence": 6.86
+        "intelligence": 6.77
       },
       "qwen-2-5-32b-instruct": {
-        "intelligence": 6.85
+        "intelligence": 6.76
       },
       "qwen2-5-vl-7b": {
-        "intelligence": 6.44
+        "intelligence": 6.34
       },
       "phi-4-mini-reasoning": {
-        "intelligence": 6.32
+        "intelligence": 6.23
       },
       "deepseek-r1-distill-llama-8b": {
-        "intelligence": 6.17
+        "intelligence": 6.07
       },
       "gemma-4-e2b-it": {
-        "intelligence": 5.76
+        "intelligence": 5.66
       },
       "gemini-1-5-flash": {
-        "intelligence": 5.4
+        "intelligence": 5.31
       },
       "qwen2-72b-instruct": {
-        "intelligence": 5.2
+        "intelligence": 5.11
       },
       "gemma-3-12b-it": {
-        "intelligence": 5
+        "intelligence": 4.91
       },
       "phi-4": {
-        "intelligence": 4.81
+        "intelligence": 4.72
       },
       "qwen2-5-omni-7b": {
-        "intelligence": 4.68
+        "intelligence": 4.59
       },
       "llama-3-2-90b-instruct": {
-        "intelligence": 4.56
+        "intelligence": 4.48
       },
       "claude-3-5-haiku-20241022": {
-        "intelligence": 4.44
+        "intelligence": 4.34
       },
       "llama-3-1-nemotron-nano-8b-v1": {
-        "intelligence": 4
+        "intelligence": 3.91
       },
       "hermes-3-405b": {
-        "intelligence": 3.78
+        "intelligence": 3.69
       },
       "mistral-small-3-1-24b-instruct-2503": {
-        "intelligence": 3.63
-      },
-      "hermes-3-70b": {
-        "intelligence": 3.57
+        "intelligence": 3.55
       },
       "mistral-small-24b-instruct-2501": {
-        "intelligence": 3.56
+        "intelligence": 3.47
+      },
+      "hermes-3-70b": {
+        "intelligence": 3.46
       },
       "qwen-2-5-14b-instruct": {
-        "intelligence": 3.11
+        "intelligence": 3.02
       },
       "ministral-3-14b-base-2512": {
-        "intelligence": 3.08
+        "intelligence": 3
       },
       "gpt-4o-mini-2024-07-18": {
-        "intelligence": 3.06
+        "intelligence": 2.97
       },
       "qwen3-5-2b": {
-        "intelligence": 3.01
+        "intelligence": 2.92
       },
       "lfm-2-5-vl-3b": {
-        "intelligence": 2.52
+        "intelligence": 2.43
       },
       "gpt-4-0613": {
-        "intelligence": 2.5
+        "intelligence": 2.41
       },
       "deepseek-vl2": {
-        "intelligence": 2.14
+        "intelligence": 2.05
       },
       "phi-4-multimodal-instruct": {
-        "intelligence": 2.11
+        "intelligence": 2.02
       },
       "qwen-2-5-7b-instruct": {
-        "intelligence": 1.9
+        "intelligence": 1.82
       },
       "ministral-3-3b-instruct-2512": {
-        "intelligence": 1.84
+        "intelligence": 1.76
       },
       "granite-3-3-8b-instruct": {
-        "intelligence": 1.82
+        "intelligence": 1.74
       },
       "nova-micro": {
-        "intelligence": 1.82
+        "intelligence": 1.73
       },
       "qwen-2-5-coder-32b-instruct": {
-        "intelligence": 1.51
+        "intelligence": 1.43
       },
       "phi-3-5-moe-instruct": {
-        "intelligence": 1.4
+        "intelligence": 1.32
       },
       "claude-3-sonnet-20240229": {
-        "intelligence": 1.19
+        "intelligence": 1.11
       },
       "gpt-4-1-nano-2025-04-14": {
-        "intelligence": 0.74
+        "intelligence": 0.65
       },
       "deepseek-vl2-small": {
-        "intelligence": 0.47
+        "intelligence": 0.39
       },
       "jamba-1-5-large": {
-        "intelligence": 0.41
+        "intelligence": 0.33
       },
       "k2-horizon-0-9b": {
-        "intelligence": 0.25
+        "intelligence": 0.16
       },
       "gemini-diffusion": {
-        "intelligence": -0.02
+        "intelligence": -0.11
       },
       "llama-3-1-nemotron-70b-instruct": {
-        "intelligence": -0.14
+        "intelligence": -0.22
       },
       "mistral-small-3-1-24b-base-2503": {
-        "intelligence": -0.23
+        "intelligence": -0.31
       },
       "codestral-22b": {
-        "intelligence": -0.51
+        "intelligence": -0.59
       },
       "mistral-small-24b-base-2501": {
-        "intelligence": -0.78
+        "intelligence": -0.86
       },
       "command-r-plus-04-2024": {
-        "intelligence": -1.08
+        "intelligence": -1.16
       },
       "granite-3-3-8b-base": {
-        "intelligence": -1.13
+        "intelligence": -1.21
       },
       "gemma-2-27b-it": {
-        "intelligence": -1.25
+        "intelligence": -1.33
       },
       "gemini-1-5-flash-8b": {
-        "intelligence": -1.34
+        "intelligence": -1.42
       },
       "grok-1-5v": {
-        "intelligence": -1.46
+        "intelligence": -1.54
       },
       "medgemma-2-e4b-it": {
-        "intelligence": -1.57
-      },
-      "ministral-3-8b-base-2512": {
         "intelligence": -1.6
       },
+      "ministral-3-8b-base-2512": {
+        "intelligence": -1.68
+      },
       "llama-3-2-11b-instruct": {
-        "intelligence": -1.87
+        "intelligence": -1.95
       },
       "claude-3-haiku-20240307": {
-        "intelligence": -1.96
+        "intelligence": -2.04
       },
       "pixtral-12b-2409": {
-        "intelligence": -2.33
+        "intelligence": -2.41
       },
       "gemma-3-4b-it": {
-        "intelligence": -2.49
+        "intelligence": -2.58
       },
       "shieldstral-1-0-3b": {
-        "intelligence": -2.75
+        "intelligence": -2.81
       },
       "grok-1-5": {
-        "intelligence": -3.17
+        "intelligence": -3.25
       },
       "llama-3-1-8b-instruct": {
-        "intelligence": -3.19
+        "intelligence": -3.28
       },
       "gpt-5-1-codex-mini": {
-        "intelligence": -3.29
+        "intelligence": -3.37
       },
       "deepseek-r1-distill-qwen-1-5b": {
-        "intelligence": -3.59
+        "intelligence": -3.68
       },
       "qwen-2-5-coder-7b-instruct": {
-        "intelligence": -3.69
-      },
-      "grok-4-20-beta-0309-non-reasoning": {
         "intelligence": -3.77
       },
+      "grok-4-20-beta-0309-non-reasoning": {
+        "intelligence": -3.81
+      },
       "phi-3-5-vision-instruct": {
-        "intelligence": -3.83
+        "intelligence": -3.91
       },
       "phi-3-5-mini-instruct": {
-        "intelligence": -4.24
+        "intelligence": -4.33
       },
       "phi-4-mini": {
-        "intelligence": -4.61
+        "intelligence": -4.69
       },
       "qwen2-7b-instruct": {
-        "intelligence": -5.08
-      },
-      "ministral-8b-instruct-2410": {
         "intelligence": -5.16
       },
+      "ministral-8b-instruct-2410": {
+        "intelligence": -5.25
+      },
       "mistral-nemo-instruct-2407": {
-        "intelligence": -5.24
+        "intelligence": -5.32
       },
       "gemma-3n-e4b-it": {
-        "intelligence": -5.36
+        "intelligence": -5.44
       },
       "gemma-2-9b-it": {
-        "intelligence": -5.4
+        "intelligence": -5.48
       },
       "deepseek-vl2-tiny": {
-        "intelligence": -5.42
+        "intelligence": -5.5
       },
       "gemma-3n-e4b-it-litert-preview": {
-        "intelligence": -5.84
+        "intelligence": -5.92
       },
       "gemini-1-0-pro": {
-        "intelligence": -5.97
+        "intelligence": -6.05
       },
       "north-micro-vision-instruct": {
-        "intelligence": -5.99
+        "intelligence": -6.08
       },
       "jamba-1-5-mini": {
-        "intelligence": -6.11
+        "intelligence": -6.19
       },
       "granite-4-0-tiny-preview": {
-        "intelligence": -6.27
+        "intelligence": -6.35
       },
       "aion-1-0-instruct": {
-        "intelligence": -6.58
+        "intelligence": -6.66
       },
       "llama-3-2-3b-instruct": {
-        "intelligence": -6.59
+        "intelligence": -6.67
       },
       "gemma-3n-e4b": {
-        "intelligence": -6.7
+        "intelligence": -6.78
       },
       "ministral-3-3b-base-2512": {
-        "intelligence": -6.91
+        "intelligence": -6.99
       },
       "qwen3-5-0-8b": {
-        "intelligence": -7.28
+        "intelligence": -7.37
       },
       "gpt-3-5-turbo-0125": {
-        "intelligence": -9.86
+        "intelligence": -9.94
       },
       "gemma-3n-e2b-it-litert-preview": {
-        "intelligence": -10.22
+        "intelligence": -10.3
       },
       "gemma-3n-e2b": {
-        "intelligence": -10.79
+        "intelligence": -10.87
       },
       "gemma-3n-e2b-it": {
-        "intelligence": -11.26
+        "intelligence": -11.34
       },
       "gemma-3-1b-it": {
-        "intelligence": -11.32
+        "intelligence": -11.41
       },
       "ernie-4-5": {
-        "intelligence": -14.15
+        "intelligence": -14.23
       },
       "deepseek-v4-pro": {
-        "intelligence": 41.94,
+        "intelligence": 41.78,
         "aliasOf": "deepseek-v4-pro-max",
         "fallback": true
       },
       "muse-spark-1-2-contributor": {
-        "intelligence": 35.59,
+        "intelligence": 35.24,
         "aliasOf": "muse-spark-1-2",
         "fallback": true
       },
       "muse-spark-1-3-contributor": {
-        "intelligence": 50.58,
+        "intelligence": 50.5,
         "aliasOf": "muse-spark-1-3",
         "fallback": true
       },
       "hy4": {
-        "intelligence": 40.76,
+        "intelligence": 40.54,
         "aliasOf": "hy4-flash",
         "fallback": true
       },
       "gpt-6-luna-decision": {
-        "intelligence": 41.4,
+        "intelligence": 41.19,
         "aliasOf": "gpt-6-luna",
         "fallback": true
       },
       "glm-5-4": {
-        "intelligence": 35.93,
+        "intelligence": 35.84,
         "aliasOf": "glm-5",
         "fallback": true
       },
       "tencent-hy4-flash": {
-        "intelligence": 40.76,
+        "intelligence": 40.54,
         "aliasOf": "hy4-flash",
         "fallback": true
       },
       "tencent-hy4": {
-        "intelligence": 40.76,
+        "intelligence": 40.54,
         "aliasOf": "hy4-flash",
         "fallback": true
       },
       "tencent-hy4-preview": {
-        "intelligence": 40.76,
+        "intelligence": 40.54,
         "aliasOf": "hy4-flash",
         "fallback": true
       },
       "tencent-hy3": {
-        "intelligence": 41.38,
+        "intelligence": 41.16,
         "aliasOf": "hy3",
         "fallback": true
       },
       "kimi-k2-7-code-highspeed": {
-        "intelligence": 37.5,
+        "intelligence": 37.13,
         "aliasOf": "kimi-k2-7-code",
         "fallback": true
       },
       "glm-5-3-flashx": {
-        "intelligence": 49.1,
+        "intelligence": 48.97,
         "aliasOf": "glm-5-3",
         "fallback": true
       },
       "glm-5-2-fast": {
-        "intelligence": 43.64,
+        "intelligence": 43.38,
         "aliasOf": "glm-5-2",
         "fallback": true
       },
       "deepseek-v4-pro-latest": {
-        "intelligence": 41.94,
+        "intelligence": 41.78,
         "aliasOf": "deepseek-v4-pro-max",
         "fallback": true
       },
       "deepseek-v4-flash-latest": {
-        "intelligence": 38.05,
+        "intelligence": 37.9,
         "aliasOf": "deepseek-v4-flash-max",
         "fallback": true
       },
       "deepseek-v4-flash-fast": {
-        "intelligence": 38.05,
+        "intelligence": 37.9,
         "aliasOf": "deepseek-v4-flash-max",
         "fallback": true
       },
       "deepseek-v4-1-flash-latest": {
-        "intelligence": 48.15,
+        "intelligence": 48.1,
         "aliasOf": "deepseek-v4-1-flash",
         "fallback": true
       },
       "deepseek-v4-1-flash-fast-latest": {
-        "intelligence": 48.15,
+        "intelligence": 48.1,
         "aliasOf": "deepseek-v4-1-flash",
         "fallback": true
       },
       "deepseek-v4-1-flash-ultrafast": {
-        "intelligence": 48.15,
+        "intelligence": 48.1,
         "aliasOf": "deepseek-v4-1-flash",
         "fallback": true
       },
       "qwen-4-max": {
-        "intelligence": 49.94,
+        "intelligence": 49.78,
         "aliasOf": "qwen4-max",
         "fallback": true
       },
       "qwen-3-8-omni-flash": {
-        "intelligence": 37.07,
+        "intelligence": 36.81,
         "aliasOf": "qwen3-8-omni-flash",
         "fallback": true
       },
       "qwen-3-8-max-prime": {
-        "intelligence": 49.24,
+        "intelligence": 49.01,
         "aliasOf": "qwen3-8-max",
         "fallback": true
       },
       "qwen-3-8-max-0902": {
-        "intelligence": 49.24,
+        "intelligence": 49.01,
         "aliasOf": "qwen3-8-max",
         "fallback": true
       },
       "qwen-3-8-max": {
-        "intelligence": 49.24,
+        "intelligence": 49.01,
         "aliasOf": "qwen3-8-max",
         "fallback": true
       },
       "qwen-3-8-27b": {
-        "intelligence": 43.04,
+        "intelligence": 42.66,
         "aliasOf": "qwen3-8-27b",
         "fallback": true
       },
       "qwen-3-6-plus": {
-        "intelligence": 38.07,
+        "intelligence": 37.92,
         "aliasOf": "qwen3-6-plus",
         "fallback": true
       },
       "qwen-3-7-max": {
-        "intelligence": 43.86,
+        "intelligence": 43.65,
         "aliasOf": "qwen3-7-max",
         "fallback": true
       },
       "qwen-3-7-plus": {
-        "intelligence": 41.15,
+        "intelligence": 40.94,
         "aliasOf": "qwen3-7-plus",
         "fallback": true
       },
       "qwen-3-8-flash": {
-        "intelligence": 46.76,
+        "intelligence": 46.43,
         "aliasOf": "qwen3-8-flash",
         "fallback": true
       },
       "ling-3-1-flash-1019": {
-        "intelligence": 41.6,
+        "intelligence": 41.02,
         "aliasOf": "ling-3-0-flash-fin",
         "fallback": true
       },
       "ling-3-1-flash": {
-        "intelligence": 41.6,
+        "intelligence": 41.02,
         "aliasOf": "ling-3-0-flash-fin",
         "fallback": true
       },
       "mimo-v2-6-pro-ultraspeed": {
-        "intelligence": 47.39,
+        "intelligence": 47.29,
         "aliasOf": "mimo-v2-6-pro",
         "fallback": true
       },
       "nemotron-3-ultra": {
-        "intelligence": 35.42,
+        "intelligence": 35.25,
         "aliasOf": "nemotron-3-ultra-550b-a55b",
         "fallback": true
       },
       "nemotron-3-5-super-vl": {
-        "intelligence": 33.98,
+        "intelligence": 33.75,
         "aliasOf": "nemotron-3-5-super-vl-120b-a12b",
         "fallback": true
       },
       "claude-haiku-4-5": {
-        "intelligence": 24.18,
+        "intelligence": 24.04,
         "aliasOf": "claude-haiku-4-5-20251001",
         "fallback": true
       },
       "gemini-3-1-flash-lite": {
-        "intelligence": 29.85,
+        "intelligence": 29.69,
         "aliasOf": "gemini-3-1-flash-lite-preview",
         "fallback": true
       },
-      "muse-ember-1-1": {
-        "intelligence": 44.63,
-        "aliasOf": "muse-ember-1-0",
-        "fallback": true
-      },
       "muse-ember": {
-        "intelligence": 44.63,
-        "aliasOf": "muse-ember-1-0",
+        "intelligence": 44.86,
+        "aliasOf": "muse-ember-1-1",
         "fallback": true
       },
       "qwen3-coder-next": {
-        "intelligence": 20.22,
+        "intelligence": 20.09,
         "aliasOf": "qwen3-coder-480b-a35b-instruct",
         "fallback": true
       },
       "gemini-3-1-pro": {
-        "intelligence": 42.06,
+        "intelligence": 41.88,
         "aliasOf": "gemini-3-1-pro-preview",
         "fallback": true
       },
       "deepseek-v4-1-flash-fast": {
-        "intelligence": 48.15,
+        "intelligence": 48.1,
         "aliasOf": "deepseek-v4-1-flash",
         "fallback": true
       },
       "deepseek-v4-flash": {
-        "intelligence": 38.05,
+        "intelligence": 37.9,
         "aliasOf": "deepseek-v4-flash-max",
         "fallback": true
       },
       "qwen3-coder-480b": {
-        "intelligence": 20.22,
+        "intelligence": 20.09,
         "aliasOf": "qwen3-coder-480b-a35b-instruct",
         "fallback": true
       },
       "claude-sonnet-4": {
-        "intelligence": 35.91,
+        "intelligence": 35.72,
         "aliasOf": "claude-sonnet-4-6",
         "fallback": true
       },
       "gemini-3-8-flash-1": {
-        "intelligence": 47.42,
+        "intelligence": 47.33,
         "aliasOf": "gemini-3-8-flash",
         "fallback": true
       },
       "mai-code-2-2": {
-        "intelligence": 28.04,
-        "aliasOf": "mai-code-1-flash",
+        "intelligence": 40.56,
+        "aliasOf": "mai-code-2",
         "fallback": true
       },
       "mai-code-2-flash-3": {
-        "intelligence": 28.04,
-        "aliasOf": "mai-code-1-flash",
+        "intelligence": 36.51,
+        "aliasOf": "mai-code-2-flash",
         "fallback": true
       },
       "beam": {
-        "intelligence": 42.99,
+        "intelligence": 42.63,
         "aliasOf": "beam-1-0-501b-a23b",
         "fallback": true
       },
       "ergo": {
-        "intelligence": 46.08,
+        "intelligence": 45.48,
         "aliasOf": "ergo-1-0",
         "fallback": true
       },
       "gpt-oss120b": {
-        "intelligence": 27.87,
+        "intelligence": 27.75,
         "aliasOf": "gpt-oss-120b",
         "fallback": true
       },
       "gpt-oss20b": {
-        "intelligence": 17.01,
+        "intelligence": 16.9,
         "aliasOf": "gpt-oss-20b",
         "fallback": true
       },
       "nemotron-3-super": {
-        "intelligence": 25.69,
+        "intelligence": 25.56,
         "aliasOf": "nemotron-3-super-120b-a12b",
         "fallback": true
       }
@@ -102242,8 +102263,8 @@
       "sourceLabel": "Artificial Analysis",
       "note": "Kombinierter Index über 10 Evals. Version wechselt ohne Vorwarnung; Werte sind nur innerhalb einer Version vergleichbar.",
       "version": "5.0.2",
-      "modelCount": 76,
-      "snapshot": "2026-12-10",
+      "modelCount": 77,
+      "snapshot": "2026-12-11",
       "snapshotKind": "captured"
     },
     {
@@ -102260,7 +102281,7 @@
       "note": "Von Artificial Analysis auf eigenem Harness nachgefahren, seit Intelligence Index v5.0.2 in Fassung 4.1. Nicht identisch mit dem offiziellen Board.",
       "version": "5.0.2",
       "modelCount": 109,
-      "snapshot": "2026-12-10",
+      "snapshot": "2026-12-11",
       "snapshotKind": "captured"
     },
     {
@@ -102277,7 +102298,7 @@
       "note": "Ältere, schwerere Terminal-Aufgaben. Vorgänger von TB 4.0, eigene Skala.",
       "version": "5.0.2",
       "modelCount": 106,
-      "snapshot": "2026-12-10",
+      "snapshot": "2026-12-11",
       "snapshotKind": "captured"
     },
     {
@@ -102293,8 +102314,8 @@
       "sourceLabel": "Artificial Analysis",
       "note": "Expertenfragen aus allen Disziplinen, kein Coding.",
       "version": "5.0.2",
-      "modelCount": 102,
-      "snapshot": "2026-12-10",
+      "modelCount": 103,
+      "snapshot": "2026-12-11",
       "snapshotKind": "captured"
     },
     {
@@ -102311,7 +102332,7 @@
       "note": null,
       "version": "5.0.2",
       "modelCount": 147,
-      "snapshot": "2026-12-10",
+      "snapshot": "2026-12-11",
       "snapshotKind": "captured"
     },
     {
@@ -102328,7 +102349,7 @@
       "note": null,
       "version": "5.0.2",
       "modelCount": 106,
-      "snapshot": "2026-12-10",
+      "snapshot": "2026-12-11",
       "snapshotKind": "captured"
     },
     {
@@ -102345,7 +102366,7 @@
       "note": "Halten von Instruktionen, besonders bei vielen gleichzeitigen Constraints.",
       "version": "5.0.2",
       "modelCount": 110,
-      "snapshot": "2026-12-10",
+      "snapshot": "2026-12-11",
       "snapshotKind": "captured"
     },
     {
@@ -102361,8 +102382,8 @@
       "sourceLabel": "Artificial Analysis",
       "note": null,
       "version": "5.0.2",
-      "modelCount": 165,
-      "snapshot": "2026-12-10",
+      "modelCount": 164,
+      "snapshot": "2026-12-11",
       "snapshotKind": "captured"
     },
     {
@@ -102378,8 +102399,8 @@
       "sourceLabel": "Artificial Analysis",
       "note": null,
       "version": "5.0.2",
-      "modelCount": 161,
-      "snapshot": "2026-12-10",
+      "modelCount": 160,
+      "snapshot": "2026-12-11",
       "snapshotKind": "captured"
     },
     {
@@ -102395,8 +102416,8 @@
       "sourceLabel": "Artificial Analysis",
       "note": null,
       "version": "5.0.2",
-      "modelCount": 77,
-      "snapshot": "2026-12-10",
+      "modelCount": 78,
+      "snapshot": "2026-12-11",
       "snapshotKind": "captured"
     },
     {
@@ -102412,8 +102433,8 @@
       "sourceLabel": "Artificial Analysis",
       "note": null,
       "version": "5.0.2",
-      "modelCount": 83,
-      "snapshot": "2026-12-10",
+      "modelCount": 82,
+      "snapshot": "2026-12-11",
       "snapshotKind": "captured"
     },
     {
@@ -102430,7 +102451,7 @@
       "note": null,
       "version": "5.0.2",
       "modelCount": 59,
-      "snapshot": "2026-12-10",
+      "snapshot": "2026-12-11",
       "snapshotKind": "captured"
     },
     {
@@ -102447,7 +102468,7 @@
       "note": "0-100 Durchschnitt aus Requirements (30) und Design-Qualität (70). Kein allgemeiner Coding-Test.",
       "version": null,
       "modelCount": 23,
-      "snapshot": "2026-12-10",
+      "snapshot": "2026-12-11",
       "snapshotKind": "captured"
     },
     {
@@ -102464,7 +102485,7 @@
       "note": null,
       "version": null,
       "modelCount": 21,
-      "snapshot": "2026-12-10",
+      "snapshot": "2026-12-11",
       "snapshotKind": "captured"
     },
     {
@@ -102481,7 +102502,7 @@
       "note": null,
       "version": "4.1",
       "modelCount": 58,
-      "snapshot": "2026-12-10",
+      "snapshot": "2026-12-11",
       "snapshotKind": "captured"
     },
     {
@@ -102497,8 +102518,8 @@
       "sourceLabel": "LLM Stats",
       "note": "Aggregat aus mehreren Benchmarks, konservative Schätzung. Unabhängig von AA.",
       "version": null,
-      "modelCount": 430,
-      "snapshot": "2026-12-10",
+      "modelCount": 438,
+      "snapshot": "2026-12-11",
       "snapshotKind": "captured"
     }
   ],
@@ -102516,7 +102537,7 @@
       "tb4-aa": 56.0606,
       "hle": 43.7,
       "frontiercode": 32.9196,
-      "llm-stats": 41.67
+      "llm-stats": 41.43
     },
     "qwen3-5-omni-plus": {
       "tbench-hard": 21.2121,
@@ -102545,7 +102566,7 @@
       "tb4-aa": 0,
       "hle": 7.3,
       "scicode": 39.6991,
-      "llm-stats": 33.82
+      "llm-stats": 33.66
     },
     "gemma-4-12b": {
       "tbench-hard": 18.1818,
@@ -102566,7 +102587,7 @@
       "frontiercode": 41.935,
       "scicode": 60.9954,
       "open-design": 86.8,
-      "llm-stats": 56.22
+      "llm-stats": 55.72
     },
     "gemma-3-270m": {
       "tbench-hard": 0,
@@ -102596,7 +102617,7 @@
       "aa-lcr": 76,
       "frontiercode": 6.0298,
       "scicode": 41.3194,
-      "llm-stats": 28.73
+      "llm-stats": 28.38
     },
     "nemotron-3-5-bolt-e4b-q4km": {
       "gpqa": 55.7576,
@@ -102609,7 +102630,7 @@
       "ifbench": 31.4966,
       "critpt": 0,
       "aa-lcr": 21,
-      "llm-stats": 3.01
+      "llm-stats": 2.92
     },
     "gemini-4-neon": {
       "aa-intelligence": 61.5498,
@@ -102617,7 +102638,7 @@
       "hle": 71.3,
       "frontiercode": 44.4105,
       "terminal-bench": 61.21,
-      "llm-stats": 58.39
+      "llm-stats": 58.2
     },
     "qwen3-omni-30b-a3b-instruct": {
       "tbench-hard": 1.5152,
@@ -102635,7 +102656,7 @@
       "critpt": 0,
       "aa-lcr": 24.3333,
       "scicode": 25.3472,
-      "llm-stats": 14.41
+      "llm-stats": 14.27
     },
     "claude-fable-5-2": {
       "aa-intelligence": 64.7656,
@@ -102645,13 +102666,19 @@
       "aa-lcr": 83.3333,
       "frontiercode": 49.1276,
       "scicode": 67.7083,
-      "llm-stats": 60.56
+      "llm-stats": 60.15
     },
     "ernie-5-5-flash": {
       "aa-intelligence": 31.2872,
       "tb4-aa": 30.303,
       "hle": 22.5,
       "frontiercode": 22.6091
+    },
+    "gpt-6-3-astra": {
+      "aa-intelligence": 64.0301,
+      "tb4-aa": 66.6667,
+      "hle": 74.6,
+      "frontiercode": 48.362
     },
     "gpt-6-1-terra": {
       "aa-intelligence": 51.3908,
@@ -102663,7 +102690,7 @@
       "scicode": 55.0926,
       "open-design": 90.3,
       "terminal-bench": 53.33,
-      "llm-stats": 45.89
+      "llm-stats": 45.6
     },
     "gemini-4-carbon": {
       "aa-intelligence": 60.1267,
@@ -102671,7 +102698,7 @@
       "hle": 69.1,
       "frontiercode": 40.5606,
       "terminal-bench": 64.55,
-      "llm-stats": 56.39
+      "llm-stats": 56.15
     },
     "nova-2-0-pro-preview": {
       "tbench-hard": 24.2424,
@@ -102692,7 +102719,7 @@
       "frontiercode": 3.9249,
       "scicode": 46.9907,
       "terminal-bench": 0,
-      "llm-stats": 36.06
+      "llm-stats": 35.73
     },
     "qwen3-5-397b-a17b": {
       "tb4-aa": 0,
@@ -102704,7 +102731,7 @@
       "critpt": 1.7061,
       "aa-lcr": 77.3333,
       "scicode": 44.7917,
-      "llm-stats": 37.41
+      "llm-stats": 37.27
     },
     "granite-4-2-30b": {
       "tb4-aa": 0,
@@ -102713,7 +102740,7 @@
       "critpt": 0.2857,
       "aa-lcr": 49,
       "scicode": 37.8472,
-      "llm-stats": 22.8
+      "llm-stats": 22.64
     },
     "k2-horizon-7b": {
       "aa-intelligence": 10.563,
@@ -102724,7 +102751,7 @@
       "aa-lcr": 69.6667,
       "frontiercode": 1.1625,
       "scicode": 27.5463,
-      "llm-stats": 25.42
+      "llm-stats": 25.22
     },
     "mimo-v2-6-flash": {
       "aa-intelligence": 26.8287,
@@ -102735,7 +102762,7 @@
       "frontiercode": 21.6152,
       "scicode": 51.2731,
       "terminal-bench": 16.06,
-      "llm-stats": 43.4
+      "llm-stats": 43.44
     },
     "mistral-small-4": {
       "tbench-hard": 17.4242,
@@ -102771,7 +102798,7 @@
       "tb4-aa": 0,
       "hle": 4.8,
       "scicode": 38.8889,
-      "llm-stats": 17.01
+      "llm-stats": 16.9
     },
     "o3": {
       "tbench-hard": 37.1212,
@@ -102786,7 +102813,8 @@
       "aa-intelligence": 40.3986,
       "tb4-aa": 44.4444,
       "hle": 43.5,
-      "frontiercode": 25.0502
+      "frontiercode": 25.0502,
+      "llm-stats": 38.48
     },
     "quasar-1-2-358b": {
       "aa-intelligence": 23.0789,
@@ -102815,7 +102843,7 @@
       "scicode": 51.6204,
       "deepswe": 63,
       "terminal-bench": 36.97,
-      "llm-stats": 47.53
+      "llm-stats": 47.36
     },
     "gpt-6-luna": {
       "aa-intelligence": 27.8552,
@@ -102827,7 +102855,14 @@
       "scicode": 54.6296,
       "open-design": 83.1,
       "terminal-bench": 15.15,
-      "llm-stats": 41.4
+      "llm-stats": 41.19
+    },
+    "qwen4-35b-a3b": {
+      "aa-intelligence": 24.7146,
+      "tb4-aa": 21.2121,
+      "hle": 11.1,
+      "frontiercode": 16.9437,
+      "llm-stats": 40.87
     },
     "north-mini-code": {
       "aa-intelligence": 3.3742,
@@ -102860,7 +102895,7 @@
       "frontiercode": 34.9326,
       "scicode": 54.9769,
       "open-design": 82.2,
-      "llm-stats": 48.45
+      "llm-stats": 47.89
     },
     "grok-4-7": {
       "aa-intelligence": 35.3663,
@@ -102872,7 +102907,7 @@
       "scicode": 57.7546,
       "open-design": 82.9,
       "terminal-bench": 38.79,
-      "llm-stats": 44.75
+      "llm-stats": 44.49
     },
     "qwen3-5-9b": {
       "tbench-hard": 24.2424,
@@ -102884,7 +102919,7 @@
       "tb4-aa": 0.5051,
       "hle": 4.8,
       "scicode": 29.5139,
-      "llm-stats": 23.56
+      "llm-stats": 23.43
     },
     "hermes-4-llama-3-1-70b": {
       "tbench-hard": 4.5455,
@@ -102916,7 +102951,7 @@
       "frontiercode": 23.9701,
       "scicode": 60.8796,
       "terminal-bench": 26.97,
-      "llm-stats": 47.39
+      "llm-stats": 47.29
     },
     "qwen3-next-80b-a3b-instruct": {
       "tbench-hard": 7.5758,
@@ -102926,7 +102961,7 @@
       "critpt": 0,
       "aa-lcr": 52.6667,
       "livecodebench": 68.3598,
-      "llm-stats": 19.24
+      "llm-stats": 19.13
     },
     "mistral-large-4": {
       "aa-intelligence": 26.125,
@@ -102935,7 +102970,7 @@
       "critpt": 11.1429,
       "frontiercode": 14.9581,
       "terminal-bench": 27.58,
-      "llm-stats": 45.32
+      "llm-stats": 45.21
     },
     "gpt-6-2-sol": {
       "aa-intelligence": 57.2576,
@@ -102943,7 +102978,7 @@
       "hle": 64,
       "frontiercode": 44.3798,
       "terminal-bench": 61.52,
-      "llm-stats": 53.4
+      "llm-stats": 53.26
     },
     "nemotron-3-5-lightning": {
       "aa-intelligence": 5.5347,
@@ -102967,7 +103002,7 @@
       "tb4-aa": 0,
       "hle": 4.6,
       "frontiercode": 0,
-      "llm-stats": 15.18
+      "llm-stats": 15.07
     },
     "phi-4-multimodal": {
       "gpqa": 31.5152,
@@ -102981,7 +103016,7 @@
       "critpt": 0,
       "aa-lcr": 24,
       "livecodebench": 72.381,
-      "llm-stats": 17.54
+      "llm-stats": 17.44
     },
     "command-a-plus": {
       "aa-intelligence": 6.2412,
@@ -103004,7 +103039,7 @@
       "aa-lcr": 84.6667,
       "frontiercode": 46.8989,
       "scicode": 66.8981,
-      "llm-stats": 57.93
+      "llm-stats": 57.39
     },
     "g9v3-3b": {
       "gpqa": 43.8384,
@@ -103018,7 +103053,7 @@
       "ifbench": 51.9728,
       "critpt": 0,
       "aa-lcr": 63,
-      "llm-stats": 18.52
+      "llm-stats": 18.4
     },
     "k2-horizon-3-7b": {
       "aa-intelligence": 8.0227,
@@ -103029,7 +103064,7 @@
       "aa-lcr": 62.3333,
       "frontiercode": 0.9055,
       "scicode": 21.9907,
-      "llm-stats": 20.91
+      "llm-stats": 20.71
     },
     "olmo-3-7b-think": {
       "tbench-hard": 0.7576,
@@ -103066,7 +103101,7 @@
       "critpt": 0,
       "aa-lcr": 13,
       "livecodebench": 13.9683,
-      "llm-stats": 1.82
+      "llm-stats": 1.73
     },
     "muse-spark-open": {
       "aa-intelligence": 24.8816,
@@ -103077,7 +103112,7 @@
       "aa-lcr": 78.3333,
       "frontiercode": 7.6042,
       "scicode": 58.4491,
-      "llm-stats": 44.4
+      "llm-stats": 44.01
     },
     "intellect-3": {
       "tbench-hard": 9.0909,
@@ -103098,7 +103133,7 @@
       "scicode": 60.3009,
       "open-design": 76.2,
       "terminal-bench": 46.97,
-      "llm-stats": 48.19
+      "llm-stats": 47.81
     },
     "olmo-3-1-32b-think": {
       "tbench-hard": 0,
@@ -103148,7 +103183,7 @@
       "ifbench": 21.5646,
       "critpt": 0,
       "aa-lcr": 9,
-      "llm-stats": -7.28
+      "llm-stats": -7.37
     },
     "ling-3-0-flash-vl": {
       "hle": 7.6,
@@ -103172,7 +103207,7 @@
       "ifbench": 34.3537,
       "critpt": 0,
       "aa-lcr": 0,
-      "llm-stats": 24.55
+      "llm-stats": 24.43
     },
     "llama-3-1-instruct-405b": {
       "tbench-hard": 6.8182,
@@ -103210,7 +103245,7 @@
       "scicode": 61.8056,
       "open-design": 81.2,
       "terminal-bench": 55.45,
-      "llm-stats": 52.7
+      "llm-stats": 52.46
     },
     "apertus-70b-instruct": {
       "tbench-hard": 0,
@@ -103233,7 +103268,7 @@
       "ifbench": 57.9592,
       "critpt": 0.2857,
       "aa-lcr": 54.6667,
-      "llm-stats": 24.96
+      "llm-stats": 24.84
     },
     "gemma-4-e4b": {
       "tbench-hard": 8.3333,
@@ -103257,7 +103292,7 @@
       "aa-lcr": 71.6667,
       "frontiercode": 4.5019,
       "scicode": 40.0463,
-      "llm-stats": 29.24
+      "llm-stats": 29.27
     },
     "granite-4-0-350m": {
       "tbench-hard": 0,
@@ -103277,7 +103312,7 @@
       "frontiercode": 28.2448,
       "scicode": 55.9028,
       "terminal-bench": 38.48,
-      "llm-stats": 49.59
+      "llm-stats": 49.46
     },
     "muse-glimmer": {
       "aa-intelligence": 6.3102,
@@ -103295,7 +103330,7 @@
       "hle": 72.2,
       "frontiercode": 48.9513,
       "terminal-bench": 62.12,
-      "llm-stats": 57.67
+      "llm-stats": 57.53
     },
     "kimi-linear-48b-a3b-instruct": {
       "tbench-hard": 11.3636,
@@ -103320,7 +103355,7 @@
       "ifbench": 75.3741,
       "critpt": 16.8571,
       "aa-lcr": 83.3333,
-      "llm-stats": 35.49
+      "llm-stats": 35.25
     },
     "lfm2-5-1-2b-thinking": {
       "tbench-hard": 0,
@@ -103342,7 +103377,7 @@
       "aa-lcr": 79.3333,
       "frontiercode": 1.0901,
       "scicode": 40.2778,
-      "llm-stats": 35.42
+      "llm-stats": 35.25
     },
     "longcat-2-0": {
       "tb4-aa": 0,
@@ -103391,7 +103426,7 @@
       "ifbench": 43.0612,
       "critpt": 0,
       "aa-lcr": 28.3333,
-      "llm-stats": 17.81
+      "llm-stats": 17.69
     },
     "nemotron-3-5-bolt-e4b-4gb": {
       "ifbench": 61.0884
@@ -103411,13 +103446,6 @@
       "aa-lcr": 60.3333,
       "livecodebench": 71.1111
     },
-    "solar-mini4": {
-      "tb4-aa": 1.0101,
-      "critpt": 1.4286,
-      "aa-lcr": 83.3333,
-      "scicode": 47.5694,
-      "llm-stats": 31.15
-    },
     "minicpm5-2b": {
       "tb4-aa": 0,
       "hle": 3.8,
@@ -103436,7 +103464,7 @@
       "scicode": 60.7639,
       "open-design": 91,
       "terminal-bench": 59.7,
-      "llm-stats": 53.92
+      "llm-stats": 53.6
     },
     "motif-2-12-7b-reasoning": {
       "tbench-hard": 3.7879,
@@ -103474,7 +103502,7 @@
       "critpt": 2.5714,
       "aa-lcr": 73.6667,
       "scicode": 42.3611,
-      "llm-stats": 41.6
+      "llm-stats": 41.02
     },
     "gemma-4-26b-a4b": {
       "aa-intelligence": 3.9714,
@@ -103542,7 +103570,7 @@
       "ifbench": 26.4626,
       "critpt": 0.2857,
       "aa-lcr": 0,
-      "llm-stats": 18.55
+      "llm-stats": 18.44
     },
     "ling-3-2-flash": {
       "aa-intelligence": 32.6594,
@@ -103570,7 +103598,8 @@
       "tb4-aa": 54.0404,
       "hle": 29,
       "frontiercode": 29.7313,
-      "terminal-bench": 47.27
+      "terminal-bench": 47.27,
+      "llm-stats": 44.86
     },
     "minicpm5-1b": {
       "tbench-hard": 0,
@@ -103662,7 +103691,7 @@
       "frontiercode": 17.0743,
       "scicode": 51.7361,
       "deepswe": 63,
-      "llm-stats": 48.09,
+      "llm-stats": 48.07,
       "terminal-bench": 6.67
     },
     "midm-k-3-0-pro": {
@@ -103686,7 +103715,7 @@
       "hle": 58.8,
       "frontiercode": 38.9592,
       "terminal-bench": 56.36,
-      "llm-stats": 47.47
+      "llm-stats": 47.23
     },
     "apertus-8b-instruct": {
       "tbench-hard": 0,
@@ -103714,7 +103743,7 @@
       "critpt": 10,
       "aa-lcr": 79.3333,
       "scicode": 47.8009,
-      "llm-stats": 37.5
+      "llm-stats": 37.13
     },
     "minicpm5-15b-a2-5b": {
       "aa-intelligence": 10.8547,
@@ -103744,7 +103773,7 @@
       "tb4-aa": 0.5051,
       "hle": 8,
       "frontiercode": 2.2567,
-      "llm-stats": 29.7
+      "llm-stats": 29.67
     },
     "llama-4-maverick": {
       "tb4-aa": 0,
@@ -103756,7 +103785,7 @@
       "aa-lcr": 50,
       "scicode": 31.713,
       "livecodebench": 39.6825,
-      "llm-stats": 13.89
+      "llm-stats": 13.79
     },
     "olmo-3-1-32b-instruct": {
       "tbench-hard": 0,
@@ -103804,7 +103833,7 @@
       "aa-lcr": 79.6667,
       "frontiercode": 27.1362,
       "scicode": 50.5787,
-      "llm-stats": 46.82
+      "llm-stats": 46.49
     },
     "llama-3-2-instruct-90b-vision": {
       "gpqa": 43.2323,
@@ -103819,7 +103848,7 @@
       "aa-lcr": 6.3333,
       "frontiercode": 0,
       "scicode": 6.9444,
-      "llm-stats": 0.25
+      "llm-stats": 0.16
     },
     "nvidia-nemotron-3-nano-4b": {
       "aa-intelligence": 1.8158,
@@ -103842,7 +103871,7 @@
       "critpt": 0,
       "aa-lcr": 15.3333,
       "livecodebench": 12.5926,
-      "llm-stats": -4.61
+      "llm-stats": -4.69
     },
     "gemini-3-deep-think": {
       "critpt": 25.7143
@@ -103869,7 +103898,7 @@
       "tb4-aa": 17.1717,
       "hle": 17.9,
       "frontiercode": 19.9554,
-      "llm-stats": 40.76,
+      "llm-stats": 40.54,
       "terminal-bench": 11.82
     },
     "apriel-v1-6-15b-thinker": {
@@ -103890,7 +103919,7 @@
       "critpt": 9.1429,
       "aa-lcr": 73,
       "scicode": 46.0648,
-      "llm-stats": 41.15
+      "llm-stats": 40.94
     },
     "deephermes-3-mistral-24b-preview": {
       "gpqa": 38.1818,
@@ -103903,7 +103932,7 @@
       "ifbench": 50.2041,
       "critpt": 0,
       "aa-lcr": 0,
-      "llm-stats": 24.71
+      "llm-stats": 24.6
     },
     "llama-4-scout": {
       "tb4-aa": 0,
@@ -103915,7 +103944,7 @@
       "aa-lcr": 27.7,
       "scicode": 21.2963,
       "livecodebench": 29.9471,
-      "llm-stats": 7.13
+      "llm-stats": 7.04
     },
     "granite-4-2-8b": {
       "tb4-aa": 0,
@@ -103924,7 +103953,7 @@
       "critpt": 0.2857,
       "aa-lcr": 45,
       "scicode": 31.4815,
-      "llm-stats": 19.16
+      "llm-stats": 19.01
     },
     "ernie-4-5-300b-a47b": {
       "tbench-hard": 6.0606,
@@ -103996,7 +104025,7 @@
       "aa-lcr": 80,
       "frontiercode": 11.6442,
       "scicode": 42.9398,
-      "llm-stats": 37.42
+      "llm-stats": 37.26
     },
     "gemini-3-1-pro-preview": {
       "tb4-aa": 4.0404,
@@ -104008,7 +104037,7 @@
       "critpt": 17.7143,
       "aa-lcr": 82,
       "scicode": 58.6806,
-      "llm-stats": 42.06,
+      "llm-stats": 41.88,
       "terminal-bench": 2.73
     },
     "g9v3-39a5b": {
@@ -104035,7 +104064,8 @@
       "aa-intelligence": 24.4526,
       "tb4-aa": 11.6162,
       "hle": 16.4,
-      "frontiercode": 16.7754
+      "frontiercode": 16.7754,
+      "llm-stats": 41.57
     },
     "falcon-h1r-7b": {
       "tbench-hard": 2.2727,
@@ -104051,7 +104081,7 @@
       "tb4-aa": 0,
       "hle": 3.8,
       "frontiercode": 0,
-      "llm-stats": 24.94
+      "llm-stats": 24.8
     },
     "qwen3-next-80b-a3b": {
       "tbench-hard": 9.8485,
@@ -104075,7 +104105,7 @@
       "hle": 3.8,
       "frontiercode": 0,
       "scicode": 34.0278,
-      "llm-stats": 27.87
+      "llm-stats": 27.75
     },
     "gemma-4-31b": {
       "aa-intelligence": 4.3844,
@@ -104097,7 +104127,7 @@
       "ifbench": 38.1633,
       "critpt": 0,
       "livecodebench": 64.127,
-      "llm-stats": 18.24
+      "llm-stats": 18.13
     },
     "amazon-ergo": {
       "aa-intelligence": 38.0206,
@@ -104110,7 +104140,7 @@
       "tb4-aa": 37.8788,
       "hle": 32.7,
       "frontiercode": 31.2184,
-      "llm-stats": 47.6,
+      "llm-stats": 47.39,
       "open-design": 90,
       "terminal-bench": 37.88
     },
@@ -104123,7 +104153,7 @@
       "frontiercode": 20.8218,
       "scicode": 53.3565,
       "open-design": 81.7,
-      "llm-stats": 47.27
+      "llm-stats": 47.14
     },
     "agnes-2-5-pro-theta": {
       "aa-intelligence": 24.0795,
@@ -104139,7 +104169,7 @@
       "tb4-aa": 5.5556,
       "hle": 15.2,
       "frontiercode": 15.1038,
-      "llm-stats": 39.33
+      "llm-stats": 38.88
     },
     "granite-4-0-h-nano-1b": {
       "tbench-hard": 0,
@@ -104171,14 +104201,7 @@
       "aa-lcr": 69.3333,
       "frontiercode": 1.7689,
       "scicode": 40.162,
-      "llm-stats": 25.3
-    },
-    "qwen4-35b-a3b": {
-      "aa-intelligence": 24.7146,
-      "tb4-aa": 21.2121,
-      "hle": 11.1,
-      "frontiercode": 16.0554,
-      "llm-stats": 41.27
+      "llm-stats": 25.2
     },
     "lfm2-5-2-6b": {
       "gpqa": 55.7576,
@@ -104211,11 +104234,11 @@
       "aa-lcr": 83.3333,
       "frontiercode": 25.3526,
       "scicode": 52.3148,
-      "llm-stats": 46.73
+      "llm-stats": 46.57
     },
     "gpt-5-5-pro": {
       "critpt": 30.5714,
-      "llm-stats": 45.04
+      "llm-stats": 44.96
     },
     "nova-premier": {
       "tbench-hard": 6.8182,
@@ -104234,7 +104257,7 @@
       "aa-lcr": 83.6667,
       "frontiercode": 37.7576,
       "scicode": 62.6157,
-      "llm-stats": 51.24
+      "llm-stats": 51.02
     },
     "cogito-v2-1": {
       "tbench-hard": 16.6667,
@@ -104262,7 +104285,7 @@
       "critpt": 0,
       "aa-lcr": 0,
       "livecodebench": 23.0688,
-      "llm-stats": 4.81
+      "llm-stats": 4.72
     },
     "ling-3-2-air": {
       "aa-intelligence": 23.4383,
@@ -104320,12 +104343,12 @@
       "hle": 44.9,
       "frontiercode": 26.4535,
       "terminal-bench": 45.15,
-      "llm-stats": 49.94
+      "llm-stats": 49.78
     },
     "gpt-6-1-sol": {
       "open-design": 90.1,
       "terminal-bench": 60.91,
-      "llm-stats": 51.72
+      "llm-stats": 51.53
     },
     "hy4": {
       "open-design": 90,
@@ -104334,12 +104357,12 @@
       "tb4-aa": 37.8788,
       "hle": 32.7,
       "frontiercode": 31.2184,
-      "llm-stats": 47.6
+      "llm-stats": 47.39
     },
     "gpt-6-sol": {
       "open-design": 89.9,
       "terminal-bench": 50.3,
-      "llm-stats": 45.59
+      "llm-stats": 45.32
     },
     "mimo-2-6-flash": {
       "open-design": 83.5
@@ -104348,11 +104371,11 @@
       "open-design": 82.7,
       "deepswe": 74,
       "terminal-bench": 60.3,
-      "llm-stats": 55.32
+      "llm-stats": 55.12
     },
     "deepseek-v4-1-flash": {
       "open-design": 81.2,
-      "llm-stats": 48.15,
+      "llm-stats": 48.1,
       "critpt": 24,
       "aa-lcr": 82.6667,
       "aa-intelligence": 32.4042,
@@ -104364,7 +104387,7 @@
     },
     "claude-fable-5-1": {
       "open-design": 80.3,
-      "llm-stats": 51.58
+      "llm-stats": 51.33
     },
     "glm-5-3-flash-x": {
       "open-design": 80.1
@@ -104373,99 +104396,99 @@
       "open-design": 77.6,
       "deepswe": 73,
       "terminal-bench": 38.48,
-      "llm-stats": 51.28
+      "llm-stats": 51.13
     },
     "hy4-preview": {
       "open-design": 74.6,
       "terminal-bench": 19.09,
-      "llm-stats": 47.6
+      "llm-stats": 47.39
     },
     "qwen-3-8-max": {
       "open-design": 72,
-      "llm-stats": 49.24,
+      "llm-stats": 49.01,
       "deepswe": 57
     },
     "gemini-3-8-flash": {
       "open-design": 68.9,
       "deepswe": 74,
       "terminal-bench": 18.18,
-      "llm-stats": 47.42
+      "llm-stats": 47.33
     },
     "muse-spark-1-3": {
       "open-design": 66.6,
       "terminal-bench": 14.85,
-      "llm-stats": 50.58
+      "llm-stats": 50.5
     },
     "kimi-k3": {
       "open-design": 65.7,
       "deepswe": 69,
       "terminal-bench": 23.03,
-      "llm-stats": 49.76
+      "llm-stats": 49.59
     },
     "claude-opus-5": {
       "deepswe": 74,
-      "llm-stats": 52.09
+      "llm-stats": 51.73
     },
     "claude-fable-5": {
       "deepswe": 70,
-      "llm-stats": 51.46
+      "llm-stats": 51.13
     },
     "glm-5-3": {
       "deepswe": 69,
       "terminal-bench": 41.21,
-      "llm-stats": 49.1
+      "llm-stats": 48.97
     },
     "grok-4-6": {
       "deepswe": 67,
       "terminal-bench": 19.7,
-      "llm-stats": 42.74
+      "llm-stats": 42.58
     },
     "gpt-5-6-luna": {
       "deepswe": 67,
       "terminal-bench": 17.58,
-      "llm-stats": 42.76
+      "llm-stats": 42.63
     },
     "gpt-5-5": {
       "deepswe": 67,
-      "llm-stats": 46.14
+      "llm-stats": 45.94
     },
     "gemini-3-7-flash": {
       "deepswe": 65,
       "terminal-bench": 12.42,
-      "llm-stats": 45.63
+      "llm-stats": 45.62
     },
     "claude-opus-4-8": {
       "deepswe": 59,
-      "llm-stats": 48.53
+      "llm-stats": 48.24
     },
     "qwen3-8-max": {
       "deepswe": 57,
-      "llm-stats": 49.24,
+      "llm-stats": 49.01,
       "open-design": 72,
       "terminal-bench": 26.97
     },
     "muse-spark-1-2": {
       "deepswe": 55,
-      "llm-stats": 35.59
+      "llm-stats": 35.24
     },
     "claude-sonnet-5": {
       "deepswe": 54,
-      "llm-stats": 45.83
+      "llm-stats": 45.52
     },
     "deepseek-v4-flash": {
       "deepswe": 53
     },
     "gemini-3-6-flash": {
       "deepswe": 47,
-      "llm-stats": 41.61
+      "llm-stats": 41.17
     },
     "glm-5-2": {
       "deepswe": 44,
-      "llm-stats": 43.64
+      "llm-stats": 43.38
     },
     "gemini-3-5-flash": {
       "deepswe": 36,
-      "llm-stats": 41.82
+      "llm-stats": 41.56
     },
     "copilot-fusion": {
       "terminal-bench": 71.21
@@ -104505,25 +104528,25 @@
     },
     "ember-1": {
       "terminal-bench": 21.82,
-      "llm-stats": 41.79
+      "llm-stats": 41.77
     },
     "gpt-5-6-terra": {
       "terminal-bench": 21.52,
-      "llm-stats": 47.62
+      "llm-stats": 47.47
     },
     "inkling-small-2": {
       "terminal-bench": 13.03
     },
     "grok-4-5": {
       "terminal-bench": 12.42,
-      "llm-stats": 42.62
+      "llm-stats": 42.54
     },
     "sonnet-5": {
       "terminal-bench": 12.12
     },
     "hy4-flash": {
       "terminal-bench": 11.82,
-      "llm-stats": 40.76,
+      "llm-stats": 40.54,
       "aa-intelligence": 24.3039,
       "tb4-aa": 17.1717,
       "hle": 17.9,
@@ -104531,11 +104554,11 @@
     },
     "minimax-m3": {
       "terminal-bench": 7.58,
-      "llm-stats": 40.15
+      "llm-stats": 39.9
     },
     "deepseek-v4-pro-0813": {
       "terminal-bench": 6.67,
-      "llm-stats": 48.09
+      "llm-stats": 48.07
     },
     "beam-1-0": {
       "terminal-bench": 6.36
@@ -104550,86 +104573,89 @@
       "aa-lcr": 82,
       "tb4-aa": 4.0404,
       "hle": 31.4,
-      "llm-stats": 42.06,
+      "llm-stats": 41.88,
       "scicode": 58.6806
     },
     "gpt-5-4-mini": {
       "terminal-bench": 1.82,
-      "llm-stats": 28.85
+      "llm-stats": 28.68
     },
     "inkling-small": {
       "terminal-bench": 0.91,
-      "llm-stats": 37.17
+      "llm-stats": 36.88
     },
     "claude-mythos-5-2": {
-      "llm-stats": 58.65
+      "llm-stats": 58.24
     },
     "claude-mythos-preview": {
-      "llm-stats": 53.18
+      "llm-stats": 52.92
     },
     "muse-wonder-full-1-0": {
-      "llm-stats": 51.83
+      "llm-stats": 51.6
     },
     "ernie-5-5-flash-preview": {
-      "llm-stats": 51.11
+      "llm-stats": 50.66
     },
     "longcat-2-5": {
-      "llm-stats": 48.77
+      "llm-stats": 48.69
     },
     "muse-wonder-1-0": {
-      "llm-stats": 48.73
+      "llm-stats": 48.37
     },
     "muse-spark-1-1": {
-      "llm-stats": 47.21
-    },
-    "qwen3-8-flash": {
-      "llm-stats": 46.76
+      "llm-stats": 46.9
     },
     "swe-2": {
-      "llm-stats": 46.67
+      "llm-stats": 46.57
+    },
+    "qwen3-8-flash": {
+      "llm-stats": 46.43
     },
     "ergo-1-0": {
-      "llm-stats": 46.08,
+      "llm-stats": 45.48,
       "terminal-bench": 33.94
     },
-    "muse-ember-1-0": {
-      "llm-stats": 44.63
-    },
     "seed-2-1-pro": {
-      "llm-stats": 44.46
+      "llm-stats": 44.2
+    },
+    "muse-ember-1-0": {
+      "llm-stats": 43.77
     },
     "qwen3-7-max": {
-      "llm-stats": 43.86
+      "llm-stats": 43.65
     },
     "claude-opus-4-6": {
-      "llm-stats": 43.58
+      "llm-stats": 43.41
+    },
+    "gpt-6-2-astra-law": {
+      "llm-stats": 43.36
     },
     "claude-opus-4-7": {
-      "llm-stats": 43.37
+      "llm-stats": 43.14
     },
     "swe-2-flash": {
-      "llm-stats": 43.18
+      "llm-stats": 43.11
     },
     "claude-mythos-5-1": {
-      "llm-stats": 43.07
+      "llm-stats": 42.93
     },
     "qwen3-8-27b": {
-      "llm-stats": 43.04
+      "llm-stats": 42.66
     },
     "beam-1-0-501b-a23b": {
-      "llm-stats": 42.99
+      "llm-stats": 42.63
     },
     "kimi-k2-6": {
-      "llm-stats": 42.49
+      "llm-stats": 42.31
     },
     "gpt-5-2-pro-2025-12-11": {
-      "llm-stats": 42.05
+      "llm-stats": 41.98
     },
     "deepseek-v4-pro-max": {
-      "llm-stats": 41.94
+      "llm-stats": 41.78
     },
     "deepseek-v4-flash-vision-exp": {
-      "llm-stats": 41.79,
+      "llm-stats": 41.7,
       "gpqa": 91.3131,
       "critpt": 10.8571,
       "aa-lcr": 81.3333,
@@ -104638,920 +104664,935 @@
       "scicode": 49.6528
     },
     "hy3": {
-      "llm-stats": 41.38
+      "llm-stats": 41.16
     },
     "seed-2-1-turbo": {
-      "llm-stats": 41.31
+      "llm-stats": 41.07
     },
     "sakana-namazu": {
-      "llm-stats": 41
+      "llm-stats": 40.86
     },
     "deepseek-v4-flash-0731": {
-      "llm-stats": 40.89
+      "llm-stats": 40.81
     },
     "muse-spark": {
-      "llm-stats": 40.87
-    },
-    "gpt-5-4": {
       "llm-stats": 40.71
     },
-    "glm-5-3-flashx-legal": {
-      "llm-stats": 40.55
+    "mai-code-2": {
+      "llm-stats": 40.56
+    },
+    "gpt-5-4": {
+      "llm-stats": 40.51
     },
     "gpt-5-2-2025-12-11": {
-      "llm-stats": 40.3
+      "llm-stats": 40.17
     },
     "gpt-6-cyber": {
-      "llm-stats": 40.06
+      "llm-stats": 40.03
+    },
+    "glm-5-3-flashx-legal": {
+      "llm-stats": 39.78
     },
     "grok-4-heavy": {
-      "llm-stats": 39.69
+      "llm-stats": 39.57
+    },
+    "daisyrose-27b": {
+      "llm-stats": 38.1
     },
     "seed-2-0-pro": {
-      "llm-stats": 38.23
-    },
-    "laguna-s-2-1": {
-      "llm-stats": 38.09
-    },
-    "qwen3-6-plus": {
       "llm-stats": 38.07
     },
-    "glm-5-1": {
-      "llm-stats": 38.05
+    "flint-1-1": {
+      "llm-stats": 38.03
+    },
+    "qwen3-6-plus": {
+      "llm-stats": 37.92
     },
     "deepseek-v4-flash-max": {
-      "llm-stats": 38.05
+      "llm-stats": 37.9
+    },
+    "glm-5-1": {
+      "llm-stats": 37.83
     },
     "gemini-3-8-flash-cyber": {
-      "llm-stats": 37.84
+      "llm-stats": 37.73
     },
     "kimi-k2-5": {
-      "llm-stats": 37.67
+      "llm-stats": 37.53
+    },
+    "laguna-s-2-1": {
+      "llm-stats": 37.52
     },
     "gemini-3-pro-preview": {
-      "llm-stats": 37.54
+      "llm-stats": 37.39
     },
     "claude-opus-4-5-20251101": {
-      "llm-stats": 37.29
+      "llm-stats": 37.16
     },
     "qwen3-8-omni-flash": {
-      "llm-stats": 37.07
+      "llm-stats": 36.81
     },
-    "step-3-5-flash": {
-      "llm-stats": 35.97
+    "mai-code-2-flash": {
+      "llm-stats": 36.51
     },
     "glm-5": {
-      "llm-stats": 35.93
+      "llm-stats": 35.84
+    },
+    "step-3-5-flash": {
+      "llm-stats": 35.82
     },
     "minimax-m2-5": {
-      "llm-stats": 35.92
+      "llm-stats": 35.81
     },
     "claude-sonnet-4-6": {
-      "llm-stats": 35.91
+      "llm-stats": 35.72
     },
     "gemini-3-flash-preview": {
-      "llm-stats": 35.8
+      "llm-stats": 35.65
     },
     "gpt-5-1-thinking-2025-11-12": {
-      "llm-stats": 35.74
+      "llm-stats": 35.58
     },
     "gemini-3-5-flash-cyber": {
-      "llm-stats": 35.68
+      "llm-stats": 35.56
     },
     "gpt-5-1-instant-2025-11-12": {
-      "llm-stats": 35.63
+      "llm-stats": 35.47
     },
     "gpt-5-1-2025-11-13": {
-      "llm-stats": 35.5
+      "llm-stats": 35.34
     },
     "mercury-3": {
-      "llm-stats": 35.23
-    },
-    "mimo-v2-5": {
-      "llm-stats": 35.13
-    },
-    "deepseek-v4-flash-0423": {
-      "llm-stats": 35.04
+      "llm-stats": 35.28
     },
     "minimax-m2-7": {
-      "llm-stats": 34.98
+      "llm-stats": 34.96
     },
-    "kimi-k2-thinking-0905": {
+    "mimo-v2-5": {
       "llm-stats": 34.91
     },
+    "deepseek-v4-flash-0423": {
+      "llm-stats": 34.91
+    },
+    "kimi-k2-thinking-0905": {
+      "llm-stats": 34.77
+    },
     "mimo-v2-pro": {
-      "llm-stats": 34.56
+      "llm-stats": 34.43
     },
     "ling-3-0-flash": {
-      "llm-stats": 34.49
-    },
-    "qwen3-6-27b": {
       "llm-stats": 34.34
     },
-    "muse-glimmer-30b": {
-      "llm-stats": 34.24
+    "qwen3-6-27b": {
+      "llm-stats": 34.19
     },
     "longcat-flash-thinking-2601": {
-      "llm-stats": 34.17
+      "llm-stats": 34.04
+    },
+    "muse-glimmer-30b": {
+      "llm-stats": 34.03
     },
     "gpt-5-1-high-2025-11-12": {
-      "llm-stats": 34.12
-    },
-    "nemotron-3-5-super-vl-120b-a12b": {
       "llm-stats": 33.98
     },
+    "nemotron-3-5-super-vl-120b-a12b": {
+      "llm-stats": 33.75
+    },
     "gpt-5-2-codex": {
-      "llm-stats": 33.4
+      "llm-stats": 33.16
     },
     "solar-pro4": {
-      "llm-stats": 33.36
+      "llm-stats": 33.12
     },
     "glm-4-7": {
-      "llm-stats": 33.25
+      "llm-stats": 33.11
     },
     "seed-1-8": {
-      "llm-stats": 33.17
+      "llm-stats": 33.01
     },
     "gpt-5-high-2025-08-07": {
-      "llm-stats": 32.92
+      "llm-stats": 32.8
     },
     "deepseek-v3-2-speciale": {
-      "llm-stats": 32.82
+      "llm-stats": 32.67
     },
     "gpt-5-2025-08-07": {
-      "llm-stats": 32.78
+      "llm-stats": 32.63
     },
     "grok-4": {
-      "llm-stats": 32.72
+      "llm-stats": 32.59
     },
     "ernie-5-0": {
-      "llm-stats": 32.66
+      "llm-stats": 32.56
     },
     "qwen3-5-27b": {
-      "llm-stats": 32.65
+      "llm-stats": 32.5
     },
     "deepseek-v3-2": {
-      "llm-stats": 32.17
+      "llm-stats": 32.03
     },
     "gemma-4-31b-it": {
-      "llm-stats": 32.12
+      "llm-stats": 31.98
     },
     "mai-thinking-1": {
-      "llm-stats": 31.93
+      "llm-stats": 31.75
     },
     "qwen3-max-thinking": {
-      "llm-stats": 31.66
+      "llm-stats": 31.46
     },
     "deepseek-reasoner": {
-      "llm-stats": 31.51
+      "llm-stats": 31.37
     },
     "particle-1": {
-      "llm-stats": 31.43
+      "llm-stats": 31.27
     },
     "qwen3-6-35b-a3b": {
-      "llm-stats": 31.28
-    },
-    "gpt-5-5-instant": {
-      "llm-stats": 31.25
+      "llm-stats": 31.12
     },
     "claude-sonnet-4-5-20250929": {
-      "llm-stats": 31.25
+      "llm-stats": 31.12
+    },
+    "gpt-5-5-instant": {
+      "llm-stats": 31.05
     },
     "seed-2-0-lite": {
-      "llm-stats": 30.97
+      "llm-stats": 30.81
+    },
+    "solar-mini4": {
+      "llm-stats": 30.6
     },
     "minimax-m2-1": {
-      "llm-stats": 30.66
+      "llm-stats": 30.51
     },
     "grok-4-fast": {
-      "llm-stats": 30.49
+      "llm-stats": 30.38
     },
     "gpt-5-1-medium-2025-11-12": {
-      "llm-stats": 30.31
+      "llm-stats": 30.21
     },
     "grok-3-mini": {
-      "llm-stats": 30.3
+      "llm-stats": 30.19
     },
     "gpt-rosalind-research": {
-      "llm-stats": 30.28
+      "llm-stats": 30.17
     },
     "o3-2025-04-16": {
-      "llm-stats": 30.08
+      "llm-stats": 29.93
     },
     "gemini-3-1-flash-lite-preview": {
-      "llm-stats": 29.85
+      "llm-stats": 29.69
     },
     "nova-2-pro": {
-      "llm-stats": 29.82
+      "llm-stats": 29.67
     },
     "mimo-v2-flash": {
-      "llm-stats": 29.64
+      "llm-stats": 29.5
     },
     "qwen3-5-35b-a3b": {
-      "llm-stats": 29.62
+      "llm-stats": 29.47
     },
     "grok-3": {
-      "llm-stats": 29.38
+      "llm-stats": 29.27
     },
     "glm-5v-turbo": {
-      "llm-stats": 29.08
+      "llm-stats": 28.93
     },
     "claude-opus-4-1-20250805": {
-      "llm-stats": 29.05
-    },
-    "step-3-7-flash": {
-      "llm-stats": 28.99
+      "llm-stats": 28.9
     },
     "gemini-2-5-pro-preview-06-05": {
-      "llm-stats": 28.95
+      "llm-stats": 28.81
     },
     "gpt-5-1-codex": {
-      "llm-stats": 28.74
+      "llm-stats": 28.55
+    },
+    "step-3-7-flash": {
+      "llm-stats": 28.53
     },
     "gemma-4-26b-a4b-it": {
-      "llm-stats": 28.66
+      "llm-stats": 28.53
     },
     "gpt-5-3-chat-latest": {
-      "llm-stats": 28.61
+      "llm-stats": 28.47
     },
     "gpt-5-medium-2025-08-07": {
-      "llm-stats": 28.56
+      "llm-stats": 28.43
     },
     "gpt-5-1-codex-high": {
-      "llm-stats": 28.52
+      "llm-stats": 28.42
     },
     "nemotron-3-5-bolt-74b-a9b-24gb": {
-      "llm-stats": 28.41
+      "llm-stats": 28.22
     },
     "mai-code-1-flash": {
-      "llm-stats": 28.04
+      "llm-stats": 27.86
     },
     "glm-4-6": {
-      "llm-stats": 27.94
+      "llm-stats": 27.81
     },
     "longcat-flash-thinking": {
-      "llm-stats": 27.7
+      "llm-stats": 27.57
     },
     "seed-2-0-mini": {
-      "llm-stats": 27.21
+      "llm-stats": 27.06
     },
     "deepseek-v3-2-exp": {
-      "llm-stats": 27.16
+      "llm-stats": 27.04
     },
     "qwen3-235b-a22b-thinking-2507": {
-      "llm-stats": 27.05
-    },
-    "mai-code-1-1-flash": {
       "llm-stats": 26.93
     },
     "gemini-2-5-pro": {
-      "llm-stats": 26.88
+      "llm-stats": 26.75
     },
     "claude-opus-4-20250514": {
-      "llm-stats": 26.88
-    },
-    "glm-4-5": {
-      "llm-stats": 26.78
+      "llm-stats": 26.74
     },
     "gpt-oss-20b-high": {
-      "llm-stats": 26.77
+      "llm-stats": 26.66
+    },
+    "glm-4-5": {
+      "llm-stats": 26.65
+    },
+    "mai-code-1-1-flash": {
+      "llm-stats": 26.39
     },
     "o4-mini": {
-      "llm-stats": 26.44
+      "llm-stats": 26.32
     },
     "gpt-5-mini-2025-08-07": {
-      "llm-stats": 26.38
+      "llm-stats": 26.26
     },
     "mimo-v2-omni": {
-      "llm-stats": 26.05
+      "llm-stats": 25.86
     },
     "gpt-5-codex-2025-09-15": {
-      "llm-stats": 26.04
+      "llm-stats": 25.81
     },
     "minimax-m2": {
-      "llm-stats": 25.88
+      "llm-stats": 25.75
     },
     "qwen3-vl-235b-a22b-thinking": {
-      "llm-stats": 25.71
+      "llm-stats": 25.58
     },
     "nemotron-3-super-120b-a12b": {
-      "llm-stats": 25.69
+      "llm-stats": 25.56
     },
     "k-exaone-236b-a23b": {
-      "llm-stats": 25.18
+      "llm-stats": 25.06
     },
     "gpt-5-4-nano": {
-      "llm-stats": 24.93
+      "llm-stats": 24.78
     },
     "mimo-v2-5-pro": {
-      "llm-stats": 24.75
+      "llm-stats": 24.62
     },
     "nova-2-omni": {
-      "llm-stats": 24.67
+      "llm-stats": 24.54
     },
     "gpt-oss-120b-high": {
-      "llm-stats": 24.44
+      "llm-stats": 24.32
     },
     "nova-2-lite": {
-      "llm-stats": 24.2
+      "llm-stats": 24.07
     },
     "claude-haiku-4-5-20251001": {
-      "llm-stats": 24.18
+      "llm-stats": 24.04
     },
     "chatgpt-4o-latest": {
-      "llm-stats": 24.12
-    },
-    "laguna-xs-2-1": {
-      "llm-stats": 23.8
+      "llm-stats": 24.01
     },
     "qwen3-vl-235b-a22b-instruct": {
-      "llm-stats": 23.73
+      "llm-stats": 23.62
+    },
+    "laguna-xs-2-1": {
+      "llm-stats": 23.61
     },
     "claude-sonnet-4-20250514": {
-      "llm-stats": 23.42
+      "llm-stats": 23.29
     },
     "glm-4-5-air": {
-      "llm-stats": 23.36
+      "llm-stats": 23.23
     },
     "qwen3-235b-a22b-instruct-2507": {
-      "llm-stats": 23.2
+      "llm-stats": 23.08
     },
     "deepseek-r1-0528": {
-      "llm-stats": 23.19
+      "llm-stats": 23.08
     },
     "command-a-plus-05-2026": {
-      "llm-stats": 23.19
+      "llm-stats": 23.05
     },
     "claude-3-7-sonnet-20250219": {
-      "llm-stats": 23.03
+      "llm-stats": 22.9
     },
     "qwen3-next-80b-a3b-thinking": {
-      "llm-stats": 22.85
+      "llm-stats": 22.74
     },
     "mercury-2": {
-      "llm-stats": 22.77
+      "llm-stats": 22.63
     },
     "qwen3-vl-32b-thinking": {
-      "llm-stats": 22.73
+      "llm-stats": 22.61
     },
     "grok-4-20-beta-0309-reasoning": {
-      "llm-stats": 22.72
+      "llm-stats": 22.57
     },
     "glm-4-7-flash": {
-      "llm-stats": 22.32
+      "llm-stats": 22.19
     },
     "grok-4-3": {
-      "llm-stats": 21.33
+      "llm-stats": 21.19
     },
     "nemotron-labs-dory-1-0-4b": {
-      "llm-stats": 21.33
+      "llm-stats": 21.14
     },
     "north-mini-code-1-0": {
-      "llm-stats": 21.24
-    },
-    "u2": {
-      "llm-stats": 21.12
+      "llm-stats": 21.08
     },
     "kimi-k2-0905": {
-      "llm-stats": 21.11
+      "llm-stats": 21.01
+    },
+    "u2": {
+      "llm-stats": 20.98
     },
     "deepseek-v3-1": {
-      "llm-stats": 21.09
-    },
-    "nemotron-3-5-lightning-30b-a3b": {
-      "llm-stats": 21.02
+      "llm-stats": 20.98
     },
     "gemma-4-12b-it": {
-      "llm-stats": 21.02
+      "llm-stats": 20.9
+    },
+    "nemotron-3-5-lightning-30b-a3b": {
+      "llm-stats": 20.85
     },
     "kimi-k2-instruct": {
-      "llm-stats": 20.92
-    },
-    "gemini-2-5-flash": {
-      "llm-stats": 20.83
-    },
-    "qwen3-max": {
       "llm-stats": 20.8
     },
+    "gemini-2-5-flash": {
+      "llm-stats": 20.71
+    },
+    "qwen3-max": {
+      "llm-stats": 20.67
+    },
     "kimi-k2-instruct-0905": {
-      "llm-stats": 20.62
+      "llm-stats": 20.5
     },
     "minimax-m1-80k": {
-      "llm-stats": 20.45
+      "llm-stats": 20.33
     },
     "o3-mini": {
-      "llm-stats": 20.45
+      "llm-stats": 20.32
     },
     "qwen3-coder-480b-a35b-instruct": {
-      "llm-stats": 20.22
+      "llm-stats": 20.09
     },
     "o1-2024-12-17": {
-      "llm-stats": 20.12
+      "llm-stats": 20
     },
     "nemotron-3-nano-30b-a3b": {
-      "llm-stats": 20.08
+      "llm-stats": 19.96
     },
     "grok-code-fast-1": {
-      "llm-stats": 19.97
+      "llm-stats": 19.78
     },
     "ministral-14b-latest": {
-      "llm-stats": 19.67
+      "llm-stats": 19.56
     },
     "minimax-m1-40k": {
-      "llm-stats": 19.55
+      "llm-stats": 19.43
     },
     "qwen3-vl-32b-instruct": {
-      "llm-stats": 19.39
+      "llm-stats": 19.28
     },
     "gpt-4-5": {
-      "llm-stats": 19.17
+      "llm-stats": 19.06
     },
     "longcat-flash-chat": {
-      "llm-stats": 18.98
+      "llm-stats": 18.87
     },
     "o1-pro": {
-      "llm-stats": 18.92
-    },
-    "grok-4-1-2025-11-17": {
       "llm-stats": 18.82
     },
-    "gpt-5-nano-2025-08-07": {
-      "llm-stats": 18.41
+    "grok-4-1-2025-11-17": {
+      "llm-stats": 18.71
     },
     "diffusiongemma-26b-a4b-it": {
-      "llm-stats": 18.41
+      "llm-stats": 18.3
+    },
+    "gpt-5-nano-2025-08-07": {
+      "llm-stats": 18.29
     },
     "claude-3-5-sonnet-20241022": {
-      "llm-stats": 18.19
+      "llm-stats": 18.09
     },
     "mistral-small-latest": {
-      "llm-stats": 17.91
+      "llm-stats": 17.8
     },
     "qwen3-32b": {
-      "llm-stats": 17.6
+      "llm-stats": 17.49
     },
     "qwen3-vl-30b-a3b-thinking": {
-      "llm-stats": 17.47
+      "llm-stats": 17.36
     },
     "lfm-2-5-2-6b": {
-      "llm-stats": 17.38
+      "llm-stats": 17.24
     },
     "qwen3-14b": {
-      "llm-stats": 17.2
+      "llm-stats": 17.1
     },
     "gpt-4-1-2025-04-14": {
-      "llm-stats": 16.98
+      "llm-stats": 16.86
     },
     "qwen3-30b-a3b": {
-      "llm-stats": 16.43
+      "llm-stats": 16.32
     },
     "kimi-k1-5": {
-      "llm-stats": 16.34
+      "llm-stats": 16.24
     },
     "gemini-2-0-flash-thinking": {
-      "llm-stats": 15.98
-    },
-    "o1-preview": {
-      "llm-stats": 15.79
+      "llm-stats": 15.88
     },
     "gemini-2-0-flash": {
-      "llm-stats": 15.79
+      "llm-stats": 15.69
+    },
+    "o1-preview": {
+      "llm-stats": 15.68
     },
     "ministral-8b-latest": {
-      "llm-stats": 15.7
+      "llm-stats": 15.59
     },
     "qwen3-vl-30b-a3b-instruct": {
-      "llm-stats": 15.53
+      "llm-stats": 15.43
     },
     "qwen3-vl-8b-thinking": {
-      "llm-stats": 15.42
+      "llm-stats": 15.31
     },
     "grok-4-1-thinking-2025-11-17": {
-      "llm-stats": 15.34
+      "llm-stats": 15.26
     },
     "claude-3-5-sonnet-20240620": {
-      "llm-stats": 15.28
+      "llm-stats": 15.19
     },
     "deepseek-r1-zero": {
-      "llm-stats": 15.21
+      "llm-stats": 15.11
     },
     "qwen3-235b-a22b": {
-      "llm-stats": 14.85
+      "llm-stats": 14.75
     },
     "deepseek-v3": {
-      "llm-stats": 14.72
+      "llm-stats": 14.61
     },
     "phi-4-reasoning-plus": {
-      "llm-stats": 14.22
+      "llm-stats": 14.12
     },
     "llama-3-1-405b-instruct": {
-      "llm-stats": 14.1
+      "llm-stats": 14.01
     },
     "qwq-32b": {
-      "llm-stats": 13.83
+      "llm-stats": 13.72
     },
     "minicpm-sala": {
-      "llm-stats": 13.79
+      "llm-stats": 13.69
     },
     "deepseek-r1-distill-llama-70b": {
-      "llm-stats": 13.67
+      "llm-stats": 13.57
     },
     "qwen2-vl-72b": {
-      "llm-stats": 13.42
+      "llm-stats": 13.32
     },
     "llama-3-3-70b-instruct": {
-      "llm-stats": 13.13
+      "llm-stats": 13.04
     },
     "gpt-4o-2024-08-06": {
-      "llm-stats": 13.09
+      "llm-stats": 12.98
     },
     "qwen3-vl-8b-instruct": {
-      "llm-stats": 13.02
+      "llm-stats": 12.92
     },
     "gpt-4-1-mini-2025-04-14": {
-      "llm-stats": 12.95
+      "llm-stats": 12.84
     },
     "devstral-medium-2507": {
-      "llm-stats": 12.77
-    },
-    "deepseek-v3-0324": {
       "llm-stats": 12.61
     },
+    "deepseek-v3-0324": {
+      "llm-stats": 12.52
+    },
     "kimi-k2-base": {
-      "llm-stats": 12.58
+      "llm-stats": 12.48
     },
     "gemma-4-e4b-it": {
-      "llm-stats": 12.47
+      "llm-stats": 12.37
     },
     "llama-3-3-nemotron-super-49b-v1": {
-      "llm-stats": 12.45
+      "llm-stats": 12.35
     },
     "qwen2-5-vl-72b": {
-      "llm-stats": 12.19
+      "llm-stats": 12.1
     },
     "deepseek-r1-distill-qwen-32b": {
-      "llm-stats": 12.17
+      "llm-stats": 12.07
     },
     "qwen3-vl-4b-thinking": {
-      "llm-stats": 12.12
+      "llm-stats": 12.01
     },
     "magistral-medium": {
-      "llm-stats": 12.05
+      "llm-stats": 11.95
     },
     "gemini-2-0-flash-lite": {
-      "llm-stats": 11.68
+      "llm-stats": 11.58
     },
     "nova-pro": {
-      "llm-stats": 11.64
+      "llm-stats": 11.55
     },
     "qwen-2-5-72b-instruct": {
-      "llm-stats": 11.42
+      "llm-stats": 11.33
     },
     "gemini-1-5-pro": {
-      "llm-stats": 11.38
+      "llm-stats": 11.29
     },
     "phi-4-reasoning": {
-      "llm-stats": 11.24
+      "llm-stats": 11.14
     },
     "pixtral-large": {
-      "llm-stats": 11
+      "llm-stats": 10.91
     },
     "gpt-4o-2024-05-13": {
-      "llm-stats": 10.95
-    },
-    "grok-2": {
       "llm-stats": 10.86
     },
+    "grok-2": {
+      "llm-stats": 10.77
+    },
     "ministral-3b-latest": {
-      "llm-stats": 10.35
+      "llm-stats": 10.24
     },
     "medgemma-2-26b-a4b-it": {
-      "llm-stats": 10.1
+      "llm-stats": 10.06
     },
     "deepseek-r1-distill-qwen-14b": {
-      "llm-stats": 10.07
+      "llm-stats": 9.97
     },
     "qwen3-vl-4b-instruct": {
-      "llm-stats": 10.02
+      "llm-stats": 9.92
     },
     "magistral-small-2506": {
-      "llm-stats": 9.94
+      "llm-stats": 9.84
     },
     "mistral-large-3-2509": {
-      "llm-stats": 9.93
+      "llm-stats": 9.84
     },
     "ministral-3-14b-instruct-2512": {
-      "llm-stats": 9.79
+      "llm-stats": 9.7
     },
     "gemini-2-5-flash-lite": {
-      "llm-stats": 9.46
+      "llm-stats": 9.35
     },
     "claude-3-opus-20240229": {
-      "llm-stats": 9.34
+      "llm-stats": 9.25
     },
     "qwen2-5-vl-32b": {
-      "llm-stats": 9.29
+      "llm-stats": 9.2
     },
     "o1-mini": {
-      "llm-stats": 9.29
+      "llm-stats": 9.2
     },
     "medgemma-4b-it": {
-      "llm-stats": 8.73
+      "llm-stats": 8.69
     },
     "gpt-4-turbo-2024-04-09": {
-      "llm-stats": 8.56
+      "llm-stats": 8.47
     },
     "qwq-32b-preview": {
-      "llm-stats": 8.22
+      "llm-stats": 8.12
     },
     "mistral-large-latest": {
-      "llm-stats": 8.2
-    },
-    "devstral-small-2507": {
-      "llm-stats": 8.13
+      "llm-stats": 8.1
     },
     "mistral-large-3-675b-instruct-2512-nvfp4": {
-      "llm-stats": 8.09
-    },
-    "nova-2-sonic": {
-      "llm-stats": 8.05
-    },
-    "grok-2-mini": {
-      "llm-stats": 8.04
-    },
-    "mistral-large-3-675b-base-2512": {
       "llm-stats": 7.99
     },
-    "mistral-large-3-675b-instruct-2512-eagle": {
+    "devstral-small-2507": {
+      "llm-stats": 7.98
+    },
+    "grok-2-mini": {
+      "llm-stats": 7.95
+    },
+    "nova-2-sonic": {
+      "llm-stats": 7.95
+    },
+    "mistral-large-3-675b-base-2512": {
       "llm-stats": 7.89
     },
+    "mistral-large-3-675b-instruct-2512-eagle": {
+      "llm-stats": 7.79
+    },
     "mistral-small-3-2-24b-instruct-2506": {
-      "llm-stats": 7.81
+      "llm-stats": 7.71
     },
     "gemma-3-27b-it": {
-      "llm-stats": 7.65
+      "llm-stats": 7.55
     },
     "deepseek-r1-distill-qwen-7b": {
-      "llm-stats": 7.59
+      "llm-stats": 7.49
     },
     "deepseek-v2-5": {
-      "llm-stats": 7.53
+      "llm-stats": 7.44
     },
     "qvq-72b-preview": {
-      "llm-stats": 7.39
+      "llm-stats": 7.3
     },
     "ministral-3-8b-instruct-2512": {
-      "llm-stats": 7.34
+      "llm-stats": 7.26
     },
     "llama-3-1-70b-instruct": {
-      "llm-stats": 6.96
+      "llm-stats": 6.87
     },
     "nova-lite": {
-      "llm-stats": 6.9
+      "llm-stats": 6.82
     },
     "mistral-large-2-2407": {
-      "llm-stats": 6.86
+      "llm-stats": 6.77
     },
     "qwen-2-5-32b-instruct": {
-      "llm-stats": 6.85
+      "llm-stats": 6.76
     },
     "qwen2-5-vl-7b": {
-      "llm-stats": 6.44
+      "llm-stats": 6.34
     },
     "phi-4-mini-reasoning": {
-      "llm-stats": 6.32
+      "llm-stats": 6.23
     },
     "deepseek-r1-distill-llama-8b": {
-      "llm-stats": 6.17
+      "llm-stats": 6.07
     },
     "gemma-4-e2b-it": {
-      "llm-stats": 5.76
+      "llm-stats": 5.66
     },
     "gemini-1-5-flash": {
-      "llm-stats": 5.4
+      "llm-stats": 5.31
     },
     "qwen2-72b-instruct": {
-      "llm-stats": 5.2
+      "llm-stats": 5.11
     },
     "gemma-3-12b-it": {
-      "llm-stats": 5
+      "llm-stats": 4.91
     },
     "qwen2-5-omni-7b": {
-      "llm-stats": 4.68
+      "llm-stats": 4.59
     },
     "llama-3-2-90b-instruct": {
-      "llm-stats": 4.56
+      "llm-stats": 4.48
     },
     "claude-3-5-haiku-20241022": {
-      "llm-stats": 4.44
+      "llm-stats": 4.34
     },
     "llama-3-1-nemotron-nano-8b-v1": {
-      "llm-stats": 4
+      "llm-stats": 3.91
     },
     "hermes-3-405b": {
-      "llm-stats": 3.78
+      "llm-stats": 3.69
     },
     "mistral-small-3-1-24b-instruct-2503": {
-      "llm-stats": 3.63
-    },
-    "hermes-3-70b": {
-      "llm-stats": 3.57
+      "llm-stats": 3.55
     },
     "mistral-small-24b-instruct-2501": {
-      "llm-stats": 3.56
+      "llm-stats": 3.47
+    },
+    "hermes-3-70b": {
+      "llm-stats": 3.46
     },
     "qwen-2-5-14b-instruct": {
-      "llm-stats": 3.11
+      "llm-stats": 3.02
     },
     "ministral-3-14b-base-2512": {
-      "llm-stats": 3.08
+      "llm-stats": 3
     },
     "gpt-4o-mini-2024-07-18": {
-      "llm-stats": 3.06
+      "llm-stats": 2.97
     },
     "lfm-2-5-vl-3b": {
-      "llm-stats": 2.52
+      "llm-stats": 2.43
     },
     "gpt-4-0613": {
-      "llm-stats": 2.5
+      "llm-stats": 2.41
     },
     "deepseek-vl2": {
-      "llm-stats": 2.14
+      "llm-stats": 2.05
     },
     "phi-4-multimodal-instruct": {
-      "llm-stats": 2.11
+      "llm-stats": 2.02
     },
     "qwen-2-5-7b-instruct": {
-      "llm-stats": 1.9
-    },
-    "ministral-3-3b-instruct-2512": {
-      "llm-stats": 1.84
-    },
-    "granite-3-3-8b-instruct": {
       "llm-stats": 1.82
     },
+    "ministral-3-3b-instruct-2512": {
+      "llm-stats": 1.76
+    },
+    "granite-3-3-8b-instruct": {
+      "llm-stats": 1.74
+    },
     "qwen-2-5-coder-32b-instruct": {
-      "llm-stats": 1.51
+      "llm-stats": 1.43
     },
     "phi-3-5-moe-instruct": {
-      "llm-stats": 1.4
+      "llm-stats": 1.32
     },
     "claude-3-sonnet-20240229": {
-      "llm-stats": 1.19
+      "llm-stats": 1.11
     },
     "gpt-4-1-nano-2025-04-14": {
-      "llm-stats": 0.74
+      "llm-stats": 0.65
     },
     "deepseek-vl2-small": {
-      "llm-stats": 0.47
+      "llm-stats": 0.39
     },
     "jamba-1-5-large": {
-      "llm-stats": 0.41
+      "llm-stats": 0.33
     },
     "gemini-diffusion": {
-      "llm-stats": -0.02
+      "llm-stats": -0.11
     },
     "llama-3-1-nemotron-70b-instruct": {
-      "llm-stats": -0.14
+      "llm-stats": -0.22
     },
     "mistral-small-3-1-24b-base-2503": {
-      "llm-stats": -0.23
+      "llm-stats": -0.31
     },
     "codestral-22b": {
-      "llm-stats": -0.51
+      "llm-stats": -0.59
     },
     "mistral-small-24b-base-2501": {
-      "llm-stats": -0.78
+      "llm-stats": -0.86
     },
     "command-r-plus-04-2024": {
-      "llm-stats": -1.08
+      "llm-stats": -1.16
     },
     "granite-3-3-8b-base": {
-      "llm-stats": -1.13
+      "llm-stats": -1.21
     },
     "gemma-2-27b-it": {
-      "llm-stats": -1.25
+      "llm-stats": -1.33
     },
     "gemini-1-5-flash-8b": {
-      "llm-stats": -1.34
+      "llm-stats": -1.42
     },
     "grok-1-5v": {
-      "llm-stats": -1.46
+      "llm-stats": -1.54
     },
     "medgemma-2-e4b-it": {
-      "llm-stats": -1.57
-    },
-    "ministral-3-8b-base-2512": {
       "llm-stats": -1.6
     },
+    "ministral-3-8b-base-2512": {
+      "llm-stats": -1.68
+    },
     "llama-3-2-11b-instruct": {
-      "llm-stats": -1.87
+      "llm-stats": -1.95
     },
     "claude-3-haiku-20240307": {
-      "llm-stats": -1.96
+      "llm-stats": -2.04
     },
     "pixtral-12b-2409": {
-      "llm-stats": -2.33
+      "llm-stats": -2.41
     },
     "gemma-3-4b-it": {
-      "llm-stats": -2.49
+      "llm-stats": -2.58
     },
     "shieldstral-1-0-3b": {
-      "llm-stats": -2.75
+      "llm-stats": -2.81
     },
     "grok-1-5": {
-      "llm-stats": -3.17
+      "llm-stats": -3.25
     },
     "llama-3-1-8b-instruct": {
-      "llm-stats": -3.19
+      "llm-stats": -3.28
     },
     "gpt-5-1-codex-mini": {
-      "llm-stats": -3.29
+      "llm-stats": -3.37
     },
     "deepseek-r1-distill-qwen-1-5b": {
-      "llm-stats": -3.59
+      "llm-stats": -3.68
     },
     "qwen-2-5-coder-7b-instruct": {
-      "llm-stats": -3.69
-    },
-    "grok-4-20-beta-0309-non-reasoning": {
       "llm-stats": -3.77
     },
+    "grok-4-20-beta-0309-non-reasoning": {
+      "llm-stats": -3.81
+    },
     "phi-3-5-vision-instruct": {
-      "llm-stats": -3.83
+      "llm-stats": -3.91
     },
     "phi-3-5-mini-instruct": {
-      "llm-stats": -4.24
+      "llm-stats": -4.33
     },
     "qwen2-7b-instruct": {
-      "llm-stats": -5.08
-    },
-    "ministral-8b-instruct-2410": {
       "llm-stats": -5.16
     },
+    "ministral-8b-instruct-2410": {
+      "llm-stats": -5.25
+    },
     "mistral-nemo-instruct-2407": {
-      "llm-stats": -5.24
+      "llm-stats": -5.32
     },
     "gemma-3n-e4b-it": {
-      "llm-stats": -5.36
+      "llm-stats": -5.44
     },
     "gemma-2-9b-it": {
-      "llm-stats": -5.4
+      "llm-stats": -5.48
     },
     "deepseek-vl2-tiny": {
-      "llm-stats": -5.42
+      "llm-stats": -5.5
     },
     "gemma-3n-e4b-it-litert-preview": {
-      "llm-stats": -5.84
+      "llm-stats": -5.92
     },
     "gemini-1-0-pro": {
-      "llm-stats": -5.97
+      "llm-stats": -6.05
     },
     "north-micro-vision-instruct": {
-      "llm-stats": -5.99
+      "llm-stats": -6.08
     },
     "jamba-1-5-mini": {
-      "llm-stats": -6.11
+      "llm-stats": -6.19
     },
     "granite-4-0-tiny-preview": {
-      "llm-stats": -6.27
+      "llm-stats": -6.35
     },
     "aion-1-0-instruct": {
-      "llm-stats": -6.58
+      "llm-stats": -6.66
     },
     "llama-3-2-3b-instruct": {
-      "llm-stats": -6.59
+      "llm-stats": -6.67
     },
     "gemma-3n-e4b": {
-      "llm-stats": -6.7
+      "llm-stats": -6.78
     },
     "ministral-3-3b-base-2512": {
-      "llm-stats": -6.91
+      "llm-stats": -6.99
     },
     "gpt-3-5-turbo-0125": {
-      "llm-stats": -9.86
+      "llm-stats": -9.94
     },
     "gemma-3n-e2b-it-litert-preview": {
-      "llm-stats": -10.22
+      "llm-stats": -10.3
     },
     "gemma-3n-e2b": {
-      "llm-stats": -10.79
+      "llm-stats": -10.87
     },
     "gemma-3n-e2b-it": {
-      "llm-stats": -11.26
+      "llm-stats": -11.34
     },
     "gemma-3-1b-it": {
-      "llm-stats": -11.32
+      "llm-stats": -11.41
     },
     "ernie-4-5": {
-      "llm-stats": -14.15
+      "llm-stats": -14.23
     },
     "muse-spark-1-2-contributor": {
-      "llm-stats": 35.59,
+      "llm-stats": 35.24,
       "deepswe": 55
     },
     "muse-spark-1-3-contributor": {
-      "llm-stats": 50.58,
+      "llm-stats": 50.5,
       "open-design": 66.6,
       "terminal-bench": 14.85
     },
@@ -105560,12 +105601,12 @@
       "tb4-aa": 37.8788,
       "hle": 32.7,
       "frontiercode": 31.2184,
-      "llm-stats": 47.6,
+      "llm-stats": 47.39,
       "open-design": 74.6,
       "terminal-bench": 19.09
     },
     "tencent-hy3": {
-      "llm-stats": 41.38
+      "llm-stats": 41.16
     },
     "kimi-k2-7-code-highspeed": {
       "tbench-hard": 44.697,
@@ -105576,14 +105617,14 @@
       "aa-lcr": 79.3333,
       "tb4-aa": 1.0101,
       "hle": 14.8,
-      "llm-stats": 37.5,
+      "llm-stats": 37.13,
       "scicode": 47.8009
     },
     "glm-5-3-flashx": {
       "open-design": 80.1
     },
     "glm-5-2-fast": {
-      "llm-stats": 43.64,
+      "llm-stats": 43.38,
       "deepswe": 44
     },
     "deepseek-v4-pro-latest": {
@@ -105594,7 +105635,7 @@
       "tb4-aa": 14.1414,
       "hle": 20.5,
       "frontiercode": 17.0743,
-      "llm-stats": 48.09,
+      "llm-stats": 48.07,
       "scicode": 51.7361,
       "terminal-bench": 6.67,
       "deepswe": 63
@@ -105612,7 +105653,7 @@
       "tb4-aa": 32.3232,
       "hle": 25.3,
       "frontiercode": 28.2448,
-      "llm-stats": 48.15,
+      "llm-stats": 48.1,
       "scicode": 55.9028,
       "open-design": 81.2,
       "terminal-bench": 38.48
@@ -105624,7 +105665,7 @@
       "tb4-aa": 32.3232,
       "hle": 25.3,
       "frontiercode": 28.2448,
-      "llm-stats": 48.15,
+      "llm-stats": 48.1,
       "scicode": 55.9028,
       "open-design": 81.2,
       "terminal-bench": 38.48
@@ -105636,7 +105677,7 @@
       "tb4-aa": 32.3232,
       "hle": 25.3,
       "frontiercode": 28.2448,
-      "llm-stats": 48.15,
+      "llm-stats": 48.1,
       "scicode": 55.9028,
       "open-design": 81.2,
       "terminal-bench": 38.48
@@ -105646,23 +105687,23 @@
       "tb4-aa": 47.4747,
       "hle": 44.9,
       "frontiercode": 26.4535,
-      "llm-stats": 49.94,
+      "llm-stats": 49.78,
       "terminal-bench": 45.15
     },
     "qwen-3-8-omni-flash": {
-      "llm-stats": 37.07
+      "llm-stats": 36.81
     },
     "qwen-3-8-max-0902": {
       "terminal-bench": 26.97
     },
     "qwen-3-8-27b": {
-      "llm-stats": 43.04
+      "llm-stats": 42.66
     },
     "qwen-3-6-plus": {
-      "llm-stats": 38.07
+      "llm-stats": 37.92
     },
     "qwen-3-7-max": {
-      "llm-stats": 43.86
+      "llm-stats": 43.65
     },
     "qwen-3-7-plus": {
       "tbench-hard": 46.9697,
@@ -105673,11 +105714,11 @@
       "aa-lcr": 73,
       "tb4-aa": 1.0101,
       "hle": 13.9,
-      "llm-stats": 41.15,
+      "llm-stats": 40.94,
       "scicode": 46.0648
     },
     "qwen-3-8-flash": {
-      "llm-stats": 46.76
+      "llm-stats": 46.43
     },
     "mimo-v2-6-pro-ultraspeed": {
       "critpt": 26.5714,
@@ -105686,15 +105727,15 @@
       "tb4-aa": 35.3535,
       "hle": 15.2,
       "frontiercode": 23.9701,
-      "llm-stats": 47.39,
+      "llm-stats": 47.29,
       "scicode": 60.8796,
       "terminal-bench": 26.97
     },
     "claude-haiku-4-5": {
-      "llm-stats": 24.18
+      "llm-stats": 24.04
     },
     "gemini-3-1-flash-lite": {
-      "llm-stats": 29.85
+      "llm-stats": 29.69
     },
     "deepseek-v4-1-flash-fast": {
       "critpt": 24,
@@ -105703,13 +105744,13 @@
       "tb4-aa": 32.3232,
       "hle": 25.3,
       "frontiercode": 28.2448,
-      "llm-stats": 48.15,
+      "llm-stats": 48.1,
       "scicode": 55.9028,
       "open-design": 81.2,
       "terminal-bench": 38.48
     },
     "claude-sonnet-4": {
-      "llm-stats": 23.42
+      "llm-stats": 23.29
     },
     "ergo": {
       "aa-intelligence": 38.0206,
@@ -105728,7 +105769,7 @@
       "tb4-aa": 0,
       "hle": 3.8,
       "frontiercode": 0,
-      "llm-stats": 27.87,
+      "llm-stats": 27.75,
       "livecodebench": 87.8307,
       "scicode": 34.0278
     },
@@ -105741,7 +105782,7 @@
       "aa-lcr": 34.6667,
       "tb4-aa": 0,
       "hle": 4.8,
-      "llm-stats": 17.01,
+      "llm-stats": 16.9,
       "livecodebench": 77.672,
       "scicode": 38.8889
     },
@@ -105757,22 +105798,22 @@
       "aa-lcr": 79.3333,
       "frontiercode": 1.0901,
       "scicode": 40.2778,
-      "llm-stats": 35.42
+      "llm-stats": 35.25
     },
     "nemotron-3-super": {
-      "llm-stats": 25.69
+      "llm-stats": 25.56
     },
     "qwen3-coder-480b": {
-      "llm-stats": 20.22
+      "llm-stats": 20.09
     },
     "gemini-3-8-flash-1": {
       "open-design": 68.9,
       "deepswe": 74,
       "terminal-bench": 18.18,
-      "llm-stats": 47.42
+      "llm-stats": 47.33
     },
     "deepseek-3-2": {
-      "llm-stats": 32.17
+      "llm-stats": 32.03
     },
     "beam": {
       "aa-intelligence": 17.663,
@@ -105966,6 +106007,20 @@
       },
       "scicode": {
         "variant": "Max, Default Fallback"
+      }
+    },
+    "gpt-6-3-astra": {
+      "aa-intelligence": {
+        "variant": "Max"
+      },
+      "tb4-aa": {
+        "variant": "Xhigh"
+      },
+      "hle": {
+        "variant": "Persistent"
+      },
+      "frontiercode": {
+        "variant": "Max"
       }
     },
     "gpt-6-1-terra": {
@@ -106231,6 +106286,20 @@
       },
       "terminal-bench": {
         "variant": "Codex"
+      }
+    },
+    "qwen4-35b-a3b": {
+      "aa-intelligence": {
+        "variant": "Xhigh"
+      },
+      "tb4-aa": {
+        "variant": "Xhigh"
+      },
+      "hle": {
+        "variant": "Xhigh"
+      },
+      "frontiercode": {
+        "variant": "Low"
       }
     },
     "claude-haiku-5-5": {
@@ -107266,20 +107335,6 @@
       },
       "livecodebench": {
         "variant": "Reasoning"
-      }
-    },
-    "qwen4-35b-a3b": {
-      "aa-intelligence": {
-        "variant": "Xhigh"
-      },
-      "tb4-aa": {
-        "variant": "Xhigh"
-      },
-      "hle": {
-        "variant": "Xhigh"
-      },
-      "frontiercode": {
-        "variant": "Xhigh"
       }
     },
     "nemotron-3-5-super-vl": {
@@ -109205,6 +109260,112 @@
         ]
       ]
     },
+    "gpt-6-3-astra": {
+      "aa-intelligence": [
+        [
+          64.0301,
+          "Max"
+        ],
+        [
+          62.9643,
+          "Persistent"
+        ],
+        [
+          62.1655,
+          "Xhigh"
+        ],
+        [
+          61.052,
+          "High"
+        ],
+        [
+          57.2415,
+          "Medium"
+        ],
+        [
+          43.2449,
+          "Low"
+        ]
+      ],
+      "tb4-aa": [
+        [
+          66.6667,
+          "Xhigh"
+        ],
+        [
+          66.1616,
+          "Max"
+        ],
+        [
+          64.1414,
+          "High"
+        ],
+        [
+          63.6364,
+          "Persistent"
+        ],
+        [
+          60.6061,
+          "Medium"
+        ],
+        [
+          48.4848,
+          "Low"
+        ]
+      ],
+      "hle": [
+        [
+          74.6,
+          "Persistent"
+        ],
+        [
+          73.9,
+          "Max"
+        ],
+        [
+          69.1,
+          "Xhigh"
+        ],
+        [
+          66,
+          "High"
+        ],
+        [
+          56.2,
+          "Medium"
+        ],
+        [
+          45.9,
+          "Low"
+        ]
+      ],
+      "frontiercode": [
+        [
+          48.362,
+          "Max"
+        ],
+        [
+          48.0536,
+          "Persistent"
+        ],
+        [
+          44.953,
+          "High"
+        ],
+        [
+          44.7756,
+          "Medium"
+        ],
+        [
+          44.6461,
+          "Xhigh"
+        ],
+        [
+          23.2504,
+          "Low"
+        ]
+      ]
+    },
     "gpt-6-1-terra": {
       "aa-intelligence": [
         [
@@ -109949,6 +110110,80 @@
         ],
         [
           43.0556,
+          "Non-reasoning"
+        ]
+      ]
+    },
+    "qwen4-35b-a3b": {
+      "aa-intelligence": [
+        [
+          24.7146,
+          "Xhigh"
+        ],
+        [
+          22.9379,
+          "High"
+        ],
+        [
+          22.826,
+          "Low"
+        ],
+        [
+          13.6946,
+          "Non-reasoning"
+        ]
+      ],
+      "tb4-aa": [
+        [
+          21.2121,
+          "Xhigh"
+        ],
+        [
+          11.6162,
+          "Low"
+        ],
+        [
+          11.1111,
+          "High"
+        ],
+        [
+          0.5051,
+          "Non-reasoning"
+        ]
+      ],
+      "hle": [
+        [
+          11.1,
+          "Xhigh"
+        ],
+        [
+          10.2,
+          "Low"
+        ],
+        [
+          9.9,
+          "High"
+        ],
+        [
+          5.9,
+          "Non-reasoning"
+        ]
+      ],
+      "frontiercode": [
+        [
+          16.9437,
+          "Low"
+        ],
+        [
+          16.0554,
+          "Xhigh"
+        ],
+        [
+          15.9113,
+          "High"
+        ],
+        [
+          7.3984,
           "Non-reasoning"
         ]
       ]
@@ -116542,7 +116777,7 @@
       "retentionDays": 30,
       "retentionNote": "hed files, code snippets, model outputs, and related request data, is retained for up to thirty (30) days unless you enable zero data retention or a different retention period is required by",
       "sourceUrl": "https://commandcode.ai/privacy",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "crawled": true
     },
     {
@@ -117229,12 +117464,12 @@
   },
   "fx": {
     "base": "USD",
-    "updatedAt": "Thu, 10 Dec 2026 00:02:32 +0000",
+    "updatedAt": "Fri, 11 Dec 2026 00:02:31 +0000",
     "rates": {
-      "EUR": 0.919055,
-      "CNY": 6.68555,
-      "GBP": 0.766716,
-      "JPY": 161.117008
+      "EUR": 0.925379,
+      "CNY": 6.688236,
+      "GBP": 0.770878,
+      "JPY": 161.429167
     }
   },
   "statistics": {
