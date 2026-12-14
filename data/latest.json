@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-13T17:51:28.770Z",
+  "generatedAt": "2026-12-14T19:23:51.567Z",
   "targetMonthlyPrice": 1,
   "methodology": {
     "basis": "Official raw data + provider credit formulas + workload patterns. '60 for 10' is only the sticker value; comparability comes from base credits (token prices) + cache model + pattern.",
@@ -99,8 +99,8 @@
       },
       "modelRows": [
         {
-          "model": "DeepSeek V4.1 Flash",
-          "family": "deepseek v4.1 flash",
+          "model": "DeepSeek V4.1 Flash 1214",
+          "family": "deepseek v4.1 flash 1214",
           "allowance": 100,
           "window": null,
           "windowNote": null,
@@ -118,7 +118,6 @@
           "normalizedPer1": 27233.11546840959,
           "privacy": {
             "training": false,
-            "retentionDays": true,
             "validUntil": "2026-12-31"
           },
           "estimate": null,
@@ -129,8 +128,8 @@
           "confidenceNote": "Official per-model monthly limit in USD from the feed; 5h/weekly windows are the documented shares of it (20 % / 50 %)"
         },
         {
-          "model": "DeepSeek V4.1 Flash",
-          "family": "deepseek v4.1 flash",
+          "model": "DeepSeek V4.1 Flash 1214",
+          "family": "deepseek v4.1 flash 1214",
           "allowance": 100,
           "window": null,
           "windowNote": null,
@@ -148,7 +147,6 @@
           "normalizedPer1": 13616.557734204795,
           "privacy": {
             "training": false,
-            "retentionDays": true,
             "validUntil": "2026-12-31"
           },
           "estimate": null,
@@ -327,7 +325,7 @@
           "requestsRawInWindow": 282485.8757062147,
           "normalizedPer1": 28248.58757062147,
           "privacy": {
-            "training": true,
+            "training": false,
             "retentionDays": false,
             "validUntil": null
           },
@@ -357,7 +355,7 @@
           "requestsRawInWindow": 282485.8757062147,
           "normalizedPer1": 28248.58757062147,
           "privacy": {
-            "training": true,
+            "training": false,
             "retentionDays": false,
             "validUntil": null
           },
@@ -1285,8 +1283,8 @@
       },
       "modelRows": [
         {
-          "model": "DeepSeek V4.1 Flash",
-          "family": "deepseek v4.1 flash",
+          "model": "DeepSeek V4.1 Flash 1214",
+          "family": "deepseek v4.1 flash 1214",
           "allowance": 200,
           "window": null,
           "windowNote": null,
@@ -1304,7 +1302,6 @@
           "normalizedPer1": 13616.557734204795,
           "privacy": {
             "training": false,
-            "retentionDays": true,
             "validUntil": "2026-12-31"
           },
           "estimate": null,
@@ -1315,8 +1312,8 @@
           "confidenceNote": "Official per-model monthly limit in USD from the feed; 5h/weekly windows are the documented shares of it (20 % / 50 %)"
         },
         {
-          "model": "DeepSeek V4.1 Flash",
-          "family": "deepseek v4.1 flash",
+          "model": "DeepSeek V4.1 Flash 1214",
+          "family": "deepseek v4.1 flash 1214",
           "allowance": 200,
           "window": null,
           "windowNote": null,
@@ -1334,7 +1331,6 @@
           "normalizedPer1": 6808.278867102397,
           "privacy": {
             "training": false,
-            "retentionDays": true,
             "validUntil": "2026-12-31"
           },
           "estimate": null,
@@ -1513,7 +1509,7 @@
           "requestsRawInWindow": 564971.7514124294,
           "normalizedPer1": 14124.293785310734,
           "privacy": {
-            "training": true,
+            "training": false,
             "retentionDays": false,
             "validUntil": null
           },
@@ -1543,7 +1539,7 @@
           "requestsRawInWindow": 564971.7514124294,
           "normalizedPer1": 14124.293785310734,
           "privacy": {
-            "training": true,
+            "training": false,
             "retentionDays": false,
             "validUntil": null
           },
@@ -2471,8 +2467,8 @@
       },
       "modelRows": [
         {
-          "model": "DeepSeek V4.1 Flash",
-          "family": "deepseek v4.1 flash",
+          "model": "DeepSeek V4.1 Flash 1214",
+          "family": "deepseek v4.1 flash 1214",
           "allowance": 105,
           "window": null,
           "windowNote": null,
@@ -2490,7 +2486,6 @@
           "normalizedPer1": 14297.385620915034,
           "privacy": {
             "training": false,
-            "retentionDays": true,
             "validUntil": "2026-12-31"
           },
           "estimate": null,
@@ -2501,8 +2496,8 @@
           "confidenceNote": "Official per-model monthly limit in USD from the feed; 5h/weekly windows are the documented shares of it (20 % / 50 %)"
         },
         {
-          "model": "DeepSeek V4.1 Flash",
-          "family": "deepseek v4.1 flash",
+          "model": "DeepSeek V4.1 Flash 1214",
+          "family": "deepseek v4.1 flash 1214",
           "allowance": 105,
           "window": null,
           "windowNote": null,
@@ -2520,7 +2515,6 @@
           "normalizedPer1": 7148.692810457517,
           "privacy": {
             "training": false,
-            "retentionDays": true,
             "validUntil": "2026-12-31"
           },
           "estimate": null,
@@ -2699,7 +2693,7 @@
           "requestsRawInWindow": 306026.3653483992,
           "normalizedPer1": 15301.31826741996,
           "privacy": {
-            "training": true,
+            "training": false,
             "retentionDays": false,
             "validUntil": null
           },
@@ -2729,7 +2723,7 @@
           "requestsRawInWindow": 306026.3653483992,
           "normalizedPer1": 15301.31826741996,
           "privacy": {
-            "training": true,
+            "training": false,
             "retentionDays": false,
             "validUntil": null
           },
@@ -51326,13 +51320,13 @@
   ],
   "modelMeta": {
     "counts": {
-      "total": 159,
+      "total": 160,
       "nonGenerating": 8,
-      "vision": 69,
+      "vision": 70,
       "audio": 14
     },
     "byFamily": {
-      "deepseek v4.1 flash": {
+      "deepseek v4.1 flash 1214": {
         "input": [
           "text",
           "image"
@@ -51341,11 +51335,11 @@
           "text"
         ],
         "kind": "chat",
-        "source": "models.dev",
+        "source": "models.dev:deepseek/deepseek-flash",
         "note": null,
         "generates": true,
-        "verified": false,
-        "vision": false,
+        "verified": true,
+        "vision": true,
         "audioIn": false,
         "audioOut": false,
         "imageOut": false
@@ -51848,7 +51842,8 @@
       "minimax m4": {
         "input": [
           "text",
-          "image"
+          "image",
+          "video"
         ],
         "output": [
           "text"
@@ -52092,6 +52087,24 @@
         "generates": true,
         "verified": true,
         "vision": true,
+        "audioIn": false,
+        "audioOut": false,
+        "imageOut": false
+      },
+      "deepseek v4.1 flash": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ],
+        "kind": "chat",
+        "source": "models.dev",
+        "note": null,
+        "generates": true,
+        "verified": false,
+        "vision": false,
         "audioIn": false,
         "audioOut": false,
         "imageOut": false
@@ -52677,7 +52690,7 @@
           "text"
         ],
         "kind": "chat",
-        "source": "models.dev:anthropic/claude-haiku-4-5",
+        "source": "models.dev:anthropic/claude-haiku-4-5-20251001",
         "note": null,
         "generates": true,
         "verified": true,
@@ -89268,7 +89281,7 @@
   "modelComparisons": [
     {
       "planId": "opencode-go",
-      "family": "deepseek v4.1 flash",
+      "family": "deepseek v4.1 flash 1214",
       "modelCount": 2,
       "normalizedPer1Median": 20424.836601307194,
       "normalizedPer1Mean": 20424.836601307194
@@ -89464,7 +89477,7 @@
     },
     {
       "planId": "opencode-go-plus",
-      "family": "deepseek v4.1 flash",
+      "family": "deepseek v4.1 flash 1214",
       "modelCount": 2,
       "normalizedPer1Median": 10212.418300653597,
       "normalizedPer1Mean": 10212.418300653597
@@ -89660,7 +89673,7 @@
     },
     {
       "planId": "opencode-go-teams",
-      "family": "deepseek v4.1 flash",
+      "family": "deepseek v4.1 flash 1214",
       "modelCount": 2,
       "normalizedPer1Median": 10723.039215686276,
       "normalizedPer1Mean": 10723.039215686276
@@ -99769,15 +99782,6 @@
   ],
   "familyComparisons": [
     {
-      "family": "deepseek v4.1 flash",
-      "planA": "opencode-go",
-      "planB": "command-code-goat",
-      "requestsA": 20424.836601307194,
-      "requestsB": 9038.78896521803,
-      "advantagePercent": 125.96872965951049,
-      "winner": "opencode-go"
-    },
-    {
       "family": "deepseek v4 pro",
       "planA": "opencode-go",
       "planB": "command-code-goat",
@@ -99947,15 +99951,6 @@
       "requestsB": 509.3865162740332,
       "advantagePercent": 19.15,
       "winner": "command-code-goat"
-    },
-    {
-      "family": "deepseek v4.1 flash",
-      "planA": "opencode-go",
-      "planB": "command-code-pro",
-      "requestsA": 20424.836601307194,
-      "requestsB": 5062.104977171791,
-      "advantagePercent": 303.4850461105726,
-      "winner": "opencode-go"
     },
     {
       "family": "deepseek v4 pro",
@@ -101067,83 +101062,83 @@
   ],
   "aiScores": {
     "source": "LLM Stats (zeroeval.com)",
-    "fetchedAt": "2026-12-13T17:51:28.459Z",
-    "count": 490,
+    "fetchedAt": "2026-12-14T19:23:51.300Z",
+    "count": 491,
     "scores": {
       "claude-fable-5-2": {
-        "intelligence": 59.92
+        "intelligence": 59.9
       },
       "claude-mythos-5-2": {
-        "intelligence": 57.68
+        "intelligence": 57.65
       },
       "gemini-4-neon": {
-        "intelligence": 57.46
+        "intelligence": 57.44
       },
       "gpt-6-3-astra": {
-        "intelligence": 57.32
+        "intelligence": 57.31
       },
       "claude-opus-5-5": {
-        "intelligence": 57.22
+        "intelligence": 57.2
       },
       "gpt-6-2-astra": {
-        "intelligence": 56.66
+        "intelligence": 56.65
       },
       "gemini-4-carbon": {
-        "intelligence": 55.65
+        "intelligence": 55.63
       },
       "claude-sonnet-5-5": {
-        "intelligence": 55.52
+        "intelligence": 55.49
       },
       "gpt-6-astra": {
-        "intelligence": 54.83
+        "intelligence": 54.82
       },
       "kimi-k3-1-pro": {
-        "intelligence": 53.41
+        "intelligence": 53.34
       },
       "claude-mythos-preview": {
         "intelligence": 52.75
       },
       "gpt-6-2-sol": {
-        "intelligence": 52.6
+        "intelligence": 52.59
       },
       "gemini-4-argon": {
-        "intelligence": 52.27
+        "intelligence": 52.25
       },
       "gpt-6-1-sol": {
-        "intelligence": 51.83
+        "intelligence": 51.81
       },
       "claude-opus-5": {
         "intelligence": 51.6
       },
       "muse-wonder-full-1-0": {
-        "intelligence": 51.47
+        "intelligence": 51.45
       },
       "claude-fable-5-1": {
-        "intelligence": 51.16
+        "intelligence": 51.13
       },
       "claude-fable-5": {
         "intelligence": 51.01
       },
       "gpt-5-6-sol": {
-        "intelligence": 50.88
+        "intelligence": 50.87
       },
       "muse-wonder-full": {
-        "intelligence": 50.88
+        "intelligence": 50.86
       },
       "ernie-5-5-flash-preview": {
-        "intelligence": 50.51
+        "intelligence": 50.42
       },
       "muse-spark-1-3": {
-        "intelligence": 50.36
+        "intelligence": 50.35
       },
       "qwen4-max": {
-        "intelligence": 49.62
+        "intelligence": 49.61
       },
       "kimi-k3": {
-        "intelligence": 49.44
+        "intelligence": 49.43
       },
       "deepseek-v4-1-flash-1017": {
-        "intelligence": 49.31
+        "intelligence": 49.3
       },
       "qwen3-8-max": {
         "intelligence": 48.86
@@ -101155,43 +101150,43 @@
         "intelligence": 48.55
       },
       "muse-wonder-1-0": {
-        "intelligence": 48.23
+        "intelligence": 48.21
       },
       "claude-opus-4-8": {
         "intelligence": 48.1
       },
       "deepseek-v4-1-flash": {
-        "intelligence": 47.94
+        "intelligence": 47.93
       },
       "deepseek-v4-pro-0813": {
         "intelligence": 47.93
       },
-      "claude-haiku-5-5": {
-        "intelligence": 47.69
-      },
       "muse-wonder": {
-        "intelligence": 47.67
+        "intelligence": 47.65
+      },
+      "claude-haiku-5-5": {
+        "intelligence": 47.63
       },
       "hy4-preview": {
         "intelligence": 47.24
       },
       "gpt-5-6-terra": {
-        "intelligence": 47.24
+        "intelligence": 47.23
       },
       "glm-5-3-flash": {
         "intelligence": 47.19
       },
-      "mimo-v2-6-pro": {
-        "intelligence": 47.13
-      },
       "gemini-3-8-flash": {
         "intelligence": 47.12
       },
-      "gemini-4-hydrogen": {
-        "intelligence": 47.01
+      "mimo-v2-6-pro": {
+        "intelligence": 47.12
       },
       "minimax-m3-1-flash": {
-        "intelligence": 46.99
+        "intelligence": 46.98
+      },
+      "gemini-4-hydrogen": {
+        "intelligence": 46.96
       },
       "muse-spark-1-1": {
         "intelligence": 46.77
@@ -101200,7 +101195,7 @@
         "intelligence": 46.48
       },
       "inkling-2-small": {
-        "intelligence": 46.44
+        "intelligence": 46.43
       },
       "qwen3-8-flash-next": {
         "intelligence": 46.35
@@ -101215,16 +101210,16 @@
         "intelligence": 45.59
       },
       "claude-sonnet-5": {
-        "intelligence": 45.38
-      },
-      "ergo-1-0": {
-        "intelligence": 45.31
+        "intelligence": 45.37
       },
       "gpt-6-1-terra": {
-        "intelligence": 45.28
+        "intelligence": 45.26
       },
       "gpt-6-sol": {
         "intelligence": 45.2
+      },
+      "ergo-1-0": {
+        "intelligence": 45.08
       },
       "mistral-large-4": {
         "intelligence": 45.07
@@ -101233,22 +101228,22 @@
         "intelligence": 44.84
       },
       "muse-ember-1-1": {
-        "intelligence": 44.71
+        "intelligence": 44.69
       },
       "gpt-6-2-astra-law": {
-        "intelligence": 44.52
+        "intelligence": 44.51
       },
       "grok-4-7": {
-        "intelligence": 44.33
+        "intelligence": 44.3
       },
       "seed-2-1-pro": {
         "intelligence": 44.06
       },
       "muse-spark-open": {
-        "intelligence": 43.88
+        "intelligence": 43.87
       },
       "muse-ember-1-0": {
-        "intelligence": 43.62
+        "intelligence": 43.61
       },
       "qwen3-7-max": {
         "intelligence": 43.53
@@ -101275,16 +101270,16 @@
         "intelligence": 42.53
       },
       "beam-1-0-501b-a23b": {
-        "intelligence": 42.51
+        "intelligence": 42.5
       },
       "gpt-5-6-luna": {
-        "intelligence": 42.47
+        "intelligence": 42.46
       },
       "grok-4-6": {
-        "intelligence": 42.44
+        "intelligence": 42.43
       },
       "grok-4-5": {
-        "intelligence": 42.4
+        "intelligence": 42.38
       },
       "kimi-k2-6": {
         "intelligence": 42.19
@@ -101295,23 +101290,23 @@
       "gemini-3-1-pro-preview": {
         "intelligence": 41.76
       },
-      "deepseek-v4-pro-max": {
+      "ember-1": {
         "intelligence": 41.66
       },
-      "ember-1": {
+      "deepseek-v4-pro-max": {
         "intelligence": 41.66
       },
       "deepseek-v4-flash-vision-exp": {
         "intelligence": 41.56
       },
-      "solar-mini-4-5": {
-        "intelligence": 41.44
-      },
       "gemini-3-5-flash": {
         "intelligence": 41.44
       },
+      "solar-mini-4-5": {
+        "intelligence": 41.43
+      },
       "minimax-m4": {
-        "intelligence": 41.3
+        "intelligence": 41.28
       },
       "gpt-6-luna": {
         "intelligence": 41.06
@@ -101323,10 +101318,10 @@
         "intelligence": 41.03
       },
       "seed-2-1-turbo": {
-        "intelligence": 40.94
+        "intelligence": 40.93
       },
       "ling-3-0-flash-fin": {
-        "intelligence": 40.9
+        "intelligence": 40.89
       },
       "qwen3-7-plus": {
         "intelligence": 40.82
@@ -101335,7 +101330,7 @@
         "intelligence": 40.76
       },
       "qwen4-35b-a3b": {
-        "intelligence": 40.72
+        "intelligence": 40.7
       },
       "deepseek-v4-flash-0731": {
         "intelligence": 40.68
@@ -101350,31 +101345,31 @@
         "intelligence": 40.39
       },
       "hy4-flash": {
-        "intelligence": 40.38
+        "intelligence": 40.37
       },
       "gpt-5-2-2025-12-11": {
         "intelligence": 40.05
       },
       "gpt-6-cyber": {
-        "intelligence": 39.85
+        "intelligence": 39.84
       },
       "minimax-m3": {
         "intelligence": 39.78
       },
       "glm-5-3-flashx-legal": {
-        "intelligence": 39.7
+        "intelligence": 39.69
       },
       "grok-4-heavy": {
         "intelligence": 39.46
       },
       "inkling-2-mini": {
-        "intelligence": 38.76
+        "intelligence": 38.75
       },
       "step-5": {
-        "intelligence": 38.33
+        "intelligence": 38.17
       },
       "daisyrose-27b": {
-        "intelligence": 37.97
+        "intelligence": 37.96
       },
       "seed-2-0-pro": {
         "intelligence": 37.95
@@ -101407,7 +101402,7 @@
         "intelligence": 37.17
       },
       "k2-horizon-375b-a23b": {
-        "intelligence": 37.14
+        "intelligence": 37.13
       },
       "claude-opus-4-5-20251101": {
         "intelligence": 37.05
@@ -101433,10 +101428,10 @@
       "minimax-m2-5": {
         "intelligence": 35.7
       },
-      "claude-sonnet-4-6": {
+      "inkling": {
         "intelligence": 35.61
       },
-      "inkling": {
+      "claude-sonnet-4-6": {
         "intelligence": 35.61
       },
       "gemini-3-flash-preview": {
@@ -101457,10 +101452,10 @@
       "mercury-3": {
         "intelligence": 35.15
       },
-      "nemotron-3-ultra-550b-a55b": {
+      "gpt-5-3-codex": {
         "intelligence": 35.14
       },
-      "gpt-5-3-codex": {
+      "nemotron-3-ultra-550b-a55b": {
         "intelligence": 35.14
       },
       "muse-spark-1-2": {
@@ -101469,11 +101464,11 @@
       "minimax-m2-7": {
         "intelligence": 34.85
       },
-      "deepseek-v4-flash-0423": {
-        "intelligence": 34.8
-      },
       "mimo-v2-5": {
         "intelligence": 34.8
+      },
+      "deepseek-v4-flash-0423": {
+        "intelligence": 34.79
       },
       "kimi-k2-thinking-0905": {
         "intelligence": 34.67
@@ -101520,6 +101515,9 @@
       "deepseek-v3-2-speciale": {
         "intelligence": 32.57
       },
+      "deepseek-v4-1-flash-1214": {
+        "intelligence": 32.56
+      },
       "gpt-5-2025-08-07": {
         "intelligence": 32.52
       },
@@ -101563,7 +101561,7 @@
         "intelligence": 30.71
       },
       "solar-mini4": {
-        "intelligence": 30.49
+        "intelligence": 30.48
       },
       "minimax-m2-1": {
         "intelligence": 30.41
@@ -101574,11 +101572,11 @@
       "gpt-5-1-medium-2025-11-12": {
         "intelligence": 30.14
       },
-      "gpt-rosalind-research": {
-        "intelligence": 30.09
-      },
       "grok-3-mini": {
         "intelligence": 30.09
+      },
+      "gpt-rosalind-research": {
+        "intelligence": 30.08
       },
       "o3-2025-04-16": {
         "intelligence": 29.82
@@ -101590,7 +101588,7 @@
         "intelligence": 29.57
       },
       "k2-horizon-32b": {
-        "intelligence": 29.56
+        "intelligence": 29.55
       },
       "mimo-v2-flash": {
         "intelligence": 29.4
@@ -101604,10 +101602,10 @@
       "k2-horizon-mova-36b-a4b": {
         "intelligence": 29.16
       },
-      "glm-5v-turbo": {
+      "claude-opus-4-1-20250805": {
         "intelligence": 28.81
       },
-      "claude-opus-4-1-20250805": {
+      "glm-5v-turbo": {
         "intelligence": 28.81
       },
       "gemini-2-5-pro-preview-06-05": {
@@ -101653,7 +101651,7 @@
         "intelligence": 27.48
       },
       "seed-2-0-mini": {
-        "intelligence": 26.96
+        "intelligence": 26.95
       },
       "deepseek-v3-2-exp": {
         "intelligence": 26.94
@@ -102398,12 +102396,12 @@
         "fallback": true
       },
       "muse-spark-1-3-contributor": {
-        "intelligence": 50.36,
+        "intelligence": 50.35,
         "aliasOf": "muse-spark-1-3",
         "fallback": true
       },
       "hy4": {
-        "intelligence": 40.38,
+        "intelligence": 40.37,
         "aliasOf": "hy4-flash",
         "fallback": true
       },
@@ -102418,17 +102416,17 @@
         "fallback": true
       },
       "tencent-hy4-flash": {
-        "intelligence": 40.38,
+        "intelligence": 40.37,
         "aliasOf": "hy4-flash",
         "fallback": true
       },
       "tencent-hy4": {
-        "intelligence": 40.38,
+        "intelligence": 40.37,
         "aliasOf": "hy4-flash",
         "fallback": true
       },
       "tencent-hy4-preview": {
-        "intelligence": 40.38,
+        "intelligence": 40.37,
         "aliasOf": "hy4-flash",
         "fallback": true
       },
@@ -102468,22 +102466,22 @@
         "fallback": true
       },
       "deepseek-v4-1-flash-latest": {
-        "intelligence": 47.94,
+        "intelligence": 47.93,
         "aliasOf": "deepseek-v4-1-flash",
         "fallback": true
       },
       "deepseek-v4-1-flash-fast-latest": {
-        "intelligence": 47.94,
+        "intelligence": 47.93,
         "aliasOf": "deepseek-v4-1-flash",
         "fallback": true
       },
       "deepseek-v4-1-flash-ultrafast": {
-        "intelligence": 47.94,
+        "intelligence": 47.93,
         "aliasOf": "deepseek-v4-1-flash",
         "fallback": true
       },
       "qwen-4-max": {
-        "intelligence": 49.62,
+        "intelligence": 49.61,
         "aliasOf": "qwen4-max",
         "fallback": true
       },
@@ -102533,17 +102531,17 @@
         "fallback": true
       },
       "ling-3-1-flash-1019": {
-        "intelligence": 40.9,
+        "intelligence": 40.89,
         "aliasOf": "ling-3-0-flash-fin",
         "fallback": true
       },
       "ling-3-1-flash": {
-        "intelligence": 40.9,
+        "intelligence": 40.89,
         "aliasOf": "ling-3-0-flash-fin",
         "fallback": true
       },
       "mimo-v2-6-pro-ultraspeed": {
-        "intelligence": 47.13,
+        "intelligence": 47.12,
         "aliasOf": "mimo-v2-6-pro",
         "fallback": true
       },
@@ -102568,7 +102566,7 @@
         "fallback": true
       },
       "muse-ember": {
-        "intelligence": 44.71,
+        "intelligence": 44.69,
         "aliasOf": "muse-ember-1-1",
         "fallback": true
       },
@@ -102583,7 +102581,7 @@
         "fallback": true
       },
       "deepseek-v4-1-flash-fast": {
-        "intelligence": 47.94,
+        "intelligence": 47.93,
         "aliasOf": "deepseek-v4-1-flash",
         "fallback": true
       },
@@ -102618,12 +102616,12 @@
         "fallback": true
       },
       "beam": {
-        "intelligence": 42.51,
+        "intelligence": 42.5,
         "aliasOf": "beam-1-0-501b-a23b",
         "fallback": true
       },
       "ergo": {
-        "intelligence": 45.31,
+        "intelligence": 45.08,
         "aliasOf": "ergo-1-0",
         "fallback": true
       },
@@ -102659,7 +102657,7 @@
       "note": "Kombinierter Index über 10 Evals. Version wechselt ohne Vorwarnung; Werte sind nur innerhalb einer Version vergleichbar.",
       "version": "5.0.2",
       "modelCount": 78,
-      "snapshot": "2026-12-13",
+      "snapshot": "2026-12-14",
       "snapshotKind": "captured"
     },
     {
@@ -102676,7 +102674,7 @@
       "note": "Von Artificial Analysis auf eigenem Harness nachgefahren, seit Intelligence Index v5.0.2 in Fassung 4.1. Nicht identisch mit dem offiziellen Board.",
       "version": "5.0.2",
       "modelCount": 110,
-      "snapshot": "2026-12-13",
+      "snapshot": "2026-12-14",
       "snapshotKind": "captured"
     },
     {
@@ -102693,7 +102691,7 @@
       "note": "Ältere, schwerere Terminal-Aufgaben. Vorgänger von TB 4.0, eigene Skala.",
       "version": "5.0.2",
       "modelCount": 106,
-      "snapshot": "2026-12-13",
+      "snapshot": "2026-12-14",
       "snapshotKind": "captured"
     },
     {
@@ -102710,7 +102708,7 @@
       "note": "Expertenfragen aus allen Disziplinen, kein Coding.",
       "version": "5.0.2",
       "modelCount": 104,
-      "snapshot": "2026-12-13",
+      "snapshot": "2026-12-14",
       "snapshotKind": "captured"
     },
     {
@@ -102727,7 +102725,7 @@
       "note": null,
       "version": "5.0.2",
       "modelCount": 147,
-      "snapshot": "2026-12-13",
+      "snapshot": "2026-12-14",
       "snapshotKind": "captured"
     },
     {
@@ -102744,7 +102742,7 @@
       "note": null,
       "version": "5.0.2",
       "modelCount": 106,
-      "snapshot": "2026-12-13",
+      "snapshot": "2026-12-14",
       "snapshotKind": "captured"
     },
     {
@@ -102761,7 +102759,7 @@
       "note": "Halten von Instruktionen, besonders bei vielen gleichzeitigen Constraints.",
       "version": "5.0.2",
       "modelCount": 110,
-      "snapshot": "2026-12-13",
+      "snapshot": "2026-12-14",
       "snapshotKind": "captured"
     },
     {
@@ -102778,7 +102776,7 @@
       "note": null,
       "version": "5.0.2",
       "modelCount": 164,
-      "snapshot": "2026-12-13",
+      "snapshot": "2026-12-14",
       "snapshotKind": "captured"
     },
     {
@@ -102795,7 +102793,7 @@
       "note": null,
       "version": "5.0.2",
       "modelCount": 160,
-      "snapshot": "2026-12-13",
+      "snapshot": "2026-12-14",
       "snapshotKind": "captured"
     },
     {
@@ -102812,7 +102810,7 @@
       "note": null,
       "version": "5.0.2",
       "modelCount": 79,
-      "snapshot": "2026-12-13",
+      "snapshot": "2026-12-14",
       "snapshotKind": "captured"
     },
     {
@@ -102829,7 +102827,7 @@
       "note": null,
       "version": "5.0.2",
       "modelCount": 82,
-      "snapshot": "2026-12-13",
+      "snapshot": "2026-12-14",
       "snapshotKind": "captured"
     },
     {
@@ -102846,7 +102844,7 @@
       "note": null,
       "version": "5.0.2",
       "modelCount": 59,
-      "snapshot": "2026-12-13",
+      "snapshot": "2026-12-14",
       "snapshotKind": "captured"
     },
     {
@@ -102863,7 +102861,7 @@
       "note": "0-100 Durchschnitt aus Requirements (30) und Design-Qualität (70). Kein allgemeiner Coding-Test.",
       "version": null,
       "modelCount": 23,
-      "snapshot": "2026-12-13",
+      "snapshot": "2026-12-14",
       "snapshotKind": "captured"
     },
     {
@@ -102880,7 +102878,7 @@
       "note": null,
       "version": null,
       "modelCount": 21,
-      "snapshot": "2026-12-13",
+      "snapshot": "2026-12-14",
       "snapshotKind": "captured"
     },
     {
@@ -102897,7 +102895,7 @@
       "note": null,
       "version": "4.1",
       "modelCount": 59,
-      "snapshot": "2026-12-13",
+      "snapshot": "2026-12-14",
       "snapshotKind": "captured"
     },
     {
@@ -102913,8 +102911,8 @@
       "sourceLabel": "LLM Stats",
       "note": "Aggregat aus mehreren Benchmarks, konservative Schätzung. Unabhängig von AA.",
       "version": null,
-      "modelCount": 439,
-      "snapshot": "2026-12-13",
+      "modelCount": 440,
+      "snapshot": "2026-12-14",
       "snapshotKind": "captured"
     }
   ],
@@ -102932,7 +102930,7 @@
       "tb4-aa": 56.0606,
       "hle": 43.7,
       "frontiercode": 32.9196,
-      "llm-stats": 41.3
+      "llm-stats": 41.28
     },
     "qwen3-5-omni-plus": {
       "tbench-hard": 21.2121,
@@ -102982,7 +102980,7 @@
       "frontiercode": 41.935,
       "scicode": 60.9954,
       "open-design": 86.8,
-      "llm-stats": 55.52
+      "llm-stats": 55.49
     },
     "gemma-3-270m": {
       "tbench-hard": 0,
@@ -103033,7 +103031,7 @@
       "hle": 71.3,
       "frontiercode": 44.4105,
       "terminal-bench": 61.21,
-      "llm-stats": 57.46
+      "llm-stats": 57.44
     },
     "qwen3-omni-30b-a3b-instruct": {
       "tbench-hard": 1.5152,
@@ -103061,7 +103059,7 @@
       "aa-lcr": 83.3333,
       "frontiercode": 49.1276,
       "scicode": 67.7083,
-      "llm-stats": 59.92
+      "llm-stats": 59.9
     },
     "ernie-5-5-flash": {
       "aa-intelligence": 31.2872,
@@ -103075,7 +103073,7 @@
       "hle": 74.6,
       "frontiercode": 48.362,
       "terminal-bench": 68.18,
-      "llm-stats": 57.32
+      "llm-stats": 57.31
     },
     "gpt-6-1-terra": {
       "aa-intelligence": 51.3908,
@@ -103087,7 +103085,7 @@
       "scicode": 55.0926,
       "open-design": 90.3,
       "terminal-bench": 53.33,
-      "llm-stats": 45.28
+      "llm-stats": 45.26
     },
     "gemini-4-carbon": {
       "aa-intelligence": 60.1267,
@@ -103095,7 +103093,7 @@
       "hle": 69.1,
       "frontiercode": 40.5606,
       "terminal-bench": 64.55,
-      "llm-stats": 55.65
+      "llm-stats": 55.63
     },
     "nova-2-0-pro-preview": {
       "tbench-hard": 24.2424,
@@ -103211,7 +103209,7 @@
       "tb4-aa": 44.4444,
       "hle": 43.5,
       "frontiercode": 25.0502,
-      "llm-stats": 38.33
+      "llm-stats": 38.17
     },
     "quasar-1-2-358b": {
       "aa-intelligence": 23.0789,
@@ -103259,7 +103257,7 @@
       "tb4-aa": 21.2121,
       "hle": 11.1,
       "frontiercode": 16.9437,
-      "llm-stats": 40.72
+      "llm-stats": 40.7
     },
     "north-mini-code": {
       "aa-intelligence": 3.3742,
@@ -103292,7 +103290,7 @@
       "frontiercode": 34.9326,
       "scicode": 54.9769,
       "open-design": 82.2,
-      "llm-stats": 47.69
+      "llm-stats": 47.63
     },
     "grok-4-7": {
       "aa-intelligence": 35.3663,
@@ -103304,7 +103302,7 @@
       "scicode": 57.7546,
       "open-design": 82.9,
       "terminal-bench": 38.79,
-      "llm-stats": 44.33
+      "llm-stats": 44.3
     },
     "qwen3-5-9b": {
       "tbench-hard": 24.2424,
@@ -103348,7 +103346,7 @@
       "frontiercode": 23.9701,
       "scicode": 60.8796,
       "terminal-bench": 26.97,
-      "llm-stats": 47.13
+      "llm-stats": 47.12
     },
     "qwen3-next-80b-a3b-instruct": {
       "tbench-hard": 7.5758,
@@ -103375,7 +103373,7 @@
       "hle": 64,
       "frontiercode": 44.3798,
       "terminal-bench": 61.52,
-      "llm-stats": 52.6
+      "llm-stats": 52.59
     },
     "nemotron-3-5-lightning": {
       "aa-intelligence": 5.5347,
@@ -103436,7 +103434,7 @@
       "aa-lcr": 84.6667,
       "frontiercode": 46.8989,
       "scicode": 66.8981,
-      "llm-stats": 57.22
+      "llm-stats": 57.2
     },
     "g9v3-3b": {
       "gpqa": 43.8384,
@@ -103509,7 +103507,7 @@
       "aa-lcr": 78.3333,
       "frontiercode": 7.6042,
       "scicode": 58.4491,
-      "llm-stats": 43.88
+      "llm-stats": 43.87
     },
     "intellect-3": {
       "tbench-hard": 9.0909,
@@ -103530,7 +103528,7 @@
       "scicode": 60.3009,
       "open-design": 76.2,
       "terminal-bench": 46.97,
-      "llm-stats": 47.67
+      "llm-stats": 47.65
     },
     "olmo-3-1-32b-think": {
       "tbench-hard": 0,
@@ -103648,7 +103646,7 @@
       "scicode": 61.8056,
       "open-design": 81.2,
       "terminal-bench": 55.45,
-      "llm-stats": 52.27
+      "llm-stats": 52.25
     },
     "apertus-70b-instruct": {
       "tbench-hard": 0,
@@ -103715,7 +103713,7 @@
       "frontiercode": 28.2448,
       "scicode": 55.9028,
       "terminal-bench": 38.48,
-      "llm-stats": 49.31
+      "llm-stats": 49.3
     },
     "muse-glimmer": {
       "aa-intelligence": 6.3102,
@@ -103859,7 +103857,7 @@
       "scicode": 60.7639,
       "open-design": 91,
       "terminal-bench": 59.7,
-      "llm-stats": 53.41
+      "llm-stats": 53.34
     },
     "motif-2-12-7b-reasoning": {
       "tbench-hard": 3.7879,
@@ -103897,7 +103895,7 @@
       "critpt": 2.5714,
       "aa-lcr": 73.6667,
       "scicode": 42.3611,
-      "llm-stats": 40.9
+      "llm-stats": 40.89
     },
     "gemma-4-26b-a4b": {
       "aa-intelligence": 3.9714,
@@ -103994,7 +103992,7 @@
       "hle": 29,
       "frontiercode": 29.7313,
       "terminal-bench": 47.27,
-      "llm-stats": 44.71
+      "llm-stats": 44.69
     },
     "minicpm5-1b": {
       "tbench-hard": 0,
@@ -104110,7 +104108,7 @@
       "hle": 58.8,
       "frontiercode": 38.9592,
       "terminal-bench": 56.36,
-      "llm-stats": 47.01
+      "llm-stats": 46.96
     },
     "apertus-8b-instruct": {
       "tbench-hard": 0,
@@ -104168,7 +104166,7 @@
       "tb4-aa": 0.5051,
       "hle": 8,
       "frontiercode": 2.2567,
-      "llm-stats": 29.56
+      "llm-stats": 29.55
     },
     "llama-4-maverick": {
       "tb4-aa": 0,
@@ -104293,7 +104291,7 @@
       "tb4-aa": 17.1717,
       "hle": 17.9,
       "frontiercode": 19.9554,
-      "llm-stats": 40.38,
+      "llm-stats": 40.37,
       "terminal-bench": 11.82
     },
     "apriel-v1-6-15b-thinker": {
@@ -104420,7 +104418,7 @@
       "aa-lcr": 80,
       "frontiercode": 11.6442,
       "scicode": 42.9398,
-      "llm-stats": 37.14
+      "llm-stats": 37.13
     },
     "gemini-3-1-pro-preview": {
       "tb4-aa": 4.0404,
@@ -104460,7 +104458,7 @@
       "tb4-aa": 11.6162,
       "hle": 16.4,
       "frontiercode": 16.7754,
-      "llm-stats": 41.44
+      "llm-stats": 41.43
     },
     "falcon-h1r-7b": {
       "tbench-hard": 2.2727,
@@ -104548,7 +104546,7 @@
       "frontiercode": 20.8218,
       "scicode": 53.3565,
       "open-design": 81.7,
-      "llm-stats": 46.99
+      "llm-stats": 46.98
     },
     "agnes-2-5-pro-theta": {
       "aa-intelligence": 24.0795,
@@ -104564,7 +104562,7 @@
       "tb4-aa": 5.5556,
       "hle": 15.2,
       "frontiercode": 15.1038,
-      "llm-stats": 38.76
+      "llm-stats": 38.75
     },
     "granite-4-0-h-nano-1b": {
       "tbench-hard": 0,
@@ -104629,7 +104627,7 @@
       "aa-lcr": 83.3333,
       "frontiercode": 25.3526,
       "scicode": 52.3148,
-      "llm-stats": 46.44
+      "llm-stats": 46.43
     },
     "gpt-5-5-pro": {
       "critpt": 30.5714,
@@ -104652,7 +104650,7 @@
       "aa-lcr": 83.6667,
       "frontiercode": 37.7576,
       "scicode": 62.6157,
-      "llm-stats": 50.88
+      "llm-stats": 50.86
     },
     "cogito-v2-1": {
       "tbench-hard": 16.6667,
@@ -104744,12 +104742,12 @@
       "hle": 44.9,
       "frontiercode": 26.4535,
       "terminal-bench": 45.15,
-      "llm-stats": 49.62
+      "llm-stats": 49.61
     },
     "gpt-6-1-sol": {
       "open-design": 90.1,
       "terminal-bench": 60.91,
-      "llm-stats": 51.83
+      "llm-stats": 51.81
     },
     "hy4": {
       "open-design": 90,
@@ -104772,11 +104770,11 @@
       "open-design": 82.7,
       "deepswe": 74,
       "terminal-bench": 60.3,
-      "llm-stats": 54.83
+      "llm-stats": 54.82
     },
     "deepseek-v4-1-flash": {
       "open-design": 81.2,
-      "llm-stats": 47.94,
+      "llm-stats": 47.93,
       "critpt": 24,
       "aa-lcr": 82.6667,
       "aa-intelligence": 32.4042,
@@ -104788,7 +104786,7 @@
     },
     "claude-fable-5-1": {
       "open-design": 80.3,
-      "llm-stats": 51.16
+      "llm-stats": 51.13
     },
     "glm-5-3-flash-x": {
       "open-design": 80.1
@@ -104797,7 +104795,7 @@
       "open-design": 77.6,
       "deepswe": 73,
       "terminal-bench": 38.48,
-      "llm-stats": 50.88
+      "llm-stats": 50.87
     },
     "hy4-preview": {
       "open-design": 74.6,
@@ -104818,13 +104816,13 @@
     "muse-spark-1-3": {
       "open-design": 66.6,
       "terminal-bench": 14.85,
-      "llm-stats": 50.36
+      "llm-stats": 50.35
     },
     "kimi-k3": {
       "open-design": 65.7,
       "deepswe": 69,
       "terminal-bench": 23.03,
-      "llm-stats": 49.44
+      "llm-stats": 49.43
     },
     "claude-opus-5": {
       "deepswe": 74,
@@ -104842,12 +104840,12 @@
     "grok-4-6": {
       "deepswe": 67,
       "terminal-bench": 19.7,
-      "llm-stats": 42.44
+      "llm-stats": 42.43
     },
     "gpt-5-6-luna": {
       "deepswe": 67,
       "terminal-bench": 17.58,
-      "llm-stats": 42.47
+      "llm-stats": 42.46
     },
     "gpt-5-5": {
       "deepswe": 67,
@@ -104874,7 +104872,7 @@
     },
     "claude-sonnet-5": {
       "deepswe": 54,
-      "llm-stats": 45.38
+      "llm-stats": 45.37
     },
     "deepseek-v4-flash": {
       "deepswe": 53
@@ -104905,7 +104903,7 @@
     },
     "gpt-6-2-astra": {
       "terminal-bench": 62.12,
-      "llm-stats": 56.66
+      "llm-stats": 56.65
     },
     "fable-5-1": {
       "terminal-bench": 57.58
@@ -104937,21 +104935,21 @@
     },
     "gpt-5-6-terra": {
       "terminal-bench": 21.52,
-      "llm-stats": 47.24
+      "llm-stats": 47.23
     },
     "inkling-small-2": {
       "terminal-bench": 13.03
     },
     "grok-4-5": {
       "terminal-bench": 12.42,
-      "llm-stats": 42.4
+      "llm-stats": 42.38
     },
     "sonnet-5": {
       "terminal-bench": 12.12
     },
     "hy4-flash": {
       "terminal-bench": 11.82,
-      "llm-stats": 40.38,
+      "llm-stats": 40.37,
       "aa-intelligence": 24.3039,
       "tb4-aa": 17.1717,
       "hle": 17.9,
@@ -104990,22 +104988,22 @@
       "llm-stats": 36.76
     },
     "claude-mythos-5-2": {
-      "llm-stats": 57.68
+      "llm-stats": 57.65
     },
     "claude-mythos-preview": {
       "llm-stats": 52.75
     },
     "muse-wonder-full-1-0": {
-      "llm-stats": 51.47
+      "llm-stats": 51.45
     },
     "ernie-5-5-flash-preview": {
-      "llm-stats": 50.51
+      "llm-stats": 50.42
     },
     "longcat-2-5": {
       "llm-stats": 48.55
     },
     "muse-wonder-1-0": {
-      "llm-stats": 48.23
+      "llm-stats": 48.21
     },
     "muse-spark-1-1": {
       "llm-stats": 46.77
@@ -105017,17 +105015,17 @@
       "llm-stats": 46.28
     },
     "ergo-1-0": {
-      "llm-stats": 45.31,
+      "llm-stats": 45.08,
       "terminal-bench": 33.94
     },
     "gpt-6-2-astra-law": {
-      "llm-stats": 44.52
+      "llm-stats": 44.51
     },
     "seed-2-1-pro": {
       "llm-stats": 44.06
     },
     "muse-ember-1-0": {
-      "llm-stats": 43.62
+      "llm-stats": 43.61
     },
     "qwen3-7-max": {
       "llm-stats": 43.53
@@ -105048,7 +105046,7 @@
       "llm-stats": 42.53
     },
     "beam-1-0-501b-a23b": {
-      "llm-stats": 42.51
+      "llm-stats": 42.5
     },
     "kimi-k2-6": {
       "llm-stats": 42.19
@@ -105072,7 +105070,7 @@
       "llm-stats": 41.03
     },
     "seed-2-1-turbo": {
-      "llm-stats": 40.94
+      "llm-stats": 40.93
     },
     "sakana-namazu": {
       "llm-stats": 40.76
@@ -105093,16 +105091,16 @@
       "llm-stats": 40.05
     },
     "gpt-6-cyber": {
-      "llm-stats": 39.85
+      "llm-stats": 39.84
     },
     "glm-5-3-flashx-legal": {
-      "llm-stats": 39.7
+      "llm-stats": 39.69
     },
     "grok-4-heavy": {
       "llm-stats": 39.46
     },
     "daisyrose-27b": {
-      "llm-stats": 37.97
+      "llm-stats": 37.96
     },
     "seed-2-0-pro": {
       "llm-stats": 37.95
@@ -105173,11 +105171,11 @@
     "minimax-m2-7": {
       "llm-stats": 34.85
     },
-    "deepseek-v4-flash-0423": {
-      "llm-stats": 34.8
-    },
     "mimo-v2-5": {
       "llm-stats": 34.8
+    },
+    "deepseek-v4-flash-0423": {
+      "llm-stats": 34.79
     },
     "kimi-k2-thinking-0905": {
       "llm-stats": 34.67
@@ -105220,6 +105218,9 @@
     },
     "deepseek-v3-2-speciale": {
       "llm-stats": 32.57
+    },
+    "deepseek-v4-1-flash-1214": {
+      "llm-stats": 32.56
     },
     "gpt-5-2025-08-07": {
       "llm-stats": 32.52
@@ -105264,7 +105265,7 @@
       "llm-stats": 30.71
     },
     "solar-mini4": {
-      "llm-stats": 30.49
+      "llm-stats": 30.48
     },
     "minimax-m2-1": {
       "llm-stats": 30.41
@@ -105275,11 +105276,11 @@
     "gpt-5-1-medium-2025-11-12": {
       "llm-stats": 30.14
     },
-    "gpt-rosalind-research": {
-      "llm-stats": 30.09
-    },
     "grok-3-mini": {
       "llm-stats": 30.09
+    },
+    "gpt-rosalind-research": {
+      "llm-stats": 30.08
     },
     "o3-2025-04-16": {
       "llm-stats": 29.82
@@ -105299,10 +105300,10 @@
     "grok-3": {
       "llm-stats": 29.17
     },
-    "glm-5v-turbo": {
+    "claude-opus-4-1-20250805": {
       "llm-stats": 28.81
     },
-    "claude-opus-4-1-20250805": {
+    "glm-5v-turbo": {
       "llm-stats": 28.81
     },
     "gemini-2-5-pro-preview-06-05": {
@@ -105339,7 +105340,7 @@
       "llm-stats": 27.48
     },
     "seed-2-0-mini": {
-      "llm-stats": 26.96
+      "llm-stats": 26.95
     },
     "deepseek-v3-2-exp": {
       "llm-stats": 26.94
@@ -105997,7 +105998,7 @@
       "deepswe": 55
     },
     "muse-spark-1-3-contributor": {
-      "llm-stats": 50.36,
+      "llm-stats": 50.35,
       "open-design": 66.6,
       "terminal-bench": 14.85
     },
@@ -106058,7 +106059,7 @@
       "tb4-aa": 32.3232,
       "hle": 25.3,
       "frontiercode": 28.2448,
-      "llm-stats": 47.94,
+      "llm-stats": 47.93,
       "scicode": 55.9028,
       "open-design": 81.2,
       "terminal-bench": 38.48
@@ -106070,7 +106071,7 @@
       "tb4-aa": 32.3232,
       "hle": 25.3,
       "frontiercode": 28.2448,
-      "llm-stats": 47.94,
+      "llm-stats": 47.93,
       "scicode": 55.9028,
       "open-design": 81.2,
       "terminal-bench": 38.48
@@ -106082,7 +106083,7 @@
       "tb4-aa": 32.3232,
       "hle": 25.3,
       "frontiercode": 28.2448,
-      "llm-stats": 47.94,
+      "llm-stats": 47.93,
       "scicode": 55.9028,
       "open-design": 81.2,
       "terminal-bench": 38.48
@@ -106092,7 +106093,7 @@
       "tb4-aa": 47.4747,
       "hle": 44.9,
       "frontiercode": 26.4535,
-      "llm-stats": 49.62,
+      "llm-stats": 49.61,
       "terminal-bench": 45.15
     },
     "qwen-3-8-omni-flash": {
@@ -106132,7 +106133,7 @@
       "tb4-aa": 35.3535,
       "hle": 15.2,
       "frontiercode": 23.9701,
-      "llm-stats": 47.13,
+      "llm-stats": 47.12,
       "scicode": 60.8796,
       "terminal-bench": 26.97
     },
@@ -106149,7 +106150,7 @@
       "tb4-aa": 32.3232,
       "hle": 25.3,
       "frontiercode": 28.2448,
-      "llm-stats": 47.94,
+      "llm-stats": 47.93,
       "scicode": 55.9028,
       "open-design": 81.2,
       "terminal-bench": 38.48
@@ -108086,40 +108087,6 @@
         "variant": "mini-swe-agent"
       }
     },
-    "deepseek-v4-1-flash": {
-      "critpt": {
-        "aliasOf": "deepseek-v4-1-flash-1017",
-        "fallback": true
-      },
-      "aa-lcr": {
-        "aliasOf": "deepseek-v4-1-flash-1017",
-        "fallback": true
-      },
-      "aa-intelligence": {
-        "aliasOf": "deepseek-v4-1-flash-1017",
-        "fallback": true
-      },
-      "tb4-aa": {
-        "aliasOf": "deepseek-v4-1-flash-1017",
-        "fallback": true
-      },
-      "hle": {
-        "aliasOf": "deepseek-v4-1-flash-1017",
-        "fallback": true
-      },
-      "frontiercode": {
-        "aliasOf": "deepseek-v4-1-flash-1017",
-        "fallback": true
-      },
-      "scicode": {
-        "aliasOf": "deepseek-v4-1-flash-1017",
-        "fallback": true
-      },
-      "terminal-bench": {
-        "aliasOf": "deepseek-v4-1-flash-1017",
-        "fallback": true
-      }
-    },
     "muse-spark-1-2-contributor": {
       "llm-stats": {
         "aliasOf": "muse-spark-1-2",
@@ -108655,6 +108622,40 @@
     "gemini-3-1-pro-preview": {
       "terminal-bench": {
         "aliasOf": "gemini-3-1-pro",
+        "fallback": true
+      }
+    },
+    "deepseek-v4-1-flash": {
+      "critpt": {
+        "aliasOf": "deepseek-v4-1-flash-1017",
+        "fallback": true
+      },
+      "aa-lcr": {
+        "aliasOf": "deepseek-v4-1-flash-1017",
+        "fallback": true
+      },
+      "aa-intelligence": {
+        "aliasOf": "deepseek-v4-1-flash-1017",
+        "fallback": true
+      },
+      "tb4-aa": {
+        "aliasOf": "deepseek-v4-1-flash-1017",
+        "fallback": true
+      },
+      "hle": {
+        "aliasOf": "deepseek-v4-1-flash-1017",
+        "fallback": true
+      },
+      "frontiercode": {
+        "aliasOf": "deepseek-v4-1-flash-1017",
+        "fallback": true
+      },
+      "scicode": {
+        "aliasOf": "deepseek-v4-1-flash-1017",
+        "fallback": true
+      },
+      "terminal-bench": {
+        "aliasOf": "deepseek-v4-1-flash-1017",
         "fallback": true
       }
     },
@@ -112626,94 +112627,6 @@
         ]
       ]
     },
-    "deepseek-v4-1-flash": {
-      "aa-intelligence": [
-        [
-          32.4042,
-          "Max"
-        ],
-        [
-          28.7447,
-          "High"
-        ],
-        [
-          18.5132,
-          "Non-reasoning"
-        ]
-      ],
-      "tb4-aa": [
-        [
-          32.3232,
-          "Max"
-        ],
-        [
-          29.798,
-          "High"
-        ],
-        [
-          9.0909,
-          "Non-reasoning"
-        ]
-      ],
-      "hle": [
-        [
-          25.3,
-          "Max"
-        ],
-        [
-          20.8,
-          "High"
-        ],
-        [
-          7.1,
-          "Non-reasoning"
-        ]
-      ],
-      "critpt": [
-        [
-          24,
-          "Max"
-        ],
-        [
-          0.2857,
-          "Non-reasoning"
-        ]
-      ],
-      "aa-lcr": [
-        [
-          82.6667,
-          "Max"
-        ],
-        [
-          57.3333,
-          "Non-reasoning"
-        ]
-      ],
-      "frontiercode": [
-        [
-          28.2448,
-          "Max"
-        ],
-        [
-          16.8438,
-          "High"
-        ],
-        [
-          6.0985,
-          "Non-reasoning"
-        ]
-      ],
-      "scicode": [
-        [
-          55.9028,
-          "Max"
-        ],
-        [
-          38.5417,
-          "Non-reasoning"
-        ]
-      ]
-    },
     "deepseek-v4-pro-latest": {
       "aa-intelligence": [
         [
@@ -112991,6 +112904,94 @@
       ]
     },
     "deepseek-v4-1-flash-ultrafast": {
+      "aa-intelligence": [
+        [
+          32.4042,
+          "Max"
+        ],
+        [
+          28.7447,
+          "High"
+        ],
+        [
+          18.5132,
+          "Non-reasoning"
+        ]
+      ],
+      "tb4-aa": [
+        [
+          32.3232,
+          "Max"
+        ],
+        [
+          29.798,
+          "High"
+        ],
+        [
+          9.0909,
+          "Non-reasoning"
+        ]
+      ],
+      "hle": [
+        [
+          25.3,
+          "Max"
+        ],
+        [
+          20.8,
+          "High"
+        ],
+        [
+          7.1,
+          "Non-reasoning"
+        ]
+      ],
+      "critpt": [
+        [
+          24,
+          "Max"
+        ],
+        [
+          0.2857,
+          "Non-reasoning"
+        ]
+      ],
+      "aa-lcr": [
+        [
+          82.6667,
+          "Max"
+        ],
+        [
+          57.3333,
+          "Non-reasoning"
+        ]
+      ],
+      "frontiercode": [
+        [
+          28.2448,
+          "Max"
+        ],
+        [
+          16.8438,
+          "High"
+        ],
+        [
+          6.0985,
+          "Non-reasoning"
+        ]
+      ],
+      "scicode": [
+        [
+          55.9028,
+          "Max"
+        ],
+        [
+          38.5417,
+          "Non-reasoning"
+        ]
+      ]
+    },
+    "deepseek-v4-1-flash": {
       "aa-intelligence": [
         [
           32.4042,
@@ -113893,24 +113894,6 @@
     },
     {
       "channel": "api",
-      "provider": "OpenCode (token API)",
-      "model": "DeepSeek V4.1 Flash",
-      "usdPerMtok": 0.01441074,
-      "listPrice": {
-        "input": 0.3,
-        "cachedRead": 0.006,
-        "output": 1.2,
-        "currency": "USD"
-      },
-      "pattern": {
-        "input": 800,
-        "cachedRead": 50000,
-        "output": 162
-      },
-      "sourceId": "ocgo-pricing"
-    },
-    {
-      "channel": "api",
       "provider": "Command Code (token API)",
       "model": "DeepSeek V4.1 Flash (latest)",
       "usdPerMtok": 0.01441074,
@@ -113926,6 +113909,24 @@
         "output": 162
       },
       "sourceId": "cc-pricing"
+    },
+    {
+      "channel": "api",
+      "provider": "OpenCode (token API)",
+      "model": "DeepSeek V4.1 Flash 1214",
+      "usdPerMtok": 0.01441074,
+      "listPrice": {
+        "input": 0.3,
+        "cachedRead": 0.006,
+        "output": 1.2,
+        "currency": "USD"
+      },
+      "pattern": {
+        "input": 800,
+        "cachedRead": 50000,
+        "output": 162
+      },
+      "sourceId": "ocgo-pricing"
     },
     {
       "channel": "api",
@@ -117133,7 +117134,7 @@
       "retentionDays": 30,
       "retentionNote": "hed files, code snippets, model outputs, and related request data, is retained for up to thirty (30) days unless you enable zero data retention or a different retention period is required by",
       "sourceUrl": "https://commandcode.ai/privacy",
-      "verifiedAt": "2026-12-13",
+      "verifiedAt": "2026-12-14",
       "crawled": true
     },
     {
@@ -117820,12 +117821,12 @@
   },
   "fx": {
     "base": "USD",
-    "updatedAt": "Sun, 13 Dec 2026 00:02:32 +0000",
+    "updatedAt": "Mon, 14 Dec 2026 00:02:31 +0000",
     "rates": {
-      "EUR": 0.926458,
-      "CNY": 6.6956,
-      "GBP": 0.773791,
-      "JPY": 161.323582
+      "EUR": 0.926923,
+      "CNY": 6.687954,
+      "GBP": 0.77397,
+      "JPY": 161.400256
     }
   },
   "statistics": {
