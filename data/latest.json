@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-15T08:22:03.736Z",
+  "generatedAt": "2026-12-15T08:29:49.389Z",
   "targetMonthlyPrice": 1,
   "methodology": {
     "basis": "Official raw data + provider credit formulas + workload patterns. '60 for 10' is only the sticker value; comparability comes from base credits (token prices) + cache model + pattern.",
@@ -101062,7 +101062,7 @@
   ],
   "aiScores": {
     "source": "LLM Stats (zeroeval.com)",
-    "fetchedAt": "2026-12-15T08:20:37.214Z",
+    "fetchedAt": "2026-12-15T08:29:49.118Z",
     "count": 491,
     "scores": {
       "claude-fable-5-2": {
@@ -101155,10 +101155,10 @@
       "claude-opus-4-8": {
         "intelligence": 48.1
       },
-      "deepseek-v4-pro-0813": {
+      "deepseek-v4-1-flash": {
         "intelligence": 47.93
       },
-      "deepseek-v4-1-flash": {
+      "deepseek-v4-pro-0813": {
         "intelligence": 47.93
       },
       "muse-wonder": {
@@ -101176,10 +101176,10 @@
       "glm-5-3-flash": {
         "intelligence": 47.19
       },
-      "mimo-v2-6-pro": {
+      "gemini-3-8-flash": {
         "intelligence": 47.12
       },
-      "gemini-3-8-flash": {
+      "mimo-v2-6-pro": {
         "intelligence": 47.12
       },
       "minimax-m3-1-flash": {
@@ -101290,10 +101290,10 @@
       "gemini-3-1-pro-preview": {
         "intelligence": 41.76
       },
-      "deepseek-v4-pro-max": {
+      "ember-1": {
         "intelligence": 41.66
       },
-      "ember-1": {
+      "deepseek-v4-pro-max": {
         "intelligence": 41.66
       },
       "deepseek-v4-flash-vision-exp": {
@@ -101428,10 +101428,10 @@
       "minimax-m2-5": {
         "intelligence": 35.7
       },
-      "claude-sonnet-4-6": {
+      "inkling": {
         "intelligence": 35.61
       },
-      "inkling": {
+      "claude-sonnet-4-6": {
         "intelligence": 35.61
       },
       "gemini-3-flash-preview": {
@@ -101452,10 +101452,10 @@
       "mercury-3": {
         "intelligence": 35.15
       },
-      "nemotron-3-ultra-550b-a55b": {
+      "gpt-5-3-codex": {
         "intelligence": 35.14
       },
-      "gpt-5-3-codex": {
+      "nemotron-3-ultra-550b-a55b": {
         "intelligence": 35.14
       },
       "muse-spark-1-2": {
@@ -101500,10 +101500,10 @@
       "gpt-5-2-codex": {
         "intelligence": 33.05
       },
-      "solar-pro4": {
+      "glm-4-7": {
         "intelligence": 33.01
       },
-      "glm-4-7": {
+      "solar-pro4": {
         "intelligence": 33.01
       },
       "seed-1-8": {
@@ -101548,10 +101548,10 @@
       "particle-1": {
         "intelligence": 31.13
       },
-      "qwen3-6-35b-a3b": {
+      "claude-sonnet-4-5-20250929": {
         "intelligence": 31.02
       },
-      "claude-sonnet-4-5-20250929": {
+      "qwen3-6-35b-a3b": {
         "intelligence": 31.02
       },
       "gpt-5-5-instant": {
@@ -102067,10 +102067,10 @@
       "claude-3-opus-20240229": {
         "intelligence": 9.18
       },
-      "o1-mini": {
+      "qwen2-5-vl-32b": {
         "intelligence": 9.12
       },
-      "qwen2-5-vl-32b": {
+      "o1-mini": {
         "intelligence": 9.12
       },
       "medgemma-4b-it": {
@@ -102656,8 +102656,8 @@
       "sourceLabel": "Artificial Analysis",
       "note": "Kombinierter Index über 10 Evals. Version wechselt ohne Vorwarnung; Werte sind nur innerhalb einer Version vergleichbar.",
       "version": "5.0.2",
-      "modelCount": 79,
-      "snapshot": "2026-12-15",
+      "modelCount": 78,
+      "snapshot": "2026-12-14",
       "snapshotKind": "captured"
     },
     {
@@ -102674,7 +102674,7 @@
       "note": "Von Artificial Analysis auf eigenem Harness nachgefahren, seit Intelligence Index v5.0.2 in Fassung 4.1. Nicht identisch mit dem offiziellen Board.",
       "version": "5.0.2",
       "modelCount": 110,
-      "snapshot": "2026-12-15",
+      "snapshot": "2026-12-14",
       "snapshotKind": "captured"
     },
     {
@@ -102691,7 +102691,7 @@
       "note": "Ältere, schwerere Terminal-Aufgaben. Vorgänger von TB 4.0, eigene Skala.",
       "version": "5.0.2",
       "modelCount": 106,
-      "snapshot": "2026-12-15",
+      "snapshot": "2026-12-14",
       "snapshotKind": "captured"
     },
     {
@@ -102707,8 +102707,8 @@
       "sourceLabel": "Artificial Analysis",
       "note": "Expertenfragen aus allen Disziplinen, kein Coding.",
       "version": "5.0.2",
-      "modelCount": 105,
-      "snapshot": "2026-12-15",
+      "modelCount": 104,
+      "snapshot": "2026-12-14",
       "snapshotKind": "captured"
     },
     {
@@ -102725,7 +102725,7 @@
       "note": null,
       "version": "5.0.2",
       "modelCount": 147,
-      "snapshot": "2026-12-15",
+      "snapshot": "2026-12-14",
       "snapshotKind": "captured"
     },
     {
@@ -102742,7 +102742,7 @@
       "note": null,
       "version": "5.0.2",
       "modelCount": 106,
-      "snapshot": "2026-12-15",
+      "snapshot": "2026-12-14",
       "snapshotKind": "captured"
     },
     {
@@ -102759,7 +102759,7 @@
       "note": "Halten von Instruktionen, besonders bei vielen gleichzeitigen Constraints.",
       "version": "5.0.2",
       "modelCount": 110,
-      "snapshot": "2026-12-15",
+      "snapshot": "2026-12-14",
       "snapshotKind": "captured"
     },
     {
@@ -102776,7 +102776,7 @@
       "note": null,
       "version": "5.0.2",
       "modelCount": 164,
-      "snapshot": "2026-12-15",
+      "snapshot": "2026-12-14",
       "snapshotKind": "captured"
     },
     {
@@ -102793,7 +102793,7 @@
       "note": null,
       "version": "5.0.2",
       "modelCount": 160,
-      "snapshot": "2026-12-15",
+      "snapshot": "2026-12-14",
       "snapshotKind": "captured"
     },
     {
@@ -102810,7 +102810,7 @@
       "note": null,
       "version": "5.0.2",
       "modelCount": 79,
-      "snapshot": "2026-12-15",
+      "snapshot": "2026-12-14",
       "snapshotKind": "captured"
     },
     {
@@ -102827,7 +102827,7 @@
       "note": null,
       "version": "5.0.2",
       "modelCount": 82,
-      "snapshot": "2026-12-15",
+      "snapshot": "2026-12-14",
       "snapshotKind": "captured"
     },
     {
@@ -102844,7 +102844,7 @@
       "note": null,
       "version": "5.0.2",
       "modelCount": 59,
-      "snapshot": "2026-12-15",
+      "snapshot": "2026-12-14",
       "snapshotKind": "captured"
     },
     {
@@ -102861,7 +102861,7 @@
       "note": "0-100 Durchschnitt aus Requirements (30) und Design-Qualität (70). Kein allgemeiner Coding-Test.",
       "version": null,
       "modelCount": 23,
-      "snapshot": "2026-12-15",
+      "snapshot": "2026-12-14",
       "snapshotKind": "captured"
     },
     {
@@ -102878,7 +102878,7 @@
       "note": null,
       "version": null,
       "modelCount": 21,
-      "snapshot": "2026-12-15",
+      "snapshot": "2026-12-14",
       "snapshotKind": "captured"
     },
     {
@@ -102895,7 +102895,7 @@
       "note": null,
       "version": "4.1",
       "modelCount": 59,
-      "snapshot": "2026-12-15",
+      "snapshot": "2026-12-14",
       "snapshotKind": "captured"
     },
     {
@@ -102912,7 +102912,7 @@
       "note": "Aggregat aus mehreren Benchmarks, konservative Schätzung. Unabhängig von AA.",
       "version": null,
       "modelCount": 440,
-      "snapshot": "2026-12-15",
+      "snapshot": "2026-12-14",
       "snapshotKind": "captured"
     }
   ],
@@ -102968,9 +102968,7 @@
       "ifbench": 73.5374,
       "critpt": 0,
       "aa-lcr": 63.6667,
-      "aa-intelligence": 3.4333,
       "tb4-aa": 0,
-      "hle": 5.2,
       "frontiercode": 0
     },
     "claude-sonnet-5-5": {
@@ -105206,10 +105204,10 @@
     "gpt-5-2-codex": {
       "llm-stats": 33.05
     },
-    "solar-pro4": {
+    "glm-4-7": {
       "llm-stats": 33.01
     },
-    "glm-4-7": {
+    "solar-pro4": {
       "llm-stats": 33.01
     },
     "seed-1-8": {
@@ -105254,10 +105252,10 @@
     "particle-1": {
       "llm-stats": 31.13
     },
-    "qwen3-6-35b-a3b": {
+    "claude-sonnet-4-5-20250929": {
       "llm-stats": 31.02
     },
-    "claude-sonnet-4-5-20250929": {
+    "qwen3-6-35b-a3b": {
       "llm-stats": 31.02
     },
     "gpt-5-5-instant": {
@@ -105698,10 +105696,10 @@
     "claude-3-opus-20240229": {
       "llm-stats": 9.18
     },
-    "o1-mini": {
+    "qwen2-5-vl-32b": {
       "llm-stats": 9.12
     },
-    "qwen2-5-vl-32b": {
+    "o1-mini": {
       "llm-stats": 9.12
     },
     "medgemma-4b-it": {
@@ -106319,13 +106317,7 @@
       "aa-lcr": {
         "variant": "Reasoning"
       },
-      "aa-intelligence": {
-        "variant": "Reasoning"
-      },
       "tb4-aa": {
-        "variant": "Reasoning"
-      },
-      "hle": {
         "variant": "Reasoning"
       },
       "frontiercode": {
@@ -117451,6 +117443,12 @@
   "changelog": {
     "entries": [
       {
+        "date": "2026-12-15",
+        "commit": "e8d52b42",
+        "text": "MOAT free models with duration and training note, DeepSeek 1214 score, full Pareto view",
+        "textEn": "MOAT free models with duration and training note, DeepSeek 1214 score, full Pareto view"
+      },
+      {
         "date": "2026-12-09",
         "commit": "2a4ce249",
         "text": "Mark the click counter as live",
@@ -118043,12 +118041,6 @@
         "commit": "a3dcac05",
         "text": "Show the attribute column in the mobile card defaults",
         "textEn": "Show the attribute column in the mobile card defaults"
-      },
-      {
-        "date": "2026-09-22",
-        "commit": "7970c377",
-        "text": "No-API filter logic in the source file, not the root mirror",
-        "textEn": "No-API filter logic in the source file, not the root mirror"
       }
     ]
   },
