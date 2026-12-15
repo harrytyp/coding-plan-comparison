@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { resolveCatalogBoards, applyCuratedAliases } from "../scripts/scores.mjs";
+import { resolveCatalogBoards, applyCuratedAliases, applyLatestAliases } from "../scripts/scores.mjs";
 import { indexVersion } from "../scripts/scoreboards/aa-models.mjs";
 
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
@@ -130,4 +130,19 @@ test("indexVersion liest die Evaluations-Stelle, nicht den Blog-Titel", () => {
   assert.equal(indexVersion(html), "5.0.2");
   // Ohne strukturelle Stelle: höchste gefundene Fassung
   assert.equal(indexVersion("Artificial Analysis Intelligence Index v4.1 ... Artificial Analysis Intelligence Index v5 ..."), "5");
+});
+
+test("In-place-Update: neuer Snapshot ersetzt den alten Wert der Namenszeile", () => {
+  const scores = {
+    "deepseek-v4-1-flash": { "aa-intelligence": 32.4, "llm-stats": 47.93 },
+    "deepseek-v4-1-flash-1214": { "llm-stats": 32.56 },
+  };
+  const meta = {};
+  const res = applyLatestAliases(scores, meta, [{ key: "deepseek-v4-1-flash", snapshot: "deepseek-v4-1-flash-1214" }]);
+
+  assert.equal(scores["deepseek-v4-1-flash"]["llm-stats"], 32.56, "neuer Snapshot-Wert muss den alten ersetzen");
+  assert.deepEqual(scores["deepseek-v4-1-flash"]["aa-intelligence"], 32.4, "Tafeln ohne Snapshot-Wert bleiben stehen");
+  assert.equal(meta["deepseek-v4-1-flash"]["llm-stats"].aliasOf, "deepseek-v4-1-flash-1214");
+  assert.ok(!meta["deepseek-v4-1-flash"]["aa-intelligence"], "unveraenderte Tafel bekommt kein Alias-Meta");
+  assert.equal(res.filled.length, 1);
 });

@@ -852,27 +852,38 @@ function buildMetered(parsed) {
   // damit keine Rate pro Dollar in der Plantabelle).
   const moat = loadMoatPrices(ROOT);
   for (const m of moat?.models ?? []) {
-    // Nur die tatsaechlich rabattierten Modelle: Listenpreis-Modelle stehen schon im
-    // API-Kanal, ein zweiter Eintrag waere eine Dublette ohne Mehrwert.
+    // Rabattierte Modelle plus die Gratis-Modelle (0 USD pro Token). Listenpreis-
+    // Modelle stehen schon im API-Kanal, ein zweiter Eintrag waere eine Dublette.
     const label = String(m.discount ?? "").trim();
-    if (!/off/i.test(label)) continue;
+    const isFree = m.free === true || /^free$/i.test(label);
+    if (!isFree && !/off/i.test(label)) continue;
     const pricing = { input: m.inputPerMtok, output: m.outputPerMtok, cachedRead: m.cachedReadPerMtok ?? 0 };
     if (!(pricing.input >= 0) || !(pricing.output >= 0)) continue;
-    if (!(pricing.input > 0) && !(pricing.output > 0)) continue; // Gratis-Modelle: eigener Abschnitt, keine Rate
+    if (!isFree && !(pricing.input > 0) && !(pricing.output > 0)) continue;
     const pattern = FALLBACK_PATTERN;
-    const cost = requestCost(pricing, pattern);
+    const cost = isFree ? 0 : requestCost(pricing, pattern);
     const tokens = (pattern.input || 0) + (pattern.cachedRead || 0) + (pattern.output || 0);
-    if (!(cost > 0) || !(tokens > 0)) continue;
-    const usdPerMtok = (cost / tokens) * 1e6;
+    if (!(tokens > 0)) continue;
+    if (!isFree && !(cost > 0)) continue;
+    const usdPerMtok = isFree ? 0 : Number(((cost / tokens) * 1e6).toFixed(8));
     out.push({
       channel: "moat",
       provider: "Command Code MOAT",
       model: m.model,
-      usdPerMtok: Number(usdPerMtok.toFixed(8)),
+      usdPerMtok,
       listPrice: { input: pricing.input, cachedRead: pricing.cachedRead, output: pricing.output, currency: "USD" },
       pattern,
       sourceId: "command-code-moat",
       discount: m.discount ?? null,
+      // Gratis-Modelle: kein Preis, keine Rate. Enddatum und Training kommen aus
+      // der MOAT-Tabelle bzw. der Datenschutzerklaerung (siehe moat-prices.json).
+      ...(isFree ? {
+        free: true,
+        freeUntil: m.freeUntil ?? null,
+        trainsOnData: m.training === true ? true : (m.training === false ? false : null),
+        trainingNote: m.trainingNote ?? moat?.trainingNote ?? null,
+        freeUntilNote: moat?.freeUntilNote ?? null,
+      } : {}),
     });
   }
   return out.sort((a, b) => a.usdPerMtok - b.usdPerMtok || a.model.localeCompare(b.model));
@@ -1341,6 +1352,10 @@ async function main() {
     "hy3": "tencent hy3", "hy4": "tencent hy4", "hy4 preview": "tencent hy4",
     "gpt 5.6 luna": "gpt-5.6 luna", "glm-5.3-flash": "glm-5.3 flash",
     "deepseek v4": "deepseek v4", "deepseek v4 vision exp": "deepseek v4 flash vision exp",
+    // DeepSeek aktualisiert V4.1 Flash unter gleichem API-Namen (deepseek-flash) per
+    // Datums-Snapshot. Der OpenCode-Feed nennt den Snapshot (1214), die anderen
+    // Provider nicht: dieselbe Familie, sonst zerfaellt das Modell in zwei Seiten.
+    "deepseek v4.1 flash 1214": "deepseek v4.1 flash",
   };
   function familyOf(name) {
     let n = String(name).toLowerCase();

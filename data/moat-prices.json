@@ -1,31 +1,86 @@
 {
  "source": "https://commandcode.ai/docs/markdown/moat/index.md",
- "readAt": "2026-11-29",
+ "readAt": "2026-12-15",
  "currency": "USD",
- "note": "MOAT member prices per 1M tokens, as published in the MOAT table. Models not listed cost their list price with no markup.",
+ "note": "MOAT member prices per 1M tokens, as published in the MOAT table. Models not listed cost their list price with no markup. Free models cost $0.00 but may train on request data: the privacy policy says data from sessions on free models may be used to improve AI models. No end date is published for the free models; the doc only says some discounts run for a limited time and commandcode.ai/moat shows the current discounts.",
+ "freeSource": "https://commandcode.ai/privacy",
+ "freeUntilNote": "No end date published. The MOAT doc says some discounts run for a limited time and commandcode.ai/moat shows the current discounts.",
+ "trainingNote": "Command Code privacy policy (last updated 3 December 2026): data from sessions on free models may be used to improve AI models.",
  "free": [
   {
    "model": "Glyph Cluster",
    "inputPerMtok": 0.0,
    "outputPerMtok": 0.0,
    "cachedReadPerMtok": 0.0,
-   "discount": "Free"
+   "discount": "Free",
+   "free": true,
+   "freeUntil": null,
+   "training": true,
+   "trainingNote": "Command Code privacy policy (last updated 3 December 2026): data from sessions on free models may be used to improve AI models. Free or promotional models may run under different provider terms."
   },
   {
-   "model": "Flint",
+   "model": "Crux Alpha",
    "inputPerMtok": 0.0,
    "outputPerMtok": 0.0,
    "cachedReadPerMtok": 0.0,
-   "discount": "Free"
+   "discount": "Free",
+   "free": true,
+   "freeUntil": null,
+   "training": true,
+   "trainingNote": "Command Code privacy policy (last updated 3 December 2026): data from sessions on free models may be used to improve AI models. Free or promotional models may run under different provider terms."
+  },
+  {
+   "model": "Flint 1.1",
+   "inputPerMtok": 0.0,
+   "outputPerMtok": 0.0,
+   "cachedReadPerMtok": 0.0,
+   "discount": "Free",
+   "free": true,
+   "freeUntil": null,
+   "training": true,
+   "trainingNote": "Command Code privacy policy (last updated 3 December 2026): data from sessions on free models may be used to improve AI models. Free or promotional models may run under different provider terms."
+  },
+  {
+   "model": "Beam 1.0 Contributor",
+   "inputPerMtok": 0.0,
+   "outputPerMtok": 0.0,
+   "cachedReadPerMtok": 0.0,
+   "discount": "Free",
+   "free": true,
+   "freeUntil": null,
+   "training": true,
+   "trainingNote": "Command Code privacy policy (last updated 3 December 2026): data from sessions on free models may be used to improve AI models. Free or promotional models may run under different provider terms."
+  },
+  {
+   "model": "Muse Ember 1.1",
+   "inputPerMtok": 0.0,
+   "outputPerMtok": 0.0,
+   "cachedReadPerMtok": 0.0,
+   "discount": "Free",
+   "free": true,
+   "freeUntil": null,
+   "training": true,
+   "trainingNote": "Command Code privacy policy (last updated 3 December 2026): data from sessions on free models may be used to improve AI models. Free or promotional models may run under different provider terms."
+  },
+  {
+   "model": "SubQ Savant 1.4",
+   "inputPerMtok": 0.0,
+   "outputPerMtok": 0.0,
+   "cachedReadPerMtok": 0.0,
+   "discount": "Free",
+   "free": true,
+   "freeUntil": null,
+   "training": true,
+   "trainingNote": "Command Code privacy policy (last updated 3 December 2026): data from sessions on free models may be used to improve AI models. Free or promotional models may run under different provider terms."
   }
  ],
  "discounted": [
   {
    "model": "Kimi K3.1 Pro",
-   "inputPerMtok": 1.4,
-   "outputPerMtok": 7.0,
-   "cachedReadPerMtok": 0.14,
-   "discount": "30% off"
+   "inputPerMtok": 1.0,
+   "outputPerMtok": 5.0,
+   "cachedReadPerMtok": 0.1,
+   "discount": "50% off"
   },
   {
    "model": "Kimi K3",
@@ -33,6 +88,13 @@
    "outputPerMtok": 9.0,
    "cachedReadPerMtok": 0.18,
    "discount": "40% off"
+  },
+  {
+   "model": "GLM-5.4",
+   "inputPerMtok": 1.05,
+   "outputPerMtok": 3.3,
+   "cachedReadPerMtok": 0.195,
+   "discount": "25% off"
   },
   {
    "model": "GLM-5.3 Flash",
@@ -96,6 +158,27 @@
    "outputPerMtok": 0.45,
    "cachedReadPerMtok": 0.03,
    "discount": "50% off"
+  },
+  {
+   "model": "Step 5",
+   "inputPerMtok": 0.9,
+   "outputPerMtok": 2.43,
+   "cachedReadPerMtok": 0.09,
+   "discount": "10% off"
+  },
+  {
+   "model": "Ergo 1.0",
+   "inputPerMtok": 0.9,
+   "outputPerMtok": 2.7,
+   "cachedReadPerMtok": 0.027,
+   "discount": "10% off"
+  },
+  {
+   "model": "Inkling 2 Small",
+   "inputPerMtok": 0.18,
+   "outputPerMtok": 0.6,
+   "cachedReadPerMtok": 0.018,
+   "discount": "40% off"
   }
  ],
  "models": [
@@ -104,14 +187,55 @@
    "inputPerMtok": 0.0,
    "outputPerMtok": 0.0,
    "cachedReadPerMtok": 0.0,
-   "discount": "Free"
+   "discount": "Free",
+   "free": true,
+   "freeUntil": null,
+   "training": true,
+   "trainingNote": "Command Code privacy policy (last updated 3 December 2026): data from sessions on free models may be used to improve AI models. Free or promotional models may run under different provider terms."
   },
   {
-   "model": "Flint",
+   "model": "Crux Alpha",
    "inputPerMtok": 0.0,
    "outputPerMtok": 0.0,
    "cachedReadPerMtok": 0.0,
-   "discount": "Free"
+   "discount": "Free",
+   "free": true,
+   "freeUntil": null,
+   "training": true,
+   "trainingNote": "Command Code privacy policy (last updated 3 December 2026): data from sessions on free models may be used to improve AI models. Free or promotional models may run under different provider terms."
+  },
+  {
+   "model": "Flint 1.1",
+   "inputPerMtok": 0.0,
+   "outputPerMtok": 0.0,
+   "cachedReadPerMtok": 0.0,
+   "discount": "Free",
+   "free": true,
+   "freeUntil": null,
+   "training": true,
+   "trainingNote": "Command Code privacy policy (last updated 3 December 2026): data from sessions on free models may be used to improve AI models. Free or promotional models may run under different provider terms."
+  },
+  {
+   "model": "Beam 1.0 Contributor",
+   "inputPerMtok": 0.0,
+   "outputPerMtok": 0.0,
+   "cachedReadPerMtok": 0.0,
+   "discount": "Free",
+   "free": true,
+   "freeUntil": null,
+   "training": true,
+   "trainingNote": "Command Code privacy policy (last updated 3 December 2026): data from sessions on free models may be used to improve AI models. Free or promotional models may run under different provider terms."
+  },
+  {
+   "model": "Muse Ember 1.1",
+   "inputPerMtok": 0.0,
+   "outputPerMtok": 0.0,
+   "cachedReadPerMtok": 0.0,
+   "discount": "Free",
+   "free": true,
+   "freeUntil": null,
+   "training": true,
+   "trainingNote": "Command Code privacy policy (last updated 3 December 2026): data from sessions on free models may be used to improve AI models. Free or promotional models may run under different provider terms."
   },
   {
    "model": "Tencent Hy4 Flash",
@@ -143,10 +267,10 @@
   },
   {
    "model": "Kimi K3.1 Pro",
-   "inputPerMtok": 1.4,
-   "outputPerMtok": 7.0,
-   "cachedReadPerMtok": 0.14,
-   "discount": "30% off"
+   "inputPerMtok": 1.0,
+   "outputPerMtok": 5.0,
+   "cachedReadPerMtok": 0.1,
+   "discount": "50% off"
   },
   {
    "model": "Kimi K3",
@@ -182,6 +306,13 @@
    "outputPerMtok": 3.0,
    "cachedReadPerMtok": 0.1,
    "discount": "List"
+  },
+  {
+   "model": "GLM-5.4",
+   "inputPerMtok": 1.05,
+   "outputPerMtok": 3.3,
+   "cachedReadPerMtok": 0.195,
+   "discount": "25% off"
   },
   {
    "model": "GLM-5.3 Flash",
@@ -230,6 +361,13 @@
    "inputPerMtok": 1.0,
    "outputPerMtok": 3.2,
    "cachedReadPerMtok": 0.2,
+   "discount": "List"
+  },
+  {
+   "model": "MiniMax M4",
+   "inputPerMtok": 0.8,
+   "outputPerMtok": 3.1,
+   "cachedReadPerMtok": 0.05,
    "discount": "List"
   },
   {
@@ -353,9 +491,9 @@
   },
   {
    "model": "DeepSeek V4.1 Flash Ultrafast",
-   "inputPerMtok": 2.4,
-   "outputPerMtok": 9.6,
-   "cachedReadPerMtok": 0.048,
+   "inputPerMtok": 1.2,
+   "outputPerMtok": 4.8,
+   "cachedReadPerMtok": 0.024,
    "discount": "List"
   },
   {
@@ -492,11 +630,11 @@
    "discount": "50% off"
   },
   {
-   "model": "Step 5 Preview",
-   "inputPerMtok": 1.0,
-   "outputPerMtok": 2.7,
-   "cachedReadPerMtok": 0.05,
-   "discount": "List"
+   "model": "Step 5",
+   "inputPerMtok": 0.9,
+   "outputPerMtok": 2.43,
+   "cachedReadPerMtok": 0.09,
+   "discount": "10% off"
   },
   {
    "model": "Step 3.7 Flash",
@@ -650,6 +788,20 @@
    "inputPerMtok": 20.0,
    "outputPerMtok": 75.0,
    "cachedReadPerMtok": 2.0,
+   "discount": "List"
+  },
+  {
+   "model": "GPT-6.3 Astra  (Standard)",
+   "inputPerMtok": 8.0,
+   "outputPerMtok": 40.0,
+   "cachedReadPerMtok": 0.4,
+   "discount": "List"
+  },
+  {
+   "model": "GPT-6.3 Astra  (Long context)",
+   "inputPerMtok": 16.0,
+   "outputPerMtok": 60.0,
+   "cachedReadPerMtok": 0.8,
    "discount": "List"
   },
   {
@@ -884,6 +1036,13 @@
    "discount": "List"
   },
   {
+   "model": "Muse Ember 1.1",
+   "inputPerMtok": 0.07,
+   "outputPerMtok": 0.35,
+   "cachedReadPerMtok": 0.002,
+   "discount": "List"
+  },
+  {
    "model": "Muse Ember",
    "inputPerMtok": 0.1,
    "outputPerMtok": 0.5,
@@ -973,6 +1132,38 @@
    "outputPerMtok": 4.18,
    "cachedReadPerMtok": 0.14,
    "discount": "List"
+  },
+  {
+   "model": "Ergo 1.0",
+   "inputPerMtok": 0.9,
+   "outputPerMtok": 2.7,
+   "cachedReadPerMtok": 0.027,
+   "discount": "10% off"
+  },
+  {
+   "model": "SubQ Savant 1.4",
+   "inputPerMtok": 0.0,
+   "outputPerMtok": 0.0,
+   "cachedReadPerMtok": 0.0,
+   "discount": "Free",
+   "free": true,
+   "freeUntil": null,
+   "training": true,
+   "trainingNote": "Command Code privacy policy (last updated 3 December 2026): data from sessions on free models may be used to improve AI models. Free or promotional models may run under different provider terms."
+  },
+  {
+   "model": "SubQ Savant 1.4",
+   "inputPerMtok": 0.1,
+   "outputPerMtok": 0.5,
+   "cachedReadPerMtok": 0.01,
+   "discount": "List"
+  },
+  {
+   "model": "Inkling 2 Small",
+   "inputPerMtok": 0.18,
+   "outputPerMtok": 0.6,
+   "cachedReadPerMtok": 0.018,
+   "discount": "40% off"
   },
   {
    "model": "Inkling 2 Mini",

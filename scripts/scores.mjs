@@ -131,6 +131,10 @@ export function loadScores(root, resolve) {
   // Kuratierte Zuordnungen (data/model-aliases.yml) zuletzt: sie füllen nur, was
   // nach den Regeln offen blieb, und tragen ihre Begründung mit.
   applyCuratedAliases(scores, meta, loadCuratedAliases(root), resolution);
+  // In-place-Updates: ein Anbieter behaelt den Modellnamen, der Snapshot aendert
+  // sich (DeepSeek V4.1 Flash → 1214). Der neue Snapshot-Wert schlaegt den alten
+  // Wert der Basiszeile, alle anderen Tafeln bleiben als Fallback stehen.
+  applyLatestAliases(scores, meta, loadLatestAliases(root), resolution);
 
   // ---- Board-Metadaten + Snapshot + Abdeckung ----
   const boards = [];
@@ -311,6 +315,40 @@ export function applyCuratedAliases(scores, meta, aliases, resolution = { filled
       target[board] = value;
       meta[key][board] = { ...(meta[key][board] ?? {}), aliasOf, fallback: true, ...(note ? { note } : {}) };
       resolution.filled.push({ model: key, board, value, aliasOf, curated: true });
+    }
+  }
+  return resolution;
+}
+
+/** In-place-Updates: key bleibt der Modellname, snapshot ist der neue Leaderboard-Key. */
+function loadLatestAliases(root) {
+  try {
+    const doc = parseYaml(readFileSync(join(root, "data/model-aliases.yml"), "utf8"));
+    return (doc?.latest ?? []).filter((a) => a?.key && a?.snapshot)
+      .map((a) => ({ key: slugify(a.key), snapshot: slugify(a.snapshot), note: a.note ?? null }));
+  } catch { return []; }
+}
+
+/**
+ * Neuen Snapshot-Wert auf die Namenszeile schreiben. Anders als die kuratierten
+ * Aliase darf das einen alten Fallback UND einen veralteten direkten Wert der
+ * Basiszeile ersetzen; Tafeln, die der neue Snapshot noch nicht hat, bleiben.
+ */
+export function applyLatestAliases(scores, meta, latest, resolution = { filled: [], ambiguous: [] }) {
+  for (const { key, snapshot, note } of latest ?? []) {
+    const src = scores[snapshot];
+    if (!src) {
+      console.warn(`[scores] model-aliases latest: ${key} → ${snapshot} fehlt im Leaderboard, übersprungen`);
+      continue;
+    }
+    const target = (scores[key] ??= {});
+    meta[key] = meta[key] ?? {};
+    for (const [board, value] of Object.entries(src)) {
+      if (typeof value !== "number") continue;
+      if (meta[snapshot]?.[board]?.aliasOf) continue; // nur eigene Werte des Snapshots
+      target[board] = value;
+      meta[key][board] = { ...(meta[key][board] ?? {}), aliasOf: snapshot, fallback: true, ...(note ? { note } : {}) };
+      resolution.filled.push({ model: key, board, value, aliasOf: snapshot, latest: true });
     }
   }
   return resolution;

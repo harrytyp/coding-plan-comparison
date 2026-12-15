@@ -51,6 +51,12 @@ const I18N = {
     "points.own": "my provider",
     "points.api": "API",
     "points.apiTip": "Pay-per-token list price, no subscription. Hollow point in the chart.",
+    "points.free": "Free",
+    "points.freeUntil": "free until {d}",
+    "points.freeNoEnd": "no end date published",
+    "points.freeTrains": "may train on request data",
+    "points.freeNoTrain": "no training on request data",
+    "points.freeUnknownTrain": "training terms unknown",
     "dash.legend.metered": "API list price",
     "conf.high": "high",
     "conf.medium": "medium",
@@ -457,6 +463,12 @@ const I18N = {
     "points.own": "eigener Anbieter",
     "points.api": "API",
     "points.apiTip": "Pay-per-Token-Listenpreis, kein Abo. Hohler Punkt im Chart.",
+    "points.free": "Gratis",
+    "points.freeUntil": "gratis bis {d}",
+    "points.freeNoEnd": "kein Enddatum veröffentlicht",
+    "points.freeTrains": "Training auf Anfragedaten möglich",
+    "points.freeNoTrain": "kein Training auf Anfragedaten",
+    "points.freeUnknownTrain": "Training unklar",
     "dash.legend.metered": "API-Listenpreis",
     "conf.high": "hoch",
     "conf.medium": "mittel",
@@ -1725,13 +1737,14 @@ function meteredCombos() {
   const board = currentBoard();
   return (data?.metered ?? []).filter((m) => (m.channel === "moat" ? showMoat : showMetered)).map((m) => {
     const score = board ? scoreOnBoard(m.model, null, board.id) : null;
-    const tokensPerUsd = 1e6 / m.usdPerMtok;
+    const free = m.free === true;
+    const tokensPerUsd = free ? null : 1e6 / m.usdPerMtok;
     return {
       planId: `api-${scoreSlug(m.provider)}`,
       // planName traegt bei MOAT den Zusatz, damit die Herkunft in der Zeile steht:
       // "Command Code MOAT" ist ein anderer Preis als der Listenpreis von Command Code.
       planName: m.channel === "moat"
-        ? `Command Code MOAT${m.discount ? ` · ${m.discount}` : ""}`
+        ? `Command Code MOAT${free ? ` · ${t("points.free")}` : (m.discount ? ` · ${m.discount}` : "")}`
         : String(m.provider).replace(/\s*\(token API\)$/, ""),
       provider: m.channel === "moat" ? "command-code" : m.provider,
       planLink: null,
@@ -1755,7 +1768,7 @@ function meteredCombos() {
       reqPerUsd: null,
       rawTokensPerMonth: null,
       rawRequestsPerMonth: null,
-      realPerMtok: m.usdPerMtok,
+      realPerMtok: free ? 0 : m.usdPerMtok,
       confidence: null,
       confidenceNote: null,
       own: false,
@@ -1764,11 +1777,17 @@ function meteredCombos() {
       capStr: null,
       capShort: null,
       estimateNote: null,
-      noTraining: null,
+      // Gratis-Modelle: Trainingshinweis aus der Anbieter-Policy. noTraining false
+      // heisst "trainiert", damit der Privacy-Filter sie nicht still durchlaesst.
+      noTraining: m.trainsOnData === true ? false : (m.trainsOnData === false ? true : null),
       retentionDays: null,
       zeroRetention: null,
-      privacyKnown: false,
+      privacyKnown: m.channel === "moat" && m.trainsOnData != null,
       privacySource: null,
+      free,
+      freeUntil: m.freeUntil ?? null,
+      freeUntilNote: m.freeUntilNote ?? null,
+      trainingNote: m.trainingNote ?? null,
     };
   });
 }
@@ -2583,12 +2602,22 @@ function renderDashboardInner(light) {
     const span = hi - lo, m = span * 0.08 || 1;
     return [lo - m, hi + m];
   };
+  // Pareto-Front vor der Achsenwahl bestimmen: die Frontier-Punkte muessen im
+  // Standardausschnitt vollstaendig zu sehen sein, auch wenn sie ausserhalb von
+  // P2/P98 liegen. Sonst zeigt der Plot "8 Pareto-Punkte", aber der Punkt am Rand
+  // wird abgeschnitten (DeepSeek V4.1, Hy4).
+  const autoFrontier = dashPareto ? paretoFrontier(points) : [];
+  const withFrontier = (lo, hi, vals) => {
+    let a = lo, b = hi;
+    for (const v of vals) { if (v < a) a = v; if (v > b) b = v; }
+    return [a, b];
+  };
   const [xMin0, xMax0raw] = dashZoom
     ? [dashZoom.x0, dashZoom.x1]
-    : pad(quantile(xSorted, 0.02), cutHigh(xSorted, xLog), xLog);
+    : (([lo, hi]) => pad(lo, hi, xLog))((withFrontier(quantile(xSorted, 0.02), cutHigh(xSorted, xLog), autoFrontier.map((p) => p.x))));
   const [yMinRaw, yMax0] = dashZoom
     ? [dashZoom.y0, dashZoom.y1]
-    : pad(quantile(ySorted, 0.02), cutHigh(ySorted, yLog), yLog);
+    : (([lo, hi]) => pad(lo, hi, yLog))((withFrontier(quantile(ySorted, 0.02), cutHigh(ySorted, yLog), autoFrontier.map((p) => p.y))));
   // Score-Achsen nie unter 0 ziehen: ein Prozent-Score kann nicht negativ sein,
   // die 2%-Quantil-Polsterung erzeugte sonst eine Achse wie "-4%".
   const yMin = (!dashZoom && dashY === "score") ? Math.max(0, yMinRaw) : yMinRaw;
@@ -2709,7 +2738,7 @@ function renderDashboardInner(light) {
   ctx.restore();
   ctx.restore();
   // Pareto-Linie (wird unten im geclippten Bereich gezeichnet)
-  const frontier = light && dashCache ? dashCache.frontier : (dashPareto ? paretoFrontier(points) : []);
+  const frontier = light && dashCache ? dashCache.frontier : autoFrontier;
   // Punkte: klein genug, dass 400 davon unterscheidbar bleiben (Trefferfläche bleibt groß)
   const frontierKeys = new Set(frontier.map((f) => `${f.combo.planId}::${f.combo.model}`));
   const touchSize = cssW < 760;
@@ -2913,7 +2942,8 @@ function renderDashboardInner(light) {
   dashAxisX = [xMin, xMax];
   dashAxisY = [yMin, yMax];
   // Zustand nach aussen geben: das Chart ist Canvas und sonst nicht prüfbar
-  window.__dashState = { axisX: dashAxisX, axisY: dashAxisY, zoom: dashZoom, points: px.length };
+  window.__dashState = { axisX: dashAxisX, axisY: dashAxisY, zoom: dashZoom, points: px.length,
+    frontier: frontier.map((p) => ({ model: p.combo.model, plan: p.combo.planName, x: p.x, y: p.y })) };
   const rbBtn = $("#dash-reset-btn");
   if (rbBtn) rbBtn.hidden = !dashZoom;
   dashPoints = px;
@@ -3493,15 +3523,32 @@ function filteredCombos() {
   if (attrFilter.size) combos = combos.filter(attrMatches);
   if (!includePriceBased) combos = combos.filter((c) => c.dataTier !== "D");
   if (!includeNoApi) combos = combos.filter((c) => !isNoApi(c));
-  if (!includeTraining) combos = combos.filter((c) => c.noTraining !== false);
+  // Ausgeblendete Trainings-Zeilen zaehlen, damit der Chip in der Filterleiste
+  // sie anbietet. Hier (nicht nur in renderPlans), weil die Gratis-Modelle im
+  // metered-Kanal liegen und dort sonst unsichtbar ausgefiltert wuerden.
+  if (!includeTraining) {
+    const hidden = combos.filter((c) => c.noTraining === false).length;
+    hiddenTrainingCount = hidden;
+    combos = combos.filter((c) => c.noTraining !== false);
+  }
   return combos;
 }
 
 // Realpreis pro Mio Tokens: gebaut, sonst aus Preis ÷ Monatsmenge abgeleitet.
 function realPerMtokOf(c) {
+  if (c.free === true) return 0;
   if (typeof c.realPerMtok === "number" && c.realPerMtok > 0) return c.realPerMtok;
   if (c.price > 0 && c.rawTokensPerMonth > 0) return (c.price / c.rawTokensPerMonth) * 1e6;
   return null;
+}
+// Gratis-Zeile: Dauer und Trainingshinweis in einer Zeile unter dem Modellnamen.
+function freeMetaText(c) {
+  const until = c.freeUntil ? t("points.freeUntil").replace("{d}", c.freeUntil) : t("points.freeNoEnd");
+  const train = c.noTraining === false ? t("points.freeTrains") : (c.noTraining === true ? t("points.freeNoTrain") : t("points.freeUnknownTrain"));
+  return `${until} · ${train}`;
+}
+function freeMetaTitle(c) {
+  return [c.freeUntilNote, c.trainingNote].filter(Boolean).join(" ");
 }
 function fmtPerMtok(usd) {
   if (usd === null || !isFinite(usd)) return "-";
@@ -3579,11 +3626,11 @@ function renderPoints() {
         : `<span class="conf conf-none">${escapeHtml(t("conf.none"))}</span>`;
       return `<tr class="row-main">
         <td class="num" data-label="#">${i + 1}</td>
-        <td data-label="${escapeHtml(t("points.th.model"))}">${escapeHtml(c.model)}${c.scoreVariant ? `<span class="dd-var"> ${escapeHtml(shortVariant(c.scoreVariant))}</span>` : ""}${alias ? `<span class="fallback-mark" title="${escapeHtml(t("points.alias"))}">~</span>` : ""}</td>
+        <td data-label="${escapeHtml(t("points.th.model"))}">${escapeHtml(c.model)}${c.scoreVariant ? `<span class="dd-var"> ${escapeHtml(shortVariant(c.scoreVariant))}</span>` : ""}${alias ? `<span class="fallback-mark" title="${escapeHtml(t("points.alias"))}">~</span>` : ""}${c.free ? `<span class="muted cell-prov free-meta" title="${escapeHtml(freeMetaTitle(c))}">${escapeHtml(freeMetaText(c))}</span>` : ""}</td>
         <td data-label="${escapeHtml(t("points.th.plan"))}">${plan}${channelChip}${c.own ? ` <span class="chip-own">${escapeHtml(t("points.own"))}</span>` : ""}<span class="muted cell-prov">${escapeHtml(c.provider)}</span></td>
-        <td class="num" data-label="${escapeHtml(t("points.th.real"))}">${escapeHtml(fmtPerMtok(real))}</td>
+        <td class="num" data-label="${escapeHtml(t("points.th.real"))}">${c.free ? escapeHtml(t("points.free")) : escapeHtml(fmtPerMtok(real))}</td>
         <td class="num" data-label="${escapeHtml(t("points.th.price"))}">${c.price > 0 ? escapeHtml(fmtPrice(c.price)) : "-"}</td>
-        <td class="num" data-label="${escapeHtml(t("points.th.tokens"))}">${c.rawTokensPerMonth ? escapeHtml(fmtTokens(c.rawTokensPerMonth)) : "-"}</td>
+        <td class="num" data-label="${escapeHtml(t("points.th.tokens"))}">${c.rawTokensPerMonth ? escapeHtml(fmtTokens(c.rawTokensPerMonth)) : (c.free ? "∞" : "-")}</td>
         <td class="num" data-label="${escapeHtml(boardLabel(board))}">${score}</td>
         <td data-label="${escapeHtml(t("points.th.conf"))}">${conf}</td>
       </tr>`;

@@ -73,14 +73,24 @@ test("API-Listepreise und offene Tabellen", async () => {
     // Zwei Kanaele: "api" = Pay-per-Token-Listenpreise, "moat" = rabattierte
     // Command-Code-MOAT-Mitgliedspreise. Beide sind hohle Punkte ohne Abo.
     assert.ok(["api", "moat"].includes(m.channel), `${m.model}: unbekannter Kanal ${m.channel}`);
-    assert.ok(m.usdPerMtok > 0 && Number.isFinite(m.usdPerMtok), `${m.provider}/${m.model}: Preis fehlt`);
+    if (m.free === true) {
+      // Gratis-Modelle: Preis 0, kein Listenpreis, aber Trainings-/Dauerhinweis.
+      assert.equal(m.usdPerMtok, 0, `${m.model}: Gratis-Zeile mit Preis`);
+      assert.equal(m.discount, "Free", `${m.model}: Gratis-Zeile ohne Free-Label`);
+      assert.ok(typeof m.trainsOnData === "boolean", `${m.model}: Trainingshinweis fehlt`);
+      assert.ok(m.freeUntil === null || typeof m.freeUntil === "string", `${m.model}: freeUntil ungueltig`);
+    } else {
+      assert.ok(m.usdPerMtok > 0 && Number.isFinite(m.usdPerMtok), `${m.provider}/${m.model}: Preis fehlt`);
+    }
     assert.ok(m.sourceId, `${m.model}: Quelle fehlt`);
-    if (m.channel === "moat") assert.ok(/off/i.test(m.discount ?? ""), `${m.model}: MOAT-Zeile ohne Rabatt`);
+    if (m.channel === "moat") assert.ok(m.free === true || /off/i.test(m.discount ?? ""), `${m.model}: MOAT-Zeile ohne Rabatt`);
   }
   // Der MOAT-Kanal muss die rabattierten Modelle liefern, sonst waere die Mitgliedschaft
   // auf der Seite unsichtbar (sie hat kein Kontingent und damit keine Rate pro Dollar).
   const moat = d.metered.filter((m) => m.channel === "moat");
   assert.ok(moat.length >= 10, `mindestens 10 MOAT-Modelle erwartet, waren ${moat.length}`);
+  const moatFree = moat.filter((m) => m.free === true);
+  assert.ok(moatFree.length >= 2, `Gratis-Modelle im MOAT-Kanal erwartet, waren ${moatFree.length}`);
   // Keine Dubletten: was Listenpreis kostet, steht schon im API-Kanal.
   const apiKeys = new Set(d.metered.filter((m) => m.channel === "api").map((m) => `${m.provider}|${m.model.toLowerCase()}`));
   for (const m of moat) {

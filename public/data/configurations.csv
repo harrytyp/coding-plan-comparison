@@ -19,9 +19,24 @@ aa-intelligence,claude-sonnet-5-5,49.8735,"Xhigh, Default Fallback",0
 aa-intelligence,claude-sonnet-5-5,41.4835,"High, Default Fallback",0
 aa-intelligence,claude-sonnet-5-5,30.8701,"Medium, Default Fallback",0
 aa-intelligence,claude-sonnet-5-5,25.5992,"Low, Default Fallback",0
+aa-intelligence,deepseek-v4-1-flash,32.4042,Max,1
+aa-intelligence,deepseek-v4-1-flash,28.7447,High,0
+aa-intelligence,deepseek-v4-1-flash,18.5132,Non-reasoning,0
 aa-intelligence,deepseek-v4-1-flash-1017,32.4042,Max,1
 aa-intelligence,deepseek-v4-1-flash-1017,28.7447,High,0
 aa-intelligence,deepseek-v4-1-flash-1017,18.5132,Non-reasoning,0
+aa-intelligence,deepseek-v4-1-flash-fast,32.4042,Max,1
+aa-intelligence,deepseek-v4-1-flash-fast,28.7447,High,0
+aa-intelligence,deepseek-v4-1-flash-fast,18.5132,Non-reasoning,0
+aa-intelligence,deepseek-v4-1-flash-fast-latest,32.4042,Max,1
+aa-intelligence,deepseek-v4-1-flash-fast-latest,28.7447,High,0
+aa-intelligence,deepseek-v4-1-flash-fast-latest,18.5132,Non-reasoning,0
+aa-intelligence,deepseek-v4-1-flash-latest,32.4042,Max,1
+aa-intelligence,deepseek-v4-1-flash-latest,28.7447,High,0
+aa-intelligence,deepseek-v4-1-flash-latest,18.5132,Non-reasoning,0
+aa-intelligence,deepseek-v4-1-flash-ultrafast,32.4042,Max,1
+aa-intelligence,deepseek-v4-1-flash-ultrafast,28.7447,High,0
+aa-intelligence,deepseek-v4-1-flash-ultrafast,18.5132,Non-reasoning,0
 aa-intelligence,deepseek-v4-pro,23.0633,Max,1
 aa-intelligence,deepseek-v4-pro,20.7994,High,0
 aa-intelligence,deepseek-v4-pro,12.5676,Non-reasoning,0
@@ -30,14 +45,9 @@ aa-intelligence,deepseek-v4-pro-latest,20.7994,High,0
 aa-intelligence,deepseek-v4-pro-latest,12.5676,Non-reasoning,0
 aa-intelligence,gemini-4-argon,50.5132,High,1
 aa-intelligence,gemini-4-argon,47.7051,Medium,0
-aa-intelligence,gemini-4-argon-2,50.5132,High,1
-aa-intelligence,gemini-4-argon-2,47.7051,Medium,0
 aa-intelligence,gemini-4-carbon,60.1267,High,1
 aa-intelligence,gemini-4-carbon,58.3598,Medium,0
 aa-intelligence,gemini-4-carbon,54.1701,Low,0
-aa-intelligence,gemini-4-carbon-3,60.1267,High,1
-aa-intelligence,gemini-4-carbon-3,58.3598,Medium,0
-aa-intelligence,gemini-4-carbon-3,54.1701,Low,0
 aa-intelligence,gemini-4-hydrogen,54.0707,Xhigh,1
 aa-intelligence,gemini-4-hydrogen,50.9891,High,0
 aa-intelligence,gemini-4-hydrogen,41.1319,Medium,0
@@ -46,151 +56,149 @@ aa-intelligence,gemini-4-neon,61.5498,Xhigh,1
 aa-intelligence,gemini-4-neon,59.821,High,0
 aa-intelligence,gemini-4-neon,54.9128,Medium,0
 aa-intelligence,gemini-4-neon,44.0832,Low,0
-aa-intelligence,glm-5-3,31.5524,Max,1
-aa-intelligence,glm-5-3,23.1079,Low,0
-aa-intelligence,glm-5-3-flashx,31.5524,Max,1
-aa-intelligence,glm-5-3-flashx,23.1079,Low,0
+aa-intelligence,glm-5-4,41.6819,Max,1
+aa-intelligence,glm-5-4,35.8565,High,0
+aa-intelligence,glm-5-4,31.019,Low,0
 aa-intelligence,gpt-6-1-terra,51.3908,Max,1
 aa-intelligence,gpt-6-1-terra,45.2501,Xhigh,0
 aa-intelligence,gpt-6-1-terra,42.5355,High,0
 aa-intelligence,gpt-6-1-terra,38.1147,Medium,0
 aa-intelligence,gpt-6-1-terra,30.4654,Non-reasoning,0
 aa-intelligence,gpt-6-1-terra,29.4169,Low,0
-aa-intelligence,gpt-6-2-astra,62.1893,Max,1
-aa-intelligence,gpt-6-2-astra,61.7623,Xhigh,0
-aa-intelligence,gpt-6-2-astra,60.2902,High,0
-aa-intelligence,gpt-6-2-astra,57.0491,Medium,0
-aa-intelligence,gpt-6-2-astra,45.6504,Low,0
 aa-intelligence,gpt-6-2-sol,57.2576,Max,1
 aa-intelligence,gpt-6-2-sol,55.6341,Xhigh,0
 aa-intelligence,gpt-6-2-sol,54.8394,High,0
 aa-intelligence,gpt-6-2-sol,52.4252,Medium,0
 aa-intelligence,gpt-6-2-sol,40.5525,Low,0
+aa-intelligence,gpt-6-3-astra,64.0301,Max,1
+aa-intelligence,gpt-6-3-astra,62.9643,Persistent,0
+aa-intelligence,gpt-6-3-astra,62.1655,Xhigh,0
+aa-intelligence,gpt-6-3-astra,61.052,High,0
+aa-intelligence,gpt-6-3-astra,57.2415,Medium,0
+aa-intelligence,gpt-6-3-astra,43.2449,Low,0
 aa-intelligence,gpt-6-luna,27.8552,Max,1
 aa-intelligence,gpt-6-luna,23.4509,Xhigh,0
 aa-intelligence,gpt-6-luna,21.4795,High,0
 aa-intelligence,gpt-6-luna,18.4542,Medium,0
 aa-intelligence,gpt-6-luna,9.6661,Low,0
 aa-intelligence,gpt-6-luna,9.4424,Non-reasoning,0
-aa-intelligence,gpt-6-luna-decision,27.8552,Max,1
-aa-intelligence,gpt-6-luna-decision,23.4509,Xhigh,0
-aa-intelligence,gpt-6-luna-decision,21.4795,High,0
-aa-intelligence,gpt-6-luna-decision,18.4542,Medium,0
-aa-intelligence,gpt-6-luna-decision,9.6661,Low,0
-aa-intelligence,gpt-6-luna-decision,9.4424,Non-reasoning,0
 aa-intelligence,grok-4-7,35.3663,Xhigh,1
 aa-intelligence,grok-4-7,35.1762,High,0
 aa-intelligence,grok-4-7,31.1321,Low,0
 aa-intelligence,inkling,12.5287,Xhigh,1
 aa-intelligence,inkling,11.0316,High,0
+aa-intelligence,minimax-m4,46.6983,Max,1
+aa-intelligence,minimax-m4,41.6476,Xhigh,0
+aa-intelligence,minimax-m4,41.2744,Medium,0
+aa-intelligence,minimax-m4,40.2339,High,0
+aa-intelligence,minimax-m4,40.1594,Low,0
 aa-intelligence,mistral-large-4,26.125,High,1
 aa-intelligence,mistral-large-4,23.0772,Medium,0
-aa-intelligence,muse-ember,36.092,Max,1
-aa-intelligence,muse-ember,34.1655,Xhigh,0
 aa-intelligence,muse-wonder,43.7263,Max,1
 aa-intelligence,muse-wonder,40.5266,High,0
-aa-intelligence,qwen-3-8-27b,20.1069,Xhigh,1
-aa-intelligence,qwen-3-8-27b,17.5023,Medium,0
-aa-intelligence,qwen-3-8-27b,15.6851,Low,0
-aa-intelligence,qwen-3-8-27b,10.0317,Non-reasoning,0
-aa-intelligence,qwen3-8-27b,20.1069,Xhigh,1
-aa-intelligence,qwen3-8-27b,17.5023,Medium,0
-aa-intelligence,qwen3-8-27b,15.6851,Low,0
-aa-intelligence,qwen3-8-27b,10.0317,Non-reasoning,0
-tb4-aa,claude-fable-5-2,61.6162,"Xhigh, Default Fallback",1
-tb4-aa,claude-fable-5-2,59.596,"High, Default Fallback",0
-tb4-aa,claude-fable-5-2,55.0505,"Medium, Default Fallback",0
+aa-intelligence,qwen4-35b-a3b,24.7146,Xhigh,1
+aa-intelligence,qwen4-35b-a3b,22.9379,High,0
+aa-intelligence,qwen4-35b-a3b,22.826,Low,0
+aa-intelligence,qwen4-35b-a3b,13.6946,Non-reasoning,0
+tb4-aa,claude-fable-5-2,61.6162,"Max, Default Fallback",1
+tb4-aa,claude-fable-5-2,60.101,"High, Default Fallback",0
 tb4-aa,claude-fable-5-2,54.5455,"Low, Default Fallback",0
-tb4-aa,claude-haiku-5-5,32.8283,Max,1
-tb4-aa,claude-haiku-5-5,29.2929,Xhigh,0
-tb4-aa,claude-haiku-5-5,21.7172,High,0
+tb4-aa,claude-haiku-5-5,33.3333,Max,1
+tb4-aa,claude-haiku-5-5,28.7879,Xhigh,0
+tb4-aa,claude-haiku-5-5,22.7273,High,0
 tb4-aa,claude-haiku-5-5,15.1515,Medium,0
 tb4-aa,claude-haiku-5-5,12.6263,Low,0
-tb4-aa,claude-opus-5-5,59.596,"Max, Default Fallback",1
-tb4-aa,claude-opus-5-5,56.5657,"High, Default Fallback",0
-tb4-aa,claude-opus-5-5,52.5253,"Medium, Default Fallback",0
+tb4-aa,claude-opus-5-5,59.596,"Xhigh, Default Fallback",1
+tb4-aa,claude-opus-5-5,59.0909,"Max, Default Fallback",0
+tb4-aa,claude-opus-5-5,56.0606,"High, Default Fallback",0
+tb4-aa,claude-opus-5-5,53.0303,"Medium, Default Fallback",0
 tb4-aa,claude-opus-5-5,31.3131,"Low, Default Fallback",0
-tb4-aa,claude-sonnet-5-5,63.6364,"Max, Default Fallback",1
-tb4-aa,claude-sonnet-5-5,57.0707,"Xhigh, Default Fallback",0
+tb4-aa,claude-sonnet-5-5,65.1515,"Max, Default Fallback",1
+tb4-aa,claude-sonnet-5-5,56.5657,"Xhigh, Default Fallback",0
 tb4-aa,claude-sonnet-5-5,43.9394,"High, Default Fallback",0
-tb4-aa,claude-sonnet-5-5,29.798,"Medium, Default Fallback",0
-tb4-aa,claude-sonnet-5-5,20.7071,"Low, Default Fallback",0
-tb4-aa,deepseek-v4-1-flash-1017,33.8384,Max,1
-tb4-aa,deepseek-v4-1-flash-1017,28.7879,High,0
+tb4-aa,claude-sonnet-5-5,30.303,"Medium, Default Fallback",0
+tb4-aa,claude-sonnet-5-5,20.202,"Low, Default Fallback",0
+tb4-aa,deepseek-v4-1-flash,32.3232,Max,1
+tb4-aa,deepseek-v4-1-flash,29.798,High,0
+tb4-aa,deepseek-v4-1-flash,9.0909,Non-reasoning,0
+tb4-aa,deepseek-v4-1-flash-1017,32.3232,Max,1
+tb4-aa,deepseek-v4-1-flash-1017,29.798,High,0
 tb4-aa,deepseek-v4-1-flash-1017,9.0909,Non-reasoning,0
+tb4-aa,deepseek-v4-1-flash-fast,32.3232,Max,1
+tb4-aa,deepseek-v4-1-flash-fast,29.798,High,0
+tb4-aa,deepseek-v4-1-flash-fast,9.0909,Non-reasoning,0
+tb4-aa,deepseek-v4-1-flash-fast-latest,32.3232,Max,1
+tb4-aa,deepseek-v4-1-flash-fast-latest,29.798,High,0
+tb4-aa,deepseek-v4-1-flash-fast-latest,9.0909,Non-reasoning,0
+tb4-aa,deepseek-v4-1-flash-latest,32.3232,Max,1
+tb4-aa,deepseek-v4-1-flash-latest,29.798,High,0
+tb4-aa,deepseek-v4-1-flash-latest,9.0909,Non-reasoning,0
+tb4-aa,deepseek-v4-1-flash-ultrafast,32.3232,Max,1
+tb4-aa,deepseek-v4-1-flash-ultrafast,29.798,High,0
+tb4-aa,deepseek-v4-1-flash-ultrafast,9.0909,Non-reasoning,0
 tb4-aa,deepseek-v4-pro,14.1414,Max,1
 tb4-aa,deepseek-v4-pro,6.0606,High,0
 tb4-aa,deepseek-v4-pro,1.5152,Non-reasoning,0
 tb4-aa,deepseek-v4-pro-latest,14.1414,Max,1
 tb4-aa,deepseek-v4-pro-latest,6.0606,High,0
 tb4-aa,deepseek-v4-pro-latest,1.5152,Non-reasoning,0
-tb4-aa,gemini-4-argon,57.0707,High,1
-tb4-aa,gemini-4-argon,55.0505,Medium,0
-tb4-aa,gemini-4-argon-2,57.0707,High,1
-tb4-aa,gemini-4-argon-2,55.0505,Medium,0
-tb4-aa,gemini-4-carbon,65.1515,High,1
-tb4-aa,gemini-4-carbon,62.6263,Low,0
-tb4-aa,gemini-4-carbon,60.6061,Medium,0
-tb4-aa,gemini-4-carbon-3,65.1515,High,1
-tb4-aa,gemini-4-carbon-3,62.6263,Low,0
-tb4-aa,gemini-4-carbon-3,60.6061,Medium,0
-tb4-aa,gemini-4-hydrogen,54.0404,High,1
-tb4-aa,gemini-4-hydrogen,53.5354,Xhigh,0
-tb4-aa,gemini-4-hydrogen,29.2929,Medium,0
+tb4-aa,gemini-4-argon,58.0808,High,1
+tb4-aa,gemini-4-argon,56.0606,Medium,0
+tb4-aa,gemini-4-carbon,66.1616,High,1
+tb4-aa,gemini-4-carbon,62.1212,Low,0
+tb4-aa,gemini-4-carbon,61.6162,Medium,0
+tb4-aa,gemini-4-hydrogen,56.0606,High,1
+tb4-aa,gemini-4-hydrogen,55.0505,Xhigh,0
+tb4-aa,gemini-4-hydrogen,28.2828,Medium,0
 tb4-aa,gemini-4-hydrogen,6.5657,Low,0
-tb4-aa,gemini-4-neon,63.6364,Xhigh,1
-tb4-aa,gemini-4-neon,61.6162,High,0
-tb4-aa,gemini-4-neon,54.5455,Medium,0
+tb4-aa,gemini-4-neon,65.1515,Xhigh,1
+tb4-aa,gemini-4-neon,63.6364,High,0
+tb4-aa,gemini-4-neon,55.0505,Medium,0
 tb4-aa,gemini-4-neon,32.8283,Low,0
-tb4-aa,glm-5-3,41.9192,Max,1
-tb4-aa,glm-5-3,34.8485,Low,0
-tb4-aa,glm-5-3-flashx,41.9192,Max,1
-tb4-aa,glm-5-3-flashx,34.8485,Low,0
-tb4-aa,gpt-6-1-terra,55.5556,Max,1
+tb4-aa,glm-5-4,46.4646,Max,1
+tb4-aa,glm-5-4,37.3737,High,0
+tb4-aa,glm-5-4,33.8384,Low,0
+tb4-aa,gpt-6-1-terra,56.5657,Max,1
 tb4-aa,gpt-6-1-terra,46.4646,Xhigh,0
-tb4-aa,gpt-6-1-terra,41.9192,High,0
-tb4-aa,gpt-6-1-terra,32.3232,Medium,0
-tb4-aa,gpt-6-1-terra,26.7677,Non-reasoning,0
+tb4-aa,gpt-6-1-terra,42.9293,High,0
+tb4-aa,gpt-6-1-terra,31.8182,Medium,0
+tb4-aa,gpt-6-1-terra,26.2626,Non-reasoning,0
 tb4-aa,gpt-6-1-terra,15.1515,Low,0
-tb4-aa,gpt-6-2-astra,64.1414,Max,1
-tb4-aa,gpt-6-2-astra,60.101,High,0
-tb4-aa,gpt-6-2-astra,58.5859,Medium,0
-tb4-aa,gpt-6-2-astra,51.0101,Low,0
 tb4-aa,gpt-6-2-sol,60.101,Max,1
-tb4-aa,gpt-6-2-sol,58.5859,High,0
-tb4-aa,gpt-6-2-sol,56.0606,Medium,0
+tb4-aa,gpt-6-2-sol,58.0808,High,0
+tb4-aa,gpt-6-2-sol,55.0505,Xhigh,0
+tb4-aa,gpt-6-2-sol,53.5354,Medium,0
 tb4-aa,gpt-6-2-sol,37.8788,Low,0
+tb4-aa,gpt-6-3-astra,66.6667,Xhigh,1
+tb4-aa,gpt-6-3-astra,66.1616,Max,0
+tb4-aa,gpt-6-3-astra,64.1414,High,0
+tb4-aa,gpt-6-3-astra,63.6364,Persistent,0
+tb4-aa,gpt-6-3-astra,60.6061,Medium,0
+tb4-aa,gpt-6-3-astra,48.4848,Low,0
 tb4-aa,gpt-6-luna,12.6263,Max,1
 tb4-aa,gpt-6-luna,8.0808,Xhigh,0
-tb4-aa,gpt-6-luna,4.5455,High,0
+tb4-aa,gpt-6-luna,5.0505,High,0
 tb4-aa,gpt-6-luna,2.5253,Medium,0
 tb4-aa,gpt-6-luna,1.5152,Non-reasoning,0
 tb4-aa,gpt-6-luna,0,Low,0
-tb4-aa,gpt-6-luna-decision,12.6263,Max,1
-tb4-aa,gpt-6-luna-decision,8.0808,Xhigh,0
-tb4-aa,gpt-6-luna-decision,4.5455,High,0
-tb4-aa,gpt-6-luna-decision,2.5253,Medium,0
-tb4-aa,gpt-6-luna-decision,1.5152,Non-reasoning,0
-tb4-aa,gpt-6-luna-decision,0,Low,0
-tb4-aa,grok-4-7,25.7576,Xhigh,1
-tb4-aa,grok-4-7,24.7475,High,0
+tb4-aa,grok-4-7,24.7475,High,1
+tb4-aa,grok-4-7,24.2424,Xhigh,0
 tb4-aa,grok-4-7,16.1616,Low,0
-tb4-aa,inkling,1.0101,Xhigh,1
+tb4-aa,inkling,1.5152,Xhigh,1
 tb4-aa,inkling,0.5051,High,0
+tb4-aa,minimax-m4,56.0606,Max,1
+tb4-aa,minimax-m4,49.4949,Low,0
+tb4-aa,minimax-m4,48.4848,Medium,0
+tb4-aa,minimax-m4,44.9495,Xhigh,0
+tb4-aa,minimax-m4,41.9192,High,0
 tb4-aa,mistral-large-4,24.7475,High,1
-tb4-aa,mistral-large-4,23.2323,Medium,0
-tb4-aa,muse-ember,40.9091,Max,1
-tb4-aa,muse-ember,35.3535,Xhigh,0
-tb4-aa,muse-wonder,52.0202,Max,1
+tb4-aa,mistral-large-4,22.7273,Medium,0
+tb4-aa,muse-wonder,53.5354,Max,1
 tb4-aa,muse-wonder,38.3838,High,0
-tb4-aa,qwen-3-8-27b,5.5556,Xhigh,1
-tb4-aa,qwen-3-8-27b,5.0505,Medium,0
-tb4-aa,qwen-3-8-27b,2.5253,Low,0
-tb4-aa,qwen-3-8-27b,0,Non-reasoning,0
-tb4-aa,qwen3-8-27b,5.5556,Xhigh,1
-tb4-aa,qwen3-8-27b,5.0505,Medium,0
-tb4-aa,qwen3-8-27b,2.5253,Low,0
-tb4-aa,qwen3-8-27b,0,Non-reasoning,0
+tb4-aa,qwen4-35b-a3b,21.2121,Xhigh,1
+tb4-aa,qwen4-35b-a3b,11.6162,Low,0
+tb4-aa,qwen4-35b-a3b,11.1111,High,0
+tb4-aa,qwen4-35b-a3b,0.5051,Non-reasoning,0
 tbench-hard,gemma-4-12b,18.1818,Reasoning,1
 tbench-hard,gemma-4-12b,11.3636,Non-reasoning,0
 tbench-hard,gemma-4-26b-a4b,25,Non-reasoning,1
@@ -239,8 +247,6 @@ tbench-hard,qwen3-5-4b,18.1818,Reasoning,1
 tbench-hard,qwen3-5-4b,11.3636,Non-reasoning,0
 tbench-hard,qwen3-5-9b,24.2424,Reasoning,1
 tbench-hard,qwen3-5-9b,18.1818,Non-reasoning,0
-tbench-hard,qwen3-6-35b-a3b,34.8485,Reasoning,1
-tbench-hard,qwen3-6-35b-a3b,25.7576,Non-reasoning,0
 hle,claude-fable-5-2,80.2,"Max, Default Fallback",1
 hle,claude-fable-5-2,75.8,"Xhigh, Default Fallback",0
 hle,claude-fable-5-2,73.8,"High, Default Fallback",0
@@ -261,9 +267,24 @@ hle,claude-sonnet-5-5,44.1,"Xhigh, Default Fallback",0
 hle,claude-sonnet-5-5,33.8,"High, Default Fallback",0
 hle,claude-sonnet-5-5,23.8,"Medium, Default Fallback",0
 hle,claude-sonnet-5-5,20.6,"Low, Default Fallback",0
+hle,deepseek-v4-1-flash,25.3,Max,1
+hle,deepseek-v4-1-flash,20.8,High,0
+hle,deepseek-v4-1-flash,7.1,Non-reasoning,0
 hle,deepseek-v4-1-flash-1017,25.3,Max,1
 hle,deepseek-v4-1-flash-1017,20.8,High,0
 hle,deepseek-v4-1-flash-1017,7.1,Non-reasoning,0
+hle,deepseek-v4-1-flash-fast,25.3,Max,1
+hle,deepseek-v4-1-flash-fast,20.8,High,0
+hle,deepseek-v4-1-flash-fast,7.1,Non-reasoning,0
+hle,deepseek-v4-1-flash-fast-latest,25.3,Max,1
+hle,deepseek-v4-1-flash-fast-latest,20.8,High,0
+hle,deepseek-v4-1-flash-fast-latest,7.1,Non-reasoning,0
+hle,deepseek-v4-1-flash-latest,25.3,Max,1
+hle,deepseek-v4-1-flash-latest,20.8,High,0
+hle,deepseek-v4-1-flash-latest,7.1,Non-reasoning,0
+hle,deepseek-v4-1-flash-ultrafast,25.3,Max,1
+hle,deepseek-v4-1-flash-ultrafast,20.8,High,0
+hle,deepseek-v4-1-flash-ultrafast,7.1,Non-reasoning,0
 hle,deepseek-v4-pro,20.5,High,1
 hle,deepseek-v4-pro,19.5,Max,0
 hle,deepseek-v4-pro,7.2,Non-reasoning,0
@@ -272,14 +293,9 @@ hle,deepseek-v4-pro-latest,19.5,Max,0
 hle,deepseek-v4-pro-latest,7.2,Non-reasoning,0
 hle,gemini-4-argon,56.7,High,1
 hle,gemini-4-argon,42.5,Medium,0
-hle,gemini-4-argon-2,56.7,High,1
-hle,gemini-4-argon-2,42.5,Medium,0
 hle,gemini-4-carbon,69.1,High,1
 hle,gemini-4-carbon,67.4,Medium,0
 hle,gemini-4-carbon,61.9,Low,0
-hle,gemini-4-carbon-3,69.1,High,1
-hle,gemini-4-carbon-3,67.4,Medium,0
-hle,gemini-4-carbon-3,61.9,Low,0
 hle,gemini-4-hydrogen,58.8,Xhigh,1
 hle,gemini-4-hydrogen,54.9,High,0
 hle,gemini-4-hydrogen,47.7,Medium,0
@@ -288,57 +304,50 @@ hle,gemini-4-neon,71.3,Xhigh,1
 hle,gemini-4-neon,68.4,High,0
 hle,gemini-4-neon,63.6,Medium,0
 hle,gemini-4-neon,54.2,Low,0
-hle,glm-5-3,17.9,Max,1
-hle,glm-5-3,17.5,Low,0
-hle,glm-5-3-flashx,17.9,Max,1
-hle,glm-5-3-flashx,17.5,Low,0
+hle,glm-5-4,36.9,Max,1
+hle,glm-5-4,25,High,0
+hle,glm-5-4,14.3,Low,0
 hle,gpt-6-1-terra,47.3,Max,1
 hle,gpt-6-1-terra,42.3,Xhigh,0
 hle,gpt-6-1-terra,35.4,High,0
 hle,gpt-6-1-terra,31.3,Medium,0
 hle,gpt-6-1-terra,24.9,Low,0
 hle,gpt-6-1-terra,14.5,Non-reasoning,0
-hle,gpt-6-2-astra,72.2,Max,1
-hle,gpt-6-2-astra,67.3,Xhigh,0
-hle,gpt-6-2-astra,65.9,High,0
-hle,gpt-6-2-astra,56,Medium,0
-hle,gpt-6-2-astra,47.7,Low,0
 hle,gpt-6-2-sol,64,Max,1
 hle,gpt-6-2-sol,61.8,Xhigh,0
 hle,gpt-6-2-sol,58.3,High,0
 hle,gpt-6-2-sol,50.7,Medium,0
 hle,gpt-6-2-sol,34.5,Low,0
+hle,gpt-6-3-astra,74.6,Persistent,1
+hle,gpt-6-3-astra,73.9,Max,0
+hle,gpt-6-3-astra,69.1,Xhigh,0
+hle,gpt-6-3-astra,66,High,0
+hle,gpt-6-3-astra,56.2,Medium,0
+hle,gpt-6-3-astra,45.9,Low,0
 hle,gpt-6-luna,22.2,Max,1
 hle,gpt-6-luna,18.9,Xhigh,0
 hle,gpt-6-luna,15.6,High,0
 hle,gpt-6-luna,15.1,Medium,0
 hle,gpt-6-luna,10.2,Low,0
 hle,gpt-6-luna,6.3,Non-reasoning,0
-hle,gpt-6-luna-decision,22.2,Max,1
-hle,gpt-6-luna-decision,18.9,Xhigh,0
-hle,gpt-6-luna-decision,15.6,High,0
-hle,gpt-6-luna-decision,15.1,Medium,0
-hle,gpt-6-luna-decision,10.2,Low,0
-hle,gpt-6-luna-decision,6.3,Non-reasoning,0
 hle,grok-4-7,23.6,High,1
 hle,grok-4-7,23.2,Xhigh,0
 hle,grok-4-7,18.5,Low,0
 hle,inkling,10.6,Xhigh,1
 hle,inkling,9.8,High,0
+hle,minimax-m4,43.7,Max,1
+hle,minimax-m4,32.5,Xhigh,0
+hle,minimax-m4,31.2,Medium,0
+hle,minimax-m4,29.4,High,0
+hle,minimax-m4,29.2,Low,0
 hle,mistral-large-4,17.3,High,1
 hle,mistral-large-4,13.9,Medium,0
-hle,muse-ember,25.1,Max,1
-hle,muse-ember,23.6,Xhigh,0
 hle,muse-wonder,39,Max,1
 hle,muse-wonder,34.5,High,0
-hle,qwen-3-8-27b,15.3,Xhigh,1
-hle,qwen-3-8-27b,6.8,Low,0
-hle,qwen-3-8-27b,6.7,Medium,0
-hle,qwen-3-8-27b,4.2,Non-reasoning,0
-hle,qwen3-8-27b,15.3,Xhigh,1
-hle,qwen3-8-27b,6.8,Low,0
-hle,qwen3-8-27b,6.7,Medium,0
-hle,qwen3-8-27b,4.2,Non-reasoning,0
+hle,qwen4-35b-a3b,11.1,Xhigh,1
+hle,qwen4-35b-a3b,10.2,Low,0
+hle,qwen4-35b-a3b,9.9,High,0
+hle,qwen4-35b-a3b,5.9,Non-reasoning,0
 gpqa,exaone-4-0-1-2b,51.5152,Reasoning,1
 gpqa,exaone-4-0-1-2b,42.4242,Non-reasoning,0
 gpqa,gemma-4-12b,75.2525,Reasoning,1
@@ -383,9 +392,6 @@ gpqa,nvidia-nemotron-nano-12b-v2-vl,57.1717,Reasoning,1
 gpqa,nvidia-nemotron-nano-12b-v2-vl,43.9394,Non-reasoning,0
 gpqa,nvidia-nemotron-nano-9b-v2,56.9697,Reasoning,1
 gpqa,nvidia-nemotron-nano-9b-v2,55.6566,Non-reasoning,0
-gpqa,qwen-3-8-27b,90.5051,Xhigh,1
-gpqa,qwen-3-8-27b,84.5455,Low,0
-gpqa,qwen-3-8-27b,81.8182,Non-reasoning,0
 gpqa,qwen3-5-0-8b,23.6364,Non-reasoning,1
 gpqa,qwen3-5-0-8b,11.1111,Reasoning,0
 gpqa,qwen3-5-122b-a10b,85.6566,Reasoning,1
@@ -398,11 +404,6 @@ gpqa,qwen3-5-4b,77.0707,Reasoning,1
 gpqa,qwen3-5-4b,71.2121,Non-reasoning,0
 gpqa,qwen3-5-9b,80.6061,Reasoning,1
 gpqa,qwen3-5-9b,78.5859,Non-reasoning,0
-gpqa,qwen3-6-35b-a3b,84.1414,Reasoning,1
-gpqa,qwen3-6-35b-a3b,81.7172,Non-reasoning,0
-gpqa,qwen3-8-27b,90.5051,Xhigh,1
-gpqa,qwen3-8-27b,84.5455,Low,0
-gpqa,qwen3-8-27b,81.8182,Non-reasoning,0
 tau2,exaone-4-0-1-2b,20.4678,Non-reasoning,1
 tau2,exaone-4-0-1-2b,16.3743,Reasoning,0
 tau2,gemma-4-12b,36.2573,Reasoning,1
@@ -459,8 +460,6 @@ tau2,qwen3-5-4b,92.1053,Reasoning,1
 tau2,qwen3-5-4b,87.7193,Non-reasoning,0
 tau2,qwen3-5-9b,86.8421,Reasoning,1
 tau2,qwen3-5-9b,85.0877,Non-reasoning,0
-tau2,qwen3-6-35b-a3b,95.3216,Reasoning,1
-tau2,qwen3-6-35b-a3b,85.0877,Non-reasoning,0
 ifbench,exaone-4-0-1-2b,25.3061,Non-reasoning,1
 ifbench,exaone-4-0-1-2b,22.9932,Reasoning,0
 ifbench,gemma-4-12b,73.5374,Reasoning,1
@@ -517,8 +516,6 @@ ifbench,qwen3-5-4b,51.9728,Reasoning,1
 ifbench,qwen3-5-4b,33.2653,Non-reasoning,0
 ifbench,qwen3-5-9b,66.7347,Reasoning,1
 ifbench,qwen3-5-9b,37.8231,Non-reasoning,0
-ifbench,qwen3-6-35b-a3b,64.3537,Reasoning,1
-ifbench,qwen3-6-35b-a3b,36.1905,Non-reasoning,0
 critpt,claude-fable-5-2,35.7143,"Xhigh, Default Fallback",1
 critpt,claude-fable-5-2,35.4286,"Max, Default Fallback",0
 critpt,claude-fable-5-2,32.8571,"High, Default Fallback",0
@@ -538,8 +535,18 @@ critpt,claude-sonnet-5-5,31.1429,"Xhigh, Default Fallback",0
 critpt,claude-sonnet-5-5,24.5714,"High, Default Fallback",0
 critpt,claude-sonnet-5-5,16.8571,"Medium, Default Fallback",0
 critpt,claude-sonnet-5-5,11.4286,"Low, Default Fallback",0
+critpt,deepseek-v4-1-flash,24,Max,1
+critpt,deepseek-v4-1-flash,0.2857,Non-reasoning,0
 critpt,deepseek-v4-1-flash-1017,24,Max,1
 critpt,deepseek-v4-1-flash-1017,0.2857,Non-reasoning,0
+critpt,deepseek-v4-1-flash-fast,24,Max,1
+critpt,deepseek-v4-1-flash-fast,0.2857,Non-reasoning,0
+critpt,deepseek-v4-1-flash-fast-latest,24,Max,1
+critpt,deepseek-v4-1-flash-fast-latest,0.2857,Non-reasoning,0
+critpt,deepseek-v4-1-flash-latest,24,Max,1
+critpt,deepseek-v4-1-flash-latest,0.2857,Non-reasoning,0
+critpt,deepseek-v4-1-flash-ultrafast,24,Max,1
+critpt,deepseek-v4-1-flash-ultrafast,0.2857,Non-reasoning,0
 critpt,deepseek-v4-pro,18.5714,High,1
 critpt,deepseek-v4-pro,18,Max,0
 critpt,deepseek-v4-pro,0,Non-reasoning,0
@@ -548,16 +555,10 @@ critpt,deepseek-v4-pro-latest,18,Max,0
 critpt,deepseek-v4-pro-latest,0,Non-reasoning,0
 critpt,gemini-4-argon,27.1429,High,1
 critpt,gemini-4-argon,23.1429,Medium,0
-critpt,gemini-4-argon-2,27.1429,High,1
-critpt,gemini-4-argon-2,23.1429,Medium,0
 critpt,gemma-4-31b,1.4286,Reasoning,1
 critpt,gemma-4-31b,0,Non-reasoning,0
 critpt,gemma-4-e4b,0.5714,Reasoning,1
 critpt,gemma-4-e4b,0.2857,Non-reasoning,0
-critpt,glm-5-3,19.1429,Max,1
-critpt,glm-5-3,14.5714,Low,0
-critpt,glm-5-3-flashx,19.1429,Max,1
-critpt,glm-5-3-flashx,14.5714,Low,0
 critpt,gpt-6-1-terra,28,Max,1
 critpt,gpt-6-1-terra,26.5714,Xhigh,0
 critpt,gpt-6-1-terra,25.7143,High,0
@@ -570,12 +571,6 @@ critpt,gpt-6-luna,15.4286,High,0
 critpt,gpt-6-luna,10.5714,Medium,0
 critpt,gpt-6-luna,2.5714,Low,0
 critpt,gpt-6-luna,1.1429,Non-reasoning,0
-critpt,gpt-6-luna-decision,19.4286,Max,1
-critpt,gpt-6-luna-decision,17.4286,Xhigh,0
-critpt,gpt-6-luna-decision,15.4286,High,0
-critpt,gpt-6-luna-decision,10.5714,Medium,0
-critpt,gpt-6-luna-decision,2.5714,Low,0
-critpt,gpt-6-luna-decision,1.1429,Non-reasoning,0
 critpt,gpt-oss-120b,1.1429,High,1
 critpt,gpt-oss-120b,0,Low,0
 critpt,gpt-oss-20b,1.4286,High,1
@@ -595,20 +590,12 @@ critpt,nova-2-0-lite,0.2857,High,1
 critpt,nova-2-0-lite,0,Low,0
 critpt,nvidia-nemotron-3-nano-30b-a3b,0.8571,Reasoning,1
 critpt,nvidia-nemotron-3-nano-30b-a3b,0,Non-reasoning,0
-critpt,qwen-3-8-27b,5.4286,Xhigh,1
-critpt,qwen-3-8-27b,0.2857,Non-reasoning,0
-critpt,qwen-3-8-27b,0,Low,0
 critpt,qwen3-5-122b-a10b,0.8571,Non-reasoning,1
 critpt,qwen3-5-122b-a10b,0.5714,Reasoning,0
 critpt,qwen3-5-397b-a17b,1.7061,Reasoning,1
 critpt,qwen3-5-397b-a17b,0.8571,Non-reasoning,0
 critpt,qwen3-5-9b,0.5714,Non-reasoning,1
 critpt,qwen3-5-9b,0.2857,Reasoning,0
-critpt,qwen3-6-35b-a3b,0.2857,Reasoning,1
-critpt,qwen3-6-35b-a3b,0,Non-reasoning,0
-critpt,qwen3-8-27b,5.4286,Xhigh,1
-critpt,qwen3-8-27b,0.2857,Non-reasoning,0
-critpt,qwen3-8-27b,0,Low,0
 aa-lcr,claude-fable-5-2,83.3333,"High, Default Fallback",1
 aa-lcr,claude-fable-5-2,82.6667,"Xhigh, Default Fallback",0
 aa-lcr,claude-fable-5-2,80,"Low, Default Fallback",0
@@ -625,8 +612,18 @@ aa-lcr,claude-sonnet-5-5,79.6667,"Xhigh, Default Fallback",0
 aa-lcr,claude-sonnet-5-5,78,"High, Default Fallback",0
 aa-lcr,claude-sonnet-5-5,76.3333,"Medium, Default Fallback",0
 aa-lcr,claude-sonnet-5-5,76,"Low, Default Fallback",0
+aa-lcr,deepseek-v4-1-flash,82.6667,Max,1
+aa-lcr,deepseek-v4-1-flash,57.3333,Non-reasoning,0
 aa-lcr,deepseek-v4-1-flash-1017,82.6667,Max,1
 aa-lcr,deepseek-v4-1-flash-1017,57.3333,Non-reasoning,0
+aa-lcr,deepseek-v4-1-flash-fast,82.6667,Max,1
+aa-lcr,deepseek-v4-1-flash-fast,57.3333,Non-reasoning,0
+aa-lcr,deepseek-v4-1-flash-fast-latest,82.6667,Max,1
+aa-lcr,deepseek-v4-1-flash-fast-latest,57.3333,Non-reasoning,0
+aa-lcr,deepseek-v4-1-flash-latest,82.6667,Max,1
+aa-lcr,deepseek-v4-1-flash-latest,57.3333,Non-reasoning,0
+aa-lcr,deepseek-v4-1-flash-ultrafast,82.6667,Max,1
+aa-lcr,deepseek-v4-1-flash-ultrafast,57.3333,Non-reasoning,0
 aa-lcr,deepseek-v4-pro,80.3333,Max,1
 aa-lcr,deepseek-v4-pro,79.3333,High,0
 aa-lcr,deepseek-v4-pro,50.6667,Non-reasoning,0
@@ -635,8 +632,6 @@ aa-lcr,deepseek-v4-pro-latest,79.3333,High,0
 aa-lcr,deepseek-v4-pro-latest,50.6667,Non-reasoning,0
 aa-lcr,gemini-4-argon,79.6667,High,1
 aa-lcr,gemini-4-argon,78.3333,Medium,0
-aa-lcr,gemini-4-argon-2,79.6667,High,1
-aa-lcr,gemini-4-argon-2,78.3333,Medium,0
 aa-lcr,gemma-4-12b,63.6667,Reasoning,1
 aa-lcr,gemma-4-12b,35,Non-reasoning,0
 aa-lcr,gemma-4-26b-a4b,65.6667,Reasoning,1
@@ -645,10 +640,6 @@ aa-lcr,gemma-4-31b,69.6667,Reasoning,1
 aa-lcr,gemma-4-31b,46.6667,Non-reasoning,0
 aa-lcr,gemma-4-e4b,32,Reasoning,1
 aa-lcr,gemma-4-e4b,24,Non-reasoning,0
-aa-lcr,glm-5-3,79.6667,Max,1
-aa-lcr,glm-5-3,72.6667,Low,0
-aa-lcr,glm-5-3-flashx,79.6667,Max,1
-aa-lcr,glm-5-3-flashx,72.6667,Low,0
 aa-lcr,gpt-6-1-terra,82.6667,Max,1
 aa-lcr,gpt-6-1-terra,82.3333,High,0
 aa-lcr,gpt-6-1-terra,81.6667,Xhigh,0
@@ -661,12 +652,6 @@ aa-lcr,gpt-6-luna,79.3333,High,0
 aa-lcr,gpt-6-luna,78.3333,Medium,0
 aa-lcr,gpt-6-luna,74,Low,0
 aa-lcr,gpt-6-luna,39.6667,Non-reasoning,0
-aa-lcr,gpt-6-luna-decision,83.3333,Max,1
-aa-lcr,gpt-6-luna-decision,80,Xhigh,0
-aa-lcr,gpt-6-luna-decision,79.3333,High,0
-aa-lcr,gpt-6-luna-decision,78.3333,Medium,0
-aa-lcr,gpt-6-luna-decision,74,Low,0
-aa-lcr,gpt-6-luna-decision,39.6667,Non-reasoning,0
 aa-lcr,gpt-oss-120b,52,High,1
 aa-lcr,gpt-oss-120b,46,Low,0
 aa-lcr,gpt-oss-20b,34.6667,High,1
@@ -702,10 +687,6 @@ aa-lcr,nvidia-nemotron-nano-12b-v2-vl,41,Reasoning,1
 aa-lcr,nvidia-nemotron-nano-12b-v2-vl,20.6667,Non-reasoning,0
 aa-lcr,nvidia-nemotron-nano-9b-v2,24,Non-reasoning,1
 aa-lcr,nvidia-nemotron-nano-9b-v2,22.6667,Reasoning,0
-aa-lcr,qwen-3-8-27b,82,Xhigh,1
-aa-lcr,qwen-3-8-27b,79.6667,Medium,0
-aa-lcr,qwen-3-8-27b,77.3333,Low,0
-aa-lcr,qwen-3-8-27b,69.3333,Non-reasoning,0
 aa-lcr,qwen3-5-0-8b,9,Reasoning,1
 aa-lcr,qwen3-5-0-8b,8,Non-reasoning,0
 aa-lcr,qwen3-5-122b-a10b,76.3333,Reasoning,1
@@ -718,12 +699,6 @@ aa-lcr,qwen3-5-4b,63,Reasoning,1
 aa-lcr,qwen3-5-4b,34.6667,Non-reasoning,0
 aa-lcr,qwen3-5-9b,70,Reasoning,1
 aa-lcr,qwen3-5-9b,46,Non-reasoning,0
-aa-lcr,qwen3-6-35b-a3b,71.6667,Reasoning,1
-aa-lcr,qwen3-6-35b-a3b,64.3333,Non-reasoning,0
-aa-lcr,qwen3-8-27b,82,Xhigh,1
-aa-lcr,qwen3-8-27b,79.6667,Medium,0
-aa-lcr,qwen3-8-27b,77.3333,Low,0
-aa-lcr,qwen3-8-27b,69.3333,Non-reasoning,0
 frontiercode,claude-fable-5-2,49.1276,"High, Default Fallback",1
 frontiercode,claude-fable-5-2,48.7597,"Max, Default Fallback",0
 frontiercode,claude-fable-5-2,47.5811,"Xhigh, Default Fallback",0
@@ -744,9 +719,24 @@ frontiercode,claude-sonnet-5-5,35.6495,"Xhigh, Default Fallback",0
 frontiercode,claude-sonnet-5-5,25.5276,"High, Default Fallback",0
 frontiercode,claude-sonnet-5-5,10.9708,"Medium, Default Fallback",0
 frontiercode,claude-sonnet-5-5,7.1258,"Low, Default Fallback",0
+frontiercode,deepseek-v4-1-flash,28.2448,Max,1
+frontiercode,deepseek-v4-1-flash,16.8438,High,0
+frontiercode,deepseek-v4-1-flash,6.0985,Non-reasoning,0
 frontiercode,deepseek-v4-1-flash-1017,28.2448,Max,1
 frontiercode,deepseek-v4-1-flash-1017,16.8438,High,0
 frontiercode,deepseek-v4-1-flash-1017,6.0985,Non-reasoning,0
+frontiercode,deepseek-v4-1-flash-fast,28.2448,Max,1
+frontiercode,deepseek-v4-1-flash-fast,16.8438,High,0
+frontiercode,deepseek-v4-1-flash-fast,6.0985,Non-reasoning,0
+frontiercode,deepseek-v4-1-flash-fast-latest,28.2448,Max,1
+frontiercode,deepseek-v4-1-flash-fast-latest,16.8438,High,0
+frontiercode,deepseek-v4-1-flash-fast-latest,6.0985,Non-reasoning,0
+frontiercode,deepseek-v4-1-flash-latest,28.2448,Max,1
+frontiercode,deepseek-v4-1-flash-latest,16.8438,High,0
+frontiercode,deepseek-v4-1-flash-latest,6.0985,Non-reasoning,0
+frontiercode,deepseek-v4-1-flash-ultrafast,28.2448,Max,1
+frontiercode,deepseek-v4-1-flash-ultrafast,16.8438,High,0
+frontiercode,deepseek-v4-1-flash-ultrafast,6.0985,Non-reasoning,0
 frontiercode,deepseek-v4-pro,17.0743,Max,1
 frontiercode,deepseek-v4-pro,16.6703,High,0
 frontiercode,deepseek-v4-pro,10.3059,Non-reasoning,0
@@ -755,14 +745,9 @@ frontiercode,deepseek-v4-pro-latest,16.6703,High,0
 frontiercode,deepseek-v4-pro-latest,10.3059,Non-reasoning,0
 frontiercode,gemini-4-argon,25.7076,High,1
 frontiercode,gemini-4-argon,25.0185,Medium,0
-frontiercode,gemini-4-argon-2,25.7076,High,1
-frontiercode,gemini-4-argon-2,25.0185,Medium,0
 frontiercode,gemini-4-carbon,40.5606,High,1
 frontiercode,gemini-4-carbon,39.4523,Medium,0
 frontiercode,gemini-4-carbon,29.619,Low,0
-frontiercode,gemini-4-carbon-3,40.5606,High,1
-frontiercode,gemini-4-carbon-3,39.4523,Medium,0
-frontiercode,gemini-4-carbon-3,29.619,Low,0
 frontiercode,gemini-4-hydrogen,38.9592,Xhigh,1
 frontiercode,gemini-4-hydrogen,36.3275,High,0
 frontiercode,gemini-4-hydrogen,31.5239,Medium,0
@@ -771,57 +756,50 @@ frontiercode,gemini-4-neon,44.4105,Xhigh,1
 frontiercode,gemini-4-neon,43.2773,High,0
 frontiercode,gemini-4-neon,36.9268,Medium,0
 frontiercode,gemini-4-neon,26.949,Low,0
-frontiercode,glm-5-3,21.5871,Max,1
-frontiercode,glm-5-3,12.738,Low,0
-frontiercode,glm-5-3-flashx,21.5871,Max,1
-frontiercode,glm-5-3-flashx,12.738,Low,0
+frontiercode,glm-5-4,28.2369,Max,1
+frontiercode,glm-5-4,24.3153,High,0
+frontiercode,glm-5-4,16.1637,Low,0
 frontiercode,gpt-6-1-terra,42.0751,Max,1
 frontiercode,gpt-6-1-terra,37.4579,High,0
 frontiercode,gpt-6-1-terra,36.8595,Xhigh,0
 frontiercode,gpt-6-1-terra,34.5359,Medium,0
 frontiercode,gpt-6-1-terra,33.3511,Non-reasoning,0
 frontiercode,gpt-6-1-terra,24.4852,Low,0
-frontiercode,gpt-6-2-astra,48.9513,Xhigh,1
-frontiercode,gpt-6-2-astra,47.1319,High,0
-frontiercode,gpt-6-2-astra,46.5598,Medium,0
-frontiercode,gpt-6-2-astra,45.3802,Max,0
-frontiercode,gpt-6-2-astra,32.6629,Low,0
 frontiercode,gpt-6-2-sol,44.3798,Max,1
 frontiercode,gpt-6-2-sol,42.7523,Xhigh,0
 frontiercode,gpt-6-2-sol,41.3985,Medium,0
 frontiercode,gpt-6-2-sol,40.2249,High,0
 frontiercode,gpt-6-2-sol,31.3682,Low,0
+frontiercode,gpt-6-3-astra,48.362,Max,1
+frontiercode,gpt-6-3-astra,48.0536,Persistent,0
+frontiercode,gpt-6-3-astra,44.953,High,0
+frontiercode,gpt-6-3-astra,44.7756,Medium,0
+frontiercode,gpt-6-3-astra,44.6461,Xhigh,0
+frontiercode,gpt-6-3-astra,23.2504,Low,0
 frontiercode,gpt-6-luna,25.1748,Max,1
 frontiercode,gpt-6-luna,18.6015,High,0
 frontiercode,gpt-6-luna,18.4239,Xhigh,0
 frontiercode,gpt-6-luna,12.7693,Medium,0
 frontiercode,gpt-6-luna,2.1955,Low,0
 frontiercode,gpt-6-luna,1.5823,Non-reasoning,0
-frontiercode,gpt-6-luna-decision,25.1748,Max,1
-frontiercode,gpt-6-luna-decision,18.6015,High,0
-frontiercode,gpt-6-luna-decision,18.4239,Xhigh,0
-frontiercode,gpt-6-luna-decision,12.7693,Medium,0
-frontiercode,gpt-6-luna-decision,2.1955,Low,0
-frontiercode,gpt-6-luna-decision,1.5823,Non-reasoning,0
 frontiercode,grok-4-7,28.8764,Xhigh,1
 frontiercode,grok-4-7,27.5428,High,0
 frontiercode,grok-4-7,21.8224,Low,0
 frontiercode,inkling,3.9249,Xhigh,1
 frontiercode,inkling,2.8325,High,0
+frontiercode,minimax-m4,32.9196,Max,1
+frontiercode,minimax-m4,30.0778,Xhigh,0
+frontiercode,minimax-m4,28.1153,Medium,0
+frontiercode,minimax-m4,28.0786,High,0
+frontiercode,minimax-m4,22.3728,Low,0
 frontiercode,mistral-large-4,14.9581,High,1
 frontiercode,mistral-large-4,13.3205,Medium,0
-frontiercode,muse-ember,26.9676,Max,1
-frontiercode,muse-ember,21.9749,Xhigh,0
 frontiercode,muse-wonder,27.8753,Max,1
 frontiercode,muse-wonder,26.6252,High,0
-frontiercode,qwen-3-8-27b,14.9143,Xhigh,1
-frontiercode,qwen-3-8-27b,12.3696,Low,0
-frontiercode,qwen-3-8-27b,11.2949,Medium,0
-frontiercode,qwen-3-8-27b,3.7189,Non-reasoning,0
-frontiercode,qwen3-8-27b,14.9143,Xhigh,1
-frontiercode,qwen3-8-27b,12.3696,Low,0
-frontiercode,qwen3-8-27b,11.2949,Medium,0
-frontiercode,qwen3-8-27b,3.7189,Non-reasoning,0
+frontiercode,qwen4-35b-a3b,16.9437,Low,1
+frontiercode,qwen4-35b-a3b,16.0554,Xhigh,0
+frontiercode,qwen4-35b-a3b,15.9113,High,0
+frontiercode,qwen4-35b-a3b,7.3984,Non-reasoning,0
 scicode,claude-fable-5-2,67.7083,"Max, Default Fallback",1
 scicode,claude-fable-5-2,65.625,"Xhigh, Default Fallback",0
 scicode,claude-fable-5-2,59.7222,"Medium, Default Fallback",0
@@ -842,8 +820,18 @@ scicode,claude-sonnet-5-5,57.2917,"Xhigh, Default Fallback",0
 scicode,claude-sonnet-5-5,53.7037,"High, Default Fallback",0
 scicode,claude-sonnet-5-5,52.8935,"Medium, Default Fallback",0
 scicode,claude-sonnet-5-5,49.0741,"Low, Default Fallback",0
+scicode,deepseek-v4-1-flash,55.9028,Max,1
+scicode,deepseek-v4-1-flash,38.5417,Non-reasoning,0
 scicode,deepseek-v4-1-flash-1017,55.9028,Max,1
 scicode,deepseek-v4-1-flash-1017,38.5417,Non-reasoning,0
+scicode,deepseek-v4-1-flash-fast,55.9028,Max,1
+scicode,deepseek-v4-1-flash-fast,38.5417,Non-reasoning,0
+scicode,deepseek-v4-1-flash-fast-latest,55.9028,Max,1
+scicode,deepseek-v4-1-flash-fast-latest,38.5417,Non-reasoning,0
+scicode,deepseek-v4-1-flash-latest,55.9028,Max,1
+scicode,deepseek-v4-1-flash-latest,38.5417,Non-reasoning,0
+scicode,deepseek-v4-1-flash-ultrafast,55.9028,Max,1
+scicode,deepseek-v4-1-flash-ultrafast,38.5417,Non-reasoning,0
 scicode,deepseek-v4-pro,51.7361,High,1
 scicode,deepseek-v4-pro,51.0417,Max,0
 scicode,deepseek-v4-pro,39.9306,Non-reasoning,0
@@ -852,12 +840,6 @@ scicode,deepseek-v4-pro-latest,51.0417,Max,0
 scicode,deepseek-v4-pro-latest,39.9306,Non-reasoning,0
 scicode,gemini-4-argon,61.8056,High,1
 scicode,gemini-4-argon,58.912,Medium,0
-scicode,gemini-4-argon-2,61.8056,High,1
-scicode,gemini-4-argon-2,58.912,Medium,0
-scicode,glm-5-3,59.0278,Max,1
-scicode,glm-5-3,42.0139,Low,0
-scicode,glm-5-3-flashx,59.0278,Max,1
-scicode,glm-5-3-flashx,42.0139,Low,0
 scicode,gpt-6-1-terra,55.0926,Max,1
 scicode,gpt-6-1-terra,53.3565,Xhigh,0
 scicode,gpt-6-1-terra,52.4306,Low,0
@@ -869,23 +851,9 @@ scicode,gpt-6-luna,50.9259,Medium,0
 scicode,gpt-6-luna,50.3472,High,0
 scicode,gpt-6-luna,46.875,Low,0
 scicode,gpt-6-luna,43.0556,Non-reasoning,0
-scicode,gpt-6-luna-decision,54.6296,Max,1
-scicode,gpt-6-luna-decision,51.7361,Xhigh,0
-scicode,gpt-6-luna-decision,50.9259,Medium,0
-scicode,gpt-6-luna-decision,50.3472,High,0
-scicode,gpt-6-luna-decision,46.875,Low,0
-scicode,gpt-6-luna-decision,43.0556,Non-reasoning,0
 scicode,grok-4-7,57.7546,High,1
 scicode,grok-4-7,57.4074,Xhigh,0
 scicode,grok-4-7,54.8611,Low,0
-scicode,qwen-3-8-27b,46.6435,Xhigh,1
-scicode,qwen-3-8-27b,40.0463,Low,0
-scicode,qwen-3-8-27b,39.0046,Medium,0
-scicode,qwen-3-8-27b,36.2269,Non-reasoning,0
-scicode,qwen3-8-27b,46.6435,Xhigh,1
-scicode,qwen3-8-27b,40.0463,Low,0
-scicode,qwen3-8-27b,39.0046,Medium,0
-scicode,qwen3-8-27b,36.2269,Non-reasoning,0
 livecodebench,exaone-4-0-1-2b,51.6402,Reasoning,1
 livecodebench,exaone-4-0-1-2b,29.3122,Non-reasoning,0
 livecodebench,gpt-oss-120b,87.8307,High,1

@@ -39,3 +39,19 @@ aliases:
   - key: beam
     aliasOf: reflection-beam
     note: "Leaderboard führt Beam 1.0 unter dem Labornamen Reflection"
+
+# In-place-Updates: Der Anbietername bleibt, der Snapshot wechselt. Der Wert des
+# Snapshots ersetzt den alten Wert der Namenszeile (auch einen direkten Wert aus
+# einer älteren Version), Tafeln ohne Wert im Snapshot bleiben unverändert.
+latest:
+  - key: deepseek-v4-1-flash
+    snapshot: deepseek-v4-1-flash-1214
+    note: "DeepSeek hat V4.1 Flash am 14.12.2026 unter demselben API-Namen (deepseek-flash) auf den Snapshot 1214 aktualisiert"
+  - key: deepseek-v4-1-flash-latest
+    snapshot: deepseek-v4-1-flash-1214
+  - key: deepseek-v4-1-flash-fast
+    snapshot: deepseek-v4-1-flash-1214
+  - key: deepseek-v4-1-flash-fast-latest
+    snapshot: deepseek-v4-1-flash-1214
+  - key: deepseek-v4-1-flash-ultrafast
+    snapshot: deepseek-v4-1-flash-1214
