@@ -80,8 +80,15 @@ test("latest.json: DeepSeek V4.1 Flash trägt den AA-Score mit Herkunft", () => 
   const s = d.scores["deepseek-v4-1-flash"] ?? {};
   assert.equal(typeof s["aa-intelligence"], "number");
   const m = d.scoreMeta["deepseek-v4-1-flash"]?.["aa-intelligence"] ?? {};
-  assert.equal(m.fallback, true, "nachgezogene Werte müssen als Näherung markiert sein");
-  assert.match(m.aliasOf, /^deepseek-v4-1-flash/);
+  // AA führt V4.1 Flash unter datiertem Slug (1017) oder direkt (1214). Nur wer
+  // nachgezogen wurde, muss als Näherung mit Herkunft markiert sein; ein direkter
+  // Leaderboard-Wert trägt dagegen keinen fallback (nur die Variante).
+  if (m.aliasOf) {
+    assert.equal(m.fallback, true, "nachgezogene Werte müssen als Näherung markiert sein");
+    assert.match(m.aliasOf, /^deepseek-v4-1-flash/);
+  } else {
+    assert.equal(m.fallback, undefined, "direkter Wert darf nicht als Näherung gelten");
+  }
   // Direkte Leaderboard-Werte bleiben unangetastet
   assert.equal(d.scoreMeta["deepseek-v4-pro"]?.["aa-intelligence"]?.fallback, undefined);
 });
