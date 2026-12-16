@@ -1795,28 +1795,29 @@ function fuzzyScoreMatch(rawName, family, scores) {
   const candidates = [];
   // 1. Roh-Slug
   candidates.push(slug(raw));
-  // 2. Family-Slug
-  if (family) candidates.push(slug(family.toLowerCase()));
-  // 3. Ohne Klammern: "(latest)" → "", "(exp)" → ""
+  // 2. Ohne Klammern: "(latest)" → "", "(exp)" → ""
   const noParen = raw.replace(/\([^)]*\)/g, "").trim();
   if (noParen !== raw) candidates.push(slug(noParen));
-  // 4. Ohne bekannte Provider-Prefixe
+  // 3. Ohne bekannte Provider-Prefixe
   const PREFIXES = ["tencent ", "alibaba ", "google ", "openai ", "anthropic ", "meta "];
   for (const p of PREFIXES) {
     if (noParen.startsWith(p)) candidates.push(slug(noParen.slice(p.length)));
   }
-  // 5. Ohne "contributor" / "preview" / "highspeed" / "fast" Suffixe
+  // 4. Ohne "contributor" / "preview" / "highspeed" / "fast" Suffixe
   const noSuffix = noParen.replace(/\s+(contributor|preview|highspeed|fast|latest|exp)\s*$/i, "").trim();
   if (noSuffix !== noParen) candidates.push(slug(noSuffix));
-  // 6. Ohne Datums-Suffix (4-stellige Zahl am Ende)
+  // 5. Ohne Datums-Suffix (4-stellige Zahl am Ende)
   const noDate = noParen.replace(/[\s-]+\d{4}$/, "").trim();
   if (noDate !== noParen) candidates.push(slug(noDate));
-  // 7. Sukzessive Kürzung: letztes Wort entfernen
+  // 6. Sukzessive Kürzung: letztes Wort entfernen
   let parts = words(noParen);
   while (parts.length > 2) {
     parts.pop();
     candidates.push(slug(parts.join(" ")));
   }
+  // 7. Family-Slug zuletzt: die generischere Form darf den datierten bzw.
+  //    suffix-normalisierten Treffer nie verdrängen.
+  if (family) candidates.push(slug(family.toLowerCase()));
 
   // Match gegen Scores, Phasen strikt nacheinander, jede über alle Kandidaten.
   // Ein generischer Prefix-Treffer (z.B. "muse-spark") darf nie eine exakte

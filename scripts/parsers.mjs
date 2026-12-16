@@ -404,19 +404,22 @@ export function parseCopilotModels(html) {
 
 
 // ---------- Parser: Ollama Cloud (Tarife mit Dollar-Credits + Modellpreise) ----------
-// Karten sind serverseitig gerendert. Die Pro-Karte hat Tabs: die Namen stehen in
-// id="plan-header-<name>", der Monatspreis im Span data-billing="month" (der
-// Jahrespreis steckt in data-billing="year" und darf nicht mitgezaehlt werden).
+// Karten sind serverseitig gerendert. Frueher steckten die Tarifnamen in
+// id="plan-header-<name>" (eine Karte, zwei Tabs), seit 12/2026 ist jede Karte
+// ein eigener Tarif und die Monats-/Jahrespreise liegen in data-panel="monthly"
+// bzw. data-panel="yearly". Beide Formen werden unten getrennt gelesen.
 // Die Credit-Posten ("$60 of usage credits per month") werden positionell zugeordnet.
 export function parseOllama(html) {
   const out = { plans: [], models: [] };
-  const cards = html.split(/<div class="flex flex-col border border-neutral-200 rounded-2xl p-6">/).slice(1);
+  // Karten sind die Tarif-Blöcke: früher flex-col + rounded-2xl/p-6, seit
+  // 12/2026 flex-col + rounded-3xl/p-7 (dazwischen liegen Nav- und Tabellen-Wrapper
+  // mit rounded-2xl, die kein p-6/p-7 tragen).
+  const cards = html.split(/<div[^>]*class="[^"]*rounded-(?:2xl|3xl)[^"]*\bp-[67]\b[^"]*"[^>]*>/).slice(1);
   for (const card of cards) {
     const h2 = /<h2[^>]*>([^<]+)<\/h2>/.exec(card);
-    if (!h2) continue;
     const credits = [...card.matchAll(/\$([\d,]+)\s*of usage credits/g)].map((m) => parseFloat(m[1].replace(/,/g, "")));
-    // Tabs (Pro-Karte: Pro und Max) ueber die plan-header-Segmente, Preis jeweils
-    // der erste Monatspreis im Segment (der Jahrespreis folgt danach).
+    // Alte Form: Tabs (Pro-Karte mit Pro und Max) ueber die plan-header-Segmente,
+    // Preis jeweils der erste Monatspreis im Segment.
     const segs = card.split(/id="plan-header-([a-z0-9-]+)"/).slice(1);
     let pairs = [];
     for (let i = 0; i < segs.length; i += 2) {
@@ -426,8 +429,18 @@ export function parseOllama(html) {
       pairs.push({ name, monthlyUsd: m ? parseFloat(m[1].replace(/,/g, "")) : null, creditsUsd: credits[pairs.length] ?? null });
     }
     if (!pairs.length) {
-      const price = /\$([\d,]+)\s*\/\s*mo\./.exec(htmlToText(card));
-      pairs = price ? [{ name: h2[1].trim().toLowerCase(), monthlyUsd: parseFloat(price[1].replace(/,/g, "")), creditsUsd: credits[0] ?? null }] : [];
+      // Neue Form: eine Karte pro Tarif, Tarifname im h2 oder in der Überschrift.
+      const title = h2?.[1]?.trim()
+        ?? /text-\[22px\][^>]*>([^<]+)</.exec(card)?.[1]?.trim()
+        ?? /id="(pro|max|team|enterprise)"/.exec(card)?.[1];
+      if (title) {
+        // Pro zeigt Jahres- und Monatspreis in zwei Panels; der Monatspreis steckt
+        // im Panel data-panel="monthly".
+        const panel = /data-panel="monthly"[^>]*>\s*\$([\d,]+(?:\.\d+)?)/.exec(card);
+        const price = panel ? parseFloat(panel[1].replace(/,/g, ""))
+          : (() => { const m = /\$([\d,]+)\s*\/\s*mo/.exec(htmlToText(card)); return m ? parseFloat(m[1].replace(/,/g, "")) : null; })();
+        pairs = [{ name: title.toLowerCase(), monthlyUsd: price, creditsUsd: credits[0] ?? null }];
+      }
     }
     for (const p of pairs) {
       if (!(p.monthlyUsd > 0) || !(p.creditsUsd > 0)) continue; // Free und "Custom" fallen raus
