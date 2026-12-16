@@ -3,6 +3,10 @@
 # neueste zuerst. Die CI schreibt die Datei vor jedem Build neu.
 # Handgeschriebene Eintraege von vorher: data/changelog-archive.yml.
 entries:
+  - date: "2026-12-16"
+    commit: "78bac84c"
+    text: "Ollama-Tarifkarten neue Form lesen, Family-Slug erst nach datierten Treffern"
+    textEn: "Ollama-Tarifkarten neue Form lesen, Family-Slug erst nach datierten Treffern"
   - date: "2026-12-15"
     commit: "e8d52b42"
     text: "MOAT free models with duration and training note, DeepSeek 1214 score, full Pareto view"
@@ -399,7 +403,3 @@ entries:
     commit: "93b0199b"
     text: "Note that web edits belong in public/, not the root mirror"
     textEn: "Note that web edits belong in public/, not the root mirror"
-  - date: "2026-09-22"
-    commit: "a3dcac05"
-    text: "Show the attribute column in the mobile card defaults"
-    textEn: "Show the attribute column in the mobile card defaults"
