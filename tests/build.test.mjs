@@ -350,19 +350,33 @@ test("Meta-Konsistenz: rawTokensPerMonth = requestsPerMonth × Tokens/Request", 
 // weil der Prefix-Match den generischen muse-spark-Key griff, bevor die
 // contributor-Normalisierung (→ muse-spark-1-3) geprüft wurde. Fix-Philosophie:
 // exakte Normalisierungen schlagen Prefix-Treffer, Aliase tragen Provenance.
+//
+// Seit 2026-12-17 führt der OpenCode-Go-Preis-Tracker keine Spark-Modelle mehr
+// (weder 1.2/1.3 noch Contributor). Der Test prüft die Regel daher datengetrieben:
+// vorhandene Contributor-Aliase müssen versionsgenau auflösen; ist die Variante in
+// der Quelle abgekündigt, gibt es keinen Alias und der Test wird übersprungen.
+// Die generelle Regel sichert "Normalisierung schlägt Prefix" unabhängig davon.
 
-test("Muse Spark Contributor löst auf Versions-Basis auf (nicht generisch)", async () => {
+test("Muse Spark Contributor löst auf Versions-Basis auf (nicht generisch)", async (t) => {
   const d = JSON.parse(await readFile(join(ROOT, "public/data/latest.json"), "utf8"));
   const scores = d.aiScores.scores;
-  const c13 = scores["muse-spark-1-3-contributor"];
-  const c12 = scores["muse-spark-1-2-contributor"];
-  assert.ok(c13 && c12, "beide Contributor-Aliase vorhanden");
-  assert.equal(c13.aliasOf, "muse-spark-1-3", "1.3 Contributor → muse-spark-1-3");
-  assert.equal(c12.aliasOf, "muse-spark-1-2", "1.2 Contributor → muse-spark-1-2");
-  assert.notEqual(c13.intelligence, c12.intelligence, "verschiedene Versionen, verschiedene Scores");
-  assert.equal(c13.intelligence, scores["muse-spark-1-3"].intelligence, "1.3 = 54.41");
-  assert.equal(c12.intelligence, scores["muse-spark-1-2"].intelligence, "1.2 = 39.54");
-  assert.equal(c13.fallback, true, "Alias als Schätzung geflaggt");
+  const entries = Object.entries(scores)
+    .filter(([k]) => /^muse-spark-\d-\d-contributor$/.test(k));
+  if (entries.length === 0) {
+    t.skip("keine Muse-Spark-Contributor-Aliase im Bestand (Quelle hat Varianten abgekündigt)");
+    return;
+  }
+  for (const [key, entry] of entries) {
+    const target = key.replace(/-contributor$/, "");
+    assert.ok(scores[target], `${key}: Ziel-Key ${target} im Leaderboard vorhanden`);
+    assert.equal(entry.aliasOf, target, `${key} → ${target}, nicht generisch`);
+    assert.equal(entry.intelligence, scores[target].intelligence,
+      `${key}: Score kommt vom Versions-Key ${target}`);
+    assert.equal(entry.fallback, true, `${key}: Alias als Schätzung geflaggt`);
+  }
+  const targets = entries.map(([, e]) => e.aliasOf);
+  assert.equal(new Set(targets).size, targets.length,
+    "verschiedene Versionen teilen nie dasselbe Alias-Ziel");
 });
 
 test("Score-Alias-Provenance: jeder Alias zeigt auf einen Leaderboard-Key", async () => {
