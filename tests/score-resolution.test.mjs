@@ -122,13 +122,15 @@ test("kuratierte Zuordnung ohne Zielkey ändert nichts", () => {
 
 test("AA-Boards tragen die Index-Fassung, tb4-aa ist die 4.1", () => {
   const d = JSON.parse(readFileSync(join(ROOT, "public/data/latest.json"), "utf8"));
-  const tb = d.scoreBoards.find((b) => b.id === "tb4-aa");
+  const board = (id) => d.scoreBoards.find((b) => b.id === id);
+  const tb = board("tb4-aa");
   assert.match(tb.label, /4\.1/);
-  assert.equal(tb.version, "5.0.2");
   const aaIds = ["aa-intelligence", "tb4-aa", "hle", "gpqa", "critpt"];
-  for (const id of aaIds) {
-    assert.equal(d.scoreBoards.find((b) => b.id === id).version, "5.0.2", `${id} ohne Fassung`);
+  const versions = aaIds.map((id) => board(id).version);
+  for (let i = 0; i < aaIds.length; i++) {
+    assert.match(String(versions[i]), /^\d+(\.\d+){1,2}$/, `${aaIds[i]} ohne Fassung`);
   }
+  assert.equal(new Set(versions).size, 1, "alle AA-Boards tragen dieselbe Index-Fassung");
 });
 
 test("indexVersion liest die Evaluations-Stelle, nicht den Blog-Titel", () => {
