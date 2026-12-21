@@ -3,6 +3,10 @@
 # neueste zuerst. Die CI schreibt die Datei vor jedem Build neu.
 # Handgeschriebene Eintraege von vorher: data/changelog-archive.yml.
 entries:
+  - date: "2026-12-21"
+    commit: "a30bf897"
+    text: "Prevent nested copy of coding-plan-comparison in update workflow"
+    textEn: "Prevent nested copy of coding-plan-comparison in update workflow"
   - date: "2026-12-16"
     commit: "78bac84c"
     text: "Ollama-Tarifkarten neue Form lesen, Family-Slug erst nach datierten Treffern"
@@ -399,7 +403,3 @@ entries:
     commit: "9cc913da"
     text: "Instrument-panel presentation layer for the preview build"
     textEn: "Instrument-panel presentation layer for the preview build"
-  - date: "2026-09-22"
-    commit: "93b0199b"
-    text: "Note that web edits belong in public/, not the root mirror"
-    textEn: "Note that web edits belong in public/, not the root mirror"
