@@ -146,6 +146,7 @@ jobs:
           # SEO-Dateien ebenfalls ins Root (dort liegt die ausgelieferte Fassung)
           cp public/robots.txt public/sitemap.xml public/feed.xml public/llms.txt ./
           # Statische Vergleichsseite (SEO-Einstieg) ins Root spiegeln
+          rm -rf ./coding-plan-comparison
           cp -r public/coding-plan-comparison ./coding-plan-comparison
           # Plan-, Anbieter- und deutsche Seiten ebenfalls ins Root
           # ("./ziel/" mit Punkt: sonst landet der Ordner IN einem vorhandenen Ordner)
