@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-24T10:27:27.308Z",
+  "generatedAt": "2026-12-25T10:39:26.378Z",
   "targetMonthlyPrice": 1,
   "methodology": {
     "basis": "Official raw data + provider credit formulas + workload patterns. '60 for 10' is only the sticker value; comparability comes from base credits (token prices) + cache model + pattern.",
@@ -43106,15 +43106,15 @@
         "opendesign-credits"
       ],
       "verifiedAt": "2026-10-02",
-      "modelCount": 14,
+      "modelCount": 13,
       "modelStats": {
-        "count": 14,
+        "count": 13,
         "min": 5500.550055005501,
         "max": 381263.6165577342,
-        "mean": 96413.47103015587,
-        "median": 42858.63749140585,
-        "p25": 22139.54580922179,
-        "p75": 156590.41394335512
+        "mean": 85480.06715003858,
+        "median": 35273.36860670194,
+        "p25": 22058.823529411762,
+        "p75": 136165.57734204794
       },
       "dataTier": "A",
       "dataTierNote": "Official monthly credit amount and per-model USD caps from open-design.ai/pricing; 7-day and 5-hour windows from open-design.ai/model-credits",
@@ -43338,32 +43338,6 @@
           "confidenceNote": "Official monthly credit amount and per-model USD caps from open-design.ai/pricing; 7-day and 5-hour windows from open-design.ai/model-credits"
         },
         {
-          "model": "Hy4.1 flash",
-          "family": "hy4.1 flash",
-          "allowance": 60,
-          "window": "month",
-          "windowNote": null,
-          "costPerRequest": 0.000251522,
-          "patternUsed": {
-            "input": 800,
-            "cachedRead": 50000,
-            "output": 162
-          },
-          "creditsPerRequest": null,
-          "providerPattern": null,
-          "unit": "requests",
-          "requestsPerMonth": 238547.72147168042,
-          "requestsRawInWindow": 238547.72147168042,
-          "normalizedPer1": 23854.77214716804,
-          "privacy": null,
-          "estimate": null,
-          "rawTokensPerMonth": 12156868981.639778,
-          "derivedTokensPerMonth": 12156868981.639778,
-          "realUsdPerMtok": 0.0008225802231728215,
-          "confidence": "high",
-          "confidenceNote": "Official monthly credit amount and per-model USD caps from open-design.ai/pricing; 7-day and 5-hour windows from open-design.ai/model-credits"
-        },
-        {
           "model": "DeepSeek V4 Flash Vision (exp)",
           "family": "deepseek v4 flash",
           "allowance": 60,
@@ -43541,15 +43515,15 @@
         "opendesign-credits"
       ],
       "verifiedAt": "2026-10-02",
-      "modelCount": 14,
+      "modelCount": 13,
       "modelStats": {
-        "count": 14,
+        "count": 13,
         "min": 7334.066740007334,
         "max": 517429.19389978214,
-        "mean": 128875.49846245078,
-        "median": 57144.84998854114,
-        "p25": 29519.39441229572,
-        "p75": 207652.5054466231
+        "mean": 114322.56537272337,
+        "median": 47031.158142269254,
+        "p25": 29411.76470588235,
+        "p75": 177015.25054466233
       },
       "dataTier": "A",
       "dataTierNote": "Official monthly credit amount and per-model USD caps from open-design.ai/pricing; 7-day and 5-hour windows from open-design.ai/model-credits",
@@ -43773,32 +43747,6 @@
           "confidenceNote": "Official monthly credit amount and per-model USD caps from open-design.ai/pricing; 7-day and 5-hour windows from open-design.ai/model-credits"
         },
         {
-          "model": "Hy4.1 flash",
-          "family": "hy4.1 flash",
-          "allowance": 80,
-          "window": "month",
-          "windowNote": null,
-          "costPerRequest": 0.000251522,
-          "patternUsed": {
-            "input": 800,
-            "cachedRead": 50000,
-            "output": 162
-          },
-          "creditsPerRequest": null,
-          "providerPattern": null,
-          "unit": "requests",
-          "requestsPerMonth": 318063.6286289072,
-          "requestsRawInWindow": 318063.6286289072,
-          "normalizedPer1": 15903.18143144536,
-          "privacy": null,
-          "estimate": null,
-          "rawTokensPerMonth": 16209158642.186369,
-          "derivedTokensPerMonth": 16209158642.186369,
-          "realUsdPerMtok": 0.0012338703347592325,
-          "confidence": "high",
-          "confidenceNote": "Official monthly credit amount and per-model USD caps from open-design.ai/pricing; 7-day and 5-hour windows from open-design.ai/model-credits"
-        },
-        {
           "model": "DeepSeek V4 Flash Vision (exp)",
           "family": "deepseek v4 flash",
           "allowance": 80,
@@ -43976,15 +43924,15 @@
         "opendesign-credits"
       ],
       "verifiedAt": "2026-10-02",
-      "modelCount": 14,
+      "modelCount": 13,
       "modelStats": {
-        "count": 14,
+        "count": 13,
         "min": 16501.6501650165,
         "max": 1157407.4074074074,
-        "mean": 290213.02435719647,
-        "median": 128575.91247421755,
-        "p25": 66418.63742766537,
-        "p75": 469771.2418300654
+        "mean": 257487.62896813152,
+        "median": 105820.10582010582,
+        "p25": 66176.47058823529,
+        "p75": 408496.7320261438
       },
       "dataTier": "A",
       "dataTierNote": "Official monthly credit amount and per-model USD caps from open-design.ai/pricing; 7-day and 5-hour windows from open-design.ai/model-credits",
@@ -44208,32 +44156,6 @@
           "confidenceNote": "Official monthly credit amount and per-model USD caps from open-design.ai/pricing; 7-day and 5-hour windows from open-design.ai/model-credits"
         },
         {
-          "model": "Hy4.1 flash",
-          "family": "hy4.1 flash",
-          "allowance": 180,
-          "window": "month",
-          "windowNote": null,
-          "costPerRequest": 0.000251522,
-          "patternUsed": {
-            "input": 800,
-            "cachedRead": 50000,
-            "output": 162
-          },
-          "creditsPerRequest": null,
-          "providerPattern": null,
-          "unit": "requests",
-          "requestsPerMonth": 715643.1644150412,
-          "requestsRawInWindow": 715643.1644150412,
-          "normalizedPer1": 7156.4316441504125,
-          "privacy": null,
-          "estimate": null,
-          "rawTokensPerMonth": 36470606944.91933,
-          "derivedTokensPerMonth": 36470606944.91933,
-          "realUsdPerMtok": 0.002741934077242739,
-          "confidence": "high",
-          "confidenceNote": "Official monthly credit amount and per-model USD caps from open-design.ai/pricing; 7-day and 5-hour windows from open-design.ai/model-credits"
-        },
-        {
           "model": "DeepSeek V4 Flash Vision (exp)",
           "family": "deepseek v4 flash",
           "allowance": 180,
@@ -44411,15 +44333,15 @@
         "opendesign-credits"
       ],
       "verifiedAt": "2026-10-02",
-      "modelCount": 14,
+      "modelCount": 13,
       "modelStats": {
-        "count": 14,
+        "count": 13,
         "min": 27502.750275027505,
         "max": 1933551.1982570807,
-        "mean": 484012.5776842371,
-        "median": 214293.18745702924,
-        "p25": 110697.72904610894,
-        "p75": 782952.0697167757
+        "mean": 429495.19078622444,
+        "median": 176366.8430335097,
+        "p25": 110294.11764705881,
+        "p75": 680827.8867102397
       },
       "dataTier": "A",
       "dataTierNote": "Official monthly credit amount and per-model USD caps from open-design.ai/pricing; 7-day and 5-hour windows from open-design.ai/model-credits",
@@ -44639,32 +44561,6 @@
           "rawTokensPerMonth": 8988007054.673721,
           "derivedTokensPerMonth": 8988007054.673721,
           "realUsdPerMtok": 0.02225187394529257,
-          "confidence": "high",
-          "confidenceNote": "Official monthly credit amount and per-model USD caps from open-design.ai/pricing; 7-day and 5-hour windows from open-design.ai/model-credits"
-        },
-        {
-          "model": "Hy4.1 flash",
-          "family": "hy4.1 flash",
-          "allowance": 300,
-          "window": "month",
-          "windowNote": null,
-          "costPerRequest": 0.000251522,
-          "patternUsed": {
-            "input": 800,
-            "cachedRead": 50000,
-            "output": 162
-          },
-          "creditsPerRequest": null,
-          "providerPattern": null,
-          "unit": "requests",
-          "requestsPerMonth": 1192738.607358402,
-          "requestsRawInWindow": 1192738.607358402,
-          "normalizedPer1": 5963.69303679201,
-          "privacy": null,
-          "estimate": null,
-          "rawTokensPerMonth": 60784344908.19889,
-          "derivedTokensPerMonth": 60784344908.19889,
-          "realUsdPerMtok": 0.003290320892691286,
           "confidence": "high",
           "confidenceNote": "Official monthly credit amount and per-model USD caps from open-design.ai/pricing; 7-day and 5-hour windows from open-design.ai/model-credits"
         },
@@ -54121,7 +54017,7 @@
           "text"
         ],
         "kind": "chat",
-        "source": "models.dev:anthropic/claude-haiku-4-5",
+        "source": "models.dev:anthropic/claude-haiku-4-5-20251001",
         "note": null,
         "generates": true,
         "verified": true,
@@ -56376,32 +56272,32 @@
       "planA": "opencode-go",
       "planB": "opendesign-go",
       "meanRequestsA": 43926.90747147948,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 54.4390353317534,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 48.61151969572399,
       "winner": "opendesign-go"
     },
     {
       "planA": "opencode-go",
       "planB": "opendesign-plus",
       "meanRequestsA": 43926.90747147948,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 65.91523757770136,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 61.576345554995605,
       "winner": "opendesign-plus"
     },
     {
       "planA": "opencode-go",
       "planB": "opendesign-pro",
       "meanRequestsA": 43926.90747147948,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 84.86390899623653,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 82.94018720529826,
       "winner": "opendesign-pro"
     },
     {
       "planA": "opencode-go",
       "planB": "opendesign-max",
       "meanRequestsA": 43926.90747147948,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 90.92442851761245,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 89.77243321605816,
       "winner": "opendesign-max"
     },
     {
@@ -57112,32 +57008,32 @@
       "planA": "opencode-go-plus",
       "planB": "opendesign-go",
       "meanRequestsA": 125187.48587453322,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 29.844392631997984,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 46.45225495061713,
       "winner": "opencode-go-plus"
     },
     {
       "planA": "opencode-go-plus",
       "planB": "opendesign-plus",
       "meanRequestsA": 125187.48587453322,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 2.861686380978079,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 9.503740986206166,
       "winner": "draw"
     },
     {
       "planA": "opencode-go-plus",
       "planB": "opendesign-pro",
       "meanRequestsA": 125187.48587453322,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 56.86358799650167,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 51.38116484422353,
       "winner": "opendesign-pro"
     },
     {
       "planA": "opencode-go-plus",
       "planB": "opendesign-max",
       "meanRequestsA": 125187.48587453322,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 74.13548910784633,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 70.85241265557183,
       "winner": "opendesign-max"
     },
     {
@@ -57840,32 +57736,32 @@
       "planA": "opencode-go-teams",
       "planB": "opendesign-go",
       "meanRequestsA": 48500.980275850736,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 49.69480949329086,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 43.26047943935332,
       "winner": "opendesign-go"
     },
     {
       "planA": "opencode-go-teams",
       "planB": "opendesign-plus",
       "meanRequestsA": 48500.980275850736,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 62.36601925541184,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 57.57532196926823,
       "winner": "opendesign-plus"
     },
     {
       "planA": "opencode-go-teams",
       "planB": "opendesign-pro",
       "meanRequestsA": 48500.980275850736,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 83.28780026903434,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 81.16376290767214,
       "winner": "opendesign-pro"
     },
     {
       "planA": "opencode-go-teams",
       "planB": "opendesign-max",
       "meanRequestsA": 48500.980275850736,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 89.97939671156809,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 88.7074450852253,
       "winner": "opendesign-max"
     },
     {
@@ -58560,32 +58456,32 @@
       "planA": "command-code-go",
       "planB": "opendesign-go",
       "meanRequestsA": 2603.052724602796,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 97.30011512209884,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 96.95478394976715,
       "winner": "opendesign-go"
     },
     {
       "planA": "command-code-go",
       "planB": "opendesign-plus",
       "meanRequestsA": 2603.052724602796,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 97.98018028588947,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 97.72306305748465,
       "winner": "opendesign-plus"
     },
     {
       "planA": "command-code-go",
       "planB": "opendesign-pro",
       "meanRequestsA": 2603.052724602796,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 99.1030544785616,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 98.98905716945144,
       "winner": "opendesign-pro"
     },
     {
       "planA": "command-code-go",
       "planB": "opendesign-max",
       "meanRequestsA": 2603.052724602796,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 99.46219316509148,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 99.39392738721062,
       "winner": "opendesign-max"
     },
     {
@@ -59272,32 +59168,32 @@
       "planA": "command-code-goat",
       "planB": "opendesign-go",
       "meanRequestsA": 26030.527246027963,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 73.00115122098838,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 69.54783949767146,
       "winner": "opendesign-go"
     },
     {
       "planA": "command-code-goat",
       "planB": "opendesign-plus",
       "meanRequestsA": 26030.527246027963,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 79.80180285889467,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 77.23063057484654,
       "winner": "opendesign-plus"
     },
     {
       "planA": "command-code-goat",
       "planB": "opendesign-pro",
       "meanRequestsA": 26030.527246027963,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 91.03054478561603,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 89.89057169451442,
       "winner": "opendesign-pro"
     },
     {
       "planA": "command-code-goat",
       "planB": "opendesign-max",
       "meanRequestsA": 26030.527246027963,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 94.62193165091468,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 93.93927387210621,
       "winner": "opendesign-max"
     },
     {
@@ -59976,32 +59872,32 @@
       "planA": "command-code-pro",
       "planB": "opendesign-go",
       "meanRequestsA": 36148.56291906624,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 62.506730094013705,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 57.71112011924768,
       "winner": "opendesign-go"
     },
     {
       "planA": "command-code-pro",
       "planB": "opendesign-plus",
       "meanRequestsA": 36148.56291906624,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 71.95078711598659,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 68.38020315480861,
       "winner": "opendesign-plus"
     },
     {
       "planA": "command-code-pro",
       "planB": "opendesign-pro",
       "meanRequestsA": 36148.56291906624,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 87.54412797319037,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 85.96104866710306,
       "winner": "opendesign-pro"
     },
     {
       "planA": "command-code-pro",
       "planB": "opendesign-max",
       "meanRequestsA": 36148.56291906624,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 92.53148273707691,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 91.58347667341899,
       "winner": "opendesign-max"
     },
     {
@@ -60672,32 +60568,32 @@
       "planA": "command-code-max10",
       "planB": "opendesign-go",
       "meanRequestsA": 39045.790869041935,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 59.50172683148257,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 54.3217592465072,
       "winner": "opendesign-go"
     },
     {
       "planA": "command-code-max10",
       "planB": "opendesign-plus",
       "meanRequestsA": 39045.790869041935,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 69.70270428834202,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 65.8459458622698,
       "winner": "opendesign-plus"
     },
     {
       "planA": "command-code-max10",
       "planB": "opendesign-pro",
       "meanRequestsA": 39045.790869041935,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 86.54581717842406,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 84.83585754177165,
       "winner": "opendesign-pro"
     },
     {
       "planA": "command-code-max10",
       "planB": "opendesign-max",
       "meanRequestsA": 39045.790869041935,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 91.93289747637202,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 90.90891080815933,
       "winner": "opendesign-max"
     },
     {
@@ -61360,32 +61256,32 @@
       "planA": "command-code-max20",
       "planB": "opendesign-go",
       "meanRequestsA": 78091.58173808387,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 19.003453662965143,
-      "winner": "opendesign-go"
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 8.643518493014401,
+      "winner": "draw"
     },
     {
       "planA": "command-code-max20",
       "planB": "opendesign-plus",
       "meanRequestsA": 78091.58173808387,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 39.40540857668405,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 31.691891724539612,
       "winner": "opendesign-plus"
     },
     {
       "planA": "command-code-max20",
       "planB": "opendesign-pro",
       "meanRequestsA": 78091.58173808387,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 73.09163435684812,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 69.67171508354329,
       "winner": "opendesign-pro"
     },
     {
       "planA": "command-code-max20",
       "planB": "opendesign-max",
       "meanRequestsA": 78091.58173808387,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 83.86579495274404,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 81.81782161631865,
       "winner": "opendesign-max"
     },
     {
@@ -62040,32 +61936,32 @@
       "planA": "command-code-team-pro",
       "planB": "opendesign-go",
       "meanRequestsA": 10412.210898411184,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 89.20046048839535,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 87.81913579906858,
       "winner": "opendesign-go"
     },
     {
       "planA": "command-code-team-pro",
       "planB": "opendesign-plus",
       "meanRequestsA": 10412.210898411184,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 91.92072114355787,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 90.89225222993862,
       "winner": "opendesign-plus"
     },
     {
       "planA": "command-code-team-pro",
       "planB": "opendesign-pro",
       "meanRequestsA": 10412.210898411184,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 96.41221791424641,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 95.95622867780577,
       "winner": "opendesign-pro"
     },
     {
       "planA": "command-code-team-pro",
       "planB": "opendesign-max",
       "meanRequestsA": 10412.210898411184,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 97.84877266036587,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 97.57570954884248,
       "winner": "opendesign-max"
     },
     {
@@ -62712,32 +62608,32 @@
       "planA": "glm-lite",
       "planB": "opendesign-go",
       "meanRequestsA": 5826.662590275106,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 93.95658871315538,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 93.18360082702335,
       "winner": "opendesign-go"
     },
     {
       "planA": "glm-lite",
       "planB": "opendesign-plus",
       "meanRequestsA": 5826.662590275106,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 95.47884379902301,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 94.9033136447922,
       "winner": "opendesign-plus"
     },
     {
       "planA": "glm-lite",
       "planB": "opendesign-pro",
       "meanRequestsA": 5826.662590275106,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 97.99228080711374,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 97.73710969586183,
       "winner": "opendesign-pro"
     },
     {
       "planA": "glm-lite",
       "planB": "opendesign-max",
       "meanRequestsA": 5826.662590275106,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 98.79617537664976,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 98.64336953817599,
       "winner": "opendesign-max"
     },
     {
@@ -63376,32 +63272,32 @@
       "planA": "glm-pro",
       "planB": "opendesign-go",
       "meanRequestsA": 34959.97554165064,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 63.73953227893229,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 59.101604962140165,
       "winner": "opendesign-go"
     },
     {
       "planA": "glm-pro",
       "planB": "opendesign-plus",
       "meanRequestsA": 34959.97554165064,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 72.87306279413804,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 69.41988186875321,
       "winner": "opendesign-plus"
     },
     {
       "planA": "glm-pro",
       "planB": "opendesign-pro",
       "meanRequestsA": 34959.97554165064,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 87.95368484268245,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 86.422658175171,
       "winner": "opendesign-pro"
     },
     {
       "planA": "glm-pro",
       "planB": "opendesign-max",
       "meanRequestsA": 34959.97554165064,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 92.7770522598985,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 91.86021722905589,
       "winner": "opendesign-max"
     },
     {
@@ -64032,32 +63928,32 @@
       "planA": "glm-max",
       "planB": "opendesign-go",
       "meanRequestsA": 81573.27626385148,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 15.392241984175348,
-      "winner": "opendesign-go"
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 4.570411578327049,
+      "winner": "draw"
     },
     {
       "planA": "glm-max",
       "planB": "opendesign-plus",
       "meanRequestsA": 81573.27626385148,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 36.703813186322066,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 28.646391027090846,
       "winner": "opendesign-plus"
     },
     {
       "planA": "glm-max",
       "planB": "opendesign-pro",
       "meanRequestsA": 81573.27626385148,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 71.89193129959239,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 68.31953574206567,
       "winner": "opendesign-pro"
     },
     {
       "planA": "glm-max",
       "planB": "opendesign-max",
       "meanRequestsA": 81573.27626385148,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 83.14645527309649,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 81.00717353446373,
       "winner": "opendesign-max"
     },
     {
@@ -64680,32 +64576,32 @@
       "planA": "qwen-coding-pro",
       "planB": "opendesign-go",
       "meanRequestsA": 90000,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 6.652048683269463,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 5.287703906488317,
       "winner": "draw"
     },
     {
       "planA": "qwen-coding-pro",
       "planB": "opendesign-plus",
       "meanRequestsA": 90000,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 30.165158564859063,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 21.275384516980566,
       "winner": "opendesign-plus"
     },
     {
       "planA": "qwen-coding-pro",
       "planB": "opendesign-pro",
       "meanRequestsA": 90000,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 68.9882974069326,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 65.04686444134408,
       "winner": "opendesign-pro"
     },
     {
       "planA": "qwen-coding-pro",
       "planB": "opendesign-max",
       "meanRequestsA": 90000,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 81.40544189355452,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 79.04516699354701,
       "winner": "opendesign-max"
     },
     {
@@ -65320,32 +65216,32 @@
       "planA": "kimi-moderato",
       "planB": "opendesign-go",
       "meanRequestsA": 3300,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 96.57724178505322,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 96.1394508567621,
       "winner": "opendesign-go"
     },
     {
       "planA": "kimi-moderato",
       "planB": "opendesign-plus",
       "meanRequestsA": 3300,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 97.43938914737817,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 97.11343076562262,
       "winner": "opendesign-plus"
     },
     {
       "planA": "kimi-moderato",
       "planB": "opendesign-pro",
       "meanRequestsA": 3300,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 98.86290423825419,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 98.71838502951596,
       "winner": "opendesign-pro"
     },
     {
       "planA": "kimi-moderato",
       "planB": "opendesign-max",
       "meanRequestsA": 3300,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 99.318199536097,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 99.23165612309673,
       "winner": "opendesign-max"
     },
     {
@@ -65952,32 +65848,32 @@
       "planA": "kimi-allegretto",
       "planB": "opendesign-go",
       "meanRequestsA": 6633.333333333334,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 93.11991025480393,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 92.2399062676329,
       "winner": "opendesign-go"
     },
     {
       "planA": "kimi-allegretto",
       "planB": "opendesign-plus",
       "meanRequestsA": 6633.333333333334,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 94.85291353866924,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 94.19770426625152,
       "winner": "opendesign-plus"
     },
     {
       "planA": "kimi-allegretto",
       "planB": "opendesign-pro",
       "meanRequestsA": 6633.333333333334,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 97.71432266073317,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 97.42382445326943,
       "winner": "opendesign-pro"
     },
     {
       "planA": "kimi-allegretto",
       "planB": "opendesign-max",
       "meanRequestsA": 6633.333333333334,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 98.62951219882125,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 98.45555119693181,
       "winner": "opendesign-max"
     },
     {
@@ -66576,32 +66472,32 @@
       "planA": "kimi-allegro",
       "planB": "opendesign-go",
       "meanRequestsA": 23300,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 75.83325260355753,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 72.74218332198691,
       "winner": "opendesign-go"
     },
     {
       "planA": "kimi-allegro",
       "planB": "opendesign-plus",
       "meanRequestsA": 23300,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 81.92053549512462,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 79.61907176939607,
       "winner": "opendesign-plus"
     },
     {
       "planA": "kimi-allegro",
       "planB": "opendesign-pro",
       "meanRequestsA": 23300,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 91.97141477312812,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 90.95102157203686,
       "winner": "opendesign-pro"
     },
     {
       "planA": "kimi-allegro",
       "planB": "opendesign-max",
       "meanRequestsA": 23300,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 95.18607551244244,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 94.57502656610717,
       "winner": "opendesign-max"
     },
     {
@@ -67192,32 +67088,32 @@
       "planA": "kimi-vivace",
       "planB": "opendesign-go",
       "meanRequestsA": 47381.00000000001,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 50.85645242957766,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 44.57070334674085,
       "winner": "opendesign-go"
     },
     {
       "planA": "kimi-vivace",
       "planB": "opendesign-plus",
       "meanRequestsA": 47381.00000000001,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 63.235059755128745,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 58.554988819989504,
       "winner": "opendesign-plus"
     },
     {
       "planA": "kimi-vivace",
       "planB": "opendesign-pro",
       "meanRequestsA": 47381.00000000001,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 83.67371688264305,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 81.59872760105915,
       "winner": "opendesign-pro"
     },
     {
       "planA": "kimi-vivace",
       "planB": "opendesign-max",
       "meanRequestsA": 47381.00000000001,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 90.21079158176119,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 88.96821174801389,
       "winner": "opendesign-max"
     },
     {
@@ -67800,32 +67696,32 @@
       "planA": "claude-max-20x",
       "planB": "opendesign-go",
       "meanRequestsA": 165682,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 71.84528077842833,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 93.82530398483107,
       "winner": "claude-max-20x"
     },
     {
       "planA": "claude-max-20x",
       "planB": "opendesign-plus",
       "meanRequestsA": 165682,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 28.559735540633557,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 44.925019360640285,
       "winner": "claude-max-20x"
     },
     {
       "planA": "claude-max-20x",
       "planB": "opendesign-pro",
       "meanRequestsA": 165682,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 42.91021212194897,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 35.654384381897444,
       "winner": "opendesign-pro"
     },
     {
       "planA": "claude-max-20x",
       "planB": "opendesign-max",
       "meanRequestsA": 165682,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 65.76907137564334,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 61.42401508694284,
       "winner": "opendesign-max"
     },
     {
@@ -68400,32 +68296,32 @@
       "planA": "kiro-pro",
       "planB": "opendesign-go",
       "meanRequestsA": 3231.5,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 96.64828994799983,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 96.2195864980687,
       "winner": "opendesign-go"
     },
     {
       "planA": "kiro-pro",
       "planB": "opendesign-plus",
       "meanRequestsA": 3231.5,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 97.49254122113713,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 97.1733489451847,
       "winner": "opendesign-plus"
     },
     {
       "planA": "kiro-pro",
       "planB": "opendesign-pro",
       "meanRequestsA": 3231.5,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 98.88650758967226,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 98.74498824935782,
       "winner": "opendesign-pro"
     },
     {
       "planA": "kiro-pro",
       "planB": "opendesign-max",
       "meanRequestsA": 3231.5,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 99.33235206087801,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 99.24760507932942,
       "winner": "opendesign-max"
     },
     {
@@ -68992,32 +68888,32 @@
       "planA": "kiro-pro-plus",
       "planB": "opendesign-go",
       "meanRequestsA": 6462.9,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 93.29668361594558,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 92.43928998247507,
       "winner": "opendesign-go"
     },
     {
       "planA": "kiro-pro-plus",
       "planB": "opendesign-plus",
       "meanRequestsA": 6462.9,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 94.98516003654252,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 94.34678536216438,
       "winner": "opendesign-plus"
     },
     {
       "planA": "kiro-pro-plus",
       "planB": "opendesign-pro",
       "meanRequestsA": 6462.9,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 97.77304963679182,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 97.49001533553292,
       "winner": "opendesign-pro"
     },
     {
       "planA": "kiro-pro-plus",
       "planB": "opendesign-max",
       "meanRequestsA": 6462.9,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 98.66472478237614,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 98.4952334418066,
       "winner": "opendesign-max"
     },
     {
@@ -69576,32 +69472,32 @@
       "planA": "kiro-pro-max",
       "planB": "opendesign-go",
       "meanRequestsA": 16157.3,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 83.24165717989099,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 81.09816646301886,
       "winner": "opendesign-go"
     },
     {
       "planA": "kiro-pro-max",
       "planB": "opendesign-plus",
       "meanRequestsA": 16157.3,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 87.4628612942222,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 85.86691966951345,
       "winner": "opendesign-plus"
     },
     {
       "planA": "kiro-pro-max",
       "planB": "opendesign-pro",
       "meanRequestsA": 16157.3,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 94.43260686325591,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 93.72501892042365,
       "winner": "opendesign-pro"
     },
     {
       "planA": "kiro-pro-max",
       "planB": "opendesign-max",
       "meanRequestsA": 16157.3,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 96.66180162563032,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 96.23807196294264,
       "winner": "opendesign-max"
     },
     {
@@ -70152,32 +70048,32 @@
       "planA": "kiro-power",
       "planB": "opendesign-go",
       "meanRequestsA": 32314.6,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 66.48331435978199,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 62.1963329260377,
       "winner": "opendesign-go"
     },
     {
       "planA": "kiro-power",
       "planB": "opendesign-plus",
       "meanRequestsA": 32314.6,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 74.92572258844439,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 71.7338393390269,
       "winner": "opendesign-plus"
     },
     {
       "planA": "kiro-power",
       "planB": "opendesign-pro",
       "meanRequestsA": 32314.6,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 88.86521372651183,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 87.4500378408473,
       "winner": "opendesign-pro"
     },
     {
       "planA": "kiro-power",
       "planB": "opendesign-max",
       "meanRequestsA": 32314.6,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 93.32360325126064,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 92.47614392588527,
       "winner": "opendesign-max"
     },
     {
@@ -70720,32 +70616,32 @@
       "planA": "amazon-q-free",
       "planB": "opendesign-go",
       "meanRequestsA": 50,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 99.94814002704626,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 99.94150683116307,
       "winner": "opendesign-go"
     },
     {
       "planA": "amazon-q-free",
       "planB": "opendesign-plus",
       "meanRequestsA": 50,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 99.96120286586937,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 99.95626410250942,
       "winner": "opendesign-plus"
     },
     {
       "planA": "amazon-q-free",
       "planB": "opendesign-pro",
       "meanRequestsA": 50,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 99.98277127633719,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 99.9805815913563,
       "winner": "opendesign-pro"
     },
     {
       "planA": "amazon-q-free",
       "planB": "opendesign-max",
       "meanRequestsA": 50,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 99.98966968994087,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 99.98835842610752,
       "winner": "opendesign-max"
     },
     {
@@ -71280,32 +71176,32 @@
       "planA": "amazon-q-pro",
       "planB": "opendesign-go",
       "meanRequestsA": 1000,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 98.96280054092522,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 98.83013662326124,
       "winner": "opendesign-go"
     },
     {
       "planA": "amazon-q-pro",
       "planB": "opendesign-plus",
       "meanRequestsA": 1000,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 99.22405731738732,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 99.12528205018867,
       "winner": "opendesign-plus"
     },
     {
       "planA": "amazon-q-pro",
       "planB": "opendesign-pro",
       "meanRequestsA": 1000,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 99.65542552674368,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 99.61163182712605,
       "winner": "opendesign-pro"
     },
     {
       "planA": "amazon-q-pro",
       "planB": "opendesign-max",
       "meanRequestsA": 1000,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 99.79339379881728,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 99.76716852215051,
       "winner": "opendesign-max"
     },
     {
@@ -71832,32 +71728,32 @@
       "planA": "jetbrains-ai-free",
       "planB": "opendesign-go",
       "meanRequestsA": 278.7277701778386,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 99.71090370754241,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 99.67392658958889,
       "winner": "opendesign-go"
     },
     {
       "planA": "jetbrains-ai-free",
       "planB": "opendesign-plus",
       "meanRequestsA": 278.7277701778386,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 99.78372322628955,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 99.75619181631455,
       "winner": "opendesign-plus"
     },
     {
       "planA": "jetbrains-ai-free",
       "planB": "opendesign-pro",
       "meanRequestsA": 278.7277701778386,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 99.90395752540907,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 99.89175100516681,
       "winner": "opendesign-pro"
     },
     {
       "planA": "jetbrains-ai-free",
       "planB": "opendesign-max",
       "meanRequestsA": 278.7277701778386,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 99.94241311423943,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 99.9351034013518,
       "winner": "opendesign-max"
     },
     {
@@ -72376,32 +72272,32 @@
       "planA": "jetbrains-ai-pro",
       "planB": "opendesign-go",
       "meanRequestsA": 929.092567259462,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 99.03634569180808,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 98.91308863196296,
       "winner": "opendesign-go"
     },
     {
       "planA": "jetbrains-ai-pro",
       "planB": "opendesign-plus",
       "meanRequestsA": 929.092567259462,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 99.2790774209652,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 99.18730605438186,
       "winner": "opendesign-plus"
     },
     {
       "planA": "jetbrains-ai-pro",
       "planB": "opendesign-pro",
       "meanRequestsA": 929.092567259462,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 99.67985841803022,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 99.63917001722267,
       "winner": "opendesign-pro"
     },
     {
       "planA": "jetbrains-ai-pro",
       "planB": "opendesign-max",
       "meanRequestsA": 929.092567259462,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 99.80804371413141,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 99.78367800450602,
       "winner": "opendesign-max"
     },
     {
@@ -72912,32 +72808,32 @@
       "planA": "jetbrains-ai-ultimate",
       "planB": "opendesign-go",
       "meanRequestsA": 3251.8239854081166,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 96.6272099213283,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 96.19581021187037,
       "winner": "opendesign-go"
     },
     {
       "planA": "jetbrains-ai-ultimate",
       "planB": "opendesign-plus",
       "meanRequestsA": 3251.8239854081166,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 97.47677097337818,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 97.1555711903365,
       "winner": "opendesign-plus"
     },
     {
       "planA": "jetbrains-ai-ultimate",
       "planB": "opendesign-pro",
       "meanRequestsA": 3251.8239854081166,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 98.87950446310579,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 98.73709506027934,
       "winner": "opendesign-pro"
     },
     {
       "planA": "jetbrains-ai-ultimate",
       "planB": "opendesign-max",
       "meanRequestsA": 3251.8239854081166,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 99.32815299945995,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 99.24287301577105,
       "winner": "opendesign-max"
     },
     {
@@ -73440,32 +73336,32 @@
       "planA": "gemini-code-assist-individual",
       "planB": "opendesign-go",
       "meanRequestsA": 7305,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 92.42325795145871,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 91.45414803292337,
       "winner": "opendesign-go"
     },
     {
       "planA": "gemini-code-assist-individual",
       "planB": "opendesign-plus",
       "meanRequestsA": 7305,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 94.33173870351439,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 93.61018537662825,
       "winner": "opendesign-plus"
     },
     {
       "planA": "gemini-code-assist-individual",
       "planB": "opendesign-pro",
       "meanRequestsA": 7305,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 97.4828834728627,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 97.16297049715577,
       "winner": "opendesign-pro"
     },
     {
       "planA": "gemini-code-assist-individual",
       "planB": "opendesign-max",
       "meanRequestsA": 7305,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 98.49074170036018,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 98.29916605430957,
       "winner": "opendesign-max"
     },
     {
@@ -73960,32 +73856,32 @@
       "planA": "gemini-code-assist-standard",
       "planB": "opendesign-go",
       "meanRequestsA": 45660,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 52.64147269864537,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 46.58403821810826,
       "winner": "opendesign-go"
     },
     {
       "planA": "gemini-code-assist-standard",
       "planB": "opendesign-plus",
       "meanRequestsA": 45660,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 64.57045711190517,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 60.0603784116148,
       "winner": "opendesign-plus"
     },
     {
       "planA": "gemini-code-assist-standard",
       "planB": "opendesign-pro",
       "meanRequestsA": 45660,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 84.26672955111714,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 82.26710922657523,
       "winner": "opendesign-pro"
     },
     {
       "planA": "gemini-code-assist-standard",
       "planB": "opendesign-max",
       "meanRequestsA": 45660,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 90.56636085399667,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 89.36891472139285,
       "winner": "opendesign-max"
     },
     {
@@ -74472,32 +74368,32 @@
       "planA": "gemini-code-assist-enterprise",
       "planB": "opendesign-go",
       "meanRequestsA": 60880,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 36.85529693152716,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 28.778717624144356,
       "winner": "opendesign-go"
     },
     {
       "planA": "gemini-code-assist-enterprise",
       "planB": "opendesign-plus",
       "meanRequestsA": 60880,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 52.76060948254022,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 46.747171215486404,
       "winner": "opendesign-plus"
     },
     {
       "planA": "gemini-code-assist-enterprise",
       "planB": "opendesign-pro",
       "meanRequestsA": 60880,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 79.02230606815618,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 76.35614563543363,
       "winner": "opendesign-pro"
     },
     {
       "planA": "gemini-code-assist-enterprise",
       "planB": "opendesign-max",
       "meanRequestsA": 60880,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 87.42181447199555,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 85.8252196285238,
       "winner": "opendesign-max"
     },
     {
@@ -74976,32 +74872,32 @@
       "planA": "augment-standard",
       "planB": "opendesign-go",
       "meanRequestsA": 1858.185134518924,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 98.07269138361617,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 97.82617726392593,
       "winner": "opendesign-go"
     },
     {
       "planA": "augment-standard",
       "planB": "opendesign-plus",
       "meanRequestsA": 1858.185134518924,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 98.55815484193039,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 98.37461210876373,
       "winner": "opendesign-plus"
     },
     {
       "planA": "augment-standard",
       "planB": "opendesign-pro",
       "meanRequestsA": 1858.185134518924,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 99.35971683606046,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 99.27834003444535,
       "winner": "opendesign-pro"
     },
     {
       "planA": "augment-standard",
       "planB": "opendesign-max",
       "meanRequestsA": 1858.185134518924,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 99.61608742826283,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 99.56735600901203,
       "winner": "opendesign-max"
     },
     {
@@ -75472,32 +75368,32 @@
       "planA": "augment-business",
       "planB": "opendesign-go",
       "meanRequestsA": 9290.92567259462,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 90.36345691808084,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 89.13088631962964,
       "winner": "opendesign-go"
     },
     {
       "planA": "augment-business",
       "planB": "opendesign-plus",
       "meanRequestsA": 9290.92567259462,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 92.79077420965194,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 91.87306054381861,
       "winner": "opendesign-plus"
     },
     {
       "planA": "augment-business",
       "planB": "opendesign-pro",
       "meanRequestsA": 9290.92567259462,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 96.79858418030224,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 96.3917001722267,
       "winner": "opendesign-pro"
     },
     {
       "planA": "augment-business",
       "planB": "opendesign-max",
       "meanRequestsA": 9290.92567259462,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 98.08043714131415,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 97.83678004506015,
       "winner": "opendesign-max"
     },
     {
@@ -75960,32 +75856,32 @@
       "planA": "cursor-pro",
       "planB": "opendesign-go",
       "meanRequestsA": 2738.3327277104277,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 97.15980277605196,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 96.79652482852642,
       "winner": "opendesign-go"
     },
     {
       "planA": "cursor-pro",
       "planB": "opendesign-plus",
       "meanRequestsA": 2738.3327277104277,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 97.87521075737429,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 97.60473121051587,
       "winner": "opendesign-plus"
     },
     {
       "planA": "cursor-pro",
       "planB": "opendesign-pro",
       "meanRequestsA": 2738.3327277104277,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 99.05644044274868,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 98.93651872181815,
       "winner": "opendesign-pro"
     },
     {
       "planA": "cursor-pro",
       "planB": "opendesign-max",
       "meanRequestsA": 2738.3327277104277,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 99.43424347755341,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 99.3624299441636,
       "winner": "opendesign-max"
     },
     {
@@ -76440,32 +76336,32 @@
       "planA": "cursor-ultra",
       "planB": "opendesign-go",
       "meanRequestsA": 54766.65455420856,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 43.19605552103935,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 35.93049657052843,
       "winner": "opendesign-go"
     },
     {
       "planA": "cursor-ultra",
       "planB": "opendesign-plus",
       "meanRequestsA": 54766.65455420856,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 57.504215147485624,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 52.09462421031752,
       "winner": "opendesign-plus"
     },
     {
       "planA": "cursor-ultra",
       "planB": "opendesign-pro",
       "meanRequestsA": 54766.65455420856,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 81.1288088549736,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 78.73037443636296,
       "winner": "opendesign-pro"
     },
     {
       "planA": "cursor-ultra",
       "planB": "opendesign-max",
       "meanRequestsA": 54766.65455420856,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 88.68486955106825,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 87.24859888327178,
       "winner": "opendesign-max"
     },
     {
@@ -76912,32 +76808,32 @@
       "planA": "trae-pro",
       "planB": "opendesign-go",
       "meanRequestsA": 3179.7866942949618,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 96.70192696070407,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 96.28008400050312,
       "winner": "opendesign-go"
     },
     {
       "planA": "trae-pro",
       "planB": "opendesign-plus",
       "meanRequestsA": 3179.7866942949618,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 97.53266778229268,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 97.21858350192898,
       "winner": "opendesign-plus"
     },
     {
       "planA": "trae-pro",
       "planB": "opendesign-pro",
       "meanRequestsA": 3179.7866942949618,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 98.90432667474592,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 98.76507205140776,
       "winner": "opendesign-pro"
     },
     {
       "planA": "trae-pro",
       "planB": "opendesign-max",
       "meanRequestsA": 3179.7866942949618,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 99.34303635052034,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 99.2596455647212,
       "winner": "opendesign-max"
     },
     {
@@ -77376,32 +77272,32 @@
       "planA": "trae-pro-plus",
       "planB": "opendesign-go",
       "meanRequestsA": 9539.360082884887,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 90.10578088211221,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 88.84025200150936,
       "winner": "opendesign-go"
     },
     {
       "planA": "trae-pro-plus",
       "planB": "opendesign-plus",
       "meanRequestsA": 9539.360082884887,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 92.59800334687802,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 91.65575050578691,
       "winner": "opendesign-plus"
     },
     {
       "planA": "trae-pro-plus",
       "planB": "opendesign-pro",
       "meanRequestsA": 9539.360082884887,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 96.71298002423772,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 96.29521615422327,
       "winner": "opendesign-pro"
     },
     {
       "planA": "trae-pro-plus",
       "planB": "opendesign-max",
       "meanRequestsA": 9539.360082884887,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 98.02910905156101,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 97.7789366941636,
       "winner": "opendesign-max"
     },
     {
@@ -77832,32 +77728,32 @@
       "planA": "trae-ultra",
       "planB": "opendesign-go",
       "meanRequestsA": 31797.866942949622,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 67.0192696070407,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 62.80084000503119,
       "winner": "opendesign-go"
     },
     {
       "planA": "trae-ultra",
       "planB": "opendesign-plus",
       "meanRequestsA": 31797.866942949622,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 75.3266778229267,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 72.18583501928974,
       "winner": "opendesign-plus"
     },
     {
       "planA": "trae-ultra",
       "planB": "opendesign-pro",
       "meanRequestsA": 31797.866942949622,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 89.04326674745909,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 87.65072051407753,
       "winner": "opendesign-pro"
     },
     {
       "planA": "trae-ultra",
       "planB": "opendesign-max",
       "meanRequestsA": 31797.866942949622,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 93.43036350520335,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 92.59645564721198,
       "winner": "opendesign-max"
     },
     {
@@ -78280,32 +78176,32 @@
       "planA": "zed-pro",
       "planB": "opendesign-go",
       "meanRequestsA": 2669.288645690834,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 97.231415260575,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 96.87729697146169,
       "winner": "opendesign-go"
     },
     {
       "planA": "zed-pro",
       "planB": "opendesign-plus",
       "meanRequestsA": 2669.288645690834,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 97.9287850075951,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 97.66512530838666,
       "winner": "opendesign-plus"
     },
     {
       "planA": "zed-pro",
       "planB": "opendesign-pro",
       "meanRequestsA": 2669.288645690834,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 99.08023127094204,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 98.96333324579986,
       "winner": "opendesign-pro"
     },
     {
       "planA": "zed-pro",
       "planB": "opendesign-max",
       "meanRequestsA": 2669.288645690834,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 99.44850841305363,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 99.37850557981697,
       "winner": "opendesign-max"
     },
     {
@@ -78720,32 +78616,32 @@
       "planA": "warp-build",
       "planB": "opendesign-go",
       "meanRequestsA": 968.8119514738097,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 98.99514876798618,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 98.86662237902398,
       "winner": "opendesign-go"
     },
     {
       "planA": "warp-build",
       "planB": "opendesign-plus",
       "meanRequestsA": 968.8119514738097,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 99.2482574554262,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 99.15256279605413,
       "winner": "opendesign-plus"
     },
     {
       "planA": "warp-build",
       "planB": "opendesign-pro",
       "meanRequestsA": 968.8119514738097,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 99.6661721321365,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 99.62374427254767,
       "winner": "opendesign-pro"
     },
     {
       "planA": "warp-build",
       "planB": "opendesign-max",
       "meanRequestsA": 968.8119514738097,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 99.79983744304558,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 99.7744300815801,
       "winner": "opendesign-max"
     },
     {
@@ -79152,32 +79048,32 @@
       "planA": "warp-max",
       "planB": "opendesign-go",
       "meanRequestsA": 9688.119514738097,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 89.95148767986178,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 88.66622379023983,
       "winner": "opendesign-go"
     },
     {
       "planA": "warp-max",
       "planB": "opendesign-plus",
       "meanRequestsA": 9688.119514738097,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 92.4825745542619,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 91.52562796054117,
       "winner": "opendesign-plus"
     },
     {
       "planA": "warp-max",
       "planB": "opendesign-pro",
       "meanRequestsA": 9688.119514738097,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 96.66172132136501,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 96.23744272547667,
       "winner": "opendesign-pro"
     },
     {
       "planA": "warp-max",
       "planB": "opendesign-max",
       "meanRequestsA": 9688.119514738097,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 97.99837443045571,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 97.74430081580117,
       "winner": "opendesign-max"
     },
     {
@@ -79576,32 +79472,32 @@
       "planA": "replit-core",
       "planB": "opendesign-go",
       "meanRequestsA": 3179.7866942949618,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 96.70192696070407,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 96.28008400050312,
       "winner": "opendesign-go"
     },
     {
       "planA": "replit-core",
       "planB": "opendesign-plus",
       "meanRequestsA": 3179.7866942949618,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 97.53266778229268,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 97.21858350192898,
       "winner": "opendesign-plus"
     },
     {
       "planA": "replit-core",
       "planB": "opendesign-pro",
       "meanRequestsA": 3179.7866942949618,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 98.90432667474592,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 98.76507205140776,
       "winner": "opendesign-pro"
     },
     {
       "planA": "replit-core",
       "planB": "opendesign-max",
       "meanRequestsA": 3179.7866942949618,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 99.34303635052034,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 99.2596455647212,
       "winner": "opendesign-max"
     },
     {
@@ -79992,32 +79888,32 @@
       "planA": "kilo-pass",
       "planB": "opendesign-go",
       "meanRequestsA": 3020.7973595802137,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 96.86683061266886,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 96.46607980047797,
       "winner": "opendesign-go"
     },
     {
       "planA": "kilo-pass",
       "planB": "opendesign-plus",
       "meanRequestsA": 3020.7973595802137,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 97.65603439317803,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 97.35765432683252,
       "winner": "opendesign-plus"
     },
     {
       "planA": "kilo-pass",
       "planB": "opendesign-pro",
       "meanRequestsA": 3020.7973595802137,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 98.95911034100861,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 98.82681844883736,
       "winner": "opendesign-pro"
     },
     {
       "planA": "kilo-pass",
       "planB": "opendesign-max",
       "meanRequestsA": 3020.7973595802137,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 99.37588453299432,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 99.29666328648514,
       "winner": "opendesign-max"
     },
     {
@@ -80400,32 +80296,32 @@
       "planA": "v0-plus",
       "planB": "opendesign-go",
       "meanRequestsA": 4769.680041442443,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 95.0528904410561,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 94.42012600075468,
       "winner": "opendesign-go"
     },
     {
       "planA": "v0-plus",
       "planB": "opendesign-plus",
       "meanRequestsA": 4769.680041442443,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 96.29900167343901,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 95.82787525289346,
       "winner": "opendesign-plus"
     },
     {
       "planA": "v0-plus",
       "planB": "opendesign-pro",
       "meanRequestsA": 4769.680041442443,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 98.35649001211885,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 98.14760807711163,
       "winner": "opendesign-pro"
     },
     {
       "planA": "v0-plus",
       "planB": "opendesign-max",
       "meanRequestsA": 4769.680041442443,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 99.01455452578051,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 98.8894683470818,
       "winner": "opendesign-max"
     },
     {
@@ -80800,32 +80696,32 @@
       "planA": "bolt-pro",
       "planB": "opendesign-go",
       "meanRequestsA": 196.22463796554297,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 99.79647591164499,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 99.7704439824303,
       "winner": "opendesign-go"
     },
     {
       "planA": "bolt-pro",
       "planB": "opendesign-plus",
       "meanRequestsA": 196.22463796554297,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 99.8477409280223,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 99.82835878697631,
       "winner": "opendesign-plus"
     },
     {
       "planA": "bolt-pro",
       "planB": "opendesign-pro",
       "meanRequestsA": 196.22463796554297,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 99.93238599873311,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 99.92379259588047,
       "winner": "opendesign-pro"
     },
     {
       "planA": "bolt-pro",
       "planB": "opendesign-max",
       "meanRequestsA": 196.22463796554297,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 99.95945877297149,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 99.95431272755201,
       "winner": "opendesign-max"
     },
     {
@@ -81192,32 +81088,32 @@
       "planA": "copilot-free",
       "planB": "opendesign-go",
       "meanRequestsA": 2000,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 97.92560108185043,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 97.66027324652248,
       "winner": "opendesign-go"
     },
     {
       "planA": "copilot-free",
       "planB": "opendesign-plus",
       "meanRequestsA": 2000,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 98.44811463477464,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 98.25056410037735,
       "winner": "opendesign-plus"
     },
     {
       "planA": "copilot-free",
       "planB": "opendesign-pro",
       "meanRequestsA": 2000,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 99.3108510534874,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 99.2232636542521,
       "winner": "opendesign-pro"
     },
     {
       "planA": "copilot-free",
       "planB": "opendesign-max",
       "meanRequestsA": 2000,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 99.58678759763454,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 99.53433704430104,
       "winner": "opendesign-max"
     },
     {
@@ -81576,32 +81472,32 @@
       "planA": "bolt-free",
       "planB": "opendesign-go",
       "meanRequestsA": 19.622463796554296,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 99.9796475911645,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 99.97704439824304,
       "winner": "opendesign-go"
     },
     {
       "planA": "bolt-free",
       "planB": "opendesign-plus",
       "meanRequestsA": 19.622463796554296,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 99.98477409280223,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 99.98283587869763,
       "winner": "opendesign-plus"
     },
     {
       "planA": "bolt-free",
       "planB": "opendesign-pro",
       "meanRequestsA": 19.622463796554296,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 99.99323859987331,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 99.99237925958805,
       "winner": "opendesign-pro"
     },
     {
       "planA": "bolt-free",
       "planB": "opendesign-max",
       "meanRequestsA": 19.622463796554296,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 99.99594587729715,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 99.9954312727552,
       "winner": "opendesign-max"
     },
     {
@@ -81952,32 +81848,32 @@
       "planA": "bolt-teams",
       "planB": "opendesign-go",
       "meanRequestsA": 196.22463796554297,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 99.79647591164499,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 99.7704439824303,
       "winner": "opendesign-go"
     },
     {
       "planA": "bolt-teams",
       "planB": "opendesign-plus",
       "meanRequestsA": 196.22463796554297,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 99.8477409280223,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 99.82835878697631,
       "winner": "opendesign-plus"
     },
     {
       "planA": "bolt-teams",
       "planB": "opendesign-pro",
       "meanRequestsA": 196.22463796554297,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 99.93238599873311,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 99.92379259588047,
       "winner": "opendesign-pro"
     },
     {
       "planA": "bolt-teams",
       "planB": "opendesign-max",
       "meanRequestsA": 196.22463796554297,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 99.95945877297149,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 99.95431272755201,
       "winner": "opendesign-max"
     },
     {
@@ -82320,32 +82216,32 @@
       "planA": "v0-business",
       "planB": "opendesign-go",
       "meanRequestsA": 4769.680041442443,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 95.0528904410561,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 94.42012600075468,
       "winner": "opendesign-go"
     },
     {
       "planA": "v0-business",
       "planB": "opendesign-plus",
       "meanRequestsA": 4769.680041442443,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 96.29900167343901,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 95.82787525289346,
       "winner": "opendesign-plus"
     },
     {
       "planA": "v0-business",
       "planB": "opendesign-pro",
       "meanRequestsA": 4769.680041442443,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 98.35649001211885,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 98.14760807711163,
       "winner": "opendesign-pro"
     },
     {
       "planA": "v0-business",
       "planB": "opendesign-max",
       "meanRequestsA": 4769.680041442443,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 99.01455452578051,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 98.8894683470818,
       "winner": "opendesign-max"
     },
     {
@@ -82680,32 +82576,32 @@
       "planA": "qoder-pro",
       "planB": "opendesign-go",
       "meanRequestsA": 3179.7866942949618,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 96.70192696070407,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 96.28008400050312,
       "winner": "opendesign-go"
     },
     {
       "planA": "qoder-pro",
       "planB": "opendesign-plus",
       "meanRequestsA": 3179.7866942949618,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 97.53266778229268,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 97.21858350192898,
       "winner": "opendesign-plus"
     },
     {
       "planA": "qoder-pro",
       "planB": "opendesign-pro",
       "meanRequestsA": 3179.7866942949618,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 98.90432667474592,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 98.76507205140776,
       "winner": "opendesign-pro"
     },
     {
       "planA": "qoder-pro",
       "planB": "opendesign-max",
       "meanRequestsA": 3179.7866942949618,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 99.34303635052034,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 99.2596455647212,
       "winner": "opendesign-max"
     },
     {
@@ -83032,32 +82928,32 @@
       "planA": "qoder-pro-plus",
       "planB": "opendesign-go",
       "meanRequestsA": 9539.360082884887,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 90.10578088211221,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 88.84025200150936,
       "winner": "opendesign-go"
     },
     {
       "planA": "qoder-pro-plus",
       "planB": "opendesign-plus",
       "meanRequestsA": 9539.360082884887,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 92.59800334687802,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 91.65575050578691,
       "winner": "opendesign-plus"
     },
     {
       "planA": "qoder-pro-plus",
       "planB": "opendesign-pro",
       "meanRequestsA": 9539.360082884887,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 96.71298002423772,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 96.29521615422327,
       "winner": "opendesign-pro"
     },
     {
       "planA": "qoder-pro-plus",
       "planB": "opendesign-max",
       "meanRequestsA": 9539.360082884887,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 98.02910905156101,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 97.7789366941636,
       "winner": "opendesign-max"
     },
     {
@@ -83376,32 +83272,32 @@
       "planA": "qoder-ultra",
       "planB": "opendesign-go",
       "meanRequestsA": 31797.866942949622,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 67.0192696070407,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 62.80084000503119,
       "winner": "opendesign-go"
     },
     {
       "planA": "qoder-ultra",
       "planB": "opendesign-plus",
       "meanRequestsA": 31797.866942949622,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 75.3266778229267,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 72.18583501928974,
       "winner": "opendesign-plus"
     },
     {
       "planA": "qoder-ultra",
       "planB": "opendesign-pro",
       "meanRequestsA": 31797.866942949622,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 89.04326674745909,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 87.65072051407753,
       "winner": "opendesign-pro"
     },
     {
       "planA": "qoder-ultra",
       "planB": "opendesign-max",
       "meanRequestsA": 31797.866942949622,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 93.43036350520335,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 92.59645564721198,
       "winner": "opendesign-max"
     },
     {
@@ -83712,32 +83608,32 @@
       "planA": "qoder-teams",
       "planB": "opendesign-go",
       "meanRequestsA": 6359.5733885899235,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 93.40385392140814,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 92.56016800100623,
       "winner": "opendesign-go"
     },
     {
       "planA": "qoder-teams",
       "planB": "opendesign-plus",
       "meanRequestsA": 6359.5733885899235,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 95.06533556458534,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 94.43716700385795,
       "winner": "opendesign-plus"
     },
     {
       "planA": "qoder-teams",
       "planB": "opendesign-pro",
       "meanRequestsA": 6359.5733885899235,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 97.80865334949182,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 97.53014410281551,
       "winner": "opendesign-pro"
     },
     {
       "planA": "qoder-teams",
       "planB": "opendesign-max",
       "meanRequestsA": 6359.5733885899235,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 98.68607270104067,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 98.5192911294424,
       "winner": "opendesign-max"
     },
     {
@@ -84040,32 +83936,32 @@
       "planA": "lovable-pro",
       "planB": "opendesign-go",
       "meanRequestsA": 3974.7333678687028,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 95.87740870088008,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 95.3501050006289,
       "winner": "opendesign-go"
     },
     {
       "planA": "lovable-pro",
       "planB": "opendesign-plus",
       "meanRequestsA": 3974.7333678687028,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 96.91583472786583,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 96.52322937741121,
       "winner": "opendesign-plus"
     },
     {
       "planA": "lovable-pro",
       "planB": "opendesign-pro",
       "meanRequestsA": 3974.7333678687028,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 98.63040834343238,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 98.45634006425969,
       "winner": "opendesign-pro"
     },
     {
       "planA": "lovable-pro",
       "planB": "opendesign-max",
       "meanRequestsA": 3974.7333678687028,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 99.17879543815043,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 99.0745569559015,
       "winner": "opendesign-max"
     },
     {
@@ -84360,32 +84256,32 @@
       "planA": "replit-pro",
       "planB": "opendesign-go",
       "meanRequestsA": 15898.933471474811,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 83.50963480352036,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 81.40042000251559,
       "winner": "opendesign-go"
     },
     {
       "planA": "replit-pro",
       "planB": "opendesign-plus",
       "meanRequestsA": 15898.933471474811,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 87.66333891146336,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 86.09291750964488,
       "winner": "opendesign-plus"
     },
     {
       "planA": "replit-pro",
       "planB": "opendesign-pro",
       "meanRequestsA": 15898.933471474811,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 94.52163337372954,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 93.82536025703877,
       "winner": "opendesign-pro"
     },
     {
       "planA": "replit-pro",
       "planB": "opendesign-max",
       "meanRequestsA": 15898.933471474811,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 96.71518175260168,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 96.298227823606,
       "winner": "opendesign-max"
     },
     {
@@ -84672,32 +84568,32 @@
       "planA": "warp-business",
       "planB": "opendesign-go",
       "meanRequestsA": 968.8119514738097,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 98.99514876798618,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 98.86662237902398,
       "winner": "opendesign-go"
     },
     {
       "planA": "warp-business",
       "planB": "opendesign-plus",
       "meanRequestsA": 968.8119514738097,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 99.2482574554262,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 99.15256279605413,
       "winner": "opendesign-plus"
     },
     {
       "planA": "warp-business",
       "planB": "opendesign-pro",
       "meanRequestsA": 968.8119514738097,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 99.6661721321365,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 99.62374427254767,
       "winner": "opendesign-pro"
     },
     {
       "planA": "warp-business",
       "planB": "opendesign-max",
       "meanRequestsA": 968.8119514738097,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 99.79983744304558,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 99.7744300815801,
       "winner": "opendesign-max"
     },
     {
@@ -84976,32 +84872,32 @@
       "planA": "jetbrains-ai-business-pro",
       "planB": "opendesign-go",
       "meanRequestsA": 1858.185134518924,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 98.07269138361617,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 97.82617726392593,
       "winner": "opendesign-go"
     },
     {
       "planA": "jetbrains-ai-business-pro",
       "planB": "opendesign-plus",
       "meanRequestsA": 1858.185134518924,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 98.55815484193039,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 98.37461210876373,
       "winner": "opendesign-plus"
     },
     {
       "planA": "jetbrains-ai-business-pro",
       "planB": "opendesign-pro",
       "meanRequestsA": 1858.185134518924,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 99.35971683606046,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 99.27834003444535,
       "winner": "opendesign-pro"
     },
     {
       "planA": "jetbrains-ai-business-pro",
       "planB": "opendesign-max",
       "meanRequestsA": 1858.185134518924,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 99.61608742826283,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 99.56735600901203,
       "winner": "opendesign-max"
     },
     {
@@ -85272,32 +85168,32 @@
       "planA": "jetbrains-ai-business-ultimate",
       "planB": "opendesign-go",
       "meanRequestsA": 6503.647970816233,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 93.25441984265659,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 92.39162042374073,
       "winner": "opendesign-go"
     },
     {
       "planA": "jetbrains-ai-business-ultimate",
       "planB": "opendesign-plus",
       "meanRequestsA": 6503.647970816233,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 94.95354194675636,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 94.31114238067303,
       "winner": "opendesign-plus"
     },
     {
       "planA": "jetbrains-ai-business-ultimate",
       "planB": "opendesign-pro",
       "meanRequestsA": 6503.647970816233,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 97.75900892621156,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 97.4741901205587,
       "winner": "opendesign-pro"
     },
     {
       "planA": "jetbrains-ai-business-ultimate",
       "planB": "opendesign-max",
       "meanRequestsA": 6503.647970816233,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 98.6563059989199,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 98.48574603154209,
       "winner": "opendesign-max"
     },
     {
@@ -85560,32 +85456,32 @@
       "planA": "kiro-free",
       "planB": "opendesign-go",
       "meanRequestsA": 161.5,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 99.83249228735941,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 99.81106706465668,
       "winner": "opendesign-go"
     },
     {
       "planA": "kiro-free",
       "planB": "opendesign-plus",
       "meanRequestsA": 161.5,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 99.87468525675806,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 99.85873305110547,
       "winner": "opendesign-plus"
     },
     {
       "planA": "kiro-free",
       "planB": "opendesign-pro",
       "meanRequestsA": 161.5,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 99.94435122256911,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 99.93727854008085,
       "winner": "opendesign-pro"
     },
     {
       "planA": "kiro-free",
       "planB": "opendesign-max",
       "meanRequestsA": 161.5,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 99.96663309850899,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 99.96239771632732,
       "winner": "opendesign-max"
     },
     {
@@ -85840,32 +85736,32 @@
       "planA": "trae-free",
       "planB": "opendesign-go",
       "meanRequestsA": 5000,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 94.81400270462608,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 94.15068311630621,
       "winner": "opendesign-go"
     },
     {
       "planA": "trae-free",
       "planB": "opendesign-plus",
       "meanRequestsA": 5000,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 96.12028658693661,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 95.62641025094337,
       "winner": "opendesign-plus"
     },
     {
       "planA": "trae-free",
       "planB": "opendesign-pro",
       "meanRequestsA": 5000,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 98.27712763371848,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 98.05815913563023,
       "winner": "opendesign-pro"
     },
     {
       "planA": "trae-free",
       "planB": "opendesign-max",
       "meanRequestsA": 5000,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 98.96696899408636,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 98.83584261075261,
       "winner": "opendesign-max"
     },
     {
@@ -86112,32 +86008,32 @@
       "planA": "lovable-business",
       "planB": "opendesign-go",
       "meanRequestsA": 3974.7333678687028,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 95.87740870088008,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 95.3501050006289,
       "winner": "opendesign-go"
     },
     {
       "planA": "lovable-business",
       "planB": "opendesign-plus",
       "meanRequestsA": 3974.7333678687028,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 96.91583472786583,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 96.52322937741121,
       "winner": "opendesign-plus"
     },
     {
       "planA": "lovable-business",
       "planB": "opendesign-pro",
       "meanRequestsA": 3974.7333678687028,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 98.63040834343238,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 98.45634006425969,
       "winner": "opendesign-pro"
     },
     {
       "planA": "lovable-business",
       "planB": "opendesign-max",
       "meanRequestsA": 3974.7333678687028,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 99.17879543815043,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 99.0745569559015,
       "winner": "opendesign-max"
     },
     {
@@ -86376,32 +86272,32 @@
       "planA": "codebuddy-free",
       "planB": "opendesign-go",
       "meanRequestsA": 5000,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 94.81400270462608,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 94.15068311630621,
       "winner": "opendesign-go"
     },
     {
       "planA": "codebuddy-free",
       "planB": "opendesign-plus",
       "meanRequestsA": 5000,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 96.12028658693661,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 95.62641025094337,
       "winner": "opendesign-plus"
     },
     {
       "planA": "codebuddy-free",
       "planB": "opendesign-pro",
       "meanRequestsA": 5000,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 98.27712763371848,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 98.05815913563023,
       "winner": "opendesign-pro"
     },
     {
       "planA": "codebuddy-free",
       "planB": "opendesign-max",
       "meanRequestsA": 5000,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 98.96696899408636,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 98.83584261075261,
       "winner": "opendesign-max"
     },
     {
@@ -86632,32 +86528,32 @@
       "planA": "kilo-pass-49",
       "planB": "opendesign-go",
       "meanRequestsA": 7790.477401022657,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 91.91972105372497,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 90.88620580123265,
       "winner": "opendesign-go"
     },
     {
       "planA": "kilo-pass-49",
       "planB": "opendesign-plus",
       "meanRequestsA": 7790.477401022657,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 93.95503606661704,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 93.185529579726,
       "winner": "opendesign-plus"
     },
     {
       "planA": "kilo-pass-49",
       "planB": "opendesign-pro",
       "meanRequestsA": 7790.477401022657,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 97.31560035312748,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 96.974426525949,
       "winner": "opendesign-pro"
     },
     {
       "planA": "kilo-pass-49",
       "planB": "opendesign-max",
       "meanRequestsA": 7790.477401022657,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 98.39043905877483,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 98.18613163356694,
       "winner": "opendesign-max"
     },
     {
@@ -86880,32 +86776,32 @@
       "planA": "kilo-pass-199",
       "planB": "opendesign-go",
       "meanRequestsA": 31638.87760823487,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 67.18417325900549,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 62.98683580500604,
       "winner": "opendesign-go"
     },
     {
       "planA": "kilo-pass-199",
       "planB": "opendesign-plus",
       "meanRequestsA": 31638.87760823487,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 75.45004443381207,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 72.32490584419328,
       "winner": "opendesign-plus"
     },
     {
       "planA": "kilo-pass-199",
       "planB": "opendesign-pro",
       "meanRequestsA": 31638.87760823487,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 89.09805041372178,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 87.71246691150715,
       "winner": "opendesign-pro"
     },
     {
       "planA": "kilo-pass-199",
       "planB": "opendesign-max",
       "meanRequestsA": 31638.87760823487,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 93.46321168767734,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 92.63347336897593,
       "winner": "opendesign-max"
     },
     {
@@ -87120,32 +87016,32 @@
       "planA": "standardcompute-starter",
       "planB": "opendesign-go",
       "meanRequestsA": 9422.354885807366,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 90.22713860922995,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 88.97713209645846,
       "winner": "opendesign-go"
     },
     {
       "planA": "standardcompute-starter",
       "planB": "opendesign-plus",
       "meanRequestsA": 9422.354885807366,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 92.68879267337798,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 91.75809705189184,
       "winner": "opendesign-plus"
     },
     {
       "planA": "standardcompute-starter",
       "planB": "opendesign-pro",
       "meanRequestsA": 9422.354885807366,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 96.75329702838896,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 96.340657248829,
       "winner": "opendesign-pro"
     },
     {
       "planA": "standardcompute-starter",
       "planB": "opendesign-max",
       "meanRequestsA": 9422.354885807366,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 98.05328305084782,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 97.80617918711523,
       "winner": "opendesign-max"
     },
     {
@@ -87352,32 +87248,32 @@
       "planA": "standardcompute-economy",
       "planB": "opendesign-go",
       "meanRequestsA": 19315.8275159051,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 79.96563414892141,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 77.40312079773982,
       "winner": "opendesign-go"
     },
     {
       "planA": "standardcompute-economy",
       "planB": "opendesign-plus",
       "meanRequestsA": 19315.8275159051,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 85.01202498042484,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 83.10409895637827,
       "winner": "opendesign-plus"
     },
     {
       "planA": "standardcompute-economy",
       "planB": "opendesign-pro",
       "meanRequestsA": 19315.8275159051,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 93.34425890819738,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 92.49834736009947,
       "winner": "opendesign-pro"
     },
     {
       "planA": "standardcompute-economy",
       "planB": "opendesign-max",
       "meanRequestsA": 19315.8275159051,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 96.00923025423805,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 95.50266733358622,
       "winner": "opendesign-max"
     },
     {
@@ -87576,32 +87472,32 @@
       "planA": "standardcompute-standard",
       "planB": "opendesign-go",
       "meanRequestsA": 44756.18570758498,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 53.5789083938423,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 47.64137745817766,
       "winner": "opendesign-go"
     },
     {
       "planA": "standardcompute-standard",
       "planB": "opendesign-plus",
       "meanRequestsA": 44756.18570758498,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 65.27176519854537,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 60.85096099648626,
       "winner": "opendesign-plus"
     },
     {
       "planA": "standardcompute-standard",
       "planB": "opendesign-pro",
       "meanRequestsA": 44756.18570758498,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 84.57816088484758,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 82.61812193193782,
       "winner": "opendesign-pro"
     },
     {
       "planA": "standardcompute-standard",
       "planB": "opendesign-max",
       "meanRequestsA": 44756.18570758498,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 90.7530944915272,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 89.5793511387973,
       "winner": "opendesign-max"
     },
     {
@@ -87792,32 +87688,32 @@
       "planA": "standardcompute-pro",
       "planB": "opendesign-go",
       "meanRequestsA": 126730.67321410905,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 31.4449857058571,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 48.2575733026338,
       "winner": "standardcompute-pro"
     },
     {
       "planA": "standardcompute-pro",
       "planB": "opendesign-plus",
       "meanRequestsA": 126730.67321410905,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 1.66426145693368,
-      "winner": "draw"
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 10.853594652054731,
+      "winner": "standardcompute-pro"
     },
     {
       "planA": "standardcompute-pro",
       "planB": "opendesign-pro",
       "meanRequestsA": 126730.67321410905,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 56.33184503183153,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 50.78183999675024,
       "winner": "opendesign-pro"
     },
     {
       "planA": "standardcompute-pro",
       "planB": "opendesign-max",
       "meanRequestsA": 126730.67321410905,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 73.8166570339033,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 70.49311006669978,
       "winner": "opendesign-max"
     },
     {
@@ -88000,32 +87896,32 @@
       "planA": "standardcompute-proplus",
       "planB": "opendesign-go",
       "meanRequestsA": 258643.64161541214,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 168.2650451766377,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 202.57772395221548,
       "winner": "standardcompute-proplus"
     },
     {
       "planA": "standardcompute-proplus",
       "planB": "opendesign-plus",
       "meanRequestsA": 258643.64161541214,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 100.69264111577473,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 126.24023592556894,
       "winner": "standardcompute-proplus"
     },
     {
       "planA": "standardcompute-proplus",
       "planB": "opendesign-pro",
       "meanRequestsA": 258643.64161541214,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 10.878003429277005,
-      "winner": "opendesign-pro"
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 0.4489585196435497,
+      "winner": "draw"
     },
     {
       "planA": "standardcompute-proplus",
       "planB": "opendesign-max",
       "meanRequestsA": 258643.64161541214,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 46.56261974577289,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 39.77961868631292,
       "winner": "opendesign-max"
     },
     {
@@ -88200,33 +88096,33 @@
       "planA": "standardcompute-growth",
       "planB": "opendesign-go",
       "meanRequestsA": 527180.7558609222,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 446.79159481358414,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 516.7294592031496,
       "winner": "standardcompute-growth"
     },
     {
       "planA": "standardcompute-growth",
       "planB": "opendesign-plus",
       "meanRequestsA": 527180.7558609222,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 309.06204992450273,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 361.13446994665156,
       "winner": "standardcompute-growth"
     },
     {
       "planA": "standardcompute-growth",
       "planB": "opendesign-pro",
       "meanRequestsA": 527180.7558609222,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 81.65303126163764,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 104.7402269280167,
       "winner": "standardcompute-growth"
     },
     {
       "planA": "standardcompute-growth",
       "planB": "opendesign-max",
       "meanRequestsA": 527180.7558609222,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 8.91881330506401,
-      "winner": "draw"
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 22.744274480903194,
+      "winner": "standardcompute-growth"
     },
     {
       "planA": "standardcompute-growth",
@@ -88392,32 +88288,32 @@
       "planA": "standardcompute-scale",
       "planB": "opendesign-go",
       "meanRequestsA": 1342214.453483259,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 1292.1441051151928,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 1470.2075328594935,
       "winner": "standardcompute-scale"
     },
     {
       "planA": "standardcompute-scale",
       "planB": "opendesign-plus",
       "meanRequestsA": 1342214.453483259,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 941.4814836773082,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 1074.0590749580072,
       "winner": "standardcompute-scale"
     },
     {
       "planA": "standardcompute-scale",
       "planB": "opendesign-pro",
       "meanRequestsA": 1342214.453483259,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 362.4928383059924,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 421.27337490430693,
       "winner": "standardcompute-scale"
     },
     {
       "planA": "standardcompute-scale",
       "planB": "opendesign-max",
       "meanRequestsA": 1342214.453483259,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 177.30982940672683,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 212.50977479543621,
       "winner": "standardcompute-scale"
     },
     {
@@ -88576,32 +88472,32 @@
       "planA": "freebuff-starter",
       "planB": "opendesign-go",
       "meanRequestsA": 83771.20704852638,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 13.112549363226723,
-      "winner": "opendesign-go"
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 1.9991328487292015,
+      "winner": "draw"
     },
     {
       "planA": "freebuff-starter",
       "planB": "opendesign-plus",
       "meanRequestsA": 83771.20704852638,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 34.99834487706443,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 26.723821517292812,
       "winner": "opendesign-plus"
     },
     {
       "planA": "freebuff-starter",
       "planB": "opendesign-pro",
       "meanRequestsA": 83771.20704852638,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 71.13458045720921,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 67.46592937911807,
       "winner": "opendesign-pro"
     },
     {
       "planA": "freebuff-starter",
       "planB": "opendesign-max",
       "meanRequestsA": 83771.20704852638,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 82.69234914321224,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 80.49542606165703,
       "winner": "opendesign-max"
     },
     {
@@ -88752,32 +88648,32 @@
       "planA": "freebuff-plus",
       "planB": "opendesign-go",
       "meanRequestsA": 133413.4038180235,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 38.376310273379666,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 56.075455092764614,
       "winner": "freebuff-plus"
     },
     {
       "planA": "freebuff-plus",
       "planB": "opendesign-plus",
       "meanRequestsA": 133413.4038180235,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 3.5211544550455276,
-      "winner": "draw"
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 16.699099065052202,
+      "winner": "freebuff-plus"
     },
     {
       "planA": "freebuff-plus",
       "planB": "opendesign-pro",
       "meanRequestsA": 133413.4038180235,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 54.02914665407393,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 48.18648012229912,
       "winner": "opendesign-pro"
     },
     {
       "planA": "freebuff-plus",
       "planB": "opendesign-max",
       "meanRequestsA": 133413.4038180235,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 72.43596345030096,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 68.93716002412044,
       "winner": "opendesign-max"
     },
     {
@@ -88920,32 +88816,32 @@
       "planA": "freebuff-pro",
       "planB": "opendesign-go",
       "meanRequestsA": 217184.61086654992,
-      "meanRequestsB": 96413.47103015587,
-      "advantagePercent": 125.26376091015297,
+      "meanRequestsB": 85480.06715003858,
+      "advantagePercent": 154.07632224403548,
       "winner": "freebuff-pro"
     },
     {
       "planA": "freebuff-pro",
       "planB": "opendesign-plus",
       "meanRequestsA": 217184.61086654992,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 68.52280957798114,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 89.9752775477594,
       "winner": "freebuff-pro"
     },
     {
       "planA": "freebuff-pro",
       "planB": "opendesign-pro",
       "meanRequestsA": 217184.61086654992,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 25.16372711128313,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 15.652409501417164,
       "winner": "opendesign-pro"
     },
     {
       "planA": "freebuff-pro",
       "planB": "opendesign-max",
       "meanRequestsA": 217184.61086654992,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 55.12831259351321,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 49.43258608577745,
       "winner": "opendesign-max"
     },
     {
@@ -89087,593 +88983,593 @@
     {
       "planA": "opendesign-go",
       "planB": "opendesign-plus",
-      "meanRequestsA": 96413.47103015587,
-      "meanRequestsB": 128875.49846245078,
-      "advantagePercent": 25.188672648861232,
+      "meanRequestsA": 85480.06715003858,
+      "meanRequestsB": 114322.56537272337,
+      "advantagePercent": 25.22905091278369,
       "winner": "opendesign-plus"
     },
     {
       "planA": "opendesign-go",
       "planB": "opendesign-pro",
-      "meanRequestsA": 96413.47103015587,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 66.77837900497208,
+      "meanRequestsA": 85480.06715003858,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 66.80226250379657,
       "winner": "opendesign-pro"
     },
     {
       "planA": "opendesign-go",
       "planB": "opendesign-max",
-      "meanRequestsA": 96413.47103015587,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 80.08037900761855,
+      "meanRequestsA": 85480.06715003858,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 80.09754963878393,
       "winner": "opendesign-max"
     },
     {
       "planA": "opendesign-go",
       "planB": "mimo-lite",
-      "meanRequestsA": 96413.47103015587,
+      "meanRequestsA": 85480.06715003858,
       "meanRequestsB": 14086.910143170182,
-      "advantagePercent": 584.4188686537511,
+      "advantagePercent": 506.8049436056228,
       "winner": "opendesign-go"
     },
     {
       "planA": "opendesign-go",
       "planB": "mimo-standard",
-      "meanRequestsA": 96413.47103015587,
+      "meanRequestsA": 85480.06715003858,
       "meanRequestsB": 37794.149164602924,
-      "advantagePercent": 155.10157831639816,
+      "advantagePercent": 126.17275170755033,
       "winner": "opendesign-go"
     },
     {
       "planA": "opendesign-go",
       "planB": "mimo-pro",
-      "meanRequestsA": 96413.47103015587,
+      "meanRequestsA": 85480.06715003858,
       "meanRequestsB": 130561.60620499193,
-      "advantagePercent": 26.154806276832122,
+      "advantagePercent": 34.5289402951828,
       "winner": "mimo-pro"
     },
     {
       "planA": "opendesign-go",
       "planB": "mimo-max",
-      "meanRequestsA": 96413.47103015587,
+      "meanRequestsA": 85480.06715003858,
       "meanRequestsB": 281738.20286340365,
-      "advantagePercent": 65.77905656731244,
+      "advantagePercent": 69.65975281971886,
       "winner": "mimo-max"
     },
     {
       "planA": "opendesign-go",
       "planB": "stepfun-flash-plus",
-      "meanRequestsA": 96413.47103015587,
+      "meanRequestsA": 85480.06715003858,
       "meanRequestsB": 150695.09034089494,
-      "advantagePercent": 36.0208280096889,
+      "advantagePercent": 43.27614326606805,
       "winner": "stepfun-flash-plus"
     },
     {
       "planA": "opendesign-go",
       "planB": "stepfun-flash-pro",
-      "meanRequestsA": 96413.47103015587,
+      "meanRequestsA": 85480.06715003858,
       "meanRequestsB": 753475.4517044746,
-      "advantagePercent": 87.20416560193777,
+      "advantagePercent": 88.6552286532136,
       "winner": "stepfun-flash-pro"
     },
     {
       "planA": "opendesign-go",
       "planB": "stepfun-flash-max",
-      "meanRequestsA": 96413.47103015587,
+      "meanRequestsA": 85480.06715003858,
       "meanRequestsB": 1883688.6292611863,
-      "advantagePercent": 94.8816662407751,
+      "advantagePercent": 95.46209146128545,
       "winner": "stepfun-flash-max"
     },
     {
       "planA": "opendesign-go",
       "planB": "cerebras-code-pro",
-      "meanRequestsA": 96413.47103015587,
+      "meanRequestsA": 85480.06715003858,
       "meanRequestsB": 14335.387151210707,
-      "advantagePercent": 572.5557532083337,
+      "advantagePercent": 496.28711975748274,
       "winner": "opendesign-go"
     },
     {
       "planA": "opendesign-go",
       "planB": "cerebras-code-max",
-      "meanRequestsA": 96413.47103015587,
+      "meanRequestsA": 85480.06715003858,
       "meanRequestsB": 71676.93575605353,
-      "advantagePercent": 34.51115064166677,
+      "advantagePercent": 19.257423951496566,
       "winner": "opendesign-go"
     },
     {
       "planA": "opendesign-go",
       "planB": "copilot-pro",
-      "meanRequestsA": 96413.47103015587,
+      "meanRequestsA": 85480.06715003858,
       "meanRequestsB": 4554.361836493986,
-      "advantagePercent": 2016.9479828677022,
+      "advantagePercent": 1776.8835287765012,
       "winner": "opendesign-go"
     },
     {
       "planA": "opendesign-go",
       "planB": "copilot-pro-plus",
-      "meanRequestsA": 96413.47103015587,
+      "meanRequestsA": 85480.06715003858,
       "meanRequestsB": 21253.688570305258,
-      "advantagePercent": 353.6317106145078,
+      "advantagePercent": 302.18932759496465,
       "winner": "opendesign-go"
     },
     {
       "planA": "opendesign-go",
       "planB": "copilot-max",
-      "meanRequestsA": 96413.47103015587,
+      "meanRequestsA": 85480.06715003858,
       "meanRequestsB": 60724.824486586476,
-      "advantagePercent": 58.77109871507766,
+      "advantagePercent": 40.76626465823758,
       "winner": "opendesign-go"
     },
     {
       "planA": "opendesign-go",
       "planB": "copilot-business",
-      "meanRequestsA": 96413.47103015587,
+      "meanRequestsA": 85480.06715003858,
       "meanRequestsB": 5768.858326225714,
-      "advantagePercent": 1571.2747233166074,
+      "advantagePercent": 1381.750154297238,
       "winner": "opendesign-go"
     },
     {
       "planA": "opendesign-go",
       "planB": "copilot-enterprise",
-      "meanRequestsA": 96413.47103015587,
+      "meanRequestsA": 85480.06715003858,
       "meanRequestsB": 11841.34077488436,
-      "advantagePercent": 714.210762641424,
+      "advantagePercent": 621.8782802986544,
       "winner": "opendesign-go"
     },
     {
       "planA": "opendesign-go",
       "planB": "ollama-pro",
-      "meanRequestsA": 96413.47103015587,
+      "meanRequestsA": 85480.06715003858,
       "meanRequestsB": 35487.04463673517,
-      "advantagePercent": 171.6863915186429,
+      "advantagePercent": 140.8768270929839,
       "winner": "opendesign-go"
     },
     {
       "planA": "opendesign-go",
       "planB": "ollama-max",
-      "meanRequestsA": 96413.47103015587,
+      "meanRequestsA": 85480.06715003858,
       "meanRequestsB": 177435.22318367584,
-      "advantagePercent": 45.662721696271426,
+      "advantagePercent": 51.82463458140323,
       "winner": "ollama-max"
     },
     {
       "planA": "opendesign-go",
       "planB": "ollama-team",
-      "meanRequestsA": 96413.47103015587,
+      "meanRequestsA": 85480.06715003858,
       "meanRequestsB": 591450.7439455861,
-      "advantagePercent": 83.69881650888142,
+      "advantagePercent": 85.54739037442096,
       "winner": "ollama-team"
     },
     {
       "planA": "opendesign-plus",
       "planB": "opendesign-pro",
-      "meanRequestsA": 128875.49846245078,
-      "meanRequestsB": 290213.02435719647,
-      "advantagePercent": 55.592793001657355,
+      "meanRequestsA": 114322.56537272337,
+      "meanRequestsB": 257487.62896813152,
+      "advantagePercent": 55.60075416793219,
       "winner": "opendesign-pro"
     },
     {
       "planA": "opendesign-plus",
       "planB": "opendesign-max",
-      "meanRequestsA": 128875.49846245078,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 73.3735228371426,
+      "meanRequestsA": 114322.56537272337,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 73.3821081527253,
       "winner": "opendesign-max"
     },
     {
       "planA": "opendesign-plus",
       "planB": "mimo-lite",
-      "meanRequestsA": 128875.49846245078,
+      "meanRequestsA": 114322.56537272337,
       "meanRequestsB": 14086.910143170182,
-      "advantagePercent": 814.8599455284668,
+      "advantagePercent": 711.5517470532805,
       "winner": "opendesign-plus"
     },
     {
       "planA": "opendesign-plus",
       "planB": "mimo-standard",
-      "meanRequestsA": 128875.49846245078,
+      "meanRequestsA": 114322.56537272337,
       "meanRequestsB": 37794.149164602924,
-      "advantagePercent": 240.99325242424672,
+      "advantagePercent": 202.48746935622273,
       "winner": "opendesign-plus"
     },
     {
       "planA": "opendesign-plus",
       "planB": "mimo-pro",
-      "meanRequestsA": 128875.49846245078,
+      "meanRequestsA": 114322.56537272337,
       "meanRequestsB": 130561.60620499193,
-      "advantagePercent": 1.291426929823325,
-      "winner": "draw"
+      "advantagePercent": 12.437837817935538,
+      "winner": "mimo-pro"
     },
     {
       "planA": "opendesign-plus",
       "planB": "mimo-max",
-      "meanRequestsA": 128875.49846245078,
+      "meanRequestsA": 114322.56537272337,
       "meanRequestsB": 281738.20286340365,
-      "advantagePercent": 54.257002723576676,
+      "advantagePercent": 59.42241264733599,
       "winner": "mimo-max"
     },
     {
       "planA": "opendesign-plus",
       "planB": "stepfun-flash-plus",
-      "meanRequestsA": 128875.49846245078,
+      "meanRequestsA": 114322.56537272337,
       "meanRequestsB": 150695.09034089494,
-      "advantagePercent": 14.479298448997223,
+      "advantagePercent": 24.136502978226726,
       "winner": "stepfun-flash-plus"
     },
     {
       "planA": "opendesign-plus",
       "planB": "stepfun-flash-pro",
-      "meanRequestsA": 128875.49846245078,
+      "meanRequestsA": 114322.56537272337,
       "meanRequestsB": 753475.4517044746,
-      "advantagePercent": 82.89585968979945,
+      "advantagePercent": 84.82730059564534,
       "winner": "stepfun-flash-pro"
     },
     {
       "planA": "opendesign-plus",
       "planB": "stepfun-flash-max",
-      "meanRequestsA": 128875.49846245078,
+      "meanRequestsA": 114322.56537272337,
       "meanRequestsB": 1883688.6292611863,
-      "advantagePercent": 93.15834387591978,
+      "advantagePercent": 93.93092023825814,
       "winner": "stepfun-flash-max"
     },
     {
       "planA": "opendesign-plus",
       "planB": "cerebras-code-pro",
-      "meanRequestsA": 128875.49846245078,
+      "meanRequestsA": 114322.56537272337,
       "meanRequestsB": 14335.387151210707,
-      "advantagePercent": 799.0025668861443,
+      "advantagePercent": 697.4850219728329,
       "winner": "opendesign-plus"
     },
     {
       "planA": "opendesign-plus",
       "planB": "cerebras-code-max",
-      "meanRequestsA": 128875.49846245078,
+      "meanRequestsA": 114322.56537272337,
       "meanRequestsB": 71676.93575605353,
-      "advantagePercent": 79.80051337722888,
+      "advantagePercent": 59.4970043945666,
       "winner": "opendesign-plus"
     },
     {
       "planA": "opendesign-plus",
       "planB": "copilot-pro",
-      "meanRequestsA": 128875.49846245078,
+      "meanRequestsA": 114322.56537272337,
       "meanRequestsB": 4554.361836493986,
-      "advantagePercent": 2729.715843606775,
+      "advantagePercent": 2410.1774842890077,
       "winner": "opendesign-plus"
     },
     {
       "planA": "opendesign-plus",
       "planB": "copilot-pro-plus",
-      "meanRequestsA": 128875.49846245078,
+      "meanRequestsA": 114322.56537272337,
       "meanRequestsB": 21253.688570305258,
-      "advantagePercent": 506.3676807728805,
+      "advantagePercent": 437.8951752047875,
       "winner": "opendesign-plus"
     },
     {
       "planA": "opendesign-plus",
       "planB": "copilot-max",
-      "meanRequestsA": 128875.49846245078,
+      "meanRequestsA": 114322.56537272337,
       "meanRequestsB": 60724.824486586476,
-      "advantagePercent": 112.22868827050809,
+      "advantagePercent": 88.26331132167557,
       "winner": "opendesign-plus"
     },
     {
       "planA": "opendesign-plus",
       "planB": "copilot-business",
-      "meanRequestsA": 128875.49846245078,
+      "meanRequestsA": 114322.56537272337,
       "meanRequestsB": 5768.858326225714,
-      "advantagePercent": 2133.986192321138,
+      "advantagePercent": 1881.7190665439537,
       "winner": "opendesign-plus"
     },
     {
       "planA": "opendesign-plus",
       "planB": "copilot-enterprise",
-      "meanRequestsA": 128875.49846245078,
+      "meanRequestsA": 114322.56537272337,
       "meanRequestsB": 11841.34077488436,
-      "advantagePercent": 988.3522475410674,
+      "advantagePercent": 865.4528785726955,
       "winner": "opendesign-plus"
     },
     {
       "planA": "opendesign-plus",
       "planB": "ollama-pro",
-      "meanRequestsA": 128875.49846245078,
+      "meanRequestsA": 114322.56537272337,
       "meanRequestsB": 35487.04463673517,
-      "advantagePercent": 263.16210544352447,
+      "advantagePercent": 222.15296185690238,
       "winner": "opendesign-plus"
     },
     {
       "planA": "opendesign-plus",
       "planB": "ollama-max",
-      "meanRequestsA": 128875.49846245078,
+      "meanRequestsA": 114322.56537272337,
       "meanRequestsB": 177435.22318367584,
-      "advantagePercent": 27.367578911295098,
+      "advantagePercent": 35.56940762861952,
       "winner": "ollama-max"
     },
     {
       "planA": "opendesign-plus",
       "planB": "ollama-team",
-      "meanRequestsA": 128875.49846245078,
+      "meanRequestsA": 114322.56537272337,
       "meanRequestsB": 591450.7439455861,
-      "advantagePercent": 78.21027367338853,
+      "advantagePercent": 80.67082228858585,
       "winner": "ollama-team"
     },
     {
       "planA": "opendesign-pro",
       "planB": "opendesign-max",
-      "meanRequestsA": 290213.02435719647,
-      "meanRequestsB": 484012.5776842371,
-      "advantagePercent": 40.04018950380927,
+      "meanRequestsA": 257487.62896813152,
+      "meanRequestsB": 429495.19078622444,
+      "advantagePercent": 40.048774819391966,
       "winner": "opendesign-max"
     },
     {
       "planA": "opendesign-pro",
       "planB": "mimo-lite",
-      "meanRequestsA": 290213.02435719647,
+      "meanRequestsA": 257487.62896813152,
       "meanRequestsB": 14086.910143170182,
-      "advantagePercent": 1960.1609679316489,
+      "advantagePercent": 1727.8502975542183,
       "winner": "opendesign-pro"
     },
     {
       "planA": "opendesign-pro",
       "planB": "mimo-standard",
-      "meanRequestsA": 290213.02435719647,
+      "meanRequestsA": 257487.62896813152,
       "meanRequestsB": 37794.149164602924,
-      "advantagePercent": 667.878178956342,
+      "advantagePercent": 581.2896563611177,
       "winner": "opendesign-pro"
     },
     {
       "planA": "opendesign-pro",
       "planB": "mimo-pro",
-      "meanRequestsA": 290213.02435719647,
+      "meanRequestsA": 257487.62896813152,
       "meanRequestsB": 130561.60620499193,
-      "advantagePercent": 122.28052548736214,
+      "advantagePercent": 97.21542684137619,
       "winner": "opendesign-pro"
     },
     {
       "planA": "opendesign-pro",
       "planB": "mimo-max",
-      "meanRequestsA": 290213.02435719647,
+      "meanRequestsA": 257487.62896813152,
       "meanRequestsB": 281738.20286340365,
-      "advantagePercent": 3.008048396582441,
+      "advantagePercent": 8.607485122289093,
       "winner": "draw"
     },
     {
       "planA": "opendesign-pro",
       "planB": "stepfun-flash-plus",
-      "meanRequestsA": 290213.02435719647,
+      "meanRequestsA": 257487.62896813152,
       "meanRequestsB": 150695.09034089494,
-      "advantagePercent": 92.58293266269723,
+      "advantagePercent": 70.86663433138784,
       "winner": "opendesign-pro"
     },
     {
       "planA": "opendesign-pro",
       "planB": "stepfun-flash-pro",
-      "meanRequestsA": 290213.02435719647,
+      "meanRequestsA": 257487.62896813152,
       "meanRequestsB": 753475.4517044746,
-      "advantagePercent": 61.48341346746056,
+      "advantagePercent": 65.82667313372244,
       "winner": "stepfun-flash-pro"
     },
     {
       "planA": "opendesign-pro",
       "planB": "stepfun-flash-max",
-      "meanRequestsA": 290213.02435719647,
+      "meanRequestsA": 257487.62896813152,
       "meanRequestsB": 1883688.6292611863,
-      "advantagePercent": 84.59336538698422,
+      "advantagePercent": 86.33066925348896,
       "winner": "stepfun-flash-max"
     },
     {
       "planA": "opendesign-pro",
       "planB": "cerebras-code-pro",
-      "meanRequestsA": 290213.02435719647,
+      "meanRequestsA": 257487.62896813152,
       "meanRequestsB": 14335.387151210707,
-      "advantagePercent": 1924.4519474500994,
+      "advantagePercent": 1696.167946161016,
       "winner": "opendesign-pro"
     },
     {
       "planA": "opendesign-pro",
       "planB": "cerebras-code-max",
-      "meanRequestsA": 290213.02435719647,
+      "meanRequestsA": 257487.62896813152,
       "meanRequestsB": 71676.93575605353,
-      "advantagePercent": 304.89038949001986,
+      "advantagePercent": 259.2335892322032,
       "winner": "opendesign-pro"
     },
     {
       "planA": "opendesign-pro",
       "planB": "copilot-pro",
-      "meanRequestsA": 290213.02435719647,
+      "meanRequestsA": 257487.62896813152,
       "meanRequestsB": 4554.361836493986,
-      "advantagePercent": 6272.199547952621,
+      "advantagePercent": 5553.648924090521,
       "winner": "opendesign-pro"
     },
     {
       "planA": "opendesign-pro",
       "planB": "copilot-pro-plus",
-      "meanRequestsA": 290213.02435719647,
+      "meanRequestsA": 257487.62896813152,
       "meanRequestsB": 21253.688570305258,
-      "advantagePercent": 1265.4713317041337,
+      "advantagePercent": 1111.4961980193978,
       "winner": "opendesign-pro"
     },
     {
       "planA": "opendesign-pro",
       "planB": "copilot-max",
-      "meanRequestsA": 290213.02435719647,
+      "meanRequestsA": 257487.62896813152,
       "meanRequestsB": 60724.824486586476,
-      "advantagePercent": 377.91496609644656,
+      "advantagePercent": 324.02366930678903,
       "winner": "opendesign-pro"
     },
     {
       "planA": "opendesign-pro",
       "planB": "copilot-business",
-      "meanRequestsA": 290213.02435719647,
+      "meanRequestsA": 257487.62896813152,
       "meanRequestsB": 5768.858326225714,
-      "advantagePercent": 4930.683853646807,
+      "advantagePercent": 4363.407045334623,
       "winner": "opendesign-pro"
     },
     {
       "planA": "opendesign-pro",
       "planB": "copilot-enterprise",
-      "meanRequestsA": 290213.02435719647,
+      "meanRequestsA": 257487.62896813152,
       "meanRequestsB": 11841.34077488436,
-      "advantagePercent": 2350.8459799817783,
+      "advantagePercent": 2074.480355419432,
       "winner": "opendesign-pro"
     },
     {
       "planA": "opendesign-pro",
       "planB": "ollama-pro",
-      "meanRequestsA": 290213.02435719647,
+      "meanRequestsA": 257487.62896813152,
       "meanRequestsB": 35487.04463673517,
-      "advantagePercent": 717.7999248119306,
+      "advantagePercent": 625.5820584777233,
       "winner": "opendesign-pro"
     },
     {
       "planA": "opendesign-pro",
       "planB": "ollama-max",
-      "meanRequestsA": 290213.02435719647,
+      "meanRequestsA": 257487.62896813152,
       "meanRequestsB": 177435.22318367584,
-      "advantagePercent": 63.55998496238613,
+      "advantagePercent": 45.116411695544656,
       "winner": "opendesign-pro"
     },
     {
       "planA": "opendesign-pro",
       "planB": "ollama-team",
-      "meanRequestsA": 290213.02435719647,
+      "meanRequestsA": 257487.62896813152,
       "meanRequestsB": 591450.7439455861,
-      "advantagePercent": 50.93200451128417,
+      "advantagePercent": 56.46507649133661,
       "winner": "ollama-team"
     },
     {
       "planA": "opendesign-max",
       "planB": "mimo-lite",
-      "meanRequestsA": 484012.5776842371,
+      "meanRequestsA": 429495.19078622444,
       "meanRequestsB": 14086.910143170182,
-      "advantagePercent": 3335.9030672095473,
+      "advantagePercent": 2948.8956515028135,
       "winner": "opendesign-max"
     },
     {
       "planA": "opendesign-max",
       "planB": "mimo-standard",
-      "meanRequestsA": 484012.5776842371,
+      "meanRequestsA": 429495.19078622444,
       "meanRequestsB": 37794.149164602924,
-      "advantagePercent": 1180.6547795962858,
+      "advantagePercent": 1036.406561014685,
       "winner": "opendesign-max"
     },
     {
       "planA": "opendesign-max",
       "planB": "mimo-pro",
-      "meanRequestsA": 484012.5776842371,
+      "meanRequestsA": 429495.19078622444,
       "meanRequestsB": 130561.60620499193,
-      "advantagePercent": 270.71585725155643,
+      "advantagePercent": 228.95979397793513,
       "winner": "opendesign-max"
     },
     {
       "planA": "opendesign-max",
       "planB": "mimo-max",
-      "meanRequestsA": 484012.5776842371,
+      "meanRequestsA": 429495.19078622444,
       "meanRequestsB": 281738.20286340365,
-      "advantagePercent": 71.79515336047734,
+      "advantagePercent": 52.44478257514067,
       "winner": "opendesign-max"
     },
     {
       "planA": "opendesign-max",
       "planB": "stepfun-flash-plus",
-      "meanRequestsA": 484012.5776842371,
+      "meanRequestsA": 429495.19078622444,
       "meanRequestsB": 150695.09034089494,
-      "advantagePercent": 221.18669333508342,
+      "advantagePercent": 185.00941192884372,
       "winner": "opendesign-max"
     },
     {
       "planA": "opendesign-max",
       "planB": "stepfun-flash-pro",
-      "meanRequestsA": 484012.5776842371,
+      "meanRequestsA": 429495.19078622444,
       "meanRequestsB": 753475.4517044746,
-      "advantagePercent": 35.76266133298331,
+      "advantagePercent": 42.99811761423125,
       "winner": "stepfun-flash-pro"
     },
     {
       "planA": "opendesign-max",
       "planB": "stepfun-flash-max",
-      "meanRequestsA": 484012.5776842371,
+      "meanRequestsA": 429495.19078622444,
       "meanRequestsB": 1883688.6292611863,
-      "advantagePercent": 74.30506453319332,
+      "advantagePercent": 77.1992470456925,
       "winner": "stepfun-flash-max"
     },
     {
       "planA": "opendesign-max",
       "planB": "cerebras-code-pro",
-      "meanRequestsA": 484012.5776842371,
+      "meanRequestsA": 429495.19078622444,
       "meanRequestsB": 14335.387151210707,
-      "advantagePercent": 3276.3481416918653,
+      "advantagePercent": 2896.048772564549,
       "winner": "opendesign-max"
     },
     {
       "planA": "opendesign-max",
       "planB": "cerebras-code-max",
-      "meanRequestsA": 484012.5776842371,
+      "meanRequestsA": 429495.19078622444,
       "meanRequestsB": 71676.93575605353,
-      "advantagePercent": 575.2696283383731,
+      "advantagePercent": 499.20975451290985,
       "winner": "opendesign-max"
     },
     {
       "planA": "opendesign-max",
       "planB": "copilot-pro",
-      "meanRequestsA": 484012.5776842371,
+      "meanRequestsA": 429495.19078622444,
       "meanRequestsB": 4554.361836493986,
-      "advantagePercent": 10527.451113037541,
+      "advantagePercent": 9330.414319404541,
       "winner": "opendesign-max"
     },
     {
       "planA": "opendesign-max",
       "planB": "copilot-pro-plus",
-      "meanRequestsA": 484012.5776842371,
+      "meanRequestsA": 429495.19078622444,
       "meanRequestsB": 21253.688570305258,
-      "advantagePercent": 2177.31095279376,
+      "advantagePercent": 1920.8030684438309,
       "winner": "opendesign-max"
     },
     {
       "planA": "opendesign-max",
       "planB": "copilot-max",
-      "meanRequestsA": 484012.5776842371,
+      "meanRequestsA": 429495.19078622444,
       "meanRequestsB": 60724.824486586476,
-      "advantagePercent": 697.0588334778156,
+      "advantagePercent": 607.2810739553406,
       "winner": "opendesign-max"
     },
     {
       "planA": "opendesign-max",
       "planB": "copilot-business",
-      "meanRequestsA": 484012.5776842371,
+      "meanRequestsA": 429495.19078622444,
       "meanRequestsB": 5768.858326225714,
-      "advantagePercent": 8290.092983977007,
+      "advantagePercent": 7345.063936372007,
       "winner": "opendesign-max"
     },
     {
       "planA": "opendesign-max",
       "planB": "copilot-enterprise",
-      "meanRequestsA": 484012.5776842371,
+      "meanRequestsA": 429495.19078622444,
       "meanRequestsB": 11841.34077488436,
-      "advantagePercent": 3987.481197322132,
+      "advantagePercent": 3527.082430540209,
       "winner": "opendesign-max"
     },
     {
       "planA": "opendesign-max",
       "planB": "ollama-pro",
-      "meanRequestsA": 484012.5776842371,
+      "meanRequestsA": 429495.19078622444,
       "meanRequestsB": 35487.04463673517,
-      "advantagePercent": 1263.9134581052185,
+      "advantagePercent": 1110.2872898624626,
       "winner": "opendesign-max"
     },
     {
       "planA": "opendesign-max",
       "planB": "ollama-max",
-      "meanRequestsA": 484012.5776842371,
+      "meanRequestsA": 429495.19078622444,
       "meanRequestsB": 177435.22318367584,
-      "advantagePercent": 172.78269162104368,
+      "advantagePercent": 142.05745797249253,
       "winner": "opendesign-max"
     },
     {
       "planA": "opendesign-max",
       "planB": "ollama-team",
-      "meanRequestsA": 484012.5776842371,
+      "meanRequestsA": 429495.19078622444,
       "meanRequestsB": 591450.7439455861,
-      "advantagePercent": 18.16519251368689,
+      "advantagePercent": 27.382762608252243,
       "winner": "ollama-team"
     },
     {
@@ -99553,13 +99449,6 @@
     },
     {
       "planId": "opendesign-go",
-      "family": "hy4.1 flash",
-      "modelCount": 1,
-      "normalizedPer1Median": 23854.77214716804,
-      "normalizedPer1Mean": 23854.77214716804
-    },
-    {
-      "planId": "opendesign-go",
       "family": "deepseek v4 flash",
       "modelCount": 2,
       "normalizedPer1Median": 16339.869281045752,
@@ -99641,13 +99530,6 @@
       "modelCount": 1,
       "normalizedPer1Median": 2351.5579071134625,
       "normalizedPer1Mean": 2351.5579071134625
-    },
-    {
-      "planId": "opendesign-plus",
-      "family": "hy4.1 flash",
-      "modelCount": 1,
-      "normalizedPer1Median": 15903.18143144536,
-      "normalizedPer1Mean": 15903.18143144536
     },
     {
       "planId": "opendesign-plus",
@@ -99735,13 +99617,6 @@
     },
     {
       "planId": "opendesign-pro",
-      "family": "hy4.1 flash",
-      "modelCount": 1,
-      "normalizedPer1Median": 7156.4316441504125,
-      "normalizedPer1Mean": 7156.4316441504125
-    },
-    {
-      "planId": "opendesign-pro",
       "family": "deepseek v4 flash",
       "modelCount": 2,
       "normalizedPer1Median": 4901.9607843137255,
@@ -99823,13 +99698,6 @@
       "modelCount": 1,
       "normalizedPer1Median": 881.8342151675486,
       "normalizedPer1Mean": 881.8342151675486
-    },
-    {
-      "planId": "opendesign-max",
-      "family": "hy4.1 flash",
-      "modelCount": 1,
-      "normalizedPer1Median": 5963.69303679201,
-      "normalizedPer1Mean": 5963.69303679201
     },
     {
       "planId": "opendesign-max",
@@ -103072,7 +102940,7 @@
   ],
   "aiScores": {
     "source": "LLM Stats (zeroeval.com)",
-    "fetchedAt": "2026-12-24T10:27:27.115Z",
+    "fetchedAt": "2026-12-25T10:39:26.149Z",
     "count": 506,
     "scores": {
       "claude-opus-5-6": {
@@ -103183,10 +103051,10 @@
       "deepseek-v4-1-flash": {
         "intelligence": 46.79
       },
-      "muse-wonder-1-0": {
+      "claude-haiku-5-5": {
         "intelligence": 46.58
       },
-      "claude-haiku-5-5": {
+      "muse-wonder-1-0": {
         "intelligence": 46.58
       },
       "hy4-preview": {
@@ -103204,10 +103072,10 @@
       "gemini-4-hydrogen": {
         "intelligence": 45.62
       },
-      "minimax-m4": {
+      "mimo-v2-6-pro": {
         "intelligence": 45.62
       },
-      "mimo-v2-6-pro": {
+      "minimax-m4": {
         "intelligence": 45.62
       },
       "gemini-3-8-flash": {
@@ -103240,10 +103108,10 @@
       "claude-sonnet-5": {
         "intelligence": 44.36
       },
-      "gpt-5-5-pro": {
+      "gemini-3-7-flash": {
         "intelligence": 44.13
       },
-      "gemini-3-7-flash": {
+      "gpt-5-5-pro": {
         "intelligence": 44.13
       },
       "gpt-6-1-terra": {
@@ -103333,10 +103201,10 @@
       "ember-1": {
         "intelligence": 40.69
       },
-      "gemini-3-5-flash": {
+      "sakana-namazu": {
         "intelligence": 40.47
       },
-      "sakana-namazu": {
+      "gemini-3-5-flash": {
         "intelligence": 40.47
       },
       "deepseek-v4-flash-vision-exp": {
@@ -104227,19 +104095,19 @@
       "mistral-small-3-1-24b-instruct-2503": {
         "intelligence": 3.05
       },
-      "mistral-small-24b-instruct-2501": {
+      "hermes-3-70b": {
         "intelligence": 2.98
       },
-      "hermes-3-70b": {
+      "mistral-small-24b-instruct-2501": {
         "intelligence": 2.98
       },
       "gpt-4o-mini-2024-07-18": {
         "intelligence": 2.61
       },
-      "ministral-3-14b-base-2512": {
+      "qwen-2-5-14b-instruct": {
         "intelligence": 2.56
       },
-      "qwen-2-5-14b-instruct": {
+      "ministral-3-14b-base-2512": {
         "intelligence": 2.56
       },
       "qwen3-5-2b": {
@@ -104716,7 +104584,7 @@
       "note": "Kombinierter Index über 10 Evals. Version wechselt ohne Vorwarnung; Werte sind nur innerhalb einer Version vergleichbar.",
       "version": "5.1.1",
       "modelCount": 43,
-      "snapshot": "2026-12-24",
+      "snapshot": "2026-12-25",
       "snapshotKind": "captured"
     },
     {
@@ -104733,7 +104601,7 @@
       "note": "Von Artificial Analysis auf eigenem Harness nachgefahren, seit Intelligence Index v5.0.2 in Fassung 4.1. Nicht identisch mit dem offiziellen Board.",
       "version": "5.1.1",
       "modelCount": 115,
-      "snapshot": "2026-12-24",
+      "snapshot": "2026-12-25",
       "snapshotKind": "captured"
     },
     {
@@ -104750,7 +104618,7 @@
       "note": "Ältere, schwerere Terminal-Aufgaben. Vorgänger von TB 4.0, eigene Skala.",
       "version": "5.1.1",
       "modelCount": 106,
-      "snapshot": "2026-12-24",
+      "snapshot": "2026-12-25",
       "snapshotKind": "captured"
     },
     {
@@ -104767,7 +104635,7 @@
       "note": "Expertenfragen aus allen Disziplinen, kein Coding.",
       "version": "5.1.1",
       "modelCount": 110,
-      "snapshot": "2026-12-24",
+      "snapshot": "2026-12-25",
       "snapshotKind": "captured"
     },
     {
@@ -104784,7 +104652,7 @@
       "note": null,
       "version": "5.1.1",
       "modelCount": 146,
-      "snapshot": "2026-12-24",
+      "snapshot": "2026-12-25",
       "snapshotKind": "captured"
     },
     {
@@ -104801,7 +104669,7 @@
       "note": null,
       "version": "5.1.1",
       "modelCount": 106,
-      "snapshot": "2026-12-24",
+      "snapshot": "2026-12-25",
       "snapshotKind": "captured"
     },
     {
@@ -104818,7 +104686,7 @@
       "note": "Halten von Instruktionen, besonders bei vielen gleichzeitigen Constraints.",
       "version": "5.1.1",
       "modelCount": 110,
-      "snapshot": "2026-12-24",
+      "snapshot": "2026-12-25",
       "snapshotKind": "captured"
     },
     {
@@ -104835,7 +104703,7 @@
       "note": null,
       "version": "5.1.1",
       "modelCount": 160,
-      "snapshot": "2026-12-24",
+      "snapshot": "2026-12-25",
       "snapshotKind": "captured"
     },
     {
@@ -104852,7 +104720,7 @@
       "note": null,
       "version": "5.1.1",
       "modelCount": 156,
-      "snapshot": "2026-12-24",
+      "snapshot": "2026-12-25",
       "snapshotKind": "captured"
     },
     {
@@ -104869,7 +104737,7 @@
       "note": null,
       "version": "5.1.1",
       "modelCount": 84,
-      "snapshot": "2026-12-24",
+      "snapshot": "2026-12-25",
       "snapshotKind": "captured"
     },
     {
@@ -104886,7 +104754,7 @@
       "note": null,
       "version": "5.1.1",
       "modelCount": 78,
-      "snapshot": "2026-12-24",
+      "snapshot": "2026-12-25",
       "snapshotKind": "captured"
     },
     {
@@ -104903,7 +104771,7 @@
       "note": null,
       "version": "5.1.1",
       "modelCount": 59,
-      "snapshot": "2026-12-24",
+      "snapshot": "2026-12-25",
       "snapshotKind": "captured"
     },
     {
@@ -104920,7 +104788,7 @@
       "note": "0-100 Durchschnitt aus Requirements (30) und Design-Qualität (70). Kein allgemeiner Coding-Test.",
       "version": null,
       "modelCount": 23,
-      "snapshot": "2026-12-24",
+      "snapshot": "2026-12-25",
       "snapshotKind": "captured"
     },
     {
@@ -104937,7 +104805,7 @@
       "note": null,
       "version": null,
       "modelCount": 21,
-      "snapshot": "2026-12-24",
+      "snapshot": "2026-12-25",
       "snapshotKind": "captured"
     },
     {
@@ -104954,7 +104822,7 @@
       "note": null,
       "version": "4.1",
       "modelCount": 63,
-      "snapshot": "2026-12-24",
+      "snapshot": "2026-12-25",
       "snapshotKind": "captured"
     },
     {
@@ -104971,7 +104839,7 @@
       "note": "Aggregat aus mehreren Benchmarks, konservative Schätzung. Unabhängig von AA.",
       "version": null,
       "modelCount": 453,
-      "snapshot": "2026-12-24",
+      "snapshot": "2026-12-25",
       "snapshotKind": "captured"
     }
   ],
@@ -107870,19 +107738,19 @@
     "mistral-small-3-1-24b-instruct-2503": {
       "llm-stats": 3.05
     },
-    "mistral-small-24b-instruct-2501": {
+    "hermes-3-70b": {
       "llm-stats": 2.98
     },
-    "hermes-3-70b": {
+    "mistral-small-24b-instruct-2501": {
       "llm-stats": 2.98
     },
     "gpt-4o-mini-2024-07-18": {
       "llm-stats": 2.61
     },
-    "ministral-3-14b-base-2512": {
+    "qwen-2-5-14b-instruct": {
       "llm-stats": 2.56
     },
-    "qwen-2-5-14b-instruct": {
+    "ministral-3-14b-base-2512": {
       "llm-stats": 2.56
     },
     "lfm-2-5-vl-3b": {
@@ -119003,7 +118871,7 @@
       "retentionDays": 30,
       "retentionNote": "hed files, code snippets, model outputs, and related request data, is retained for up to thirty (30) days unless you enable zero data retention or a different retention period is required by",
       "sourceUrl": "https://commandcode.ai/privacy",
-      "verifiedAt": "2026-12-24",
+      "verifiedAt": "2026-12-25",
       "crawled": true
     },
     {
@@ -119690,12 +119558,12 @@
   },
   "fx": {
     "base": "USD",
-    "updatedAt": "Thu, 24 Dec 2026 00:02:31 +0000",
+    "updatedAt": "Fri, 25 Dec 2026 00:02:31 +0000",
     "rates": {
-      "EUR": 0.936496,
-      "CNY": 6.711443,
-      "GBP": 0.784152,
-      "JPY": 161.81486
+      "EUR": 0.934272,
+      "CNY": 6.6887,
+      "GBP": 0.782334,
+      "JPY": 161.934861
     }
   },
   "statistics": {
@@ -119719,9 +119587,9 @@
     "freebuff-starter: Modell ohne Feed-Treffer nicht im Katalog: DeepSeek V4.1 Flash, DeepSeek V4.1 Flash Fast, Solar Mini 4, Solar Pro 4, Space Bunny Alpha",
     "freebuff-plus: Modell ohne Feed-Treffer nicht im Katalog: DeepSeek V4.1 Flash, DeepSeek V4.1 Flash Fast, Solar Mini 4, Solar Pro 4, Space Bunny Alpha",
     "freebuff-pro: Modell ohne Feed-Treffer nicht im Katalog: DeepSeek V4.1 Flash, DeepSeek V4.1 Flash Fast, Solar Mini 4, Solar Pro 4, Space Bunny Alpha",
-    "opendesign-go: Modell ohne Feed-Treffer nicht im Katalog: Hunyuan 4 Flash, Hy4 Preview, DeepSeek V4.1 Flash Eco",
-    "opendesign-plus: Modell ohne Feed-Treffer nicht im Katalog: Hunyuan 4 Flash, Hy4 Preview, DeepSeek V4.1 Flash Eco",
-    "opendesign-pro: Modell ohne Feed-Treffer nicht im Katalog: Hunyuan 4 Flash, Hy4 Preview, DeepSeek V4.1 Flash Eco",
-    "opendesign-max: Modell ohne Feed-Treffer nicht im Katalog: Hunyuan 4 Flash, Hy4 Preview, DeepSeek V4.1 Flash Eco"
+    "opendesign-go: Modell ohne Feed-Treffer nicht im Katalog: Hy4 Preview, Hunyuan 4 Flash, Hunyuan Hy4.1 Flash, DeepSeek V4.1 Flash Eco, Kimi K3.2 Flash Eco",
+    "opendesign-plus: Modell ohne Feed-Treffer nicht im Katalog: Hy4 Preview, Hunyuan 4 Flash, Hunyuan Hy4.1 Flash, DeepSeek V4.1 Flash Eco, Kimi K3.2 Flash Eco",
+    "opendesign-pro: Modell ohne Feed-Treffer nicht im Katalog: Hy4 Preview, Hunyuan 4 Flash, Hunyuan Hy4.1 Flash, DeepSeek V4.1 Flash Eco",
+    "opendesign-max: Modell ohne Feed-Treffer nicht im Katalog: Hy4 Preview, Hunyuan 4 Flash, Hunyuan Hy4.1 Flash, DeepSeek V4.1 Flash Eco"
   ]
 }
