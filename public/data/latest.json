@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-25T10:39:26.378Z",
+  "generatedAt": "2026-12-26T10:05:51.078Z",
   "targetMonthlyPrice": 1,
   "methodology": {
     "basis": "Official raw data + provider credit formulas + workload patterns. '60 for 10' is only the sticker value; comparability comes from base credits (token prices) + cache model + pattern.",
@@ -54017,7 +54017,7 @@
           "text"
         ],
         "kind": "chat",
-        "source": "models.dev:anthropic/claude-haiku-4-5-20251001",
+        "source": "models.dev:anthropic/claude-haiku-4-5",
         "note": null,
         "generates": true,
         "verified": true,
@@ -102940,7 +102940,7 @@
   ],
   "aiScores": {
     "source": "LLM Stats (zeroeval.com)",
-    "fetchedAt": "2026-12-25T10:39:26.149Z",
+    "fetchedAt": "2026-12-26T10:05:50.485Z",
     "count": 506,
     "scores": {
       "claude-opus-5-6": {
@@ -118871,7 +118871,7 @@
       "retentionDays": 30,
       "retentionNote": "hed files, code snippets, model outputs, and related request data, is retained for up to thirty (30) days unless you enable zero data retention or a different retention period is required by",
       "sourceUrl": "https://commandcode.ai/privacy",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-26",
       "crawled": true
     },
     {
@@ -119558,12 +119558,12 @@
   },
   "fx": {
     "base": "USD",
-    "updatedAt": "Fri, 25 Dec 2026 00:02:31 +0000",
+    "updatedAt": "Sat, 26 Dec 2026 00:02:31 +0000",
     "rates": {
-      "EUR": 0.934272,
-      "CNY": 6.6887,
-      "GBP": 0.782334,
-      "JPY": 161.934861
+      "EUR": 0.934596,
+      "CNY": 6.688591,
+      "GBP": 0.781931,
+      "JPY": 161.894087
     }
   },
   "statistics": {
@@ -119587,8 +119587,8 @@
     "freebuff-starter: Modell ohne Feed-Treffer nicht im Katalog: DeepSeek V4.1 Flash, DeepSeek V4.1 Flash Fast, Solar Mini 4, Solar Pro 4, Space Bunny Alpha",
     "freebuff-plus: Modell ohne Feed-Treffer nicht im Katalog: DeepSeek V4.1 Flash, DeepSeek V4.1 Flash Fast, Solar Mini 4, Solar Pro 4, Space Bunny Alpha",
     "freebuff-pro: Modell ohne Feed-Treffer nicht im Katalog: DeepSeek V4.1 Flash, DeepSeek V4.1 Flash Fast, Solar Mini 4, Solar Pro 4, Space Bunny Alpha",
-    "opendesign-go: Modell ohne Feed-Treffer nicht im Katalog: Hy4 Preview, Hunyuan 4 Flash, Hunyuan Hy4.1 Flash, DeepSeek V4.1 Flash Eco, Kimi K3.2 Flash Eco",
-    "opendesign-plus: Modell ohne Feed-Treffer nicht im Katalog: Hy4 Preview, Hunyuan 4 Flash, Hunyuan Hy4.1 Flash, DeepSeek V4.1 Flash Eco, Kimi K3.2 Flash Eco",
+    "opendesign-go: Modell ohne Feed-Treffer nicht im Katalog: Hy4 Preview, Hunyuan 4 Flash, Hunyuan Hy4.1 Flash, Kimi K3.2 Flash Eco, DeepSeek V4.1 Flash Eco",
+    "opendesign-plus: Modell ohne Feed-Treffer nicht im Katalog: Hy4 Preview, Hunyuan 4 Flash, Hunyuan Hy4.1 Flash, Kimi K3.2 Flash Eco, DeepSeek V4.1 Flash Eco",
     "opendesign-pro: Modell ohne Feed-Treffer nicht im Katalog: Hy4 Preview, Hunyuan 4 Flash, Hunyuan Hy4.1 Flash, DeepSeek V4.1 Flash Eco",
     "opendesign-max: Modell ohne Feed-Treffer nicht im Katalog: Hy4 Preview, Hunyuan 4 Flash, Hunyuan Hy4.1 Flash, DeepSeek V4.1 Flash Eco"
   ]
