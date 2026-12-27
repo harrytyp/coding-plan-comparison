@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T10:05:51.078Z",
+  "generatedAt": "2026-12-27T10:21:49.044Z",
   "targetMonthlyPrice": 1,
   "methodology": {
     "basis": "Official raw data + provider credit formulas + workload patterns. '60 for 10' is only the sticker value; comparability comes from base credits (token prices) + cache model + pattern.",
@@ -102940,7 +102940,7 @@
   ],
   "aiScores": {
     "source": "LLM Stats (zeroeval.com)",
-    "fetchedAt": "2026-12-26T10:05:50.485Z",
+    "fetchedAt": "2026-12-27T10:21:48.806Z",
     "count": 506,
     "scores": {
       "claude-opus-5-6": {
@@ -103051,10 +103051,10 @@
       "deepseek-v4-1-flash": {
         "intelligence": 46.79
       },
-      "claude-haiku-5-5": {
+      "muse-wonder-1-0": {
         "intelligence": 46.58
       },
-      "muse-wonder-1-0": {
+      "claude-haiku-5-5": {
         "intelligence": 46.58
       },
       "hy4-preview": {
@@ -103069,10 +103069,10 @@
       "muse-wonder": {
         "intelligence": 45.99
       },
-      "gemini-4-hydrogen": {
+      "mimo-v2-6-pro": {
         "intelligence": 45.62
       },
-      "mimo-v2-6-pro": {
+      "gemini-4-hydrogen": {
         "intelligence": 45.62
       },
       "minimax-m4": {
@@ -103108,10 +103108,10 @@
       "claude-sonnet-5": {
         "intelligence": 44.36
       },
-      "gemini-3-7-flash": {
+      "gpt-5-5-pro": {
         "intelligence": 44.13
       },
-      "gpt-5-5-pro": {
+      "gemini-3-7-flash": {
         "intelligence": 44.13
       },
       "gpt-6-1-terra": {
@@ -104095,19 +104095,19 @@
       "mistral-small-3-1-24b-instruct-2503": {
         "intelligence": 3.05
       },
-      "hermes-3-70b": {
+      "mistral-small-24b-instruct-2501": {
         "intelligence": 2.98
       },
-      "mistral-small-24b-instruct-2501": {
+      "hermes-3-70b": {
         "intelligence": 2.98
       },
       "gpt-4o-mini-2024-07-18": {
         "intelligence": 2.61
       },
-      "qwen-2-5-14b-instruct": {
+      "ministral-3-14b-base-2512": {
         "intelligence": 2.56
       },
-      "ministral-3-14b-base-2512": {
+      "qwen-2-5-14b-instruct": {
         "intelligence": 2.56
       },
       "qwen3-5-2b": {
@@ -104263,10 +104263,10 @@
       "north-micro-vision-instruct": {
         "intelligence": -6.53
       },
-      "granite-4-0-tiny-preview": {
+      "jamba-1-5-mini": {
         "intelligence": -6.68
       },
-      "jamba-1-5-mini": {
+      "granite-4-0-tiny-preview": {
         "intelligence": -6.68
       },
       "aion-1-0-instruct": {
@@ -104583,8 +104583,8 @@
       "sourceLabel": "Artificial Analysis",
       "note": "Kombinierter Index über 10 Evals. Version wechselt ohne Vorwarnung; Werte sind nur innerhalb einer Version vergleichbar.",
       "version": "5.1.1",
-      "modelCount": 43,
-      "snapshot": "2026-12-25",
+      "modelCount": 44,
+      "snapshot": "2026-12-27",
       "snapshotKind": "captured"
     },
     {
@@ -104600,8 +104600,8 @@
       "sourceLabel": "Artificial Analysis",
       "note": "Von Artificial Analysis auf eigenem Harness nachgefahren, seit Intelligence Index v5.0.2 in Fassung 4.1. Nicht identisch mit dem offiziellen Board.",
       "version": "5.1.1",
-      "modelCount": 115,
-      "snapshot": "2026-12-25",
+      "modelCount": 116,
+      "snapshot": "2026-12-27",
       "snapshotKind": "captured"
     },
     {
@@ -104618,7 +104618,7 @@
       "note": "Ältere, schwerere Terminal-Aufgaben. Vorgänger von TB 4.0, eigene Skala.",
       "version": "5.1.1",
       "modelCount": 106,
-      "snapshot": "2026-12-25",
+      "snapshot": "2026-12-27",
       "snapshotKind": "captured"
     },
     {
@@ -104634,8 +104634,8 @@
       "sourceLabel": "Artificial Analysis",
       "note": "Expertenfragen aus allen Disziplinen, kein Coding.",
       "version": "5.1.1",
-      "modelCount": 110,
-      "snapshot": "2026-12-25",
+      "modelCount": 111,
+      "snapshot": "2026-12-27",
       "snapshotKind": "captured"
     },
     {
@@ -104652,7 +104652,7 @@
       "note": null,
       "version": "5.1.1",
       "modelCount": 146,
-      "snapshot": "2026-12-25",
+      "snapshot": "2026-12-27",
       "snapshotKind": "captured"
     },
     {
@@ -104669,7 +104669,7 @@
       "note": null,
       "version": "5.1.1",
       "modelCount": 106,
-      "snapshot": "2026-12-25",
+      "snapshot": "2026-12-27",
       "snapshotKind": "captured"
     },
     {
@@ -104686,7 +104686,7 @@
       "note": "Halten von Instruktionen, besonders bei vielen gleichzeitigen Constraints.",
       "version": "5.1.1",
       "modelCount": 110,
-      "snapshot": "2026-12-25",
+      "snapshot": "2026-12-27",
       "snapshotKind": "captured"
     },
     {
@@ -104703,7 +104703,7 @@
       "note": null,
       "version": "5.1.1",
       "modelCount": 160,
-      "snapshot": "2026-12-25",
+      "snapshot": "2026-12-27",
       "snapshotKind": "captured"
     },
     {
@@ -104720,7 +104720,7 @@
       "note": null,
       "version": "5.1.1",
       "modelCount": 156,
-      "snapshot": "2026-12-25",
+      "snapshot": "2026-12-27",
       "snapshotKind": "captured"
     },
     {
@@ -104736,8 +104736,8 @@
       "sourceLabel": "Artificial Analysis",
       "note": null,
       "version": "5.1.1",
-      "modelCount": 84,
-      "snapshot": "2026-12-25",
+      "modelCount": 85,
+      "snapshot": "2026-12-27",
       "snapshotKind": "captured"
     },
     {
@@ -104754,7 +104754,7 @@
       "note": null,
       "version": "5.1.1",
       "modelCount": 78,
-      "snapshot": "2026-12-25",
+      "snapshot": "2026-12-27",
       "snapshotKind": "captured"
     },
     {
@@ -104771,7 +104771,7 @@
       "note": null,
       "version": "5.1.1",
       "modelCount": 59,
-      "snapshot": "2026-12-25",
+      "snapshot": "2026-12-27",
       "snapshotKind": "captured"
     },
     {
@@ -104788,7 +104788,7 @@
       "note": "0-100 Durchschnitt aus Requirements (30) und Design-Qualität (70). Kein allgemeiner Coding-Test.",
       "version": null,
       "modelCount": 23,
-      "snapshot": "2026-12-25",
+      "snapshot": "2026-12-27",
       "snapshotKind": "captured"
     },
     {
@@ -104805,7 +104805,7 @@
       "note": null,
       "version": null,
       "modelCount": 21,
-      "snapshot": "2026-12-25",
+      "snapshot": "2026-12-27",
       "snapshotKind": "captured"
     },
     {
@@ -104822,7 +104822,7 @@
       "note": null,
       "version": "4.1",
       "modelCount": 63,
-      "snapshot": "2026-12-25",
+      "snapshot": "2026-12-27",
       "snapshotKind": "captured"
     },
     {
@@ -104839,7 +104839,7 @@
       "note": "Aggregat aus mehreren Benchmarks, konservative Schätzung. Unabhängig von AA.",
       "version": null,
       "modelCount": 453,
-      "snapshot": "2026-12-25",
+      "snapshot": "2026-12-27",
       "snapshotKind": "captured"
     }
   ],
@@ -106018,6 +106018,12 @@
       "critpt": 0.2857,
       "aa-lcr": 53,
       "livecodebench": 75.0265
+    },
+    "ling-3-3-flash": {
+      "aa-intelligence": 41.1037,
+      "tb4-aa": 61.1111,
+      "hle": 37.1,
+      "frontiercode": 23.9141
     },
     "gemini-4-hydrogen": {
       "aa-intelligence": 50.8868,
@@ -107738,19 +107744,19 @@
     "mistral-small-3-1-24b-instruct-2503": {
       "llm-stats": 3.05
     },
-    "hermes-3-70b": {
+    "mistral-small-24b-instruct-2501": {
       "llm-stats": 2.98
     },
-    "mistral-small-24b-instruct-2501": {
+    "hermes-3-70b": {
       "llm-stats": 2.98
     },
     "gpt-4o-mini-2024-07-18": {
       "llm-stats": 2.61
     },
-    "qwen-2-5-14b-instruct": {
+    "ministral-3-14b-base-2512": {
       "llm-stats": 2.56
     },
-    "ministral-3-14b-base-2512": {
+    "qwen-2-5-14b-instruct": {
       "llm-stats": 2.56
     },
     "lfm-2-5-vl-3b": {
@@ -107894,10 +107900,10 @@
     "north-micro-vision-instruct": {
       "llm-stats": -6.53
     },
-    "granite-4-0-tiny-preview": {
+    "jamba-1-5-mini": {
       "llm-stats": -6.68
     },
-    "jamba-1-5-mini": {
+    "granite-4-0-tiny-preview": {
       "llm-stats": -6.68
     },
     "aion-1-0-instruct": {
@@ -118871,7 +118877,7 @@
       "retentionDays": 30,
       "retentionNote": "hed files, code snippets, model outputs, and related request data, is retained for up to thirty (30) days unless you enable zero data retention or a different retention period is required by",
       "sourceUrl": "https://commandcode.ai/privacy",
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "crawled": true
     },
     {
@@ -119558,12 +119564,12 @@
   },
   "fx": {
     "base": "USD",
-    "updatedAt": "Sat, 26 Dec 2026 00:02:31 +0000",
+    "updatedAt": "Sun, 27 Dec 2026 00:02:31 +0000",
     "rates": {
-      "EUR": 0.934596,
-      "CNY": 6.688591,
-      "GBP": 0.781931,
-      "JPY": 161.894087
+      "EUR": 0.934427,
+      "CNY": 6.690327,
+      "GBP": 0.782015,
+      "JPY": 161.918156
     }
   },
   "statistics": {
