@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-30T13:07:18.114Z",
+  "generatedAt": "2026-12-30T13:10:42.225Z",
   "targetMonthlyPrice": 1,
   "methodology": {
     "basis": "Official raw data + provider credit formulas + workload patterns. '60 for 10' is only the sticker value; comparability comes from base credits (token prices) + cache model + pattern.",
@@ -108070,7 +108070,7 @@
   ],
   "aiScores": {
     "source": "LLM Stats (zeroeval.com)",
-    "fetchedAt": "2026-12-30T13:07:17.607Z",
+    "fetchedAt": "2026-12-30T13:10:41.934Z",
     "count": 510,
     "scores": {
       "claude-opus-5-6": {
@@ -124259,6 +124259,12 @@
     "entries": [
       {
         "date": "2026-12-30",
+        "commit": "7db056e5",
+        "text": "Threads concept, card generator and first three post images",
+        "textEn": "Threads concept, card generator and first three post images"
+      },
+      {
+        "date": "2026-12-30",
         "commit": "3e67f389",
         "text": "Add RouterPlus, Vercel Token Pass, OpenKodo, Qwen Team and Google plans",
         "textEn": "Add RouterPlus, Vercel Token Pass, OpenKodo, Qwen Team and Google plans"
@@ -124850,12 +124856,6 @@
         "commit": "7640de1f",
         "text": "Accessibility, typography, motion and mobile overflow from the design review",
         "textEn": "Accessibility, typography, motion and mobile overflow from the design review"
-      },
-      {
-        "date": "2026-09-23",
-        "commit": "1936e534",
-        "text": "Ship the instrument-panel design layer to the live page",
-        "textEn": "Ship the instrument-panel design layer to the live page"
       }
     ]
   },
