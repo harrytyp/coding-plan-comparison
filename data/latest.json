@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-30T13:10:42.225Z",
+  "generatedAt": "2026-12-30T14:08:21.260Z",
   "targetMonthlyPrice": 1,
   "methodology": {
     "basis": "Official raw data + provider credit formulas + workload patterns. '60 for 10' is only the sticker value; comparability comes from base credits (token prices) + cache model + pattern.",
@@ -55728,7 +55728,7 @@
           "text"
         ],
         "kind": "chat",
-        "source": "models.dev:anthropic/claude-haiku-4-5-20251001",
+        "source": "models.dev:anthropic/claude-haiku-4-5",
         "note": null,
         "generates": true,
         "verified": true,
@@ -108070,7 +108070,7 @@
   ],
   "aiScores": {
     "source": "LLM Stats (zeroeval.com)",
-    "fetchedAt": "2026-12-30T13:10:41.934Z",
+    "fetchedAt": "2026-12-30T14:08:20.619Z",
     "count": 510,
     "scores": {
       "claude-opus-5-6": {
@@ -124259,6 +124259,12 @@
     "entries": [
       {
         "date": "2026-12-30",
+        "commit": "0fcb35ff",
+        "text": "Bar chart post images and graph takes for the Threads concept",
+        "textEn": "Bar chart post images and graph takes for the Threads concept"
+      },
+      {
+        "date": "2026-12-30",
         "commit": "7db056e5",
         "text": "Threads concept, card generator and first three post images",
         "textEn": "Threads concept, card generator and first three post images"
@@ -124850,12 +124856,6 @@
         "commit": "fd916836",
         "text": "Best-value panel lists only no-training plans with API access",
         "textEn": "Best-value panel lists only no-training plans with API access"
-      },
-      {
-        "date": "2026-09-23",
-        "commit": "7640de1f",
-        "text": "Accessibility, typography, motion and mobile overflow from the design review",
-        "textEn": "Accessibility, typography, motion and mobile overflow from the design review"
       }
     ]
   },
