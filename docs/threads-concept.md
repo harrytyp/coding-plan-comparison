@@ -154,3 +154,16 @@ Caveat: Step Plan only serves Step 3.7 and 3.5 Flash. The cheapest number only c
 ```
 
 Regel fuer Graph-Posts: hoechstens einer pro Woche, nie zwei Zahlen-Charts hintereinander, und wenn ein Take eine Einschraenkung braucht (pausiert, nur ein Modell, partial), steht sie im Text.
+
+
+## 9. Animierte Grafiken (Backlog)
+
+Daten: `data/history.jsonl` (taeglich `date` -> `{planId: {p: Preis, t: Tokens/Monat, d: disclosure}}`, Stand 98 Tage) und `data/latest.json` fuer aktuelle Werte.
+
+Ideen mit Take:
+1. **Preis-Zeitstrahl**: 9 Plans haben ihren Preis seit August geaendert (Kimi CN→USD, Qwen Pro 68→43, Command Code +8% Karten-/Listenpreis). Animation: Punkte wandern am Preisstrahl, Datum als Stempel. Take: "Wenige Preise bewegen sich, die meisten Aenderungen sind Korrekturen."
+2. **Tokens pro Dollar**: Command Code Goat +50%, OpenCode Go +35% seit August, GLM -35%. Als Bar-Race oder Linien mit Label. Caveat: Nutzungsprofil aendert sich, Kurven springen (OpenCode Go 7x zwischen Sep und Okt), deshalb nur lange Linien mit Kommentar zeigen, keine Tages-Rennen.
+3. **Wie viele Plaene es unter 10 $ gibt**: Anzahl Plaene je Preisband ueber die Zeit (Balken wachsen). Vorsicht: der Katalog ist selbst gewachsen (17 → 141 zwischen Aug und Okt), das ist Abdeckung, nicht Markt. Nur als "was wir jetzt sehen" erklaeren.
+4. **Neu und weg**: Einblenden/ausblenden neuer Plaene (Vercel Token Pass, OpenKodo, Gemini Code Assist removal) als Kalender-Animation.
+
+Technik: Frames mit PIL (wie `scripts/threads-charts.py`) und ffmpeg zu MP4/GIF; X spielt MP4 stumm, 1:1 oder 16:9, Erster Frame muss als Standbild funktionieren. Pro Animation ein Skript unter `scripts/`, Ausgabe nach `docs/threads/`. Keine Musik, kein Text-Sprech.
