@@ -107,3 +107,42 @@ We fold that into every model row, so requests per dollar reflect what you actua
 1. Bild `docs/threads/post-changes-2026-12-30.png`, Text aus Abschnitt 3A.
 2. Bild `docs/threads/post-best-value-2026-12-30.png`, Text aus Abschnitt 3B.
 3. Bild `docs/threads/post-allowance-math-2026-12-30.png`, Text aus Abschnitt 3C.
+
+
+## 8. Graph-Posts mit Takes
+
+Erzeugt von `python3 scripts/threads-charts.py` (Balkencharts, 1080x1350, gleiche Farben und Typo wie die Textkarten). Jeder Chart ein Gedanke, der Take steht im Text, nicht im Bild.
+
+### Graph 1: Drei 5-$-Tarife
+Bild: `post-chart-5usd-<datum>.png`
+```
+Three $5 plans, three different answers: $125 of DeepSeek usage (RouterPlus, paused for new subscribers), $100 of list-price usage (Vercel Token Pass, but only $25 of it on Kimi), $40 (OpenKodo Lite).
+
+The sticker price says little. The allowance and the model it applies to say everything: https://vibeplan.cc
+```
+
+### Graph 2: Vercel Token Pass, $100 auf dem Papier
+Bild: `post-chart-vercel-multiplier-<datum>.png`
+```
+Vercel Token Pass advertises "$100 of usage for $5". Per model it is $100 on GLM 5.3, $75 on GLM 5.4, $50 on DeepSeek V4.1 Flash, $25 on Kimi K3 or K3.1 Pro, $25 on GLM 5.3 Flash and Ergo 1.0.
+
+The pass is fine. The multiplier is the product. Every model row on vibeplan.cc already reflects it: https://vibeplan.cc/plans/vercel-token-pass/
+```
+
+### Graph 3: OpenKodo Pro, ein Pool, acht Preise
+Bild: `post-chart-openkodo-caps-<datum>.png`
+```
+OpenKodo Pro is a $200 pool. It buys $200 of DeepSeek V4.1 Flash, $180 of GLM 5.3 Flash, $150 of GLM 5.3, $80 of MiniMax M4, $50 of Claude Haiku 5.5 or $20 of Hunyuan 4. Mixing splits proportionally.
+
+One plan, eight prices: https://vibeplan.cc/plans/openkodo-pro/
+```
+
+### Graph 4: Meiste Requests pro Dollar
+Bild: `post-chart-value-top-<datum>.png`, Werte aus `latest.json` (Median `normalizedPer1`, disclosed/partial, pausierte raus).
+```
+Requests per dollar, top 6 among plans with disclosed quotas: Step Plan Flash Max ($59), Step Plan Flash Pro ($29), Step Plan Flash Plus ($13.99), Freebuff Starter ($8, partial), OpenKodo Pro ($19.90), OpenKodo Lite ($4.99).
+
+Caveat: Step Plan only serves Step 3.7 and 3.5 Flash. The cheapest number only counts if the model is one you want. https://vibeplan.cc
+```
+
+Regel fuer Graph-Posts: hoechstens einer pro Woche, nie zwei Zahlen-Charts hintereinander, und wenn ein Take eine Einschraenkung braucht (pausiert, nur ein Modell, partial), steht sie im Text.
