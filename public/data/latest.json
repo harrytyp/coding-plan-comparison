@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-30T11:58:19.775Z",
+  "generatedAt": "2026-12-30T12:00:54.472Z",
   "targetMonthlyPrice": 1,
   "methodology": {
     "basis": "Official raw data + provider credit formulas + workload patterns. '60 for 10' is only the sticker value; comparability comes from base credits (token prices) + cache model + pattern.",
@@ -108070,7 +108070,7 @@
   ],
   "aiScores": {
     "source": "LLM Stats (zeroeval.com)",
-    "fetchedAt": "2026-12-30T11:57:56.787Z",
+    "fetchedAt": "2026-12-30T11:58:22.485Z",
     "count": 510,
     "scores": {
       "claude-opus-5-6": {
@@ -124258,6 +124258,12 @@
   "changelog": {
     "entries": [
       {
+        "date": "2026-12-21",
+        "commit": "a30bf897",
+        "text": "Prevent nested copy of coding-plan-comparison in update workflow",
+        "textEn": "Prevent nested copy of coding-plan-comparison in update workflow"
+      },
+      {
         "date": "2026-12-16",
         "commit": "78bac84c",
         "text": "Ollama-Tarifkarten neue Form lesen, Family-Slug erst nach datierten Treffern",
@@ -124850,12 +124856,6 @@
         "commit": "9cc913da",
         "text": "Instrument-panel presentation layer for the preview build",
         "textEn": "Instrument-panel presentation layer for the preview build"
-      },
-      {
-        "date": "2026-09-22",
-        "commit": "93b0199b",
-        "text": "Note that web edits belong in public/, not the root mirror",
-        "textEn": "Note that web edits belong in public/, not the root mirror"
       }
     ]
   },
