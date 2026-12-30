@@ -3,6 +3,9 @@ name: Reset Pages custom domain certificate
 # Einmalig, manuell: setzt die Custom Domain von vibeplan.cc zurueck (remove, warten,
 # wieder setzen), damit GitHub Pages das ACME-Zertifikat neu ausstellen kann.
 # Voraussetzung: Cloudflare-DNS steht auf DNS-only (grau), sonst scheitert ACME.
+# ACHTUNG: GITHUB_TOKEN darf die Pages-API nicht aendern (403, getestet 30.12.2026).
+# Entweder mit klassischem PAT/Admin-Token (Pages: write) nutzen oder die Domain in
+# den Repo-Settings unter Pages von Hand entfernen und neu eintragen.
 on:
   workflow_dispatch:
 
