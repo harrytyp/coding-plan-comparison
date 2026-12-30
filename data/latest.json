@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-30T12:02:15.973Z",
+  "generatedAt": "2026-12-30T13:07:18.114Z",
   "targetMonthlyPrice": 1,
   "methodology": {
     "basis": "Official raw data + provider credit formulas + workload patterns. '60 for 10' is only the sticker value; comparability comes from base credits (token prices) + cache model + pattern.",
@@ -55728,7 +55728,7 @@
           "text"
         ],
         "kind": "chat",
-        "source": "models.dev:anthropic/claude-haiku-4-5",
+        "source": "models.dev:anthropic/claude-haiku-4-5-20251001",
         "note": null,
         "generates": true,
         "verified": true,
@@ -108070,7 +108070,7 @@
   ],
   "aiScores": {
     "source": "LLM Stats (zeroeval.com)",
-    "fetchedAt": "2026-12-30T12:02:15.656Z",
+    "fetchedAt": "2026-12-30T13:07:17.607Z",
     "count": 510,
     "scores": {
       "claude-opus-5-6": {
