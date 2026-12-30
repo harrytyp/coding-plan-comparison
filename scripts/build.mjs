@@ -232,7 +232,9 @@ function buildPlanCatalog(parsed, overrides, overridesData) {
       id: `qwen-token-personal-${tierKey}`,
       provider: "alibaba",
       name: `Qwen Token Plan Personal ${p.name}`,
-      price: { monthlyUsd: p.limitedPrice, paidPrice: p.limitedPrice, advertisedPrice: p.originalPrice, billingNote: p.limitedPrice < p.originalPrice ? `Limited-time $${p.limitedPrice} (regular $${p.originalPrice})` : `$${p.originalPrice}/month`, altPrice: null },
+      // Einheitlich mit den anderen Plaenen: der Listenpreis ist der Monatspreis,
+      // eine Neukunden-Aktion steht nur in der Notiz (nicht als monthlyUsd).
+      price: { monthlyUsd: p.originalPrice, paidPrice: p.originalPrice, advertisedPrice: p.originalPrice, billingNote: p.limitedPrice < p.originalPrice ? `New-user price $${p.limitedPrice} (regular $${p.originalPrice}); promo until 2027-01-01` : `$${p.originalPrice}/month`, altPrice: null },
       meter: "credits",
       quotas: [
         // Quota-Fenster ist seit 22.09.2026 monatlich (7-Tage-Quote abgeschafft, kein Rollover).
@@ -776,6 +778,13 @@ function buildPlanCatalog(parsed, overrides, overridesData) {
     if (ov.priceNoteSource) plan.priceNoteSource = ov.priceNoteSource;
     // Fertiger Preis aus overrides.yml (Command Code: Preis inkl. Kartengebuehr)
     if (ov.price) plan.price = ov.price;
+  }
+
+  // Kaufstatus aus dem taeglichen Scrape (routerplus-pass): pausierte Karten bekommen
+  // status "paused", die Anbieterseite ist die Quelle, nicht die Override-Datei.
+  const pausedIds = new Set((parsed["routerplus-pass"]?.pausedPlans ?? []).filter((x) => x.paused).map((x) => x.id));
+  for (const plan of plans) {
+    if (pausedIds.has(plan.id)) plan.status = "paused";
   }
 
   return plans;
@@ -1519,6 +1528,8 @@ async function main() {
         billingNote: plan.price.billingNote ?? null,
       },
       meter: plan.meter,
+      // "paused" = aktuell nicht kaufbar (Status aus dem Scrape), sonst null
+      status: plan.status ?? null,
       quotas: plan.quotas,
       windowCaps,
       officialConversion: plan.workload?.taskConversion ?? null,

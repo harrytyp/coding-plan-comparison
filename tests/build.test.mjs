@@ -444,8 +444,10 @@ test("Kein Tarif fällt still weg: jeder geparste Tarif steht im Katalog", async
     const id = `qwen-token-personal-${qwenSlug[p.name]}`;
     const plan = byId.get(id);
     assert.ok(plan, `Qwen-Tarif "${p.name}" fehlt im Katalog (${id})`);
-    assert.equal(plan.price.paidPrice, p.limitedPrice, `${p.name}: Limited-Preis`);
+    // Listenpreis ist der Monatspreis; eine Neukunden-Aktion steht nur in der Notiz.
+    assert.equal(plan.price.paidPrice, p.originalPrice, `${p.name}: Listenpreis`);
     assert.equal(plan.price.advertised, p.originalPrice, `${p.name}: Original-Preis`);
+    if (p.limitedPrice < p.originalPrice) assert.match(plan.price.billingNote, new RegExp(`\\$${p.limitedPrice}`), `${p.name}: Aktionspreis in der Notiz`);
     assert.equal(plan.quotas[0].amount, p.quotaMonth, `${p.name}: Monats-Quota`);
   }
 
@@ -614,15 +616,62 @@ test("JetBrains AI: 1 AI Credit = 1 USD Modellnutzung", async () => {
   }
 });
 
-test("Gemini Code Assist: offizielle Tagesquote wird auf den Monat gerechnet", async () => {
+test("Gemini Code Assist: eingestellte Tarife sind nicht mehr im Katalog", async () => {
+  // Individual gratis endete 18.06.2026, Standard/Enterprise seit 09.10.2026 nicht
+  // mehr verkauft (docs.cloud.google.com/gemini/docs/codeassist/sunset). Ersatz ist
+  // Antigravity (google-ai-plus, antigravity-free, gemini-team-*).
   const d = JSON.parse(await readFile(join(ROOT, "public/data/latest.json"), "utf8"));
-  const cases = { "gemini-code-assist-standard": 1500, "gemini-code-assist-enterprise": 2000 };
-  for (const [id, perDay] of Object.entries(cases)) {
+  for (const id of ["gemini-code-assist-individual", "gemini-code-assist-standard", "gemini-code-assist-enterprise"]) {
+    assert.equal(d.plans.find((p) => p.id === id), undefined, `${id} darf nicht mehr im Katalog stehen`);
+  }
+});
+
+test("RouterPlus: pausierte Tarife tragen den Status aus dem Scrape", async () => {
+  const d = JSON.parse(await readFile(join(ROOT, "public/data/latest.json"), "utf8"));
+  const src = JSON.parse(await readFile(join(ROOT, "parsed/routerplus-pass.json"), "utf8"));
+  for (const p of src.pausedPlans) {
+    const plan = d.plans.find((x) => x.id === p.id);
+    assert.ok(plan, `${p.id} fehlt`);
+    assert.equal(plan.status, p.paused ? "paused" : null, `${p.id}: Status folgt der Seite`);
+    assert.equal(plan.meter, "dollar_usage");
+    assert.ok(plan.modelRows.length >= 1, `${p.id}: Modellzeile aus dollarPlan`);
+  }
+});
+
+test("Vercel Token Pass, OpenKodo und Qwen Team: Pools und Modellzeilen stehen", async () => {
+  const d = JSON.parse(await readFile(join(ROOT, "public/data/latest.json"), "utf8"));
+  const expected = {
+    "vercel-token-pass": 100,
+    "vercel-token-pass-plus": 200,
+    "openkodo-lite": 40,
+    "openkodo-pro": 200,
+  };
+  for (const [id, usd] of Object.entries(expected)) {
     const plan = d.plans.find((p) => p.id === id);
     assert.ok(plan, `${id} fehlt`);
-    assert.equal(plan.meter, "requests");
-    assert.equal(plan.quotas[0].amount, perDay, `${id}: Requests pro Tag`);
-    assert.equal(plan.modelRows[0].requestsPerMonth, Math.round(perDay * 30.44), `${id}: Monat = Tag x 30,44`);
+    assert.equal(plan.meter, "dollar_usage");
+    assert.equal(plan.quotas.find((q) => q.window === "month").amount, usd, `${id}: Monatspool`);
+    assert.ok(plan.modelRows.length >= 5, `${id}: Modellzeilen`);
+  }
+  for (const id of ["qwen-token-team-standard", "qwen-token-team-advanced", "qwen-token-team-premium"]) {
+    const plan = d.plans.find((x) => x.id === id);
+    assert.ok(plan, `${id} fehlt`);
+    assert.equal(plan.meter, "credits");
+    assert.equal(plan.modelRows.length, 0, `${id}: Credits ohne veroeffentlichte Koeffizienten`);
+  }
+  for (const id of ["antigravity-free", "google-ai-plus", "gemini-team-standard", "gemini-team-premium", "gemini-enterprise"]) {
+    assert.ok(d.plans.find((x) => x.id === id), `${id} fehlt`);
+  }
+});
+
+test("Qwen Token Personal: Listenpreis ist der Monatspreis, Neukunden-Aktion nur Notiz", async () => {
+  const d = JSON.parse(await readFile(join(ROOT, "public/data/latest.json"), "utf8"));
+  const src = JSON.parse(await readFile(join(ROOT, "parsed/qwen-token-personal.json"), "utf8"));
+  const slug = { Lite: "lite", Essential: "essential", Standard: "standard", Pro: "pro" };
+  for (const p of src.plans) {
+    const plan = d.plans.find((x) => x.id === `qwen-token-personal-${slug[p.name]}`);
+    assert.equal(plan.price.monthlyUsd, p.originalPrice, `${p.name}: Listenpreis als monthlyUsd`);
+    if (p.limitedPrice < p.originalPrice) assert.match(plan.price.billingNote, new RegExp(`\\$${p.limitedPrice}`), `${p.name}: Aktion in der Notiz`);
   }
 });
 

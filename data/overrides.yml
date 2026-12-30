@@ -406,60 +406,287 @@ overrides:
     note: "Official: 35 AI Credits per 30 days, described as the subscription price plus a small bonus for this tier, each credit worth $1. Modelled against Anthropic list prices. Source: jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html (read 2026-09-23)."
     noteDe: "Offiziell: 35 AI Credits pro 30 Tage, laut Doku der Abopreis plus kleiner Bonus für diesen Tarif, ein Credit ist 1 $. Gerechnet gegen Anthropics Listenpreise. Quelle: jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html (gelesen 2026-09-23)."
 
-  # Gemini Code Assist: offizielle Tagesquote fuer Agent-Modus und Gemini CLI.
-  - id: gemini-code-assist-individual
+  # --- Google Antigravity (Nachfolger von Gemini Code Assist) ---
+  # Google nennt fuer die persoenlichen Stufen keine Mengen; Referenzzeilen ohne Rate.
+  # Gemini Code Assist Standard/Enterprise wurden am 09.10.2026 aus dem Verkauf genommen
+  # (Bestand: Jahresabo auto-renew bis 31.01.2027, Monatsabo bis 31.12.2027), der freie
+  # Individual-Tarif endete am 18.06.2026. Quelle: docs.cloud.google.com/gemini/docs/codeassist/sunset
+  - id: antigravity-free
     provider: google
-    name: Gemini Code Assist (individual, free)
-    price: { monthlyUsd: 0, paidPrice: 0, advertisedPrice: 0, currency: USD }
+    name: Google Antigravity (free)
+    price: { monthlyUsd: 0, paidPrice: 0, advertisedPrice: 0, currency: USD, billingNote: "$0, baseline agent quota refreshed weekly" }
     meter: requests
-    disclosure: disclosed
-    tag: "official requests"
-    tagDe: "offizielle Requests"
-    requestPlan:
-      requests: 7305
-      label: "Chat/agent requests"
-      note: "requests (240 chat requests per day x 30.44)"
-    quotas:
-      - { label: "Daily", unit: requests, amount: 240, window: day, refresh: daily, disclosure: exact }
-    lastVerified: 2026-09-23
-    note: "Official free individual tier: 240 chat requests and 6,000 code-related requests per day. Ranked on the chat/agent figure (240 x 30.44 = 7,305 per month); code completions are a separate, larger pool. Source: codeassist.google (read 2026-09-23)."
-    noteDe: "Offizieller kostenloser Einzeltarif: 240 Chat-Requests und 6.000 codebezogene Requests pro Tag. Gerechnet mit der Chat-/Agent-Zahl (240 x 30,44 = 7.305 pro Monat); Code-Vervollstaendigungen sind ein eigener, groesserer Topf. Quelle: codeassist.google (gelesen 2026-09-23)."
+    disclosure: reference
+    lastVerified: 2026-12-30
+    note: "Official free tier of Google Antigravity (replaces the discontinued Gemini Code Assist free tier): baseline agent quota refreshed weekly, models Gemini Helium and Gemini Hydrogen, no AI credit overages. Google publishes no amount. Source: antigravity.google/pricing and antigravity.google/docs/plans (read 2026-12-30)."
+    noteDe: "Offizieller Gratis-Tarif von Google Antigravity (ersetzt den eingestellten Gratis-Tarif von Gemini Code Assist): Basis-Kontingent fuer Agenten, woechentlich erneuert, Modelle Gemini Helium und Gemini Hydrogen, keine AI-Credit-Overage. Google nennt keine Menge. Quelle: antigravity.google/pricing und antigravity.google/docs/plans (gelesen 2026-12-30)."
 
-  - id: gemini-code-assist-standard
+  - id: google-ai-plus
     provider: google
-    name: Gemini Code Assist Standard
-    price: { monthlyUsd: 19, paidPrice: 19, advertisedPrice: 22.8, currency: USD, billingNote: "$19 per user per month with annual commitment, $22.80 month-to-month" }
+    name: Google AI Plus (Antigravity, Gemini CLI)
+    price: { monthlyUsd: 5.72, paidPrice: 5.72, advertisedPrice: 5.72, currency: EUR, billingNote: "4,99 EUR pro Monat in Deutschland (9,99 EUR mit 2 TB Speicher), umgerechnet mit dem Kurs der Seite" }
     meter: requests
-    disclosure: disclosed
-    tag: "official requests"
-    tagDe: "offizielle Requests"
-    requestPlan:
-      requests: 45660
-      label: "Agent requests"
-      note: "requests (1,500 agent/Gemini CLI requests per user per day x 30.44)"
-    quotas:
-      - { label: "Daily", unit: requests, amount: 1500, window: day, refresh: daily, disclosure: exact }
-    lastVerified: 2026-09-23
-    note: "Official: 1,500 requests per user per day for agent mode and Gemini CLI (combined, aggregated across model versions), plus 6,000 code requests and 960 chat requests per day. Monthly = 1,500 x 30.44 = 45,660. One prompt can consume several model requests. Price: $19 per user per month with an upfront annual commitment ($22.80 monthly). Sources: developers.google.com/gemini-code-assist/resources/quotas and codeassist.google/products/business (read 2026-09-23)."
-    noteDe: "Offiziell: 1.500 Requests pro Nutzer und Tag für Agent-Modus und Gemini CLI (zusammen, über alle Modellversionen gezaehlt), dazu 6.000 Code-Requests und 960 Chat-Requests pro Tag. Monat = 1.500 x 30,44 = 45.660. Ein Prompt kann mehrere Modell-Requests verbrauchen. Preis: 19 $ pro Nutzer und Monat bei jaehrlicher Vorauszahlung (22,80 $ monatlich). Quellen: developers.google.com/gemini-code-assist/resources/quotas und codeassist.google/products/business (gelesen 2026-09-23)."
+    disclosure: reference
+    lastVerified: 2026-12-30
+    note: "Antigravity and Gemini CLI on Google AI Plus get the same baseline agent quota as the free tier (weekly refresh, Gemini Helium and partial Omni Flash), no AI credit overages. Google publishes no amount. Source: one.google.com/about/google-ai-plans and antigravity.google/pricing (read 2026-12-30)."
+    noteDe: "Antigravity und Gemini CLI bekommen mit Google AI Plus dasselbe Basis-Kontingent wie der Gratis-Tarif (woechentliche Erneuerung, Gemini Helium und eingeschraenkt Omni Flash), keine AI-Credit-Overage. Google nennt keine Menge. Quelle: one.google.com/about/google-ai-plans und antigravity.google/pricing (gelesen 2026-12-30)."
 
-  - id: gemini-code-assist-enterprise
+  - id: gemini-team-standard
     provider: google
-    name: Gemini Code Assist Enterprise
-    price: { monthlyUsd: 45, paidPrice: 45, advertisedPrice: 54, currency: USD, billingNote: "$45 per user per month with annual commitment, $54 month-to-month" }
+    name: Gemini Team Standard (Antigravity, per seat)
+    price: { monthlyUsd: 20, paidPrice: 20, advertisedPrice: 25, currency: USD, billingNote: "$20 per seat per month billed annually, $25 month-to-month; up to 200 seats" }
     meter: requests
+    disclosure: reference
+    lastVerified: 2026-12-30
+    note: "Gemini Team Standard includes Antigravity with generous per-user limits, refreshed every 5 hours up to a weekly limit, plus Gemini Neon, Carbon, Helium, Hydrogen, Orchestrator and Claude Sonnet/Opus 5.5 via credits. Google publishes no amount. One seat is one user; up to 200 seats. Source: antigravity.google/pricing?tab=business and antigravity.google/docs/teams (read 2026-12-30)."
+    noteDe: "Gemini Team Standard enthaelt Antigravity mit grosszuegigen Limits pro Nutzer, alle 5 Stunden erneuert bis zu einem Wochenlimit, dazu Gemini Neon, Carbon, Helium, Hydrogen, Orchestrator und Claude Sonnet/Opus 5.5 ueber Credits. Google nennt keine Menge. Ein Sitz ist ein Nutzer, bis 200 Sitze. Quelle: antigravity.google/pricing?tab=business und antigravity.google/docs/teams (gelesen 2026-12-30)."
+
+  - id: gemini-team-premium
+    provider: google
+    name: Gemini Team Premium (Antigravity, per seat)
+    price: { monthlyUsd: 100, paidPrice: 100, advertisedPrice: 125, currency: USD, billingNote: "$100 per seat per month billed annually, $125 month-to-month; 5x the Team Standard usage" }
+    meter: requests
+    disclosure: reference
+    lastVerified: 2026-12-30
+    note: "Gemini Team Premium brings five times the Team Standard usage per seat, same models and 5-hour refreshed quotas up to a weekly limit. Google publishes no amount. Up to 200 seats. Source: antigravity.google/pricing?tab=business and antigravity.google/docs/teams (read 2026-12-30)."
+    noteDe: "Gemini Team Premium bringt fuenfmal so viel Nutzung wie Team Standard pro Sitz, gleiche Modelle und alle 5 Stunden erneuerte Kontingente bis zu einem Wochenlimit. Google nennt keine Menge. Bis 200 Sitze. Quelle: antigravity.google/pricing?tab=business und antigravity.google/docs/teams (gelesen 2026-12-30)."
+
+  - id: gemini-enterprise
+    provider: google
+    name: Gemini Enterprise (Antigravity, per seat)
+    price: { monthlyUsd: 30, paidPrice: 30, advertisedPrice: 30, currency: USD, billingNote: "$30 per seat per month billed annually, or $0 seat fee with pay-as-you-go consumption billing" }
+    meter: requests
+    disclosure: reference
+    lastVerified: 2026-12-30
+    note: "Gemini Enterprise includes Antigravity with pooled quota and spend caps, enterprise controls under Google Cloud terms, no seat limit; usage-based option with $0 seat fee and consumption billing. Google publishes no amount. Source: antigravity.google/pricing?tab=business and antigravity.google/docs/business (read 2026-12-30)."
+    noteDe: "Gemini Enterprise enthaelt Antigravity mit gepooltem Kontingent und Ausgabenlimits, Enterprise-Kontrollen unter Google-Cloud-Bedingungen, keine Sitzgrenze; dazu eine nutzungsbasierte Variante mit 0 $ Sitzgebuehr und Verbrauchsabrechnung. Google nennt keine Menge. Quelle: antigravity.google/pricing?tab=business und antigravity.google/docs/business (gelesen 2026-12-30)."
+
+  # --- RouterPlus Pass: nur DeepSeek V4.1 Flash 1214. Neukauf pausiert; der Status
+  # kommt aus dem taeglichen Scrape (sources.yml: routerplus-pass), nicht aus dieser Datei.
+  - id: routerplus-pass
+    provider: routerplus
+    name: RouterPlus Pass
+    price: { monthlyUsd: 5, paidPrice: 5, advertisedPrice: 5, currency: USD, billingNote: "$5 per month, monthly only, renews until canceled" }
+    meter: dollar_usage
     disclosure: disclosed
-    tag: "official requests"
-    tagDe: "offizielle Requests"
-    requestPlan:
-      requests: 60880
-      label: "Agent requests"
-      note: "requests (2,000 agent/Gemini CLI requests per user per day x 30.44)"
+    tag: "usage in USD"
+    tagDe: "Nutzung in USD"
+    dollarPlan:
+      usd: 125
+      source: "routerplus.com/deepseek-pass (read 2026-12-30)"
+      note: "$125 of DeepSeek V4.1 Flash usage per month, counted at DeepSeek's peak list price ($0.30 input, $0.006 cached input, $1.20 output per 1M tokens) at every hour"
+      models:
+      - { model: "DeepSeek V4.1 Flash 1214", input: 0.3, cachedRead: 0.006, output: 1.2 }
     quotas:
-      - { label: "Daily", unit: requests, amount: 2000, window: day, refresh: daily, disclosure: exact }
-    lastVerified: 2026-09-23
-    note: "Official: 2,000 requests per user per day for agent mode and Gemini CLI, plus code customization and Gemini Cloud Assist. Monthly = 2,000 x 30.44 = 60,880. Price: $45 per user per month with annual commitment ($54 monthly). Sources: developers.google.com/gemini-code-assist/resources/quotas and codeassist.google/products/business (read 2026-09-23)."
-    noteDe: "Offiziell: 2.000 Requests pro Nutzer und Tag für Agent-Modus und Gemini CLI, dazu Code-Customization und Gemini Cloud Assist. Monat = 2.000 x 30,44 = 60.880. Preis: 45 $ pro Nutzer und Monat bei jaehrlicher Vorauszahlung (54 $ monatlich). Quellen: developers.google.com/gemini-code-assist/resources/quotas und codeassist.google/products/business (gelesen 2026-09-23)."
+      - { label: "Monthly", unit: "USD usage", amount: 125, window: month, refresh: monthly, disclosure: exact }
+    lastVerified: 2026-12-30
+    note: "Official: $5 per month buys $125 of DeepSeek V4.1 Flash usage, counted at DeepSeek's peak list price at every hour. No 5-hour or weekly limit; the first 24 hours of a first pass are capped at 20% of the month. 5 concurrent requests, 60 requests per minute. Beyond the allowance, prepaid credit continues at $0.04 input, $0.0008 cached input and $0.16 output per 1M tokens (or requests stop until renewal). Pass covers the whole organization for deepseek/deepseek-v4.1-flash-1214; ZDR, no request content logged. New passes were paused on 30.12.2026 while capacity is added (existing passes renew); status is re-checked daily from the same page. Source: routerplus.com/deepseek-pass and app.routerplus.com/pass/terms (read 2026-12-30)."
+    noteDe: "Offiziell: 5 $ pro Monat kaufen 125 $ DeepSeek-V4.1-Flash-Nutzung, abgerechnet zu DeepSeek-Peak-Listenpreisen zu jeder Stunde. Kein 5-Stunden- oder Wochenlimit; die ersten 24 Stunden eines ersten Passes sind auf 20 % des Monats begrenzt. 5 gleichzeitige Requests, 60 Requests pro Minute. Ueber das Kontingent hinaus laeuft Prepaid-Credit weiter zu 0,04 $ Input, 0,0008 $ cached Input und 0,16 $ Output pro 1 Mio Tokens (sonst stoppen Requests bis zur Erneuerung). Ein Pass gilt fuer die ganze Organisation und deepseek/deepseek-v4.1-flash-1214; ZDR, kein Request-Inhalt wird geloggt. Neue Paesse waren am 30.12.2026 pausiert (Kapazitaetsausbau, bestehende verlaengern sich); der Status wird taeglich von derselben Seite neu geprueft. Quelle: routerplus.com/deepseek-pass und app.routerplus.com/pass/terms (gelesen 2026-12-30)."
+
+  - id: routerplus-pass-plus
+    provider: routerplus
+    name: RouterPlus Pass Plus
+    price: { monthlyUsd: 10, paidPrice: 10, advertisedPrice: 10, currency: USD, billingNote: "$10 per month, monthly only, renews until canceled" }
+    meter: dollar_usage
+    disclosure: disclosed
+    tag: "usage in USD"
+    tagDe: "Nutzung in USD"
+    dollarPlan:
+      usd: 260
+      source: "routerplus.com/deepseek-pass (read 2026-12-30)"
+      note: "$260 of DeepSeek V4.1 Flash usage per month, counted at DeepSeek's peak list price at every hour"
+      models:
+      - { model: "DeepSeek V4.1 Flash 1214", input: 0.3, cachedRead: 0.006, output: 1.2 }
+    quotas:
+      - { label: "Monthly", unit: "USD usage", amount: 260, window: month, refresh: monthly, disclosure: exact }
+    lastVerified: 2026-12-30
+    note: "Official: $10 per month buys $260 of DeepSeek V4.1 Flash usage at DeepSeek's peak list price. No 5-hour or weekly limit; first 24 hours of a first pass capped at 20% of the month. 10 concurrent requests, 120 requests per minute. Overage continues on prepaid credit at $0.04 input, $0.0008 cached input and $0.16 output per 1M tokens. New passes paused on 30.12.2026; status is re-checked daily from the same page. Source: routerplus.com/deepseek-pass (read 2026-12-30)."
+    noteDe: "Offiziell: 10 $ pro Monat kaufen 260 $ DeepSeek-V4.1-Flash-Nutzung zu DeepSeek-Peak-Listenpreisen. Kein 5-Stunden- oder Wochenlimit; die ersten 24 Stunden eines ersten Passes sind auf 20 % des Monats begrenzt. 10 gleichzeitige Requests, 120 Requests pro Minute. Overage laeuft ueber Prepaid-Credit zu 0,04 $ Input, 0,0008 $ cached Input und 0,16 $ Output pro 1 Mio Tokens. Neue Paesse waren am 30.12.2026 pausiert; der Status wird taeglich von derselben Seite neu geprueft. Quelle: routerplus.com/deepseek-pass (gelesen 2026-12-30)."
+
+  - id: routerplus-pass-max
+    provider: routerplus
+    name: RouterPlus Pass Max
+    price: { monthlyUsd: 50, paidPrice: 50, advertisedPrice: 50, currency: USD, billingNote: "$50 per month, monthly only, renews until canceled" }
+    meter: dollar_usage
+    disclosure: disclosed
+    tag: "usage in USD"
+    tagDe: "Nutzung in USD"
+    dollarPlan:
+      usd: 1500
+      source: "routerplus.com/deepseek-pass (read 2026-12-30)"
+      note: "$1,500 of DeepSeek V4.1 Flash usage per month, counted at DeepSeek's peak list price at every hour"
+      models:
+      - { model: "DeepSeek V4.1 Flash 1214", input: 0.3, cachedRead: 0.006, output: 1.2 }
+    quotas:
+      - { label: "Monthly", unit: "USD usage", amount: 1500, window: month, refresh: monthly, disclosure: exact }
+    lastVerified: 2026-12-30
+    note: "Official: $50 per month buys $1,500 of DeepSeek V4.1 Flash usage at DeepSeek's peak list price. No 5-hour or weekly limit; first 24 hours of a first pass capped at 20% of the month. 20 concurrent requests, 300 requests per minute. Overage continues on prepaid credit at $0.04 input, $0.0008 cached input and $0.16 output per 1M tokens. New passes paused on 30.12.2026; status is re-checked daily from the same page. Source: routerplus.com/deepseek-pass (read 2026-12-30)."
+    noteDe: "Offiziell: 50 $ pro Monat kaufen 1.500 $ DeepSeek-V4.1-Flash-Nutzung zu DeepSeek-Peak-Listenpreisen. Kein 5-Stunden- oder Wochenlimit; die ersten 24 Stunden eines ersten Passes sind auf 20 % des Monats begrenzt. 20 gleichzeitige Requests, 300 Requests pro Minute. Overage laeuft ueber Prepaid-Credit zu 0,04 $ Input, 0,0008 $ cached Input und 0,16 $ Output pro 1 Mio Tokens. Neue Paesse waren am 30.12.2026 pausiert; der Status wird taeglich von derselben Seite neu geprueft. Quelle: routerplus.com/deepseek-pass (gelesen 2026-12-30)."
+
+  # --- Vercel Token Pass: ein geteilter Pool pro Team, je Modell ein Multiplikator.
+  # Die Modellpreise unten sind Listenpreis mal Multiplikator, also das, was der Nutzer
+  # tatsaechlich an Nutzung bekommt (GLM 5.3 1x, GLM 5.4 1,33x, DeepSeek 2x, Kimi/Ergo/GLM Flash 4x).
+  - id: vercel-token-pass
+    provider: vercel
+    name: Vercel Token Pass
+    price: { monthlyUsd: 5, paidPrice: 5, advertisedPrice: 5, currency: USD, billingNote: "$5 per team per month; Hobby and Pro teams only, shared across the team" }
+    meter: dollar_usage
+    disclosure: disclosed
+    tag: "usage in USD"
+    tagDe: "Nutzung in USD"
+    dollarPlan:
+      usd: 100
+      source: "vercel.com/docs/ai-gateway/token-pass (read 2026-12-30)"
+      note: "One shared allowance covering up to $100 in list-price usage; the rates below are the model list price times the tier multiplier (GLM 5.3 1x, GLM 5.4 1.33x, DeepSeek V4.1 Flash 2x, Kimi K3/K3.1 Pro 4x, Amazon Ergo 1.0 4x, GLM 5.3 Flash 4x). DeepSeek is billed at the flat off-peak list price 24/7 ($0.15/$0.003/$0.60), so 2x gives $0.30/$0.006/$1.20 and $50 of allowance at off-peak rates"
+      models:
+      - { model: "Kimi K3", input: 12, cachedRead: 1.2, output: 60 }
+      - { model: "Kimi K3.1 Pro", input: 8, cachedRead: 0.8, output: 40 }
+      - { model: "GLM 5.3", input: 1.4, cachedRead: 0.26, output: 4.4 }
+      - { model: "GLM 5.3 Flash", input: 0.6, cachedRead: 0.12, output: 2 }
+      - { model: "GLM 5.4", input: 1.6, cachedRead: 0.293333, output: 5.333333 }
+      - { model: "DeepSeek V4.1 Flash", input: 0.3, cachedRead: 0.006, output: 1.2 }
+      - { model: "Ergo 1.0", input: 4, cachedRead: 0.12, output: 12 }
+    quotas:
+      - { label: "5h window", unit: "USD usage", amount: 20, window: "5h", refresh: fixed, disclosure: exact }
+      - { label: "Monthly", unit: "USD usage", amount: 100, window: month, refresh: monthly, disclosure: exact }
+    lastVerified: 2026-12-30
+    note: "Official: $5 per team per month, one shared monthly allowance covering up to $100 in list-price usage across the featured models (Kimi K3, Kimi K3.1 Pro, GLM 5.3, GLM 5.3 Flash, GLM 5.4, DeepSeek V4.1 Flash 1017/1214, Amazon Ergo 1.0). A fixed 5-hour window caps usage at 20% of the monthly allowance ($20) starting with the first request; no rollover. Hobby and Pro teams only, Enterprise excluded. Zero data retention, no training. When the allowance or window is hit, standard credentials fall back to AI Gateway credits; Token Pass-scoped keys fail with 429/403. Allowance is shared across the team; misuse like pooling or proxying across teams is prohibited. Source: vercel.com/docs/ai-gateway/token-pass (read 2026-12-30)."
+    noteDe: "Offiziell: 5 $ pro Team pro Monat, ein gemeinsames Monatskontingent fuer bis zu 100 $ Listenpreis-Nutzung ueber die Featured-Modelle (Kimi K3, Kimi K3.1 Pro, GLM 5.3, GLM 5.3 Flash, GLM 5.4, DeepSeek V4.1 Flash 1017/1214, Amazon Ergo 1.0). Ein festes 5-Stunden-Fenster begrenzt die Nutzung ab dem ersten Request auf 20 % des Monatskontingents (20 $); kein Rollover. Nur Hobby- und Pro-Teams, Enterprise ausgeschlossen. Zero Data Retention, kein Training. Ist das Kontingent oder Fenster aufgebraucht, fallen Standard-Credentials auf AI-Gateway-Credits zurueck; Token-Pass-Keys antworten mit 429/403. Das Kontingent gilt fuer das Team; Missbrauch wie Pooling oder Proxy ueber Teams ist untersagt. Quelle: vercel.com/docs/ai-gateway/token-pass (gelesen 2026-12-30)."
+
+  - id: vercel-token-pass-plus
+    provider: vercel
+    name: Vercel Token Pass Plus
+    price: { monthlyUsd: 20, paidPrice: 20, advertisedPrice: 20, currency: USD, billingNote: "$20 per team per month; Hobby and Pro teams only, shared across the team" }
+    meter: dollar_usage
+    disclosure: disclosed
+    tag: "usage in USD"
+    tagDe: "Nutzung in USD"
+    dollarPlan:
+      usd: 200
+      source: "vercel.com/docs/ai-gateway/token-pass (read 2026-12-30)"
+      note: "One shared allowance covering up to $200 in list-price usage; the rates below are model list price times the tier multiplier (GLM 5.3 1x, GLM 5.4 1.33x, DeepSeek V4.1 Flash 2x, Kimi K3/K3.1 Pro 4x, Amazon Ergo 1.0 4x, GLM 5.3 Flash 4x). DeepSeek is billed at the flat off-peak list price 24/7. No 5-hour windows on Plus"
+      models:
+      - { model: "Kimi K3", input: 12, cachedRead: 1.2, output: 60 }
+      - { model: "Kimi K3.1 Pro", input: 8, cachedRead: 0.8, output: 40 }
+      - { model: "GLM 5.3", input: 1.4, cachedRead: 0.26, output: 4.4 }
+      - { model: "GLM 5.3 Flash", input: 0.6, cachedRead: 0.12, output: 2 }
+      - { model: "GLM 5.4", input: 1.6, cachedRead: 0.293333, output: 5.333333 }
+      - { model: "DeepSeek V4.1 Flash", input: 0.3, cachedRead: 0.006, output: 1.2 }
+      - { model: "Ergo 1.0", input: 4, cachedRead: 0.12, output: 12 }
+    quotas:
+      - { label: "Monthly", unit: "USD usage", amount: 200, window: month, refresh: monthly, disclosure: exact }
+    lastVerified: 2026-12-30
+    note: "Official: $20 per team per month, one shared monthly allowance covering up to $200 in list-price usage across the featured models, twice the Token Pass allowance per model, no 5-hour windows. Hobby and Pro teams only, Enterprise excluded. Zero data retention, no training, no rollover. When the allowance is used up, standard credentials fall back to AI Gateway credits; Token Pass-scoped keys fail with 403 until the next billing period. Source: vercel.com/docs/ai-gateway/token-pass (read 2026-12-30)."
+    noteDe: "Offiziell: 20 $ pro Team pro Monat, ein gemeinsames Monatskontingent fuer bis zu 200 $ Listenpreis-Nutzung ueber die Featured-Modelle, doppelt so viel wie Token Pass pro Modell, ohne 5-Stunden-Fenster. Nur Hobby- und Pro-Teams, Enterprise ausgeschlossen. Zero Data Retention, kein Training, kein Rollover. Ist das Kontingent aufgebraucht, fallen Standard-Credentials auf AI-Gateway-Credits zurueck; Token-Pass-Keys antworten mit 403 bis zur naechsten Abrechnungsperiode. Quelle: vercel.com/docs/ai-gateway/token-pass (gelesen 2026-12-30)."
+
+  # --- OpenKodo: Listenpreise ohne Aufschlag, ein Pool pro Monat, je Modell eine
+  # Obergrenze (Multiplikator = Pool / Obergrenze, in die Modellpreise gerechnet).
+  # Preisquelle: openkodo.ai/pricing (live gerendert) und FAQ: Lite 40 $, Pro 200 $.
+  # Die Docs-Seite openkodo.ai/docs/models nennt noch 60 $ / 250 $ (Widerspruch notiert).
+  - id: openkodo-lite
+    provider: openkodo
+    name: OpenKodo Lite
+    price: { monthlyUsd: 4.99, paidPrice: 4.99, advertisedPrice: 4.99, currency: USD, altPrice: 4.08, yearlyUsd: 48.96, billingNote: "$4.99 per month; annual billing $4.08/month on the pricing page" }
+    meter: dollar_usage
+    disclosure: disclosed
+    tag: "usage in USD"
+    tagDe: "Nutzung in USD"
+    dollarPlan:
+      usd: 40
+      source: "openkodo.ai/pricing (read 2026-12-30)"
+      note: "$40 of monthly usage at vendor list prices; the rates below multiply list price by the model multiplier (pool / per-model cap: DeepSeek 1x, GLM 5.3 Flash 1x, GLM 5.3 1.14x, Kimi 2x, DeepSeek 1214 Fast 4x, DeepSeek V4 Pro and Hunyuan 8x), so a row spends its real share of the $40. DeepSeek is half price off-peak (Mon-Fri 01-04 and 06-10 UTC)"
+      models:
+      - { model: "DeepSeek V4.1 Flash 1017", input: 0.3, cachedRead: 0.006, output: 1.2 }
+      - { model: "DeepSeek V4.1 Flash 1214", input: 0.3, cachedRead: 0.006, output: 1.2 }
+      - { model: "GLM 5.3 Flash", input: 0.15, cachedRead: 0.03, output: 0.5 }
+      - { model: "GLM 5.3", input: 1.6, cachedRead: 0.297143, output: 5.028571 }
+      - { model: "Kimi K3.2 Flash", input: 0.36, cachedRead: 0.008, output: 1.44 }
+      - { model: "DeepSeek V4.1 Flash 1214 Fast", input: 1.2, cachedRead: 0.024, output: 4.8 }
+      - { model: "DeepSeek V4 Pro 0813", input: 10.56, cachedRead: 0.352, output: 31.68 }
+      - { model: "Hunyuan 4", input: 6.672, cachedRead: 0.336, output: 20.008 }
+      - { model: "Hunyuan 4 Flash", input: 0.56, cachedRead: 0.024, output: 2.248 }
+      - { model: "Hunyuan 4.1 Flash", input: 0.56, cachedRead: 0.024, output: 2.24 }
+    quotas:
+      - { label: "5h window", unit: "USD usage", amount: 4, window: "5h", refresh: fixed, disclosure: exact }
+      - { label: "7-day window", unit: "USD usage", amount: 10, window: week, refresh: fixed, disclosure: exact }
+      - { label: "Monthly", unit: "USD usage", amount: 40, window: month, refresh: monthly, disclosure: exact }
+    lastVerified: 2026-12-30
+    note: "Official: $4.99 per month with $40 of monthly usage at vendor list prices, a fixed monthly limit per model plus a 0%-fee 1:1 Wallet ($10 to $500 top-up, never expires, 60 concurrent). At most 10% of the plan per 5 hours and 25% per 7 days from plan start. 5 API keys, 3 concurrent requests, 90-day analytics. Lite includes the DeepSeek, GLM, Hunyuan and Kimi K3.2 Flash open models; Beam 1.0 Contributor is free (free until 31.01.2027 in the public catalog). Billing is USD excl. tax, auto-renews. Provider claims zero data retention and no training, but the public model catalog (openkodo.ai/api/public/models) marks only DeepSeek, GLM, MiniMax, Hunyuan and Muse models zero_data_retention while Claude and GPT models are false. Pricing page and FAQ say Lite $40 / Pro $200; the Models docs page and meta description still say Lite $60 / Pro $250, the live pricing page and FAQ are used here. Source: openkodo.ai/pricing, openkodo.ai/docs/faq and openkodo.ai/api/public/models (read 2026-12-30)."
+    noteDe: "Offiziell: 4,99 $ pro Monat mit 40 $ Monatsnutzung zu Anbieter-Listenpreisen, eine feste Monatsobergrenze je Modell plus 1:1-Wallet ohne Gebuehr (10 $ bis 500 $ Aufladung, verfaellt nie, 60 parallel). Hoechstens 10 % des Plans pro 5 Stunden und 25 % pro 7 Tage ab Planstart. 5 API-Keys, 3 parallele Requests, 90 Tage Analytics. Lite enthaelt die offenen Modelle von DeepSeek, GLM, Hunyuan und Kimi K3.2 Flash; Beam 1.0 Contributor ist gratis (laut oeffentlichem Katalog frei bis 31.01.2027). Abrechnung in USD ohne Steuer, verlaengert sich automatisch. Der Anbieter nennt Zero Data Retention und kein Training, der oeffentliche Modellkatalog (openkodo.ai/api/public/models) markiert aber nur DeepSeek, GLM, MiniMax, Hunyuan- und Muse-Modelle mit zero_data_retention, Claude- und GPT-Modelle mit false. Preisseite und FAQ nennen Lite 40 $ / Pro 200 $; die Models-Doku und die Meta-Description nennen noch 60 $ / 250 $, hier gilt die live gerenderte Preisseite mit FAQ. Quelle: openkodo.ai/pricing, openkodo.ai/docs/faq und openkodo.ai/api/public/models (gelesen 2026-12-30)."
+
+  - id: openkodo-pro
+    provider: openkodo
+    name: OpenKodo Pro
+    price: { monthlyUsd: 19.9, paidPrice: 19.9, advertisedPrice: 19.9, currency: USD, altPrice: 16.58, yearlyUsd: 198.96, billingNote: "$19.90 per month; annual billing $16.58/month on the pricing page" }
+    meter: dollar_usage
+    disclosure: disclosed
+    tag: "usage in USD"
+    tagDe: "Nutzung in USD"
+    dollarPlan:
+      usd: 200
+      source: "openkodo.ai/pricing (read 2026-12-30)"
+      note: "$200 of monthly usage at vendor list prices; the rates below multiply list price by the model multiplier (pool / per-model cap: DeepSeek 1x, GLM 5.3 Flash 1.11x, GLM 5.3 1.33x, Kimi 2x, DeepSeek Economy 1214/MiniMax 2.5x, Claude Haiku and DeepSeek Fast 4x, DeepSeek Eco and Muse 5x, DeepSeek V4 Pro 6.67x, Hunyuan 10x)"
+      models:
+      - { model: "DeepSeek V4.1 Flash 1017", input: 0.3, cachedRead: 0.006, output: 1.2 }
+      - { model: "DeepSeek V4.1 Flash 1214", input: 0.3, cachedRead: 0.006, output: 1.2 }
+      - { model: "GLM 5.3 Flash", input: 0.166667, cachedRead: 0.033333, output: 0.555556 }
+      - { model: "GLM 5.3", input: 1.866667, cachedRead: 0.346667, output: 5.866667 }
+      - { model: "Kimi K3.2 Flash", input: 0.36, cachedRead: 0.008, output: 1.44 }
+      - { model: "DeepSeek V4.1 Flash Economy 1214", input: 0.6, cachedRead: 0.0125, output: 2.4 }
+      - { model: "MiniMax M4", input: 2, cachedRead: 0.125, output: 7.75 }
+      - { model: "Claude Haiku 5.5", input: 0.4, cachedRead: 0.04, output: 2 }
+      - { model: "DeepSeek V4.1 Flash 1214 Fast", input: 1.2, cachedRead: 0.024, output: 4.8 }
+      - { model: "DeepSeek V4.1 Flash Eco", input: 1.5, cachedRead: 0.03, output: 6 }
+      - { model: "Muse Ember 1.1", input: 0.28, cachedRead: 0.008, output: 1.4 }
+      - { model: "DeepSeek V4 Pro 0813", input: 8.8, cachedRead: 0.293333, output: 26.4 }
+      - { model: "Hunyuan 4", input: 8.34, cachedRead: 0.42, output: 25.01 }
+      - { model: "Hunyuan 4 Flash", input: 0.7, cachedRead: 0.03, output: 2.81 }
+      - { model: "Hunyuan 4.1 Flash", input: 0.7, cachedRead: 0.03, output: 2.8 }
+    quotas:
+      - { label: "5h window", unit: "USD usage", amount: 20, window: "5h", refresh: fixed, disclosure: exact }
+      - { label: "7-day window", unit: "USD usage", amount: 50, window: week, refresh: fixed, disclosure: exact }
+      - { label: "Monthly", unit: "USD usage", amount: 200, window: month, refresh: monthly, disclosure: exact }
+    lastVerified: 2026-12-30
+    note: "Official: $19.90 per month with $200 of monthly usage at vendor list prices, a fixed monthly limit per model plus a 0%-fee 1:1 Wallet ($10 to $500 top-up, never expires, 60 concurrent). At most 10% of the plan per 5 hours and 25% per 7 days from plan start. 20 API keys, 12 concurrent requests, 1-year analytics. Pro adds MiniMax M4, Claude Haiku 5.5 and closed-source Claude and GPT flagships via credits, plus funded Wallet access to every active model. Billing is USD excl. tax, auto-renews. Provider claims zero data retention and no training, but the public model catalog (openkodo.ai/api/public/models) marks only DeepSeek, GLM, MiniMax, Hunyuan and Muse models zero_data_retention while Claude and GPT models are false. Pricing page and FAQ say Lite $40 / Pro $200; the Models docs and meta description still say Lite $60 / Pro $250, the live pricing page and FAQ are used here. Go ($9.90, $120) is legacy only; Team tiers are not published on the pricing page. Source: openkodo.ai/pricing and openkodo.ai/docs/faq (read 2026-12-30)."
+    noteDe: "Offiziell: 19,90 $ pro Monat mit 200 $ Monatsnutzung zu Anbieter-Listenpreisen, eine feste Monatsobergrenze je Modell plus 1:1-Wallet ohne Gebuehr (10 $ bis 500 $ Aufladung, verfaellt nie, 60 parallel). Hoechstens 10 % des Plans pro 5 Stunden und 25 % pro 7 Tage ab Planstart. 20 API-Keys, 12 parallele Requests, 1 Jahr Analytics. Pro ergaenzt MiniMax M4, Claude Haiku 5.5 und geschlossene Claude- und GPT-Flagships ueber Credits sowie ueber das aufgeladene Wallet Zugang zu jedem aktiven Modell. Abrechnung in USD ohne Steuer, verlaengert sich automatisch. Der Anbieter nennt Zero Data Retention und kein Training, der oeffentliche Modellkatalog (openkodo.ai/api/public/models) markiert aber nur DeepSeek, GLM, MiniMax, Hunyuan- und Muse-Modelle mit zero_data_retention, Claude- und GPT-Modelle mit false. Preisseite und FAQ nennen Lite 40 $ / Pro 200 $; die Models-Doku und die Meta-Description nennen noch 60 $ / 250 $, hier gilt die live gerenderte Preisseite mit FAQ. Go (9,90 $, 120 $) ist nur noch Legacy; Team-Tarife stehen nicht auf der Preisseite. Quelle: openkodo.ai/pricing und openkodo.ai/docs/faq (gelesen 2026-12-30)."
+
+  # --- Qwen Token Plan Team Edition (Alibaba Cloud Model Studio, nur Singapur) ---
+  # Sitze teilen keine Credits; Shared Usage Pack 700 $ fuer 625.000 Credits, 1 Monat gueltig.
+  - id: qwen-token-team-standard
+    provider: alibaba
+    name: Qwen Token Plan Team Standard (per seat)
+    price: { monthlyUsd: 20, paidPrice: 20, advertisedPrice: 20, currency: USD, billingNote: "$20 per seat per month; monthly or auto-renewing" }
+    meter: credits
+    disclosure: disclosed
+    quotas:
+      - { label: "Monthly", unit: credits, amount: 25000, window: month, refresh: monthly, disclosure: exact }
+    lastVerified: 2026-12-30
+    note: "Official: Token Plan Team Edition is sold by the seat, $20 per seat per month with 25,000 Credits per seat per month (Standard seat; 25,000 credits). Seats do not share credits; overage is covered by a Shared Usage Pack ($700 for 625,000 Credits, valid one month). Up to 1,000 seats, SSO, per-member caps, own team API keys, contractual no-training on conversation data. Singapore region only. Credits are deducted per model and call (coefficients not published); no YAML rate can be derived. Sources: alibabacloud.com/help/en/model-studio/token-plan-team-overview and docs.qwencloud.com/token-plan/team/token-plan-team-overview (read 2026-12-30)."
+    noteDe: "Offiziell: Die Token Plan Team Edition wird pro Sitz verkauft, 20 $ pro Sitz pro Monat mit 25.000 Credits pro Sitz und Monat (Standard-Sitz). Sitze teilen ihre Credits nicht; Mehrverbrauch deckt ein Shared Usage Pack (700 $ fuer 625.000 Credits, einen Monat gueltig). Bis 1.000 Sitze, SSO, Caps pro Mitglied, eigene Team-API-Keys, vertraglich kein Training auf Gespraechsdaten. Nur Region Singapur. Credits werden je Modell und Aufruf abgezogen (Koeffizienten nicht veroeffentlicht), daraus laesst sich keine Rate ableiten. Quellen: alibabacloud.com/help/en/model-studio/token-plan-team-overview und docs.qwencloud.com/token-plan/team/token-plan-team-overview (gelesen 2026-12-30)."
+
+  - id: qwen-token-team-advanced
+    provider: alibaba
+    name: Qwen Token Plan Team Advanced (per seat)
+    price: { monthlyUsd: 75, paidPrice: 75, advertisedPrice: 75, currency: USD, billingNote: "$75 per seat per month; monthly or auto-renewing" }
+    meter: credits
+    disclosure: disclosed
+    quotas:
+      - { label: "Monthly", unit: credits, amount: 100000, window: month, refresh: monthly, disclosure: exact }
+    lastVerified: 2026-12-30
+    note: "Official: Token Plan Team Edition Advanced seat, $75 per seat per month with 100,000 Credits per seat per month. Seats do not share credits; overage via Shared Usage Pack ($700 for 625,000 Credits, one month). Up to 1,000 seats, SSO, per-member caps, own team API keys, contractual no-training. Singapore region only. Credits are deducted per model and call, coefficients not published. Sources: alibabacloud.com/help/en/model-studio/token-plan-team-overview and docs.qwencloud.com/token-plan/team/token-plan-team-overview (read 2026-12-30)."
+    noteDe: "Offiziell: Token Plan Team Edition Advanced-Sitz, 75 $ pro Sitz pro Monat mit 100.000 Credits pro Sitz und Monat. Sitze teilen ihre Credits nicht; Mehrverbrauch ueber Shared Usage Pack (700 $ fuer 625.000 Credits, ein Monat). Bis 1.000 Sitze, SSO, Caps pro Mitglied, eigene Team-API-Keys, vertraglich kein Training. Nur Region Singapur. Credits werden je Modell und Aufruf abgezogen, Koeffizienten nicht veroeffentlicht. Quellen: alibabacloud.com/help/en/model-studio/token-plan-team-overview und docs.qwencloud.com/token-plan/team/token-plan-team-overview (gelesen 2026-12-30)."
+
+  - id: qwen-token-team-premium
+    provider: alibaba
+    name: Qwen Token Plan Team Premium (per seat)
+    price: { monthlyUsd: 180, paidPrice: 180, advertisedPrice: 180, currency: USD, billingNote: "$180 per seat per month; monthly or auto-renewing" }
+    meter: credits
+    disclosure: disclosed
+    quotas:
+      - { label: "Monthly", unit: credits, amount: 250000, window: month, refresh: monthly, disclosure: exact }
+    lastVerified: 2026-12-30
+    note: "Official: Token Plan Team Edition Premium seat, $180 per seat per month with 250,000 Credits per seat per month (cut from $200 on 05.11.2026). Seats do not share credits; overage via Shared Usage Pack ($700 for 625,000 Credits, one month). Up to 1,000 seats, SSO, per-member caps, own team API keys, contractual no-training. Singapore region only. Credits are deducted per model and call, coefficients not published. Sources: alibabacloud.com/help/en/model-studio/token-plan-team-overview and docs.qwencloud.com/token-plan/team/token-plan-team-overview (read 2026-12-30)."
+    noteDe: "Offiziell: Token Plan Team Edition Premium-Sitz, 180 $ pro Sitz pro Monat mit 250.000 Credits pro Sitz und Monat (am 05.11.2026 von 200 $ gesenkt). Sitze teilen ihre Credits nicht; Mehrverbrauch ueber Shared Usage Pack (700 $ fuer 625.000 Credits, ein Monat). Bis 1.000 Sitze, SSO, Caps pro Mitglied, eigene Team-API-Keys, vertraglich kein Training. Nur Region Singapur. Credits werden je Modell und Aufruf abgezogen, Koeffizienten nicht veroeffentlicht. Quellen: alibabacloud.com/help/en/model-studio/token-plan-team-overview und docs.qwencloud.com/token-plan/team/token-plan-team-overview (gelesen 2026-12-30)."
 
   # Augment Code: Dollar-Volumen offiziell, gilt fuer LLM, Context Engine und Compute.
   - id: augment-standard

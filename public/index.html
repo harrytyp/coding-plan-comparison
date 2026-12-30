@@ -1487,6 +1487,7 @@ main > .page-title {
             <label class="privacy-filter"><input type="checkbox" data-attr="unknown"><span data-i18n="attr.unknown">not stated</span></label>
             <label class="privacy-filter"><input type="checkbox" id="noapi-toggle"><span data-i18n="plans.includeNoApi">Include no-API plans</span></label>
             <label class="privacy-filter"><input type="checkbox" id="training-toggle"><span data-i18n="plans.includeTraining">Include models that train on your data</span></label>
+            <label class="privacy-filter"><input type="checkbox" id="paused-toggle"><span data-i18n="plans.includePaused">Include plans not currently purchasable</span></label>
             <label class="privacy-filter" id="tierd-filter"><input type="checkbox" id="tierd-toggle"><span data-i18n="plans.includePriceBased">Include price-based plans (Kimi)</span></label>
           </div>
           <div class="attr-filter" id="cap-filter">
@@ -2074,7 +2075,7 @@ main > .page-title {
 <button id="back-top" type="button" hidden aria-label="Back to top">↑</button>
 
 <script src="vendor/d3-zoom.min.js"></script>
-<script src="app.js?v=20261215"></script>
+<script src="app.js?v=20261230"></script>
 <script>
 /* =========================================================================
    Presentation helpers on top of the shared app.js renderer. Both blocks

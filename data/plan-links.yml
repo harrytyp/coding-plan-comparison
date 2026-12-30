@@ -6,7 +6,7 @@
 # Fehlt ein Anbieter, bekommt der Plan keinen Link, statt auf eine geratene
 # Adresse zu zeigen.
 
-checkedAt: "2026-10-26"
+checkedAt: "2026-12-30"
 
 providers:
   alibaba: "https://www.alibabacloud.com/help/en/model-studio/coding-plan"
@@ -33,6 +33,7 @@ providers:
   ollama: "https://ollama.com/pricing"
   openai: "https://chatgpt.com/pricing/"
   opencode: "https://opencode.ai/zen"
+  openkodo: "https://openkodo.ai/pricing"
   opendesign: "https://open-design.ai/pricing/"
   openhands: "https://www.openhands.dev/pricing"
   qoder: "https://qoder.com/pricing"
@@ -40,6 +41,7 @@ providers:
   refact: "https://refact.ai/"
   replit: "https://replit.com/pricing"
   roocode: "https://roomote.dev/"
+  routerplus: "https://routerplus.com/deepseek-pass"
   sourcegraph: "https://ampcode.com/pricing"
   stackblitz: "https://bolt.new/pricing"
   standardcompute: "https://standardcompute.com/pricing"
@@ -53,10 +55,17 @@ providers:
 
 # Plaene, deren Uebersicht nicht die allgemeine Tarifseite des Anbieters ist.
 plans:
+  vercel-token-pass: "https://vercel.com/docs/ai-gateway/token-pass"
+  vercel-token-pass-plus: "https://vercel.com/docs/ai-gateway/token-pass"
+  qwen-token-team-standard: "https://www.alibabacloud.com/help/en/model-studio/token-plan-team-overview"
+  qwen-token-team-advanced: "https://www.alibabacloud.com/help/en/model-studio/token-plan-team-overview"
+  qwen-token-team-premium: "https://www.alibabacloud.com/help/en/model-studio/token-plan-team-overview"
+  antigravity-free: "https://antigravity.google/pricing"
+  google-ai-plus: "https://antigravity.google/pricing"
+  gemini-team-standard: "https://antigravity.google/pricing?tab=business"
+  gemini-team-premium: "https://antigravity.google/pricing?tab=business"
+  gemini-enterprise: "https://antigravity.google/pricing?tab=business"
   qwen-token-personal-lite: "https://www.alibabacloud.com/help/en/model-studio/token-plan-personal-overview"
   qwen-token-personal-essential: "https://www.alibabacloud.com/help/en/model-studio/token-plan-personal-overview"
   qwen-token-personal-standard: "https://www.alibabacloud.com/help/en/model-studio/token-plan-personal-overview"
   qwen-token-personal-pro: "https://www.alibabacloud.com/help/en/model-studio/token-plan-personal-overview"
-  gemini-code-assist-individual: "https://codeassist.google/products/individual"
-  gemini-code-assist-standard: "https://codeassist.google/products/standard"
-  gemini-code-assist-enterprise: "https://codeassist.google/products/enterprise"

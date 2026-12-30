@@ -211,6 +211,10 @@ const I18N = {
     "plans.caps": "Capabilities",
     "plans.includeNonGen": "Include models without output",
     "plans.nonGenHidden": "models without output hidden",
+    "plans.includePaused": "Include plans not currently purchasable",
+    "plans.pausedHidden": "not purchasable hidden",
+    "plans.pausedBadge": "Paused",
+    "plans.pausedBadge.title": "Not currently purchasable (new subscriptions paused)",
     "cap.vision": "Image input",
     "cap.audio": "Audio",
     "cap.imageOut": "Image output",
@@ -623,6 +627,10 @@ const I18N = {
     "plans.caps": "Fähigkeiten",
     "plans.includeNonGen": "Modelle ohne Ausgabe einblenden",
     "plans.nonGenHidden": "Modelle ohne Ausgabe ausgeblendet",
+    "plans.includePaused": "Nicht kaufbare Pläne einblenden",
+    "plans.pausedHidden": "Nicht kaufbar ausgeblendet",
+    "plans.pausedBadge": "Pausiert",
+    "plans.pausedBadge.title": "Aktuell nicht kaufbar (Neukauf pausiert)",
     "cap.vision": "Bildeingang",
     "cap.audio": "Audio",
     "cap.imageOut": "Bildausgang",
@@ -1231,6 +1239,12 @@ function syncFilterChips() {
     chips.push({ label: t("plans.includeTraining"), clear: () => { includeTraining = false; syncTrainingBoxes(); rerender(); } });
   } else {
     if (hiddenTrainingCount) chips.push({ label: `${t("plans.trainingHidden")} (${hiddenTrainingCount})`, clear: () => { includeTraining = true; syncTrainingBoxes(); rerender(); } });
+  }
+  // Nicht kaufbare Tarife (z.B. pausiert): Chip macht sie zaehlbar und einblendbar
+  if (includePaused) {
+    chips.push({ label: t("plans.includePaused"), clear: () => { includePaused = false; syncPausedBox(); rerender(); } });
+  } else if (hiddenPausedCount) {
+    chips.push({ label: `${t("plans.pausedHidden")} (${hiddenPausedCount})`, clear: () => { includePaused = true; syncPausedBox(); rerender(); } });
   if (hiddenNonGenCount) chips.push({ label: `${t("plans.nonGenHidden")} (${hiddenNonGenCount})`, clear: () => { includeNonGen = true; syncNonGenBox(); rerender(); } });
   for (const key of capFilter) chips.push({ label: t(`cap.${key}`), clear: () => { capFilter.delete(key); syncCapBoxes(); rerender(); } });
   }
@@ -1355,10 +1369,12 @@ let includeTraining = false; // Modelle, die auf den Daten trainieren, per Defau
 // Faehigkeiten (Vision, Audio, Bildausgang) und Modelle ohne Textausgabe (Entscheidungsmodelle,
 // Abrechnungseinheiten). Ohne Ausgabe per Default aus, weil dort nichts zu vergleichen ist.
 let includeNonGen = false;
+let includePaused = false; // Tarife, die aktuell nicht gekauft werden koennen (z.B. RouterPlus), per Default aus
 let capFilter = new Set();
 let hiddenNoApiCount = 0;   // wie viele Zeilen der aktuelle Filter gerade ausblendet (fuer die Chips)
 let hiddenTrainingCount = 0;
 let hiddenNonGenCount = 0;
+let hiddenPausedCount = 0;
 // "no API" steht als manueller Tag aus overrides.yml am Plan, nicht in den Zahlen
 function isNoApi(c) { return /(cli|no api|kein api)/i.test(c.planTag ?? ""); }
 
@@ -1677,6 +1693,7 @@ function buildCombos() {
         priceDisplay,
         meter: plan.meter,
         waitlist: plan.price?.waitlist === true,
+        status: plan.status ?? null,
         dataTier: plan.dataTier ?? null,
         // Manuelle Hinweise (overrides.yml): kurzer Tag fuer Tabellen, langer Text fuer Details
         planTag: lang === "de" ? (plan.tagDe ?? plan.tag ?? null) : (plan.tag ?? null),
@@ -1996,6 +2013,9 @@ function syncCapBoxes() {
 function syncTrainingBoxes() {
   const bar = $("#training-toggle"); if (bar) bar.checked = includeTraining;
 }
+function syncPausedBox() {
+  const box = $("#paused-toggle"); if (box) box.checked = includePaused;
+}
 
 function attrMatches(c) {
   for (const k of attrFilter) {
@@ -2124,9 +2144,13 @@ function renderPlans() {
   // weil dazu keine Aussage existiert und die Zeile sonst stillschweigend verschwindet.
   hiddenTrainingCount = combos.filter((c) => c.noTraining === false).length;
   if (!includeTraining) combos = combos.filter((c) => c.noTraining !== false);
+  if (!includePaused) combos = combos.filter((c) => c.status !== "paused");
   // Modelle ohne Ausgabe (Entscheidungsmodelle, Abrechnungseinheiten) per Default aus.
   hiddenNonGenCount = combos.filter((c) => c.cap && !c.cap.generates).length;
   if (!includeNonGen) combos = combos.filter((c) => !(c.cap && !c.cap.generates));
+  // Aktuell nicht kaufbare Tarife per Default aus, gleiche Logik wie No-API/Training.
+  hiddenPausedCount = combos.filter((c) => c.status === "paused").length;
+  if (!includePaused) combos = combos.filter((c) => c.status !== "paused");
   // Faehigkeiten: nur Zeilen, die alle gesetzten Bedingungen erfuellen.
   if (capFilter.size) {
     combos = combos.filter((c) => {
@@ -2226,7 +2250,10 @@ function renderCell(col, c) {
       const wl = c.waitlist === true
         ? `<div class="waitlist-badge" title="${t("plans.waitlist.title")}">${t("plans.waitlist")}</div>`
         : "";
-      return `<td data-label="${t("plans.th.price")}"><span class="num">${priceStr}</span>${wl}</td>`;
+      const paused = c.status === "paused"
+        ? `<div class="waitlist-badge" title="${t("plans.pausedBadge.title")}">${t("plans.pausedBadge")}</div>`
+        : "";
+      return `<td data-label="${t("plans.th.price")}"><span class="num">${priceStr}</span>${wl}${paused}</td>`;
     }
     case "privacy": return `<td class="td-attrs" data-label="${t("plans.th.privacy")}">${attrCell(c)}</td>`;
     default: return "";
@@ -2539,6 +2566,7 @@ function renderDashboardInner(light) {
   // Gleiche Ausschluesse wie die Tabelle: sonst zeigt der Plot Zeilen,
   // die in der Liste per Default fehlen (und umgekehrt).
   if (!includeTraining) combos = combos.filter((c) => c.noTraining !== false);
+  if (!includePaused) combos = combos.filter((c) => c.status !== "paused");
 
   points = combos.map((c) => ({
     combo: c,
@@ -3335,7 +3363,7 @@ function renderCalculator() {
   if (!list || !data) return;
   const rate = exchangeRates[currency] ?? 1;
   const budgetUsd = calcBudget / rate;
-  let combos = buildCombos().filter((c) => !c.metered && c.price != null && c.price <= budgetUsd + 1e-9);
+  let combos = buildCombos().filter((c) => !c.metered && c.price != null && c.price <= budgetUsd + 1e-9 && (includePaused || c.status !== "paused"));
   if (calcScore > 0) combos = combos.filter((c) => (c.score ?? 0) >= calcScore);
   if (!includePriceBased) combos = combos.filter((c) => c.dataTier !== "D");
   // Ohne API-Zugang sind die Token-Raten nicht vergleichbar , gleiche Logik wie Tier D
@@ -3523,6 +3551,7 @@ function filteredCombos() {
   if (attrFilter.size) combos = combos.filter(attrMatches);
   if (!includePriceBased) combos = combos.filter((c) => c.dataTier !== "D");
   if (!includeNoApi) combos = combos.filter((c) => !isNoApi(c));
+  if (!includePaused) combos = combos.filter((c) => c.status !== "paused");
   // Ausgeblendete Trainings-Zeilen zaehlen, damit der Chip in der Filterleiste
   // sie anbietet. Hier (nicht nur in renderPlans), weil die Gratis-Modelle im
   // metered-Kanal liegen und dort sonst unsichtbar ausgefiltert wuerden.
@@ -4396,6 +4425,13 @@ function init() {
   const noapiToggle = $("#noapi-toggle");
   if (noapiToggle) noapiToggle.addEventListener("change", (e) => {
     includeNoApi = e.target.checked;
+    rerender();
+  });
+
+  // Nicht kaufbare Tarife per Default aus, per Schalter einblendbar
+  const pausedToggle = $("#paused-toggle");
+  if (pausedToggle) pausedToggle.addEventListener("change", (e) => {
+    includePaused = e.target.checked;
     rerender();
   });
 

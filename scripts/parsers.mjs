@@ -868,7 +868,24 @@ export function parseModelsDev(raw) {
   return { source: "models.dev", count, nonDefault, textOnly };
 }
 
+// ---------- Parser: RouterPlus Pass (HTML) ----------
+// Drei Tarifkarten (dsp-plan--pass/plus/max); "is-paused" plus "Back soon" heisst:
+// Neukauf ausgesetzt. Preise stehen in overrides.yml, hier zaehlt nur der Kaufstatus.
+export function parseRouterplusPass(html) {
+  const tierToId = { pass: "routerplus-pass", plus: "routerplus-pass-plus", max: "routerplus-pass-max" };
+  const out = { pausedPlans: [] };
+  const articles = [...html.matchAll(/<article[^>]*class="([^"]*dsp-plan[^"]*)"[^>]*>([\s\S]*?)<\/article>/g)];
+  for (const [, cls, body] of articles) {
+    const tier = /dsp-plan--(pass|plus|max)\b/.exec(cls)?.[1];
+    if (!tier) continue;
+    out.pausedPlans.push({ id: tierToId[tier], tier, paused: /is-paused/.test(cls) || /Back soon/i.test(body) });
+  }
+  if (!out.pausedPlans.length) throw new Error("routerplus-pass: keine Tarifkarten gefunden (Seitenlayout geaendert?)");
+  return out;
+}
+
 export const PARSERS = {
+  "routerplus-pass": parseRouterplusPass,
   opendesignPricing: parseOpenDesignPricing,
   opendesignCredits: parseOpenDesignCredits,
   ocgo: parseOcgo,
