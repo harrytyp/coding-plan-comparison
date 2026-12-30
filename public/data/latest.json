@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-30T15:47:36.372Z",
+  "generatedAt": "2026-12-30T15:53:36.620Z",
   "targetMonthlyPrice": 1,
   "methodology": {
     "basis": "Official raw data + provider credit formulas + workload patterns. '60 for 10' is only the sticker value; comparability comes from base credits (token prices) + cache model + pattern.",
@@ -108071,7 +108071,7 @@
   ],
   "aiScores": {
     "source": "LLM Stats (zeroeval.com)",
-    "fetchedAt": "2026-12-30T15:47:36.069Z",
+    "fetchedAt": "2026-12-30T15:53:36.150Z",
     "count": 510,
     "scores": {
       "claude-opus-5-6": {
@@ -124260,6 +124260,12 @@
     "entries": [
       {
         "date": "2026-12-30",
+        "commit": "86904621",
+        "text": "Drop legacy GitHub Pages root mirror, site deploys to Cloudflare Pages",
+        "textEn": "Drop legacy GitHub Pages root mirror, site deploys to Cloudflare Pages"
+      },
+      {
+        "date": "2026-12-30",
         "commit": "de325b6d",
         "text": "Add ideas box with Goat vs OpenCode Go and cheapest-model series",
         "textEn": "Add ideas box with Goat vs OpenCode Go and cheapest-model series"
@@ -124851,12 +124857,6 @@
         "commit": "aebe8cd9",
         "text": "Measure plan quotas from local tokens plus official percentages",
         "textEn": "Measure plan quotas from local tokens plus official percentages"
-      },
-      {
-        "date": "2026-09-23",
-        "commit": "068a3b72",
-        "text": "Reference plans for OpenAI Codex, Claude, Cursor and Kiro",
-        "textEn": "Reference plans for OpenAI Codex, Claude, Cursor and Kiro"
       }
     ]
   },
