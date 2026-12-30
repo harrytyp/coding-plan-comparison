@@ -1,0 +1,109 @@
+# Threads-Account vibeplan.cc: Konzept
+
+Stand: 2026-12-30. Zielplattform: Threads (Meta), englischsprachige Post-Texte fuer Reichweite, Antworten also auch englisch.
+
+## 1. Account anlegen
+
+- Name: `vibeplan.cc`
+- Handle, in dieser Reihenfolge probieren: `@vibeplan`, `@vibeplancc`, `@vibeplan.cc`, `@getvibeplan`
+- Kategorie: Technik / Software, Profilbild: `docs/threads/profile.png` (1080x1080)
+- Website: `https://vibeplan.cc`
+- Bio (110 Zeichen): `AI coding plan prices, checked daily. Tokens per dollar, published quotas, sources. Open data, no referral links.`
+- Angepinnter Post: Launch-Post mit dem Kernversprechen und Link auf die Startseite, Antwort darunter mit Datensatz-Link (`/data/latest.json`).
+
+## 2. Linie
+
+- Nummer zuerst, dann Satz. Jede Zahl steht so auf vibeplan.cc, mit Quelle und Datum.
+- Keine Werbung, keine Affiliate-Links, keine Vermutungen. Wenn ein Anbieter eine Menge nicht nennt, steht das da ("does not publish").
+- Kein Hype, keine Superlative ohne Zahl. Anbieter narrativ nicht runterreden; nur zeigen, wie die Abrechnung funktioniert.
+- Kein Em-Dash, keine Emoji-Ketten, keine Aufruf-Formeln ("Save this post").
+
+## 3. Drei Post-Typen
+
+### A. Was sich geändert hat (Anlass: echte Änderung)
+
+Trigger: neuer Eintrag im Changelog (aus Git), neuer Plan, Preis- oder Quota-Änderung im Scrape-Vergleich, eingestellter Plan.
+
+Bild: `post-changes-<datum>.png`, erzeugt aus `latest.json` plus einer kurzen Item-Liste.
+
+Regeln:
+- Nur Nutzerrelevantes: neuer Tarif, Preis, Quota, Modell, Pause/Einstellung. Kein Tech-Kram (CI-Fix, Refactor).
+- Maximal ein Änderungspost pro Tag, nicht jeder Lauf ergibt einen Post.
+- Bei Fall wie heute (sechs Änderungen) bündeln, nicht sechsmal posten.
+
+Text:
+```
+Six changes in AI coding plans, all from the vendors' own pages:
+
+• Vercel Token Pass: $5 per team, up to $100 of list-price usage (multipliers apply)
+• OpenKodo: Lite $4.99, Pro $19.90, per-model caps
+• Qwen Token Plan Team: $20 / $75 / $180 per seat
+• Google AI Plus and Antigravity free tier added
+• RouterPlus Pass: new subscriptions paused
+• Gemini Code Assist Standard/Enterprise: sales ended
+
+All 153 plans, sources and dates: https://vibeplan.cc
+```
+
+### B. Was gerade gut ist (wöchentlich, Mittwoch)
+
+Rechenweg: `latest.json` → pro Plan Median aus `modelRows[].normalizedPer1` (Requests pro Dollar), nur `disclosure` disclosed/partial, pausierte Pläne raus; alternativ gezielt: günstigster Plan mit Modell X, günstigster Plan mit Zero Retention, bester Gratis-Tarif.
+
+Bild: `post-best-value-<datum>.png` (Top 3 mit Preis und Requests pro Dollar).
+
+Regeln:
+- Immer sagen, worauf sich die Zahl bezieht (Median über die veröffentlichten Modellpreise, Default-Nutzungsprofil).
+- Nicht "bester Plan" nennen, sondern "die meisten Requests pro Dollar". Der Leser entscheidet, ob ihm die Modelle passen.
+- Maximal drei Zeilen pro Bild.
+
+Text (Beispiel heute):
+```
+Most requests per dollar right now (median across each plan's published model rates):
+
+1. Step Plan Flash Max, $59: about 31,900 per dollar
+2. Step Plan Flash Pro, $29: about 26,000 per dollar
+3. OpenKodo Lite, $4.99: about 3,985 per dollar
+
+Cheap is not the same as usable: check the models and per-model caps first. https://vibeplan.cc
+```
+
+### C. Abrechnungs-Mathematik (alle 1-2 Wochen)
+
+Die Falle, die kein Anbieter groß erklärt: Multiplikatoren, 5h-Fenster, Wochenlimits, "Credits" die keine Tokenpreise sind, Pausen im ersten Tag.
+
+Bild: `post-allowance-math-<datum>.png` (heute Vercel Token Pass).
+
+Text (Beispiel heute):
+```
+"$5 for $100" is not 20x on every model. Vercel Token Pass uses a tier multiplier:
+GLM 5.3 1x ($100), DeepSeek V4.1 Flash 2x ($50), Kimi K3/K3.1 Pro 4x ($25), GLM 5.3 Flash and Ergo 1.0 4x ($25).
+
+We fold that into every model row, so requests per dollar reflect what you actually get: https://vibeplan.cc/plans/vercel-token-pass/
+```
+
+## 4. Bilder
+
+- Format 1080x1350 (4:5), dunkler Grund `#05070A`, Mint `#6EE7C7`, Text hell `#F5F7F5`, Nebentexte `#8A9BA8`.
+- Schrift: Barlow Condensed (Headline, `/opt/data/home/.fonts/BarlowCondensed-Medium.ttf`), DejaVu Sans (Text), DejaVu Sans Mono (Zahlen).
+- Ein Gedanke pro Bild, größte Zahl zuerst. Unten immer `vibeplan.cc` und Datum, damit alte Screenshots als alt erkennbar sind.
+- Generator: `python3 scripts/threads-cards.py` liest `public/data/latest.json`, schreibt nach `docs/threads/`. Bild in voller Auflösung posten, kein Recompress.
+- Keine Website-Screenshots als Hauptbild (zu kleine Schrift), Charts nur als Zweitbild und nur als Raster in Originalgröße.
+
+## 5. Ablauf pro Woche
+
+- Montag: Datenlauf lesen, Changelog + geänderte Quellen (Script `node scripts/check.mjs` bzw. CI-Log). Gibt es User-relevantes, Post A bauen, sonst nichts.
+- Mittwoch: Post B, Bild aus `latest.json` generieren, Zahl vorher gegen die Planseite prüfen.
+- Freitag: Post C oder leer. Anlass sind Muster aus den Daten (Multiplikator, Fenster-Cap, Pause), keine Meinung.
+- Antworten: 2-3 pro Woche in Coding-/AI-Threads, nur mit Zahl und Link, wenn es direkt passt. Kein Spam-Link unter fremde Posts.
+- Erfolg messen: Klicks (`/go/`-Zähler, Cloudflare Analytics) und Speichern/Follower. Follower allein nicht als Ziel.
+
+## 6. Technik später
+
+- Karten-Generator in die CI hängen (`threads-cards.py` nach Build), dann liegt jede Version als PNG im Repo bzw. in einem `docs/threads/`-Ordner.
+- Automatisches Posten ist bewusst nicht geplant: Threads-API braucht App-Review und Puffer; Text wird vorher gelesen, weil Zahlen und Anbieter-Namen schiefgehen können. Der Generator liefert Bild und Textbausteine, der Rest ist Copy-Paste.
+
+## 7. Erste drei Posts (heute, fertig)
+
+1. Bild `docs/threads/post-changes-2026-12-30.png`, Text aus Abschnitt 3A.
+2. Bild `docs/threads/post-best-value-2026-12-30.png`, Text aus Abschnitt 3B.
+3. Bild `docs/threads/post-allowance-math-2026-12-30.png`, Text aus Abschnitt 3C.
