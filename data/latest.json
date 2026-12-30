@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-30T12:00:54.472Z",
+  "generatedAt": "2026-12-30T12:02:15.973Z",
   "targetMonthlyPrice": 1,
   "methodology": {
     "basis": "Official raw data + provider credit formulas + workload patterns. '60 for 10' is only the sticker value; comparability comes from base credits (token prices) + cache model + pattern.",
@@ -108070,7 +108070,7 @@
   ],
   "aiScores": {
     "source": "LLM Stats (zeroeval.com)",
-    "fetchedAt": "2026-12-30T11:58:22.485Z",
+    "fetchedAt": "2026-12-30T12:02:15.656Z",
     "count": 510,
     "scores": {
       "claude-opus-5-6": {
@@ -108136,10 +108136,10 @@
       "gpt-6-1-sol": {
         "intelligence": 50.3
       },
-      "gpt-5-6-sol": {
+      "claude-fable-5": {
         "intelligence": 49.6
       },
-      "claude-fable-5": {
+      "gpt-5-6-sol": {
         "intelligence": 49.6
       },
       "muse-wonder-full-1-0": {
@@ -108220,10 +108220,10 @@
       "inkling-2-small": {
         "intelligence": 45.33
       },
-      "muse-spark-1-1": {
+      "minimax-m3-1-flash": {
         "intelligence": 45.3
       },
-      "minimax-m3-1-flash": {
+      "muse-spark-1-1": {
         "intelligence": 45.3
       },
       "swe-2": {
@@ -108361,10 +108361,10 @@
       "solar-mini-4-5": {
         "intelligence": 39.89
       },
-      "subq-savant-1-5": {
+      "muse-spark": {
         "intelligence": 39.86
       },
-      "muse-spark": {
+      "subq-savant-1-5": {
         "intelligence": 39.86
       },
       "gpt-6-luna": {
@@ -108889,10 +108889,10 @@
       "qwen3-coder-480b-a35b-instruct": {
         "intelligence": 19.54
       },
-      "grok-code-fast-1": {
+      "o1-2024-12-17": {
         "intelligence": 19.41
       },
-      "o1-2024-12-17": {
+      "grok-code-fast-1": {
         "intelligence": 19.41
       },
       "nemotron-3-nano-30b-a3b": {
@@ -108982,10 +108982,10 @@
       "ministral-8b-latest": {
         "intelligence": 15.15
       },
-      "gemini-2-0-flash": {
+      "o1-preview": {
         "intelligence": 15.05
       },
-      "o1-preview": {
+      "gemini-2-0-flash": {
         "intelligence": 15.05
       },
       "qwen3-vl-30b-a3b-instruct": {
@@ -109387,10 +109387,10 @@
       "gemma-3n-e4b-it": {
         "intelligence": -6.07
       },
-      "gemma-2-9b-it": {
+      "deepseek-vl2-tiny": {
         "intelligence": -6.1
       },
-      "deepseek-vl2-tiny": {
+      "gemma-2-9b-it": {
         "intelligence": -6.1
       },
       "gemma-3n-e4b-it-litert-preview": {
@@ -109402,10 +109402,10 @@
       "north-micro-vision-instruct": {
         "intelligence": -6.68
       },
-      "jamba-1-5-mini": {
+      "granite-4-0-tiny-preview": {
         "intelligence": -6.84
       },
-      "granite-4-0-tiny-preview": {
+      "jamba-1-5-mini": {
         "intelligence": -6.84
       },
       "aion-1-0-instruct": {
@@ -112581,10 +112581,10 @@
     "qwen3-coder-480b-a35b-instruct": {
       "llm-stats": 19.54
     },
-    "grok-code-fast-1": {
+    "o1-2024-12-17": {
       "llm-stats": 19.41
     },
-    "o1-2024-12-17": {
+    "grok-code-fast-1": {
       "llm-stats": 19.41
     },
     "nemotron-3-nano-30b-a3b": {
@@ -112650,10 +112650,10 @@
     "ministral-8b-latest": {
       "llm-stats": 15.15
     },
-    "gemini-2-0-flash": {
+    "o1-preview": {
       "llm-stats": 15.05
     },
-    "o1-preview": {
+    "gemini-2-0-flash": {
       "llm-stats": 15.05
     },
     "qwen3-vl-30b-a3b-instruct": {
@@ -113028,10 +113028,10 @@
     "gemma-3n-e4b-it": {
       "llm-stats": -6.07
     },
-    "gemma-2-9b-it": {
+    "deepseek-vl2-tiny": {
       "llm-stats": -6.1
     },
-    "deepseek-vl2-tiny": {
+    "gemma-2-9b-it": {
       "llm-stats": -6.1
     },
     "gemma-3n-e4b-it-litert-preview": {
@@ -113043,10 +113043,10 @@
     "north-micro-vision-instruct": {
       "llm-stats": -6.68
     },
-    "jamba-1-5-mini": {
+    "granite-4-0-tiny-preview": {
       "llm-stats": -6.84
     },
-    "granite-4-0-tiny-preview": {
+    "jamba-1-5-mini": {
       "llm-stats": -6.84
     },
     "aion-1-0-instruct": {
@@ -124258,6 +124258,12 @@
   "changelog": {
     "entries": [
       {
+        "date": "2026-12-30",
+        "commit": "3e67f389",
+        "text": "Add RouterPlus, Vercel Token Pass, OpenKodo, Qwen Team and Google plans",
+        "textEn": "Add RouterPlus, Vercel Token Pass, OpenKodo, Qwen Team and Google plans"
+      },
+      {
         "date": "2026-12-21",
         "commit": "a30bf897",
         "text": "Prevent nested copy of coding-plan-comparison in update workflow",
@@ -124850,12 +124856,6 @@
         "commit": "1936e534",
         "text": "Ship the instrument-panel design layer to the live page",
         "textEn": "Ship the instrument-panel design layer to the live page"
-      },
-      {
-        "date": "2026-09-22",
-        "commit": "9cc913da",
-        "text": "Instrument-panel presentation layer for the preview build",
-        "textEn": "Instrument-panel presentation layer for the preview build"
       }
     ]
   },
