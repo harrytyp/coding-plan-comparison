@@ -1,5 +1,13 @@
 # Threads-Account vibeplan.cc: Konzept
 
+## Stand X/Twitter
+
+- Account: @vibeplancc (Name vibeplan). Login per Cookie in `/opt/data/.env` (`TWITTER_AUTH_TOKEN`, `TWITTER_CT0`).
+- Posten: `twitter-cli` (jackwener/twitter-cli) unter `/opt/data/home/.local/bin/twitter`, Cookie-Auth, kein X-API-Guthaben. Bildupload per `--image`.
+- Queue: `/opt/data/scripts/x_queue.json`, Cron `X Posts Queue (vibeplan)` taeglich 10:00 UTC, Skript `/opt/data/scripts/x_queue_post.py`.
+- Profilfelder (Bio, Avatar, Header) und Anpinnen gehen nicht ueber die abgeschalteten Legacy-Endpunkte, dafuer Web-App nutzen.
+
+
 Stand: 2026-12-30. Zielplattform: Threads (Meta), englischsprachige Post-Texte fuer Reichweite, Antworten also auch englisch.
 
 ## 1. Account anlegen
