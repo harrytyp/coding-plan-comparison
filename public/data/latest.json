@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2027-01-01T11:10:37.305Z",
+  "generatedAt": "2027-01-02T10:27:55.374Z",
   "targetMonthlyPrice": 1,
   "methodology": {
     "basis": "Official raw data + provider credit formulas + workload patterns. '60 for 10' is only the sticker value; comparability comes from base credits (token prices) + cache model + pattern.",
@@ -55632,7 +55632,7 @@
           "text"
         ],
         "kind": "chat",
-        "source": "models.dev:anthropic/claude-haiku-4-5",
+        "source": "models.dev:anthropic/claude-haiku-4-5-20251001",
         "note": null,
         "generates": true,
         "verified": true,
@@ -108015,7 +108015,7 @@
   ],
   "aiScores": {
     "source": "LLM Stats (zeroeval.com)",
-    "fetchedAt": "2027-01-01T11:10:36.547Z",
+    "fetchedAt": "2027-01-02T10:27:55.171Z",
     "count": 508,
     "scores": {
       "claude-opus-5-6": {
@@ -123990,7 +123990,7 @@
       "retentionDays": 30,
       "retentionNote": "hed files, code snippets, model outputs, and related request data, is retained for up to thirty (30) days unless you enable zero data retention or a different retention period is required by",
       "sourceUrl": "https://commandcode.ai/privacy",
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "crawled": true
     },
     {
@@ -124677,12 +124677,12 @@
   },
   "fx": {
     "base": "USD",
-    "updatedAt": "Fri, 01 Jan 2027 00:02:31 +0000",
+    "updatedAt": "Sat, 02 Jan 2027 00:02:31 +0000",
     "rates": {
-      "EUR": 0.945885,
-      "CNY": 6.676298,
-      "GBP": 0.787727,
-      "JPY": 162.738457
+      "EUR": 0.946846,
+      "CNY": 6.67949,
+      "GBP": 0.788066,
+      "JPY": 162.810658
     }
   },
   "statistics": {
